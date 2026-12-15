@@ -2,7 +2,7 @@ import { discoverPageCount } from '@/components/DiscoverListing';
 import type { MetadataRoute } from 'next';
 import { getCircuits, getFestivalCalendar, getTemples } from '@temple/content';
 import { LOCALES } from '@/lib/locales';
-import { SITE_URL } from '@/lib/site';
+import { CONTENT_UPDATED, SITE_URL } from '@/lib/site';
 
 // Static export: the sitemap is generated once at build into out/sitemap.xml.
 export const dynamic = 'force-static';
@@ -24,7 +24,8 @@ function alternatesFor(pathFor: (locale: string) => string): {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+  // A stable content date (not per-build `new Date()`): see CONTENT_UPDATED.
+  const lastModified = new Date(CONTENT_UPDATED);
   const entries: MetadataRoute.Sitemap = [];
 
   // Root language picker — hreflang maps each language to its localized home.

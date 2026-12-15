@@ -3,6 +3,14 @@
 // the sitemap and robots routes build their absolute URLs from here.
 export const SITE_URL = 'https://temples.dsquaregee.com';
 
+// A stable "content last updated" date (YYYY-MM-DD) for sitemap `lastModified`
+// and VideoObject `uploadDate`. Deliberately NOT `new Date()` per build: a date
+// that changes every deploy tells Google all ~5,300 pages changed each time,
+// wasting crawl budget re-crawling unchanged pages (and crawl budget is exactly
+// what's starving indexing). Bump this only when catalog content materially
+// changes.
+export const CONTENT_UPDATED = '2026-12-15';
+
 // Cloudflare Web Analytics beacon token (cookieless, privacy-friendly, no PII).
 // Loaded in app/layout.tsx; its hosts are allowlisted in the CSP (header + the
 // per-page <meta> via EXTRA_SCRIPT_SRC in scripts/csp-hashes.mjs). Empty string

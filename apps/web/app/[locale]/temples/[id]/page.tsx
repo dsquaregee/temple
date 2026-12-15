@@ -17,7 +17,7 @@ import {
 } from '@temple/content';
 import { LOCALES } from '@/lib/locales';
 import { pageAlternates } from '@/lib/seo';
-import { absUrl, breadcrumbList } from '@/lib/jsonld';
+import { absUrl, breadcrumbList, videoObject } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
 import { JsonLd } from '@/components/JsonLd';
 import { SaveButton } from '@/components/SaveButton';
@@ -30,7 +30,7 @@ import { VideoStory } from '@/components/VideoStory';
 import { MusicCta } from '@/components/MusicCta';
 import { StayLink } from '@/components/StayLink';
 import { CircuitMap } from '@/components/CircuitMap';
-import { TEMPLE_MUSIC_PLAYLIST } from '@/lib/site';
+import { CONTENT_UPDATED, TEMPLE_MUSIC_PLAYLIST } from '@/lib/site';
 
 export const dynamicParams = false;
 
@@ -184,6 +184,20 @@ export default function TempleDetail({
       ? { '@context': 'https://schema.org', '@graph': eventNodes }
       : null;
 
+  // VideoObject for the narrated Ken Burns video, so this page counts as the
+  // video's "watch page" (Search Console flagged all narrated videos otherwise).
+  const videoJsonLd = temple.video
+    ? videoObject({
+        name: `${temple.name} — ${ui.labels.videoStory}`,
+        description: temple.summary,
+        thumbnailUrl:
+          temple.video.posterUrl || temple.hero?.src || absUrl('icon-512.png'),
+        contentUrl: temple.video.url,
+        uploadDate: CONTENT_UPDATED,
+        durationSec: temple.video.durationSec || temple.audio?.durationSec,
+      })
+    : null;
+
   const sections: { key: keyof typeof ui.sections; body: string }[] = [
     { key: 'history', body: temple.sections.history },
     { key: 'architecture', body: temple.sections.architecture },
@@ -210,6 +224,7 @@ export default function TempleDetail({
       <JsonLd data={breadcrumbs} />
       <JsonLd data={faqJsonLd} />
       {eventsJsonLd && <JsonLd data={eventsJsonLd} />}
+      {videoJsonLd && <JsonLd data={videoJsonLd} />}
 
       <TempleHero
         temple={temple}
