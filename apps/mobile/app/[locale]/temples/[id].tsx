@@ -1,6 +1,6 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { Linking, Pressable, Text, View } from 'react-native';
-import { activeStays, colorForTemple, t } from '@temple/core';
+import { PARIHARA_LABELS, activeStays, colorForTemple, t } from '@temple/core';
 import { getCircuit, getTemple, getTemples } from '@temple/content';
 import { asLocale } from '@/lib/locale';
 import { useTheme } from '@/lib/theme';
@@ -120,6 +120,51 @@ export default function TempleDetailScreen() {
               <Chip accent>{c.name}</Chip>
             </Pressable>
           ))}
+        </View>
+      )}
+
+      {/* Parihara (remedy) — the doshas/concerns this temple is traditionally
+          sought for. Devotee-direct, with a disclaimer (traditional belief). */}
+      {temple.parihara && temple.parihara.length > 0 && (
+        <View
+          style={{
+            marginTop: 14,
+            padding: 14,
+            borderWidth: 1,
+            borderColor: colors.accentTurmeric,
+            borderRadius: 12,
+            backgroundColor: colors.bgRaised,
+          }}
+        >
+          <Text style={{ color: colors.inkStrong, fontWeight: '700', fontSize: 15 }}>
+            🪔 {PARIHARA_LABELS[locale].heading}
+          </Text>
+          <Text style={{ color: colors.inkBody, fontSize: 14, marginTop: 4 }}>
+            {PARIHARA_LABELS[locale].intro}:
+          </Text>
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginTop: 8 }}>
+            {temple.parihara.map((k) => (
+              <View
+                key={k}
+                style={{
+                  borderWidth: 1,
+                  borderColor: colors.accentTurmeric,
+                  borderRadius: 999,
+                  paddingHorizontal: 10,
+                  paddingVertical: 4,
+                  marginRight: 6,
+                  marginBottom: 6,
+                }}
+              >
+                <Text style={{ color: colors.inkStrong, fontSize: 12, fontWeight: '600' }}>
+                  {PARIHARA_LABELS[locale].purposes[k]}
+                </Text>
+              </View>
+            ))}
+          </View>
+          <Text style={{ color: colors.inkMuted, fontSize: 12, lineHeight: 18, marginTop: 6 }}>
+            {PARIHARA_LABELS[locale].note}
+          </Text>
         </View>
       )}
 

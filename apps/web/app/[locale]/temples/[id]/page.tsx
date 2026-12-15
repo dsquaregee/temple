@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import {
   FESTIVAL_BY_KEY,
   MONTH_BY_KEY,
+  PARIHARA_LABELS,
   activeStays,
   nextFestivalDate,
   t,
@@ -259,6 +260,26 @@ export default function TempleDetail({
             </a>
           ))}
         </div>
+      )}
+
+      {/* Parihara (remedy) — temples traditionally sought for a specific dosha or
+          concern. Devotee-direct, but carries a disclaimer (these are traditional
+          beliefs). See docs/research/parihara.md. */}
+      {temple.parihara && temple.parihara.length > 0 && (
+        <section className="parihara" aria-labelledby="parihara-h">
+          <h2 id="parihara-h" className="parihara__head">
+            <span aria-hidden="true">🪔</span> {PARIHARA_LABELS[locale].heading}
+          </h2>
+          <p className="parihara__intro">{PARIHARA_LABELS[locale].intro}:</p>
+          <div className="chips">
+            {temple.parihara.map((k) => (
+              <span key={k} className="chip parihara__chip">
+                {PARIHARA_LABELS[locale].purposes[k]}
+              </span>
+            ))}
+          </div>
+          <p className="parihara__note">{PARIHARA_LABELS[locale].note}</p>
+        </section>
       )}
 
       {/* Locator map — where this temple sits, with state boundaries + names so

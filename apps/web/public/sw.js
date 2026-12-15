@@ -98,7 +98,10 @@
 // v57: the page transition is more pronounced — the incoming page now slides up
 // and fades in (instead of a plain crossfade), so the "flowed in" motion is
 // clearly visible. Purge so returning visitors get the new stylesheet.
-const VERSION = 'v57';
+// v58: parihara (remedy) data — 20 temples now show a "traditionally sought for"
+// section (doshas/concerns, with a disclaimer), all 9 locales. Purge so returning
+// visitors get the new temple pages and stylesheet.
+const VERSION = 'v58';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
