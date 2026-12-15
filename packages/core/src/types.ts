@@ -75,6 +75,28 @@ export interface TempleStay {
   trackId?: string;
 }
 
+// A parihara (remedy) a temple is traditionally sought for. Locale-independent
+// keys; their displayed labels live in `PARIHARA_LABELS` (parihara.ts). See
+// docs/research/parihara.md for the mapping, sources, and the reliability note.
+export type PariharaKey =
+  | 'graha-surya'
+  | 'graha-chandra'
+  | 'graha-angaraka'
+  | 'graha-budha'
+  | 'graha-guru'
+  | 'graha-shukra'
+  | 'graha-shani'
+  | 'graha-rahu'
+  | 'graha-ketu'
+  | 'sarpa-dosha'
+  | 'kala-sarpa-dosha'
+  | 'pitru-dosha'
+  | 'progeny'
+  | 'marriage'
+  | 'health'
+  | 'longevity'
+  | 'curse-relief';
+
 export interface Temple {
   id: string;
   locale: Locale;
@@ -96,6 +118,8 @@ export interface Temple {
   audio?: TempleAudio;
   video?: TempleVideo;
   stay?: TempleStay[];
+  // Remedies this temple is traditionally sought for (optional). See PariharaKey.
+  parihara?: PariharaKey[];
 }
 
 // The subset of a Temple needed to list, DISPLAY, facet, and sort it — but NOT

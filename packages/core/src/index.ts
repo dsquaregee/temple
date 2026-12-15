@@ -1,4 +1,5 @@
 export * from './types';
+export * from './parihara';
 export * from './tokens';
 export * from './i18n';
 export * from './media';

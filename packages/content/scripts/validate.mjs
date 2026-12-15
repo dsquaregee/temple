@@ -9,6 +9,14 @@ const root = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(root, '..', 'data');
 const LOCALES = ['en', 'ta', 'te', 'kn', 'ml', 'hi', 'bn', 'mr', 'or'];
 
+// Canonical parihara keys (keep in sync with packages/core/src/parihara.ts).
+const PARIHARA_KEYS = new Set([
+  'graha-surya', 'graha-chandra', 'graha-angaraka', 'graha-budha', 'graha-guru',
+  'graha-shukra', 'graha-shani', 'graha-rahu', 'graha-ketu',
+  'sarpa-dosha', 'kala-sarpa-dosha', 'pitru-dosha', 'progeny', 'marriage',
+  'health', 'longevity', 'curse-relief',
+]);
+
 const errors = [];
 
 function req(obj, key, type, ctx) {
@@ -58,6 +66,10 @@ function load(kind) {
         req(doc, 'location.lng', 'number', ctx);
         req(doc, 'unesco', 'boolean', ctx);
         req(doc, 'circuits', 'array', ctx);
+        if (doc.parihara !== undefined) {
+          if (!Array.isArray(doc.parihara) || doc.parihara.some((k) => !PARIHARA_KEYS.has(k)))
+            errors.push(`${ctx}: "parihara" must be an array of valid parihara keys`);
+        }
       } else {
         for (const k of ['name', 'nativeName', 'theme', 'region', 'description'])
           req(doc, k, 'string', ctx);
@@ -129,6 +141,13 @@ for (const locale of LOCALES) {
     errors.push(`locale ${locale}: temple set differs from en (${t.length} vs ${enTemples.length})`);
   if (c.join() !== enCircuits.join())
     errors.push(`locale ${locale}: circuit set differs from en`);
+  // Parihara keys are locale-independent, so every locale must mirror en's.
+  for (const id of enTemples) {
+    const enP = (temples.en?.[id]?.parihara ?? []).join();
+    const locP = (temples[locale]?.[id]?.parihara ?? []).join();
+    if (enP !== locP)
+      errors.push(`temples/${locale}/${id}: "parihara" differs from en (${locP || '∅'} vs ${enP || '∅'})`);
+  }
 }
 
 // The English pronunciation lexicon: keys become word-boundary regexes in
