@@ -105,7 +105,12 @@
 // Kulathupuzha, Aryankavu, Achankovil, Erumely, joining Sabarimala) and the
 // music card renamed "Carnatic music" → "Devotional music" (all 9 locales).
 // Purge so returning visitors get the new Yatra/Discover pages and labels.
-const VERSION = 'v59';
+// v60: narration audio generated for the 4 new Pancha Sastha temples (8 locales)
+// — their pages now carry the Listen player. Purge so returning visitors who
+// cached the v59 (audio-less) pages get the audio players. (No qualifying CC
+// hero/video photos exist for these remote forest shrines — the honest
+// placeholder + audio-only player is the designed fallback.)
+const VERSION = 'v60';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
