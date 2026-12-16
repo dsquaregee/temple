@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { t, type Locale } from '@temple/core';
 import { getCircuit, getCircuitTemples, getCircuits } from '@temple/content';
 import { LOCALES } from '@/lib/locales';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareMeta } from '@/lib/seo';
 import { absUrl, breadcrumbList } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
 import { JsonLd } from '@/components/JsonLd';
@@ -39,10 +39,14 @@ export function generateMetadata({
   const r = resolve(params.locale, params.id, params.group);
   if (!r) return {};
   const path = (l: string) => `/${l}/yatra/${params.id}/${params.group}/`;
+  const title = `${r.group.name} — ${r.circuit.name}`;
+  // Prefer a temple from this region for the share card; fall back to any member.
+  const ogImage = r.group.temples.find((x) => x.hero?.og)?.hero?.og ?? null;
   return {
-    title: `${r.group.name} — ${r.circuit.name}`,
+    title,
     description: r.circuit.theme,
     alternates: pageAlternates(params.locale, path),
+    ...shareMeta({ title, description: r.circuit.theme, image: ogImage }),
   };
 }
 

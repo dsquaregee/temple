@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     template: '%s · Temple',
   },
   description:
-    'Find, learn, and experience the oldest temples of India — history, architecture, legends, and darshan guidance in six languages.',
+    'Find, learn, and experience the oldest temples of India — history, architecture, legends, and darshan guidance in nine languages.',
   applicationName: 'Temple',
   manifest: '/manifest.webmanifest',
   appleWebApp: { capable: true, statusBarStyle: 'default', title: 'Temple' },
@@ -23,14 +23,14 @@ export const metadata: Metadata = {
     siteName: 'Temple',
     title: 'Temple — the great temples of South India',
     description:
-      'Find, learn, and experience the oldest temples of India — history, architecture, legends, and darshan guidance in six languages.',
+      'Find, learn, and experience the oldest temples of India — history, architecture, legends, and darshan guidance in nine languages.',
     images: [{ url: '/icon-512.png', width: 512, height: 512, alt: 'Temple' }],
   },
   twitter: {
     card: 'summary',
     title: 'Temple — the great temples of South India',
     description:
-      'Find, learn, and experience the oldest temples of India, in six languages.',
+      'Find, learn, and experience the oldest temples of India, in nine languages.',
     images: ['/icon-512.png'],
   },
 };

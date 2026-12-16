@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { t, type Locale } from '@temple/core';
-import { getCircuits } from '@temple/content';
+import { getCircuits, getCircuitTemples } from '@temple/content';
 import { LOCALES } from '@/lib/locales';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareMeta } from '@/lib/seo';
 import { absUrl, breadcrumbList, collectionPage } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
 import { JsonLd } from '@/components/JsonLd';
@@ -18,10 +18,21 @@ export function generateMetadata({
   params: { locale: Locale };
 }): Metadata {
   const ui = t(params.locale);
+  const description = `${ui.labels.circuits} — ${ui.tagline}`;
+  // Flagship card image: the first circuit's first temple with a social image.
+  let ogImage: string | null = null;
+  for (const c of getCircuits(params.locale)) {
+    const hit = getCircuitTemples(params.locale, c).find((x) => x.hero?.og)?.hero?.og;
+    if (hit) {
+      ogImage = hit;
+      break;
+    }
+  }
   return {
     title: ui.tabs.yatra,
-    description: `${ui.labels.circuits} — ${ui.tagline}`,
+    description,
     alternates: pageAlternates(params.locale, (l) => `/${l}/yatra/`),
+    ...shareMeta({ title: ui.tabs.yatra, description, image: ogImage }),
   };
 }
 

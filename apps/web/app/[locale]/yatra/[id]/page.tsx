@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { t, type Locale } from '@temple/core';
 import { getCircuit, getCircuitTemples, getCircuits } from '@temple/content';
 import { LOCALES } from '@/lib/locales';
-import { pageAlternates } from '@/lib/seo';
+import { pageAlternates, shareMeta } from '@/lib/seo';
 import { absUrl, breadcrumbList } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
 import { JsonLd } from '@/components/JsonLd';
@@ -27,10 +27,15 @@ export function generateMetadata({
 }): Metadata {
   const circuit = getCircuit(params.locale, params.id);
   if (!circuit) return {};
+  // Circuits have no hero of their own — use the first member temple that has a
+  // social image, so a shared circuit link previews with a real temple photo.
+  const ogImage =
+    getCircuitTemples(params.locale, circuit).find((s) => s.hero?.og)?.hero?.og ?? null;
   return {
     title: circuit.name,
     description: circuit.description,
     alternates: pageAlternates(params.locale, (l) => `/${l}/yatra/${circuit.id}/`),
+    ...shareMeta({ title: circuit.name, description: circuit.description, image: ogImage }),
   };
 }
 
