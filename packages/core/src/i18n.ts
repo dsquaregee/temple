@@ -229,7 +229,7 @@ export const strings: Record<Locale, UiStrings> = {
       languageName: 'English',
     },
     footer: { follow: 'Follow' },
-    music: { heading: 'Carnatic music', cta: 'Listen on YouTube' },
+    music: { heading: 'Devotional music', cta: 'Listen on YouTube' },
     festivals: {
       title: 'Festival Calendar',
       intro:
@@ -363,7 +363,7 @@ export const strings: Record<Locale, UiStrings> = {
       languageName: 'தமிழ்',
     },
     footer: { follow: 'பின்தொடருங்கள்' },
-    music: { heading: 'கர்நாடக இசை', cta: 'YouTube-இல் கேளுங்கள்' },
+    music: { heading: 'பக்தி இசை', cta: 'YouTube-இல் கேளுங்கள்' },
     festivals: {
       title: 'திருவிழா நாட்காட்டி',
       intro:
@@ -497,7 +497,7 @@ export const strings: Record<Locale, UiStrings> = {
       languageName: 'తెలుగు',
     },
     footer: { follow: 'అనుసరించండి' },
-    music: { heading: 'కర్ణాటక సంగీతం', cta: 'YouTubeలో వినండి' },
+    music: { heading: 'భక్తి సంగీతం', cta: 'YouTubeలో వినండి' },
     festivals: {
       title: 'పండుగల క్యాలెండర్',
       intro:
@@ -631,7 +631,7 @@ export const strings: Record<Locale, UiStrings> = {
       languageName: 'ಕನ್ನಡ',
     },
     footer: { follow: 'ಅನುಸರಿಸಿ' },
-    music: { heading: 'ಕರ್ನಾಟಕ ಸಂಗೀತ', cta: 'YouTube ನಲ್ಲಿ ಆಲಿಸಿ' },
+    music: { heading: 'ಭಕ್ತಿ ಸಂಗೀತ', cta: 'YouTube ನಲ್ಲಿ ಆಲಿಸಿ' },
     festivals: {
       title: 'ಹಬ್ಬಗಳ ಕ್ಯಾಲೆಂಡರ್',
       intro:
@@ -765,7 +765,7 @@ export const strings: Record<Locale, UiStrings> = {
       languageName: 'മലയാളം',
     },
     footer: { follow: 'പിന്തുടരൂ' },
-    music: { heading: 'കർണാടക സംഗീതം', cta: 'YouTube-ൽ കേൾക്കൂ' },
+    music: { heading: 'ഭക്തി സംഗീതം', cta: 'YouTube-ൽ കേൾക്കൂ' },
     festivals: {
       title: 'ഉത്സവ കലണ്ടർ',
       intro:
@@ -899,7 +899,7 @@ export const strings: Record<Locale, UiStrings> = {
       languageName: 'हिन्दी',
     },
     footer: { follow: 'फ़ॉलो करें' },
-    music: { heading: 'कर्नाटक संगीत', cta: 'YouTube पर सुनें' },
+    music: { heading: 'भक्ति संगीत', cta: 'YouTube पर सुनें' },
     festivals: {
       title: 'उत्सव कैलेंडर',
       intro:
@@ -1043,7 +1043,7 @@ export const strings: Record<Locale, UiStrings> = {
       "follow": "অনুসরণ করুন"
     },
     "music": {
-      "heading": "কর্ণাটকী সংগীত",
+      "heading": "ভক্তি সংগীত",
       "cta": "YouTube-এ শুনুন"
     },
     "festivals": {
@@ -1188,7 +1188,7 @@ export const strings: Record<Locale, UiStrings> = {
       "follow": "फॉलो करा"
     },
     "music": {
-      "heading": "कर्नाटक संगीत",
+      "heading": "भक्ती संगीत",
       "cta": "YouTube वर ऐका"
     },
     "festivals": {
@@ -1333,7 +1333,7 @@ export const strings: Record<Locale, UiStrings> = {
       "follow": "ଅନୁସରଣ କରନ୍ତୁ"
     },
     "music": {
-      "heading": "କର୍ଣ୍ଣାଟକ ସଙ୍ଗୀତ",
+      "heading": "ଭକ୍ତି ସଙ୍ଗୀତ",
       "cta": "YouTube ରେ ଶୁଣନ୍ତୁ"
     },
     "festivals": {

@@ -101,7 +101,11 @@
 // v58: parihara (remedy) data — 20 temples now show a "traditionally sought for"
 // section (doshas/concerns, with a disclaimer), all 9 locales. Purge so returning
 // visitors get the new temple pages and stylesheet.
-const VERSION = 'v58';
+// v59: Ayyappa Sastha Temples circuit added (the Pancha Sastha — 4 new temples:
+// Kulathupuzha, Aryankavu, Achankovil, Erumely, joining Sabarimala) and the
+// music card renamed "Carnatic music" → "Devotional music" (all 9 locales).
+// Purge so returning visitors get the new Yatra/Discover pages and labels.
+const VERSION = 'v59';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

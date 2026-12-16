@@ -3,7 +3,7 @@ import { SOCIAL } from '@/lib/site';
 import { BrandIcon } from './BrandIcon';
 
 // Site-wide footer: the owner's social channels (handle: DeeSqrGee). Plain
-// outbound links — YouTube leads (the Carnatic music channel). rel="me" lets the
+// outbound links — YouTube leads (the devotional music channel). rel="me" lets the
 // site assert these profiles as its own.
 export function SiteFooter({ locale }: { locale: Locale }) {
   const ui = t(locale);

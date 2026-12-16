@@ -17,7 +17,7 @@ export const CONTENT_UPDATED = '2026-12-15';
 // disables the beacon.
 export const CF_ANALYTICS_TOKEN = 'c05cb7ddd8d0414da246f586c2583596';
 
-// Owner's YouTube channel (Carnatic music, handle: DeeSqrGee).
+// Owner's YouTube channel (devotional music, handle: DeeSqrGee).
 export const YOUTUBE_CHANNEL = 'https://www.youtube.com/@DeeSqrGee';
 
 // Owner's YouTube playlists (channel-growth target — a playlist auto-advances,
