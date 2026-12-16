@@ -186,7 +186,11 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(env) });
     if (req.method === 'POST' && url.pathname === '/subscribe') return handleSubscribe(req, env);
     if (req.method === 'POST' && url.pathname === '/unsubscribe') return handleUnsubscribe(req, env);
-    if (req.method === 'POST' && url.pathname === '/event') return handleEvent(req, env);
+    // `/api/event` is the same-origin path (Cloudflare route on the live site, see
+    // wrangler.jsonc) so the beacon isn't a cross-origin `*.workers.dev` request
+    // that ad-blockers and ITP drop; `/event` stays for the workers.dev URL.
+    if (req.method === 'POST' && (url.pathname === '/event' || url.pathname === '/api/event'))
+      return handleEvent(req, env);
     if (req.method === 'GET' && url.pathname === '/stats') return handleStats(env);
     if (url.pathname === '/health') return new Response('ok', { headers: cors(env) });
     return new Response('not found', { status: 404, headers: cors(env) });

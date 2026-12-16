@@ -1,10 +1,14 @@
-import { PUSH } from './push-config';
-
 // Fire-and-forget feature-usage beacon. Sends only an event name — no PII, no
 // identifiers — to the app's own Worker (see infra/push-worker), which keeps
 // aggregate counters. Uses sendBeacon so it survives navigation; never throws and
-// never blocks the UI. If the Worker's /event route isn't deployed yet it simply
-// 404s, harmlessly.
+// never blocks the UI.
+//
+// Posts SAME-ORIGIN to `/api/event` (a Cloudflare route to the push Worker, see
+// infra/push-worker/wrangler.jsonc). A first-party path is not dropped the way a
+// cross-origin `*.workers.dev` beacon is by ad-blockers, Brave and Safari ITP —
+// which was under-counting these events heavily. Until that route is deployed
+// (`wrangler deploy` in infra/push-worker) the POST simply 404s, harmlessly.
+const EVENT_URL = '/api/event';
 export type TrackEvent =
   | 'nearby_city'
   | 'listen_play'
@@ -29,12 +33,12 @@ export function trackStay(trackId: string | undefined): void {
 
 export function track(name: TrackEvent): void {
   try {
-    const url = `${PUSH.endpoint}/event`;
+    const url = EVENT_URL;
     const body = JSON.stringify({ name });
-    // text/plain is a CORS-safelisted content type, so this cross-origin beacon
-    // does NOT trigger a preflight. (application/json would, and sendBeacon can't
-    // satisfy a preflight — the beacon is silently dropped. The Worker reads the
-    // raw body with req.text() + JSON.parse, so the declared type doesn't matter.)
+    // text/plain is a CORS-safelisted content type (sendBeacon can't satisfy a
+    // preflight, and this stays preflight-free even if the path is ever served
+    // cross-origin). The Worker reads the raw body with req.text() + JSON.parse,
+    // so the declared type doesn't matter.
     if (typeof navigator !== 'undefined' && navigator.sendBeacon) {
       navigator.sendBeacon(url, new Blob([body], { type: 'text/plain' }));
     } else if (typeof fetch !== 'undefined') {

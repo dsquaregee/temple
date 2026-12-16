@@ -11,6 +11,15 @@
   "triggers": {
     "crons": ["30 2 * * *"]
   },
+  // Mount the feature-usage beacon on the live site's own origin, so the browser
+  // posts same-origin (not a cross-origin *.workers.dev request that ad-blockers,
+  // Brave and Safari ITP routinely drop — the main cause of under-counted events).
+  // Same pattern as infra/advertise-worker. The zone must be on this Cloudflare
+  // account; activate with `npx wrangler deploy` from this directory. Push
+  // subscribe/unsubscribe keep using the workers.dev URL (explicit CORS).
+  "routes": [
+    { "pattern": "temples.dsquaregee.com/api/event", "zone_name": "dsquaregee.com" }
+  ],
   "kv_namespaces": [
     {
       "binding": "SUBS",
