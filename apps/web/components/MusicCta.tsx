@@ -2,9 +2,9 @@ import { t, type Locale } from '@temple/core';
 import { YOUTUBE_CHANNEL } from '@/lib/site';
 import { BrandIcon } from './BrandIcon';
 
-// Carnatic-music call-to-action linking out to YouTube (channel-growth goal).
+// Devotional-music call-to-action linking out to YouTube (channel-growth goal).
 // Plain outbound link — no embed, no third-party script. Defaults to the channel
-// with the localized "Carnatic music" heading; pass `href`/`title`/`sub` to point
+// with the localized "Devotional music" heading; pass `href`/`title`/`sub` to point
 // at a specific playlist (used by the Listen-tab playlist hub).
 export function MusicCta({
   locale,
