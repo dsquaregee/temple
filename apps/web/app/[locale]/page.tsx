@@ -7,6 +7,7 @@ import {
   nextFestivalDate,
   t,
   PARIHARA_LABELS,
+  ASTRO_LABELS,
   type Locale,
 } from '@temple/core';
 import { getCircuits, getFestivalCalendar, getTemples } from '@temple/content';
@@ -179,6 +180,18 @@ export default function HomePage({ params }: { params: { locale: Locale } }) {
       <section className="section">
         <a className="browse-all" href={`/${locale}/parihara/`}>
           🪔 {PARIHARA_LABELS[locale].heading} →
+        </a>
+      </section>
+
+      {/* Entry point to the Jyotish (birth-star) hubs — temples by moon sign
+          (rasi) and by birth star (natchathiram), each routed to its ruling
+          planet's Navagraha temple. Same crawl-equity rationale as Parihara. */}
+      <section className="section">
+        <a className="browse-all" href={`/${locale}/rasi/`}>
+          🌙 {ASTRO_LABELS[locale].rasiHeading} →
+        </a>
+        <a className="browse-all" href={`/${locale}/natchathiram/`}>
+          ✨ {ASTRO_LABELS[locale].nakshatraHeading} →
         </a>
       </section>
 

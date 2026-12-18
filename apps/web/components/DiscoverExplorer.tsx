@@ -8,6 +8,8 @@ import {
   ORIGIN_CITY_BY_NAME,
   PARIHARA_KEYS,
   PARIHARA_LABELS,
+  RASI_KEYS,
+  ASTRO_LABELS,
   filterTemples,
   sortTemples,
   haversineKm,
@@ -17,6 +19,7 @@ import {
   type LatLng,
   type Locale,
   type PariharaKey,
+  type RasiKey,
   type SortKey,
   type TempleCardData,
 } from '@temple/core';
@@ -75,6 +78,7 @@ export function DiscoverExplorer({
   regions,
   circuits,
   pariharaKeys,
+  rasiKeys,
   pager,
 }: {
   locale: Locale;
@@ -85,12 +89,18 @@ export function DiscoverExplorer({
   // Remedy keys present in the catalogue (unordered); the facet renders them in
   // canonical PARIHARA_KEYS order. Empty → the Parihara facet is hidden.
   pariharaKeys: PariharaKey[];
+  // Moon-sign keys present in the catalogue (unordered); rendered in canonical
+  // RASI_KEYS order. Empty → the Rasi facet is hidden.
+  rasiKeys: RasiKey[];
   pager?: ReactNode;
 }) {
   const d = t(locale).discover;
   const pl = PARIHARA_LABELS[locale];
+  const al = ASTRO_LABELS[locale];
   // Present remedies in canonical display order.
   const pariharaOptions = PARIHARA_KEYS.filter((k) => pariharaKeys.includes(k));
+  // Present moon signs in canonical display order.
+  const rasiOptions = RASI_KEYS.filter((k) => rasiKeys.includes(k));
 
   const [catalog, setCatalog] = useState<TempleCardData[] | null>(null);
   const catalogRequested = useRef(false);
@@ -149,12 +159,19 @@ export function DiscoverExplorer({
       setParihara(p as PariharaKey);
       loadCatalog();
     }
+    // ?rasi=<key> deep-links a moon-sign category (linked from rasi pages).
+    const rk = params.get('rasi');
+    if (rk && (RASI_KEYS as readonly string[]).includes(rk)) {
+      setRasi(rk as RasiKey);
+      loadCatalog();
+    }
   }, [loadSearchIndex, loadCatalog]);
 
   const [circuit, setCircuit] = useState<string>('all');
   const [region, setRegion] = useState<string>('all');
   const [era, setEra] = useState<Era | 'all'>('all');
   const [parihara, setParihara] = useState<PariharaKey | 'all'>('all');
+  const [rasi, setRasi] = useState<RasiKey | 'all'>('all');
   const [unescoOnly, setUnescoOnly] = useState(false);
   const [savedOnly, setSavedOnly] = useState(false);
   const [sort, setSort] = useState<SortKey>('featured');
@@ -248,6 +265,7 @@ export function DiscoverExplorer({
     region !== 'all' ||
     era !== 'all' ||
     parihara !== 'all' ||
+    rasi !== 'all' ||
     unescoOnly ||
     savedOnly ||
     nearby ||
@@ -273,11 +291,12 @@ export function DiscoverExplorer({
         region,
         era,
         parihara,
+        rasi,
         unescoOnly,
         savedIds: savedOnly ? savedIds : null,
         searchIndex,
       }),
-    [base, query, circuit, region, era, parihara, unescoOnly, savedOnly, savedIds, searchIndex],
+    [base, query, circuit, region, era, parihara, rasi, unescoOnly, savedOnly, savedIds, searchIndex],
   );
 
   const nearbyReady = nearby && userLoc !== null && coords !== null;
@@ -317,6 +336,7 @@ export function DiscoverExplorer({
     setRegion('all');
     setEra('all');
     setParihara('all');
+    setRasi('all');
     setUnescoOnly(false);
     setSavedOnly(false);
     setSort('featured');
@@ -328,11 +348,13 @@ export function DiscoverExplorer({
     circuit === 'all' ? d.all : circuits.find((c) => c.id === circuit)?.name ?? d.all;
   const eraLabel = era === 'all' ? d.all : d[ERA_KEY[era]];
   const pariharaLabel = parihara === 'all' ? d.all : pl.purposes[parihara];
+  const rasiLabel = rasi === 'all' ? d.all : al.rasi[rasi];
   const anyFacetActive =
     circuit !== 'all' ||
     region !== 'all' ||
     era !== 'all' ||
     parihara !== 'all' ||
+    rasi !== 'all' ||
     unescoOnly ||
     savedOnly ||
     nearby;
@@ -442,6 +464,11 @@ export function DiscoverExplorer({
               {pariharaLabel} <span aria-hidden="true">✕</span>
             </button>
           )}
+          {rasi !== 'all' && (
+            <button type="button" className="afchip" onClick={() => setRasi('all')}>
+              {rasiLabel} <span aria-hidden="true">✕</span>
+            </button>
+          )}
           {unescoOnly && (
             <button type="button" className="afchip" onClick={() => setUnescoOnly(false)}>
               {d.unescoOnly} <span aria-hidden="true">✕</span>
@@ -530,6 +557,27 @@ export function DiscoverExplorer({
               {pariharaOptions.map((k) => (
                 <FilterChip key={k} active={parihara === k} onClick={() => setParihara(k)}>
                   {pl.purposes[k]}
+                </FilterChip>
+              ))}
+            </div>
+          </details>
+        )}
+
+        {/* Rasi (moon sign) — temples traditionally associated with each sign.
+            Only rendered when the catalogue has directly-tagged rasi sthalams. */}
+        {rasiOptions.length > 0 && (
+          <details className="facetgroup">
+            <summary>
+              <span className="facetgroup__label">{al.rasiHeading}</span>
+              <span className="facetgroup__value">{rasiLabel}</span>
+            </summary>
+            <div className="facetgroup__body">
+              <FilterChip active={rasi === 'all'} onClick={() => setRasi('all')}>
+                {d.all}
+              </FilterChip>
+              {rasiOptions.map((k) => (
+                <FilterChip key={k} active={rasi === k} onClick={() => setRasi(k)}>
+                  {al.rasi[k]}
                 </FilterChip>
               ))}
             </div>

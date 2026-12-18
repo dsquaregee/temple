@@ -1,4 +1,4 @@
-import type { PariharaKey, Temple, TempleCardData } from './types';
+import type { PariharaKey, RasiKey, Temple, TempleCardData } from './types';
 
 // Discovery/faceting helpers shared by the web and mobile Discover tabs so both
 // apps bucket eras and match search queries identically. Kept dependency-free
@@ -78,6 +78,17 @@ export function pariharaKeysOf(temples: TempleCardData[]): PariharaKey[] {
   return seen;
 }
 
+// The distinct rasi (moon-sign) keys directly tagged on a set of temples, in
+// first-seen order — used to build the Discover "Rasi" facet from only the
+// signs the catalogue covers. Callers re-order against RASI_KEYS (astro.ts) for
+// canonical display order, as the Parihara facet does.
+export function rasiKeysOf(temples: TempleCardData[]): RasiKey[] {
+  const seen: RasiKey[] = [];
+  for (const temple of temples)
+    for (const k of temple.rasi ?? []) if (!seen.includes(k)) seen.push(k);
+  return seen;
+}
+
 // The Discover faceting state, shared by the web and mobile Discover tabs so
 // the two apps filter identically. Any field left undefined (or 'all' for the
 // single-choice facets) is treated as "no constraint". `savedIds`, when
@@ -92,6 +103,9 @@ export interface TempleFilter {
   // Restrict to temples traditionally sought for this remedy (a PariharaKey), or
   // 'all' for no constraint. See packages/core/src/parihara.ts.
   parihara?: PariharaKey | 'all';
+  // Restrict to temples directly associated with this moon sign (a RasiKey), or
+  // 'all' for no constraint. See packages/core/src/astro.ts.
+  rasi?: RasiKey | 'all';
   savedIds?: readonly string[] | null;
   // Off-card search text, keyed by temple id (see `searchIndexText`). When
   // provided, a temple's query match also spans its deity/tradition/style/period;
@@ -104,7 +118,7 @@ export interface TempleFilter {
 // Generic over the element type so a projected TempleCardData[] in and a full
 // Temple[] in each come back as the same type.
 export function filterTemples<T extends TempleCardData>(temples: T[], filter: TempleFilter = {}): T[] {
-  const { query = '', circuit = 'all', region = 'all', era = 'all', unescoOnly = false, parihara = 'all', savedIds = null, searchIndex = null } = filter;
+  const { query = '', circuit = 'all', region = 'all', era = 'all', unescoOnly = false, parihara = 'all', rasi = 'all', savedIds = null, searchIndex = null } = filter;
   const saved = savedIds ? new Set(savedIds) : null;
   return temples.filter((tp) => {
     if (!matchesQuery(tp, query, searchIndex ? searchIndex[tp.id] ?? '' : '')) return false;
@@ -113,6 +127,7 @@ export function filterTemples<T extends TempleCardData>(temples: T[], filter: Te
     if (era !== 'all' && templeEra(tp.century) !== era) return false;
     if (unescoOnly && !tp.unesco) return false;
     if (parihara !== 'all' && !(tp.parihara ?? []).includes(parihara)) return false;
+    if (rasi !== 'all' && !(tp.rasi ?? []).includes(rasi)) return false;
     if (saved && !saved.has(tp.id)) return false;
     return true;
   });
@@ -166,6 +181,9 @@ export function toCardData(temple: Temple): TempleCardData {
     // Only the ~20 parihara sthalams carry this; omit the key entirely otherwise
     // so the catalogue payload doesn't grow an empty field on every card.
     ...(temple.parihara?.length ? { parihara: temple.parihara } : {}),
+    // Likewise, only the ~10 rasi sthalams carry a direct moon-sign tag.
+    ...(temple.rasi?.length ? { rasi: temple.rasi } : {}),
+    ...(temple.nakshatra?.length ? { nakshatra: temple.nakshatra } : {}),
     location: { city: temple.location.city, state: temple.location.state },
   };
 }

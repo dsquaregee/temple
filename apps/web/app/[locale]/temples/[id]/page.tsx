@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import {
+  ASTRO_LABELS,
   FESTIVAL_BY_KEY,
   MONTH_BY_KEY,
   PARIHARA_LABELS,
@@ -305,6 +306,39 @@ export default function TempleDetail({
             ))}
           </div>
           <p className="parihara__note">{PARIHARA_LABELS[locale].note}</p>
+        </section>
+      )}
+
+      {/* Jyotish (birth-star) — the moon sign(s) / birth star(s) this temple is
+          traditionally associated with. Chips link to the rasi / natchathiram
+          landing pages. Same disclaimer discipline as Parihara (astro.ts). */}
+      {((temple.rasi && temple.rasi.length > 0) ||
+        (temple.nakshatra && temple.nakshatra.length > 0)) && (
+        <section className="parihara" aria-labelledby="jyotish-h">
+          <h2 id="jyotish-h" className="parihara__head">
+            <span aria-hidden="true">🌙</span>{' '}
+            {temple.rasi?.length
+              ? ASTRO_LABELS[locale].rasiHeading
+              : ASTRO_LABELS[locale].nakshatraHeading}
+          </h2>
+          <p className="parihara__intro">{ASTRO_LABELS[locale].associated}:</p>
+          <div className="chips">
+            {(temple.rasi ?? []).map((k) => (
+              <a key={`r-${k}`} className="chip parihara__chip" href={`/${locale}/rasi/${k}/`}>
+                {ASTRO_LABELS[locale].rasi[k]}
+              </a>
+            ))}
+            {(temple.nakshatra ?? []).map((k) => (
+              <a
+                key={`n-${k}`}
+                className="chip parihara__chip"
+                href={`/${locale}/natchathiram/${k}/`}
+              >
+                {ASTRO_LABELS[locale].nakshatra[k]}
+              </a>
+            ))}
+          </div>
+          <p className="parihara__note">{ASTRO_LABELS[locale].note}</p>
         </section>
       )}
 

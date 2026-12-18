@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { PARIHARA_LABELS, pariharaKeysOf, regionsOf, t, toCardData, type Locale } from '@temple/core';
+import { ASTRO_LABELS, PARIHARA_LABELS, pariharaKeysOf, rasiKeysOf, regionsOf, t, toCardData, type Locale } from '@temple/core';
 import { getCircuits, getTemples } from '@temple/content';
 import { absUrl, breadcrumbList, collectionPage } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
@@ -32,6 +32,7 @@ export function DiscoverListing({ locale, page }: { locale: Locale; page: number
   const cards = all.map(toCardData);
   const regions = regionsOf(cards);
   const pariharaKeys = pariharaKeysOf(cards);
+  const rasiKeys = rasiKeysOf(cards);
   const path = discoverPath(locale, page);
 
   const collectionJsonLd = collectionPage({
@@ -90,6 +91,15 @@ export function DiscoverListing({ locale, page }: { locale: Locale; page: number
             </Link>
           </p>
         )}
+        <p className="pagehead__link">
+          <Link href={`/${locale}/rasi/`}>
+            🌙 {ASTRO_LABELS[locale].rasiHeading} →
+          </Link>
+          {'  ·  '}
+          <Link href={`/${locale}/natchathiram/`}>
+            ✨ {ASTRO_LABELS[locale].nakshatraHeading} →
+          </Link>
+        </p>
       </div>
 
       {/* Project to card data so the section/visit prose is not serialized
@@ -101,6 +111,7 @@ export function DiscoverListing({ locale, page }: { locale: Locale; page: number
         regions={regions}
         circuits={circuits}
         pariharaKeys={pariharaKeys}
+        rasiKeys={rasiKeys}
         pager={pager}
       />
     </PageChrome>

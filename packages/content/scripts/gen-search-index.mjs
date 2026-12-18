@@ -73,6 +73,66 @@ export const PARIHARA_SEARCH = {
   'curse-relief': 'parihara pariharam remedy curse sabam saba sapa sraapa curse relief vimochana mukti',
 };
 
+// Latin/transliterated search synonyms for each rasi (moon sign) and nakshatra
+// (birth star) key, so a devotee can search "mesha rasi", "ashlesha", "ayilyam",
+// "simha", "natchathiram"… and reach the tagged temple in EVERY locale. Keys
+// MUST match RASI_KEYS / NAKSHATRA_KEYS in packages/core/src/astro.ts — guarded
+// by a sync test (packages/core/test/astro.test.ts). The localized chips come
+// from ASTRO_LABELS; this is only the extra search surface.
+export const RASI_SEARCH = {
+  mesha: 'rasi rashi moon sign mesha mesham aries',
+  rishabha: 'rasi rashi moon sign rishabha vrishabha rishabam taurus',
+  mithuna: 'rasi rashi moon sign mithuna gemini',
+  kataka: 'rasi rashi moon sign kataka karka karkataka cancer',
+  simha: 'rasi rashi moon sign simha simham leo',
+  kanya: 'rasi rashi moon sign kanya virgo',
+  tula: 'rasi rashi moon sign tula tulam libra',
+  vrischika: 'rasi rashi moon sign vrischika vrichigam scorpio',
+  dhanus: 'rasi rashi moon sign dhanus dhanusu sagittarius',
+  makara: 'rasi rashi moon sign makara makaram capricorn',
+  kumbha: 'rasi rashi moon sign kumbha kumbham aquarius',
+  meena: 'rasi rashi moon sign meena meenam pisces',
+};
+
+export const NAKSHATRA_SEARCH = {
+  ashwini: 'nakshatra natchathiram birth star ashwini aswini ashwathi',
+  bharani: 'nakshatra natchathiram birth star bharani barani',
+  krittika: 'nakshatra natchathiram birth star krittika karthigai kritika',
+  rohini: 'nakshatra natchathiram birth star rohini',
+  mrigashira: 'nakshatra natchathiram birth star mrigashira mrigasira makayiram',
+  ardra: 'nakshatra natchathiram birth star ardra thiruvathirai arudra',
+  punarvasu: 'nakshatra natchathiram birth star punarvasu punarpusam punartham',
+  pushya: 'nakshatra natchathiram birth star pushya poosam pushyami pooyam',
+  ashlesha: 'nakshatra natchathiram birth star ashlesha ayilyam',
+  magha: 'nakshatra natchathiram birth star magha magam makam',
+  'purva-phalguni': 'nakshatra natchathiram birth star purva phalguni pooram pubba',
+  'uttara-phalguni': 'nakshatra natchathiram birth star uttara phalguni uthiram',
+  hasta: 'nakshatra natchathiram birth star hasta hastam atham astham',
+  chitra: 'nakshatra natchathiram birth star chitra chithirai chittirai',
+  swati: 'nakshatra natchathiram birth star swati swathi chothi',
+  vishakha: 'nakshatra natchathiram birth star vishakha visakam',
+  anuradha: 'nakshatra natchathiram birth star anuradha anusham anizham',
+  jyeshtha: 'nakshatra natchathiram birth star jyeshtha kettai thrikketta',
+  mula: 'nakshatra natchathiram birth star mula moolam moola',
+  'purva-ashadha': 'nakshatra natchathiram birth star purva ashadha pooradam',
+  'uttara-ashadha': 'nakshatra natchathiram birth star uttara ashadha uthradam',
+  shravana: 'nakshatra natchathiram birth star shravana thiruvonam sravanam',
+  dhanishta: 'nakshatra natchathiram birth star dhanishta avittam',
+  shatabhisha: 'nakshatra natchathiram birth star shatabhisha sadayam sathayam',
+  'purva-bhadrapada': 'nakshatra natchathiram birth star purva bhadrapada poorattathi',
+  'uttara-bhadrapada': 'nakshatra natchathiram birth star uttara bhadrapada uthirattathi',
+  revati: 'nakshatra natchathiram birth star revati revathi',
+};
+
+function astroText(rasiKeys, nakshatraKeys) {
+  return [
+    ...(Array.isArray(rasiKeys) ? rasiKeys : []).map((k) => RASI_SEARCH[k] || ''),
+    ...(Array.isArray(nakshatraKeys) ? nakshatraKeys : []).map((k) => NAKSHATRA_SEARCH[k] || ''),
+  ]
+    .join(' ')
+    .toLowerCase();
+}
+
 function pariharaText(pariharaKeys) {
   return (Array.isArray(pariharaKeys) ? pariharaKeys : [])
     .map((k) => PARIHARA_SEARCH[k] || '')
@@ -101,7 +161,11 @@ function main() {
   for (const file of readdirSync(join(templesDir, 'en')).sort()) {
     if (!file.endsWith('.json')) continue;
     const doc = JSON.parse(readFileSync(join(templesDir, 'en', file), 'utf8'));
-    extraById[doc.id] = [festivalText(doc.sections?.festivals), pariharaText(doc.parihara)]
+    extraById[doc.id] = [
+      festivalText(doc.sections?.festivals),
+      pariharaText(doc.parihara),
+      astroText(doc.rasi, doc.nakshatra),
+    ]
       .filter(Boolean)
       .join(' ');
   }

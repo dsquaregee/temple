@@ -17,6 +17,19 @@ const PARIHARA_KEYS = new Set([
   'health', 'longevity', 'curse-relief',
 ]);
 
+// Canonical rasi + nakshatra keys (keep in sync with packages/core/src/astro.ts).
+const RASI_KEYS = new Set([
+  'mesha', 'rishabha', 'mithuna', 'kataka', 'simha', 'kanya',
+  'tula', 'vrischika', 'dhanus', 'makara', 'kumbha', 'meena',
+]);
+const NAKSHATRA_KEYS = new Set([
+  'ashwini', 'bharani', 'krittika', 'rohini', 'mrigashira', 'ardra',
+  'punarvasu', 'pushya', 'ashlesha', 'magha', 'purva-phalguni', 'uttara-phalguni',
+  'hasta', 'chitra', 'swati', 'vishakha', 'anuradha', 'jyeshtha',
+  'mula', 'purva-ashadha', 'uttara-ashadha', 'shravana', 'dhanishta', 'shatabhisha',
+  'purva-bhadrapada', 'uttara-bhadrapada', 'revati',
+]);
+
 const errors = [];
 
 function req(obj, key, type, ctx) {
@@ -69,6 +82,14 @@ function load(kind) {
         if (doc.parihara !== undefined) {
           if (!Array.isArray(doc.parihara) || doc.parihara.some((k) => !PARIHARA_KEYS.has(k)))
             errors.push(`${ctx}: "parihara" must be an array of valid parihara keys`);
+        }
+        if (doc.rasi !== undefined) {
+          if (!Array.isArray(doc.rasi) || doc.rasi.some((k) => !RASI_KEYS.has(k)))
+            errors.push(`${ctx}: "rasi" must be an array of valid rasi keys`);
+        }
+        if (doc.nakshatra !== undefined) {
+          if (!Array.isArray(doc.nakshatra) || doc.nakshatra.some((k) => !NAKSHATRA_KEYS.has(k)))
+            errors.push(`${ctx}: "nakshatra" must be an array of valid nakshatra keys`);
         }
       } else {
         for (const k of ['name', 'nativeName', 'theme', 'region', 'description'])
@@ -141,12 +162,21 @@ for (const locale of LOCALES) {
     errors.push(`locale ${locale}: temple set differs from en (${t.length} vs ${enTemples.length})`);
   if (c.join() !== enCircuits.join())
     errors.push(`locale ${locale}: circuit set differs from en`);
-  // Parihara keys are locale-independent, so every locale must mirror en's.
+  // Parihara / rasi / nakshatra keys are locale-independent, so every locale
+  // must mirror en's.
   for (const id of enTemples) {
     const enP = (temples.en?.[id]?.parihara ?? []).join();
     const locP = (temples[locale]?.[id]?.parihara ?? []).join();
     if (enP !== locP)
       errors.push(`temples/${locale}/${id}: "parihara" differs from en (${locP || '∅'} vs ${enP || '∅'})`);
+    const enR = (temples.en?.[id]?.rasi ?? []).join();
+    const locR = (temples[locale]?.[id]?.rasi ?? []).join();
+    if (enR !== locR)
+      errors.push(`temples/${locale}/${id}: "rasi" differs from en (${locR || '∅'} vs ${enR || '∅'})`);
+    const enN = (temples.en?.[id]?.nakshatra ?? []).join();
+    const locN = (temples[locale]?.[id]?.nakshatra ?? []).join();
+    if (enN !== locN)
+      errors.push(`temples/${locale}/${id}: "nakshatra" differs from en (${locN || '∅'} vs ${enN || '∅'})`);
   }
 }
 

@@ -124,7 +124,11 @@
 // v64: share cards — the ~294 temples without a licensed hero photo now have a
 // generated 1200×630 branded OG card (public/og-gen/) instead of previewing as the
 // bare app icon. Purge so returning visitors get the new <head> og:image.
-const VERSION = 'v64';
+// v65: Jyotish (birth-star) track — new /rasi/ and /natchathiram/ landing pages
+// (12 moon signs + 27 birth stars × 9 locales), a Rasi facet on Discover, a
+// birth-star section + chips on temple pages, home/Discover entry links, and
+// rasi/nakshatra search synonyms. Purge so returning visitors get the new markup.
+const VERSION = 'v65';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

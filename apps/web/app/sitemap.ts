@@ -1,7 +1,7 @@
 import { discoverPageCount } from '@/components/DiscoverListing';
 import type { MetadataRoute } from 'next';
 import { getCircuits, getFestivalCalendar, getTemples } from '@temple/content';
-import { PARIHARA_KEYS, pariharaSlug, type PariharaKey } from '@temple/core';
+import { PARIHARA_KEYS, pariharaSlug, RASI_KEYS, NAKSHATRA_KEYS, type PariharaKey } from '@temple/core';
 import { LOCALES } from '@/lib/locales';
 import { CONTENT_UPDATED, SITE_URL } from '@/lib/site';
 
@@ -45,6 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { suffix: 'yatra/', changeFrequency: 'monthly' as const, priority: 0.7 },
     { suffix: 'festivals/', changeFrequency: 'monthly' as const, priority: 0.7 },
     { suffix: 'parihara/', changeFrequency: 'monthly' as const, priority: 0.6 },
+    { suffix: 'rasi/', changeFrequency: 'monthly' as const, priority: 0.6 },
+    { suffix: 'natchathiram/', changeFrequency: 'monthly' as const, priority: 0.6 },
     { suffix: 'listen/', changeFrequency: 'monthly' as const, priority: 0.6 },
     // Discover pages 2…N (same count in every locale).
     ...Array.from({ length: discoverPageCount('en') - 1 }, (_, i) => ({
@@ -123,6 +125,34 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of LOCALES) {
       entries.push({
         url: abs(`${locale}/parihara/${slug}/`),
+        lastModified,
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        alternates,
+      });
+    }
+  }
+
+  // Rasi (moon-sign) landing pages — all 12 signs in every locale.
+  for (const sign of RASI_KEYS) {
+    const alternates = alternatesFor((l) => `${l}/rasi/${sign}/`);
+    for (const locale of LOCALES) {
+      entries.push({
+        url: abs(`${locale}/rasi/${sign}/`),
+        lastModified,
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        alternates,
+      });
+    }
+  }
+
+  // Natchathiram (birth-star) landing pages — all 27 stars in every locale.
+  for (const star of NAKSHATRA_KEYS) {
+    const alternates = alternatesFor((l) => `${l}/natchathiram/${star}/`);
+    for (const locale of LOCALES) {
+      entries.push({
+        url: abs(`${locale}/natchathiram/${star}/`),
         lastModified,
         changeFrequency: 'monthly',
         priority: 0.6,

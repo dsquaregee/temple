@@ -97,6 +97,21 @@ export type PariharaKey =
   | 'longevity'
   | 'curse-relief';
 
+// Birth-star astrology keys (optional temple associations). Locale-independent
+// keys; displayed labels live in `ASTRO_LABELS` (astro.ts). A temple may be
+// directly associated with a moon sign (`rasi`) and/or a birth star
+// (`nakshatra`); the planetary (Navagraha) routing is computed, not stored.
+export type RasiKey =
+  | 'mesha' | 'rishabha' | 'mithuna' | 'kataka' | 'simha' | 'kanya'
+  | 'tula' | 'vrischika' | 'dhanus' | 'makara' | 'kumbha' | 'meena';
+
+export type NakshatraKey =
+  | 'ashwini' | 'bharani' | 'krittika' | 'rohini' | 'mrigashira' | 'ardra'
+  | 'punarvasu' | 'pushya' | 'ashlesha' | 'magha' | 'purva-phalguni' | 'uttara-phalguni'
+  | 'hasta' | 'chitra' | 'swati' | 'vishakha' | 'anuradha' | 'jyeshtha'
+  | 'mula' | 'purva-ashadha' | 'uttara-ashadha' | 'shravana' | 'dhanishta' | 'shatabhisha'
+  | 'purva-bhadrapada' | 'uttara-bhadrapada' | 'revati';
+
 export interface Temple {
   id: string;
   locale: Locale;
@@ -120,6 +135,10 @@ export interface Temple {
   stay?: TempleStay[];
   // Remedies this temple is traditionally sought for (optional). See PariharaKey.
   parihara?: PariharaKey[];
+  // Moon sign(s) this temple is traditionally associated with (optional). See RasiKey.
+  rasi?: RasiKey[];
+  // Birth star(s) this temple is traditionally associated with (optional). See NakshatraKey.
+  nakshatra?: NakshatraKey[];
 }
 
 // The subset of a Temple needed to list, DISPLAY, facet, and sort it — but NOT
@@ -149,6 +168,12 @@ export type TempleCardData = Pick<
   // for the ~20 parihara sthalams). Carried on the card so the Discover
   // "Parihara" facet filters client-side over the catalogue.
   | 'parihara'
+  // Moon-sign keys this temple is directly associated with (optional; present
+  // only for the ~10 Rasi sthalams). Carried on the card so the Discover
+  // "Rasi" facet filters client-side over the catalogue.
+  | 'rasi'
+  // Birth-star keys this temple is directly associated with (optional; sparse).
+  | 'nakshatra'
 > & { location: Pick<TempleLocation, 'city' | 'state'> };
 
 export interface Circuit {
