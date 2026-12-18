@@ -6,6 +6,13 @@
   "name": "temple-push",
   "main": "src/index.ts",
   "compatibility_date": "2024-11-01",
+  // Keep the *.workers.dev URL enabled: the web app's festival-reminder
+  // subscribe/unsubscribe (apps/web/lib/push-config.ts → RemindMe.tsx) posts to
+  // https://temple-push.dsquaregee.workers.dev/{subscribe,unsubscribe}. Newer
+  // wrangler disables workers.dev by default when this is unset, which 404s those
+  // calls and breaks reminder sign-ups. (The /api/event beacon uses the same-origin
+  // route below; push stays on workers.dev with explicit CORS.)
+  "workers_dev": true,
   // Daily check for festivals coming up within the lead window; sends at most one
   // notification per festival (deduped in KV). 02:30 UTC ≈ 08:00 IST.
   "triggers": {
