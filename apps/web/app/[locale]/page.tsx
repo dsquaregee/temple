@@ -6,6 +6,7 @@ import {
   indexOfDay,
   nextFestivalDate,
   t,
+  PARIHARA_LABELS,
   type Locale,
 } from '@temple/core';
 import { getCircuits, getFestivalCalendar, getTemples } from '@temple/content';
@@ -170,6 +171,15 @@ export default function HomePage({ params }: { params: { locale: Locale } }) {
             <CircuitCard key={c.id} locale={locale} circuit={c} />
           ))}
         </div>
+      </section>
+
+      {/* Entry point to the Parihara (remedy) hub. Home is the highest-authority
+          page, so a direct link here passes crawl equity to the high-intent
+          remedy pages (previously only linked from Discover + temple chips). */}
+      <section className="section">
+        <a className="browse-all" href={`/${locale}/parihara/`}>
+          🪔 {PARIHARA_LABELS[locale].heading} →
+        </a>
       </section>
 
       {/* A curated shelf rather than the whole catalog: every card here is a

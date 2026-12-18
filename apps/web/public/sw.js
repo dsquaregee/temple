@@ -119,7 +119,9 @@
 // Arunachaleswarar (Thiruvannamalai) now link their own playlists instead of the
 // default devotional one. Purge so returning visitors who cached the old temple
 // pages get the new MusicCta hrefs.
-const VERSION = 'v62';
+// v63: SEO — descriptive hub <title>s (Discover, Yatra) and a homepage entry
+// link to the Parihara hub. Purge so returning visitors get the new home markup.
+const VERSION = 'v63';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

@@ -19,6 +19,9 @@ export function generateMetadata({
 }): Metadata {
   const ui = t(params.locale);
   const description = `${ui.labels.circuits} — ${ui.tagline}`;
+  // SEO title: keep the recognizable "Yatra" term but add the "circuits" keyword
+  // (the bare nav-tab label alone was too thin for search).
+  const pageTitle = `${ui.tabs.yatra} — ${ui.labels.circuits}`;
   // Flagship card image: the first circuit's first temple with a social image.
   let ogImage: string | null = null;
   for (const c of getCircuits(params.locale)) {
@@ -29,10 +32,10 @@ export function generateMetadata({
     }
   }
   return {
-    title: ui.tabs.yatra,
+    title: pageTitle,
     description,
     alternates: pageAlternates(params.locale, (l) => `/${l}/yatra/`),
-    ...shareMeta({ title: ui.tabs.yatra, description, image: ogImage }),
+    ...shareMeta({ title: pageTitle, description, image: ogImage }),
   };
 }
 

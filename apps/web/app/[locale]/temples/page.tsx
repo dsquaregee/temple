@@ -15,7 +15,8 @@ export function generateMetadata({
 }): Metadata {
   const ui = t(params.locale);
   return {
-    title: ui.tabs.discover,
+    // SEO title (not the short nav-tab label): descriptive + keyword-bearing.
+    title: ui.labels.allTemples,
     description: `${ui.labels.allTemples} — ${ui.tagline}`,
     alternates: pageAlternates(params.locale, (l) => `/${l}/temples/`),
   };
