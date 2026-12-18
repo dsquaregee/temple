@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   templeEra, matchesQuery, regionsOf, ERAS,
-  filterTemples, sortTemples, SORTS, toCardData, searchIndexText,
+  filterTemples, sortTemples, SORTS, toCardData, searchIndexText, pariharaKeysOf,
 } from '../src/discover.ts';
 import type { Temple } from '../src/types.ts';
 
@@ -145,6 +145,43 @@ test('filterTemples honours the saved-ids restriction only when provided', () =>
   assert.equal(filterTemples(catalog, { savedIds: null }).length, 3);
   // An empty saved list legitimately matches nothing (nothing is saved).
   assert.deepEqual(filterTemples(catalog, { savedIds: [] }), []);
+});
+
+// A catalog carrying parihara (remedy) keys, for the facet.
+const pcatalog = [
+  temple({ id: 'suryanar', parihara: ['graha-surya'] }),
+  temple({ id: 'srikalahasti', parihara: ['graha-rahu', 'graha-ketu', 'sarpa-dosha'] }),
+  temple({ id: 'plain' }), // no parihara
+  temple({ id: 'vaitheeswaran', parihara: ['graha-angaraka', 'health'] }),
+];
+
+test('filterTemples parihara keeps only temples sought for that remedy', () => {
+  assert.deepEqual(
+    filterTemples(pcatalog, { parihara: 'sarpa-dosha' }).map((t) => t.id),
+    ['srikalahasti'],
+  );
+  assert.deepEqual(
+    filterTemples(pcatalog, { parihara: 'health' }).map((t) => t.id),
+    ['vaitheeswaran'],
+  );
+  // 'all' (and absence) means no constraint.
+  assert.equal(filterTemples(pcatalog, { parihara: 'all' }).length, 4);
+  assert.equal(filterTemples(pcatalog, {}).length, 4);
+  // ANDs with other facets: a remedy the temple doesn't carry excludes it.
+  assert.deepEqual(filterTemples(pcatalog, { parihara: 'graha-surya' }).map((t) => t.id), ['suryanar']);
+});
+
+test('pariharaKeysOf returns distinct present keys in first-seen order', () => {
+  assert.deepEqual(pariharaKeysOf(pcatalog), [
+    'graha-surya', 'graha-rahu', 'graha-ketu', 'sarpa-dosha', 'graha-angaraka', 'health',
+  ]);
+  assert.deepEqual(pariharaKeysOf([temple({ id: 'plain' })]), []);
+});
+
+test('toCardData carries parihara only when present', () => {
+  assert.deepEqual(toCardData(temple({ id: 'a', parihara: ['graha-shani'] })).parihara, ['graha-shani']);
+  // Temples without the field don't gain an empty key.
+  assert.ok(!('parihara' in toCardData(temple({ id: 'b' }))));
 });
 
 test('sortTemples does not mutate its input', () => {

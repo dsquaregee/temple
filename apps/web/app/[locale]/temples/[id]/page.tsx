@@ -286,11 +286,18 @@ export default function TempleDetail({
             <span aria-hidden="true">🪔</span> {PARIHARA_LABELS[locale].heading}
           </h2>
           <p className="parihara__intro">{PARIHARA_LABELS[locale].intro}:</p>
+          {/* Each remedy links into the Discover "Parihara" category (see the
+              ?parihara= deep link) so a devotee can find every temple sought for
+              the same dosha. */}
           <div className="chips">
             {temple.parihara.map((k) => (
-              <span key={k} className="chip parihara__chip">
+              <a
+                key={k}
+                className="chip parihara__chip"
+                href={`/${locale}/temples/?parihara=${k}`}
+              >
                 {PARIHARA_LABELS[locale].purposes[k]}
-              </span>
+              </a>
             ))}
           </div>
           <p className="parihara__note">{PARIHARA_LABELS[locale].note}</p>

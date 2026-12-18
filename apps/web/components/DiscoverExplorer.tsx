@@ -6,6 +6,8 @@ import {
   SORTS,
   ORIGIN_CITIES,
   ORIGIN_CITY_BY_NAME,
+  PARIHARA_KEYS,
+  PARIHARA_LABELS,
   filterTemples,
   sortTemples,
   haversineKm,
@@ -14,6 +16,7 @@ import {
   type Era,
   type LatLng,
   type Locale,
+  type PariharaKey,
   type SortKey,
   type TempleCardData,
 } from '@temple/core';
@@ -71,6 +74,7 @@ export function DiscoverExplorer({
   total,
   regions,
   circuits,
+  pariharaKeys,
   pager,
 }: {
   locale: Locale;
@@ -78,9 +82,15 @@ export function DiscoverExplorer({
   total: number;
   regions: string[];
   circuits: Pick<Circuit, 'id' | 'name'>[];
+  // Remedy keys present in the catalogue (unordered); the facet renders them in
+  // canonical PARIHARA_KEYS order. Empty → the Parihara facet is hidden.
+  pariharaKeys: PariharaKey[];
   pager?: ReactNode;
 }) {
   const d = t(locale).discover;
+  const pl = PARIHARA_LABELS[locale];
+  // Present remedies in canonical display order.
+  const pariharaOptions = PARIHARA_KEYS.filter((k) => pariharaKeys.includes(k));
 
   const [catalog, setCatalog] = useState<TempleCardData[] | null>(null);
   const catalogRequested = useRef(false);
@@ -125,10 +135,18 @@ export function DiscoverExplorer({
   // client both first render the empty state — no hydration mismatch. A shared
   // query may target an off-card field (e.g. a deity), so load the index too.
   useEffect(() => {
-    const q = new URLSearchParams(window.location.search).get('q');
+    const params = new URLSearchParams(window.location.search);
+    const q = params.get('q');
     if (q) {
       setQuery(q);
       loadSearchIndex();
+      loadCatalog();
+    }
+    // ?parihara=<key> deep-links a remedy category (shareable; linked from temple
+    // pages and the home). Only honour a key the catalogue actually has.
+    const p = params.get('parihara');
+    if (p && (PARIHARA_KEYS as readonly string[]).includes(p)) {
+      setParihara(p as PariharaKey);
       loadCatalog();
     }
   }, [loadSearchIndex, loadCatalog]);
@@ -136,6 +154,7 @@ export function DiscoverExplorer({
   const [circuit, setCircuit] = useState<string>('all');
   const [region, setRegion] = useState<string>('all');
   const [era, setEra] = useState<Era | 'all'>('all');
+  const [parihara, setParihara] = useState<PariharaKey | 'all'>('all');
   const [unescoOnly, setUnescoOnly] = useState(false);
   const [savedOnly, setSavedOnly] = useState(false);
   const [sort, setSort] = useState<SortKey>('featured');
@@ -228,6 +247,7 @@ export function DiscoverExplorer({
     circuit !== 'all' ||
     region !== 'all' ||
     era !== 'all' ||
+    parihara !== 'all' ||
     unescoOnly ||
     savedOnly ||
     nearby ||
@@ -252,11 +272,12 @@ export function DiscoverExplorer({
         circuit,
         region,
         era,
+        parihara,
         unescoOnly,
         savedIds: savedOnly ? savedIds : null,
         searchIndex,
       }),
-    [base, query, circuit, region, era, unescoOnly, savedOnly, savedIds, searchIndex],
+    [base, query, circuit, region, era, parihara, unescoOnly, savedOnly, savedIds, searchIndex],
   );
 
   const nearbyReady = nearby && userLoc !== null && coords !== null;
@@ -295,6 +316,7 @@ export function DiscoverExplorer({
     setCircuit('all');
     setRegion('all');
     setEra('all');
+    setParihara('all');
     setUnescoOnly(false);
     setSavedOnly(false);
     setSort('featured');
@@ -305,8 +327,15 @@ export function DiscoverExplorer({
   const circuitName =
     circuit === 'all' ? d.all : circuits.find((c) => c.id === circuit)?.name ?? d.all;
   const eraLabel = era === 'all' ? d.all : d[ERA_KEY[era]];
+  const pariharaLabel = parihara === 'all' ? d.all : pl.purposes[parihara];
   const anyFacetActive =
-    circuit !== 'all' || region !== 'all' || era !== 'all' || unescoOnly || savedOnly || nearby;
+    circuit !== 'all' ||
+    region !== 'all' ||
+    era !== 'all' ||
+    parihara !== 'all' ||
+    unescoOnly ||
+    savedOnly ||
+    nearby;
 
   return (
     <div className="discover">
@@ -408,6 +437,11 @@ export function DiscoverExplorer({
               {eraLabel} <span aria-hidden="true">✕</span>
             </button>
           )}
+          {parihara !== 'all' && (
+            <button type="button" className="afchip" onClick={() => setParihara('all')}>
+              {pariharaLabel} <span aria-hidden="true">✕</span>
+            </button>
+          )}
           {unescoOnly && (
             <button type="button" className="afchip" onClick={() => setUnescoOnly(false)}>
               {d.unescoOnly} <span aria-hidden="true">✕</span>
@@ -479,6 +513,28 @@ export function DiscoverExplorer({
             ))}
           </div>
         </details>
+
+        {/* Parihara (remedy) — the temple each dosha/concern is traditionally
+            sought for. Only rendered when the catalogue has parihara sthalams,
+            and lists only the remedies actually present. */}
+        {pariharaOptions.length > 0 && (
+          <details className="facetgroup">
+            <summary>
+              <span className="facetgroup__label">{pl.heading}</span>
+              <span className="facetgroup__value">{pariharaLabel}</span>
+            </summary>
+            <div className="facetgroup__body">
+              <FilterChip active={parihara === 'all'} onClick={() => setParihara('all')}>
+                {d.all}
+              </FilterChip>
+              {pariharaOptions.map((k) => (
+                <FilterChip key={k} active={parihara === k} onClick={() => setParihara(k)}>
+                  {pl.purposes[k]}
+                </FilterChip>
+              ))}
+            </div>
+          </details>
+        )}
 
         <details className="facetgroup">
           <summary>

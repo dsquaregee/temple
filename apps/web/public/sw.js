@@ -110,7 +110,12 @@
 // cached the v59 (audio-less) pages get the audio players. (No qualifying CC
 // hero/video photos exist for these remote forest shrines — the honest
 // placeholder + audio-only player is the designed fallback.)
-const VERSION = 'v60';
+// v61: Parihara (remedy) is now a searchable Discover category — a new facet, a
+// ?parihara= deep link, parihara terms in the search index, and the remedy keys
+// added to /catalog/<locale>.json. Purge so returning visitors get the new
+// Discover/temple markup and the parihara-aware catalog + search JSON (same URLs,
+// new content) the facet filters against.
+const VERSION = 'v61';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

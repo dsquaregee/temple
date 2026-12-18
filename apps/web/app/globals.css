@@ -411,6 +411,14 @@ a {
   border-color: color-mix(in srgb, var(--accent-turmeric) 45%, transparent);
   color: var(--ink-strong);
   font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+/* The remedy chips link into the Discover Parihara category. */
+a.parihara__chip:hover,
+a.parihara__chip:focus-visible {
+  background: color-mix(in srgb, var(--accent-turmeric) 28%, transparent);
+  border-color: var(--accent-turmeric);
 }
 .parihara__note {
   margin: 6px 0 0;

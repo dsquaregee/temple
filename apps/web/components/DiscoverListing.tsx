@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { regionsOf, t, toCardData, type Locale } from '@temple/core';
+import { pariharaKeysOf, regionsOf, t, toCardData, type Locale } from '@temple/core';
 import { getCircuits, getTemples } from '@temple/content';
 import { absUrl, breadcrumbList, collectionPage } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
@@ -29,7 +29,9 @@ export function DiscoverListing({ locale, page }: { locale: Locale; page: number
   // Only id + name are needed for the circuit facet chips; the full circuit
   // objects carry prose we don't want to serialize into the page payload.
   const circuits = getCircuits(locale).map((c) => ({ id: c.id, name: c.name }));
-  const regions = regionsOf(all.map(toCardData));
+  const cards = all.map(toCardData);
+  const regions = regionsOf(cards);
+  const pariharaKeys = pariharaKeysOf(cards);
   const path = discoverPath(locale, page);
 
   const collectionJsonLd = collectionPage({
@@ -91,6 +93,7 @@ export function DiscoverListing({ locale, page }: { locale: Locale; page: number
         total={all.length}
         regions={regions}
         circuits={circuits}
+        pariharaKeys={pariharaKeys}
         pager={pager}
       />
     </PageChrome>

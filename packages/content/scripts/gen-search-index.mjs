@@ -46,6 +46,40 @@ function festivalText(enFestivalProse) {
     .toLowerCase();
 }
 
+// Latin/transliterated search synonyms for each parihara (remedy) key, so a
+// devotee can search "Rahu", "Navagraha", "Shani sade sati", "childless",
+// "sarpa dosham", "pithru"… and reach the temple in EVERY locale (astrology
+// terms are overwhelmingly typed in Latin transliteration). Keys MUST match
+// PARIHARA_KEYS in packages/core/src/parihara.ts — guarded by a sync test
+// (packages/core/test/parihara.test.ts). The localized chips on the Discover
+// facet come from PARIHARA_LABELS; this is only the extra search surface.
+export const PARIHARA_SEARCH = {
+  'graha-surya': 'parihara pariharam remedy navagraha graha dosha dosham surya sun aditya',
+  'graha-chandra': 'parihara pariharam remedy navagraha graha dosha dosham chandra moon soma',
+  'graha-angaraka': 'parihara pariharam remedy navagraha graha dosha dosham angaraka mangal mangala chevvai sevvai mars kuja',
+  'graha-budha': 'parihara pariharam remedy navagraha graha dosha dosham budha mercury',
+  'graha-guru': 'parihara pariharam remedy navagraha graha dosha dosham guru brihaspati jupiter',
+  'graha-shukra': 'parihara pariharam remedy navagraha graha dosha dosham shukra sukra venus',
+  'graha-shani': 'parihara pariharam remedy navagraha graha dosha dosham shani sani saturn sade sati sadesati ezharai elinati',
+  'graha-rahu': 'parihara pariharam remedy navagraha graha dosha dosham rahu',
+  'graha-ketu': 'parihara pariharam remedy navagraha graha dosha dosham ketu kethu',
+  'sarpa-dosha': 'parihara pariharam remedy sarpa naga nagar snake serpent sarpa dosha sarpa dosham naga dosham',
+  'kala-sarpa-dosha': 'parihara pariharam remedy kala sarpa kalasarpa kala sarpa dosha dosham',
+  'pitru-dosha': 'parihara pariharam remedy pitru pithru pitra ancestral ancestor forefather dosha dosham',
+  progeny: 'parihara pariharam remedy progeny childless childlessness santana santhana putra putrada children child fertility conceive',
+  marriage: 'parihara pariharam remedy marriage wedding kalyana kalyanam vivaha matrimony delay',
+  health: 'parihara pariharam remedy health illness disease healing sickness cure ailment',
+  longevity: 'parihara pariharam remedy longevity ayush ayur lifespan untimely death mrityunjaya apamrityu',
+  'curse-relief': 'parihara pariharam remedy curse sabam saba sapa sraapa curse relief vimochana mukti',
+};
+
+function pariharaText(pariharaKeys) {
+  return (Array.isArray(pariharaKeys) ? pariharaKeys : [])
+    .map((k) => PARIHARA_SEARCH[k] || '')
+    .join(' ')
+    .toLowerCase();
+}
+
 function searchText(doc, extra) {
   return [...SEARCH_FIELDS.map((k) => doc[k]), extra]
     .filter((v) => typeof v === 'string' && v.trim())
@@ -59,14 +93,17 @@ function main() {
 
   const locales = readdirSync(templesDir).filter((d) => !d.startsWith('.')).sort();
 
-  // Festival names are the same (transliterated) in every locale, detected once
-  // from the English prose (the source of truth) and appended to each locale's
-  // entry so festival search works in all languages.
-  const festivalById = {};
+  // Festival names and parihara synonyms are locale-independent (the parihara
+  // keys are the same in every locale file; validate.mjs enforces parity), so
+  // both are derived once from the English docs and appended to every locale's
+  // entry — festival/remedy search then works in all languages.
+  const extraById = {};
   for (const file of readdirSync(join(templesDir, 'en')).sort()) {
     if (!file.endsWith('.json')) continue;
     const doc = JSON.parse(readFileSync(join(templesDir, 'en', file), 'utf8'));
-    festivalById[doc.id] = festivalText(doc.sections?.festivals);
+    extraById[doc.id] = [festivalText(doc.sections?.festivals), pariharaText(doc.parihara)]
+      .filter(Boolean)
+      .join(' ');
   }
 
   let total = 0;
@@ -75,7 +112,7 @@ function main() {
     for (const file of readdirSync(join(templesDir, locale)).sort()) {
       if (!file.endsWith('.json')) continue;
       const doc = JSON.parse(readFileSync(join(templesDir, locale, file), 'utf8'));
-      index[doc.id] = searchText(doc, festivalById[doc.id]);
+      index[doc.id] = searchText(doc, extraById[doc.id]);
       total++;
     }
     // Compact JSON (no whitespace) — this file is fetched by clients.

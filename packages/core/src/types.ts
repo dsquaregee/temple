@@ -145,6 +145,10 @@ export type TempleCardData = Pick<
   | 'century'
   | 'unesco'
   | 'circuits'
+  // Remedy keys this temple is traditionally sought for (optional; present only
+  // for the ~20 parihara sthalams). Carried on the card so the Discover
+  // "Parihara" facet filters client-side over the catalogue.
+  | 'parihara'
 > & { location: Pick<TempleLocation, 'city' | 'state'> };
 
 export interface Circuit {

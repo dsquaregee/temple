@@ -1,4 +1,4 @@
-import type { Temple, TempleCardData } from './types';
+import type { PariharaKey, Temple, TempleCardData } from './types';
 
 // Discovery/faceting helpers shared by the web and mobile Discover tabs so both
 // apps bucket eras and match search queries identically. Kept dependency-free
@@ -66,6 +66,18 @@ export function regionsOf(temples: TempleCardData[]): string[] {
   return seen;
 }
 
+// The distinct parihara (remedy) keys present in a set of temples, in first-seen
+// order — used to build the Discover "Parihara" facet from only the purposes the
+// catalogue covers (so no empty categories are offered). Callers that want the
+// canonical display order re-order against PARIHARA_KEYS (kept in parihara.ts to
+// avoid a runtime cross-module import here; see the web DiscoverExplorer).
+export function pariharaKeysOf(temples: TempleCardData[]): PariharaKey[] {
+  const seen: PariharaKey[] = [];
+  for (const temple of temples)
+    for (const k of temple.parihara ?? []) if (!seen.includes(k)) seen.push(k);
+  return seen;
+}
+
 // The Discover faceting state, shared by the web and mobile Discover tabs so
 // the two apps filter identically. Any field left undefined (or 'all' for the
 // single-choice facets) is treated as "no constraint". `savedIds`, when
@@ -77,6 +89,9 @@ export interface TempleFilter {
   region?: string | 'all';
   era?: Era | 'all';
   unescoOnly?: boolean;
+  // Restrict to temples traditionally sought for this remedy (a PariharaKey), or
+  // 'all' for no constraint. See packages/core/src/parihara.ts.
+  parihara?: PariharaKey | 'all';
   savedIds?: readonly string[] | null;
   // Off-card search text, keyed by temple id (see `searchIndexText`). When
   // provided, a temple's query match also spans its deity/tradition/style/period;
@@ -89,7 +104,7 @@ export interface TempleFilter {
 // Generic over the element type so a projected TempleCardData[] in and a full
 // Temple[] in each come back as the same type.
 export function filterTemples<T extends TempleCardData>(temples: T[], filter: TempleFilter = {}): T[] {
-  const { query = '', circuit = 'all', region = 'all', era = 'all', unescoOnly = false, savedIds = null, searchIndex = null } = filter;
+  const { query = '', circuit = 'all', region = 'all', era = 'all', unescoOnly = false, parihara = 'all', savedIds = null, searchIndex = null } = filter;
   const saved = savedIds ? new Set(savedIds) : null;
   return temples.filter((tp) => {
     if (!matchesQuery(tp, query, searchIndex ? searchIndex[tp.id] ?? '' : '')) return false;
@@ -97,6 +112,7 @@ export function filterTemples<T extends TempleCardData>(temples: T[], filter: Te
     if (region !== 'all' && tp.location.state !== region) return false;
     if (era !== 'all' && templeEra(tp.century) !== era) return false;
     if (unescoOnly && !tp.unesco) return false;
+    if (parihara !== 'all' && !(tp.parihara ?? []).includes(parihara)) return false;
     if (saved && !saved.has(tp.id)) return false;
     return true;
   });
@@ -147,6 +163,9 @@ export function toCardData(temple: Temple): TempleCardData {
     century: temple.century,
     unesco: temple.unesco,
     circuits: temple.circuits,
+    // Only the ~20 parihara sthalams carry this; omit the key entirely otherwise
+    // so the catalogue payload doesn't grow an empty field on every card.
+    ...(temple.parihara?.length ? { parihara: temple.parihara } : {}),
     location: { city: temple.location.city, state: temple.location.state },
   };
 }
