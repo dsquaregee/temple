@@ -115,7 +115,11 @@
 // added to /catalog/<locale>.json. Purge so returning visitors get the new
 // Discover/temple markup and the parihara-aware catalog + search JSON (same URLs,
 // new content) the facet filters against.
-const VERSION = 'v61';
+// v62: per-temple YouTube playlist links — the 5 Ayyappa Sastha shrines and
+// Arunachaleswarar (Thiruvannamalai) now link their own playlists instead of the
+// default devotional one. Purge so returning visitors who cached the old temple
+// pages get the new MusicCta hrefs.
+const VERSION = 'v62';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

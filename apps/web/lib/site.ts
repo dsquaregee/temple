@@ -69,6 +69,29 @@ export const PLAYLISTS = [
 export const TEMPLE_MUSIC_PLAYLIST =
   PLAYLISTS.find((p) => p.id === 'devotional-fusion')?.url ?? YOUTUBE_CHANNEL;
 
+// A few temples carry a dedicated playlist instead of the default devotional one.
+// The Ayyappa Sastha shrines (the Pancha Sastha + Erumely) share one playlist;
+// Arunachaleswarar at Thiruvannamalai has its own. Everything else falls back to
+// TEMPLE_MUSIC_PLAYLIST via templeMusicPlaylist() below.
+const AYYAPPA_PLAYLIST =
+  'https://youtube.com/playlist?list=PLXIPTXgNuGyo&si=AqGm46pcIXpPhO4B';
+const THIRUVANNAMALAI_PLAYLIST =
+  'https://youtube.com/playlist?list=PLY7Kam51rLU8&si=NOY0UZDsfVA1b_KG';
+
+export const TEMPLE_PLAYLIST_OVERRIDES: Record<string, string> = {
+  'kulathupuzha-sastha': AYYAPPA_PLAYLIST,
+  'aryankavu-sastha': AYYAPPA_PLAYLIST,
+  'achankovil-sastha': AYYAPPA_PLAYLIST,
+  'erumely-sastha': AYYAPPA_PLAYLIST,
+  'sabarimala-ayyappa': AYYAPPA_PLAYLIST,
+  'arunachaleswarar': THIRUVANNAMALAI_PLAYLIST,
+};
+
+// Resolve the YouTube playlist a temple page should link, with a sensible default.
+export function templeMusicPlaylist(id: string): string {
+  return TEMPLE_PLAYLIST_OVERRIDES[id] ?? TEMPLE_MUSIC_PLAYLIST;
+}
+
 // Owner's social presence (handle: DeeSqrGee). Single source of truth for the
 // site footer links and the Organization `sameAs` in the home-page JSON-LD, so
 // the two never drift. Plain outbound links — no embeds, no third-party scripts,

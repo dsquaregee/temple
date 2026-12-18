@@ -31,7 +31,7 @@ import { VideoStory } from '@/components/VideoStory';
 import { MusicCta } from '@/components/MusicCta';
 import { StayLink } from '@/components/StayLink';
 import { CircuitMap } from '@/components/CircuitMap';
-import { CONTENT_UPDATED, TEMPLE_MUSIC_PLAYLIST } from '@/lib/site';
+import { CONTENT_UPDATED, templeMusicPlaylist } from '@/lib/site';
 
 export const dynamicParams = false;
 
@@ -323,7 +323,7 @@ export default function TempleDetail({
 
       <VideoStory temple={temple} ui={ui} />
 
-      <MusicCta locale={locale} href={TEMPLE_MUSIC_PLAYLIST} />
+      <MusicCta locale={locale} href={templeMusicPlaylist(temple.id)} />
 
       <section className="section" aria-labelledby="why-h">
         <h2 id="why-h">{ui.labels.whyItMatters}</h2>
