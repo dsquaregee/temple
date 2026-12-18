@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { pariharaKeysOf, regionsOf, t, toCardData, type Locale } from '@temple/core';
+import { PARIHARA_LABELS, pariharaKeysOf, regionsOf, t, toCardData, type Locale } from '@temple/core';
 import { getCircuits, getTemples } from '@temple/content';
 import { absUrl, breadcrumbList, collectionPage } from '@/lib/jsonld';
 import { PageChrome } from '@/components/PageChrome';
@@ -83,6 +83,13 @@ export function DiscoverListing({ locale, page }: { locale: Locale; page: number
           {all.length} {ui.labels.allTemples.toLowerCase()}
           {pageCount > 1 && ` · ${ui.discover.page} ${page} / ${pageCount}`}
         </p>
+        {pariharaKeys.length > 0 && (
+          <p className="pagehead__link">
+            <Link href={`/${locale}/parihara/`}>
+              🪔 {PARIHARA_LABELS[locale].heading} →
+            </Link>
+          </p>
+        )}
       </div>
 
       {/* Project to card data so the section/visit prose is not serialized

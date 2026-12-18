@@ -427,6 +427,42 @@ a.parihara__chip:focus-visible {
   line-height: 1.5;
 }
 
+/* Parihara category index (/parihara/) — one card per remedy, linking to its
+   landing page. A responsive auto-fit grid so it reads well on phone + desktop. */
+.pcat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+.pcat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  min-height: 48px;
+  justify-content: center;
+  border: 1px solid color-mix(in srgb, var(--accent-turmeric) 40%, transparent);
+  border-radius: var(--radius-card);
+  background: color-mix(in srgb, var(--accent-turmeric) 7%, var(--bg-raised));
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.pcat-card:hover,
+.pcat-card:focus-visible {
+  background: color-mix(in srgb, var(--accent-turmeric) 14%, var(--bg-raised));
+  border-color: var(--accent-turmeric);
+}
+.pcat-card__label {
+  color: var(--ink-strong);
+  font-weight: 600;
+  font-size: 15px;
+}
+.pcat-card__count {
+  color: var(--ink-muted);
+  font-size: 12px;
+}
+
 /* Discover: search + facets ------------------------------------------- */
 /* Discover/Search page: the primary search box, styled prominently (persistent
    accent ring + icon) so it leads the page and is the obvious first action. */
@@ -955,6 +991,19 @@ a.parihara__chip:focus-visible {
 }
 .pagehead h1 {
   font-size: 30px;
+}
+.pagehead__link {
+  margin: 6px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.pagehead__link a {
+  color: var(--accent-turmeric);
+  text-decoration: none;
+}
+.pagehead__link a:hover,
+.pagehead__link a:focus-visible {
+  text-decoration: underline;
 }
 
 /* Orientation strip -------------------------------------------------- */

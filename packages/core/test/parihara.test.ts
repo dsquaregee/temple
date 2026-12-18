@@ -1,6 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { PARIHARA_KEYS, PARIHARA_LABELS } from '../src/parihara.ts';
+import {
+  PARIHARA_KEYS,
+  PARIHARA_LABELS,
+  PARIHARA_SLUGS,
+  pariharaSlug,
+  pariharaKeyForSlug,
+} from '../src/parihara.ts';
 import { LOCALES } from '../src/types.ts';
 
 test('every locale labels every parihara key', () => {
@@ -18,6 +24,20 @@ test('every locale labels every parihara key', () => {
       `PARIHARA_LABELS.${locale}.purposes keys differ from PARIHARA_KEYS`,
     );
   }
+});
+
+test('PARIHARA_SLUGS is a bijection over PARIHARA_KEYS and round-trips', () => {
+  // Every key has a slug.
+  assert.deepEqual(Object.keys(PARIHARA_SLUGS).sort(), [...PARIHARA_KEYS].sort());
+  const slugs = PARIHARA_KEYS.map((k) => PARIHARA_SLUGS[k]);
+  // Slugs are unique and URL-safe.
+  assert.equal(new Set(slugs).size, slugs.length, 'parihara slugs must be unique');
+  for (const s of slugs) assert.match(s, /^[a-z0-9-]+$/, `slug "${s}" must be URL-safe`);
+  // Round-trip both directions.
+  for (const key of PARIHARA_KEYS) {
+    assert.equal(pariharaKeyForSlug(pariharaSlug(key)), key);
+  }
+  assert.equal(pariharaKeyForSlug('not-a-slug'), undefined);
 });
 
 test('PARIHARA_SEARCH in gen-search-index.mjs covers exactly PARIHARA_KEYS', async () => {

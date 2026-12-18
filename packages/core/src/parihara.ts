@@ -24,6 +24,44 @@ export const PARIHARA_KEYS: readonly PariharaKey[] = [
   'curse-relief',
 ];
 
+// SEO-friendly URL slug for each remedy, used by the /parihara/<slug>/ landing
+// pages. Search-aligned (e.g. "rahu-dosha", what people actually search) rather
+// than the internal key ("graha-rahu"). A bijection over PARIHARA_KEYS — guarded
+// by a test (packages/core/test/parihara.test.ts).
+export const PARIHARA_SLUGS: Record<PariharaKey, string> = {
+  'graha-surya': 'surya-dosha',
+  'graha-chandra': 'chandra-dosha',
+  'graha-angaraka': 'angaraka-dosha',
+  'graha-budha': 'budha-dosha',
+  'graha-guru': 'guru-dosha',
+  'graha-shukra': 'shukra-dosha',
+  'graha-shani': 'shani-dosha',
+  'graha-rahu': 'rahu-dosha',
+  'graha-ketu': 'ketu-dosha',
+  'sarpa-dosha': 'sarpa-dosha',
+  'kala-sarpa-dosha': 'kala-sarpa-dosha',
+  'pitru-dosha': 'pitru-dosha',
+  progeny: 'progeny',
+  marriage: 'marriage',
+  health: 'health',
+  longevity: 'longevity',
+  'curse-relief': 'curse-relief',
+};
+
+const PARIHARA_KEY_BY_SLUG: Record<string, PariharaKey> = Object.fromEntries(
+  (Object.entries(PARIHARA_SLUGS) as [PariharaKey, string][]).map(([key, slug]) => [slug, key]),
+);
+
+/** The URL slug for a remedy key (e.g. 'graha-rahu' → 'rahu-dosha'). */
+export function pariharaSlug(key: PariharaKey): string {
+  return PARIHARA_SLUGS[key];
+}
+
+/** The remedy key for a URL slug, or undefined if the slug is unknown. */
+export function pariharaKeyForSlug(slug: string): PariharaKey | undefined {
+  return PARIHARA_KEY_BY_SLUG[slug];
+}
+
 export interface PariharaStrings {
   /** Section heading. */
   heading: string;

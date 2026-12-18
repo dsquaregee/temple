@@ -4,6 +4,7 @@ import {
   FESTIVAL_BY_KEY,
   MONTH_BY_KEY,
   PARIHARA_LABELS,
+  pariharaSlug,
   activeStays,
   nextFestivalDate,
   t,
@@ -286,15 +287,14 @@ export default function TempleDetail({
             <span aria-hidden="true">🪔</span> {PARIHARA_LABELS[locale].heading}
           </h2>
           <p className="parihara__intro">{PARIHARA_LABELS[locale].intro}:</p>
-          {/* Each remedy links into the Discover "Parihara" category (see the
-              ?parihara= deep link) so a devotee can find every temple sought for
-              the same dosha. */}
+          {/* Each remedy links to its Parihara category landing page (crawlable;
+              lists every temple sought for the same dosha). */}
           <div className="chips">
             {temple.parihara.map((k) => (
               <a
                 key={k}
                 className="chip parihara__chip"
-                href={`/${locale}/temples/?parihara=${k}`}
+                href={`/${locale}/parihara/${pariharaSlug(k)}/`}
               >
                 {PARIHARA_LABELS[locale].purposes[k]}
               </a>

@@ -1,6 +1,7 @@
 import { discoverPageCount } from '@/components/DiscoverListing';
 import type { MetadataRoute } from 'next';
 import { getCircuits, getFestivalCalendar, getTemples } from '@temple/content';
+import { PARIHARA_KEYS, pariharaSlug, type PariharaKey } from '@temple/core';
 import { LOCALES } from '@/lib/locales';
 import { CONTENT_UPDATED, SITE_URL } from '@/lib/site';
 
@@ -43,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { suffix: 'temples/', changeFrequency: 'weekly' as const, priority: 0.7 },
     { suffix: 'yatra/', changeFrequency: 'monthly' as const, priority: 0.7 },
     { suffix: 'festivals/', changeFrequency: 'monthly' as const, priority: 0.7 },
+    { suffix: 'parihara/', changeFrequency: 'monthly' as const, priority: 0.6 },
     { suffix: 'listen/', changeFrequency: 'monthly' as const, priority: 0.6 },
     // Discover pages 2…N (same count in every locale).
     ...Array.from({ length: discoverPageCount('en') - 1 }, (_, i) => ({
@@ -106,6 +108,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
           alternates,
         });
       }
+    }
+  }
+
+  // Parihara (remedy) category landing pages — one per remedy that has temples.
+  // The present set is locale-stable (parihara parity), so English drives it.
+  const pariharaTemples = getTemples('en');
+  const presentRemedies = PARIHARA_KEYS.filter((key: PariharaKey) =>
+    pariharaTemples.some((tp) => tp.parihara?.includes(key)),
+  );
+  for (const key of presentRemedies) {
+    const slug = pariharaSlug(key);
+    const alternates = alternatesFor((l) => `${l}/parihara/${slug}/`);
+    for (const locale of LOCALES) {
+      entries.push({
+        url: abs(`${locale}/parihara/${slug}/`),
+        lastModified,
+        changeFrequency: 'monthly',
+        priority: 0.6,
+        alternates,
+      });
     }
   }
 
