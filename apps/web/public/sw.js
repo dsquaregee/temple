@@ -121,7 +121,10 @@
 // pages get the new MusicCta hrefs.
 // v63: SEO — descriptive hub <title>s (Discover, Yatra) and a homepage entry
 // link to the Parihara hub. Purge so returning visitors get the new home markup.
-const VERSION = 'v63';
+// v64: share cards — the ~294 temples without a licensed hero photo now have a
+// generated 1200×630 branded OG card (public/og-gen/) instead of previewing as the
+// bare app icon. Purge so returning visitors get the new <head> og:image.
+const VERSION = 'v64';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

@@ -49,24 +49,28 @@ export function generateMetadata({
   const temple = getTemple(params.locale, params.id);
   if (!temple) return {};
   const og = temple.hero?.og;
+  // A page that sets `openGraph` replaces the root default wholesale, so set the
+  // image explicitly. Every temple gets a real 1200×630 social card: its own hero
+  // OG when a licensed photo exists, else a generated branded card (served from
+  // public/og-gen/, see packages/content/scripts/gen-og-cards.mjs) — never the bare
+  // app icon, which previewed as a blank square on WhatsApp/social.
+  const card = og ?? `/og-gen/${temple.id}.jpg`;
   return {
     title: temple.name,
     description: temple.summary,
     alternates: pageAlternates(params.locale, (l) => `/${l}/temples/${temple.id}/`),
-    // A page that sets `openGraph` replaces the root default wholesale, so set the
-    // image explicitly: the temple's own hero OG when it exists, else the site
-    // default — every temple gets a social card either way.
     openGraph: {
       title: temple.name,
       description: temple.summary,
       type: 'article',
-      images: og
-        ? [{ url: og, width: 1200, height: 630, alt: temple.name }]
-        : [{ url: '/icon-512.png', width: 512, height: 512, alt: temple.name }],
+      images: [{ url: card, width: 1200, height: 630, alt: temple.name }],
     },
-    twitter: og
-      ? { card: 'summary_large_image', title: temple.name, description: temple.summary, images: [og] }
-      : { card: 'summary', title: temple.name, description: temple.summary, images: ['/icon-512.png'] },
+    twitter: {
+      card: 'summary_large_image',
+      title: temple.name,
+      description: temple.summary,
+      images: [card],
+    },
   };
 }
 
