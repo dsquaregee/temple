@@ -128,7 +128,11 @@
 // (12 moon signs + 27 birth stars × 9 locales), a Rasi facet on Discover, a
 // birth-star section + chips on temple pages, home/Discover entry links, and
 // rasi/nakshatra search synonyms. Purge so returning visitors get the new markup.
-const VERSION = 'v65';
+// v66: Rasi catalog completeness — the Taurus (Rishabha) temple is now a direct
+// catalog entry (sivayoganathar-tiruviyalur tagged rasi: rishabha), so its rasi
+// page shows the temple instead of an off-catalog note, the temple page gains a
+// Rishabha chip, and the Scorpio/Aquarius off-catalog notes are enriched. Purge.
+const VERSION = 'v66';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

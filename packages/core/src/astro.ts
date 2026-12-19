@@ -158,9 +158,12 @@ export const NAKSHATRA_RASI: Record<NakshatraKey, RasiKey[]> = {
 // to …, not yet in our catalogue" note so the page is complete without
 // fabricating a temple entry. Deity + town from docs/research/jyotish-temples.md.
 export const RASI_OFFCATALOG: Partial<Record<RasiKey, string>> = {
-  rishabha: 'Sivayoginathar (Yoganandheeswarar) Temple, Tiruvisanallur',
-  vrischika: 'Ekambareswarar Temple, Chettikulam (Perambalur) — not the Kanchipuram temple of the same name',
-  kumbha: 'Thilakeswarar Temple, Devipattinam',
+  // rishabha (Taurus) is now in the catalogue: sivayoganathar-tiruviyalur
+  // (Tiruvisanallur, a Paadal Petra Sthalam) carries rasi: ['rishabha'].
+  vrischika:
+    'Ekambareswarar Temple, Chettikulam, Perambalur district (not the Kanchipuram temple of the same name) — a Kubera/wealth shrine with twelve Kubera-on-fish carvings, one per rasi',
+  kumbha:
+    'Thilakeswarar Temple, Devipattinam, Ramanathapuram district — on the shore beside the Navabashanam nine planet-stones in the sea',
 };
 
 // The sacred birth-star tree (Nakshatra Vriksha) for each nakshatra — common
