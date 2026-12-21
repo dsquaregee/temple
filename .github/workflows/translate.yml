@@ -1,0 +1,97 @@
+name: Translate temple content
+
+# Machine-translates a scoped set of temple entries into the non-English locales
+# with the Google Cloud Translation API, authenticating with the same
+# FIREBASE_SERVICE_ACCOUNT used for audio/media. Reads each temple's English
+# source from TRANSLATE_SRC (default: the staged Jyotish drafts), writes the
+# target-locale files, and pushes the COMPLETE 9-locale set for those ids to a
+# scratch branch (never the deploy branch) for an operator to integrate and
+# verify. Manual dispatch only. Does NOT touch any other temple's files.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Comma-separated temple ids to translate
+        type: string
+        default: ekambareswarar-chettikulam,thilakeswarar-devipattinam
+      locales:
+        description: Space-separated target locales (en is the source)
+        type: string
+        default: ta te kn ml hi bn mr or
+      src:
+        description: Directory holding the English source JSONs for these ids
+        type: string
+        default: docs/research/jyotish-drafts/en
+      out_branch:
+        description: Scratch branch to push the translated set to
+        type: string
+        default: claude/jyotish-xlate
+
+permissions:
+  contents: write
+
+concurrency:
+  group: media-generation
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install content deps
+        run: pnpm install --frozen-lockfile --filter @temple/content...
+
+      - name: Write service account key
+        run: printf '%s' '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' > "$RUNNER_TEMP/sa-key.json"
+
+      - name: Stage English sources into the catalogue tree
+        env:
+          TRANSLATE_IDS: ${{ inputs.ids }}
+          TRANSLATE_SRC: ${{ inputs.src }}
+        run: |
+          for id in $(echo "$TRANSLATE_IDS" | tr ',' ' '); do
+            cp "$TRANSLATE_SRC/$id.json" "packages/content/data/temples/en/$id.json"
+            echo "staged en/$id.json"
+          done
+
+      - name: Translate into target locales
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/sa-key.json
+          GCP_PROJECT: temples2
+          TRANSLATE_IDS: ${{ inputs.ids }}
+        run: |
+          gcloud auth activate-service-account --key-file="$GOOGLE_APPLICATION_CREDENTIALS" --project="$GCP_PROJECT"
+          export GTRANSLATE_TOKEN="$(gcloud auth print-access-token)"
+          node packages/content/scripts/translate-locale.mjs ${{ inputs.locales }}
+
+      - name: Clean up credentials
+        if: always()
+        run: rm -f "$RUNNER_TEMP/sa-key.json"
+
+      - name: Push translated set to scratch branch
+        env:
+          OUT_BRANCH: ${{ inputs.out_branch }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add packages/content/data/temples
+          if git diff --cached --quiet; then
+            echo "No translated files produced — check the translation step." >&2
+            exit 1
+          fi
+          git commit -m "chore(content): machine translations for ${{ inputs.ids }} (CI)"
+          git push -f origin "HEAD:$OUT_BRANCH"
+          echo "Pushed translated set to $OUT_BRANCH"

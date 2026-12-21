@@ -118,13 +118,26 @@ async function translateCircuit(en, target) {
   return doc;
 }
 
+// Optional scoping (for topping up a few temples without rewriting the whole
+// catalogue, e.g. promoting a staged draft): TRANSLATE_IDS limits to those temple
+// ids (circuits skipped); TRANSLATE_SRC reads the en temple JSONs from another dir
+// (e.g. docs/research/jyotish-drafts/en). No env set => full-catalogue behaviour.
+const ONLY_IDS = (process.env.TRANSLATE_IDS || '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
+const SRC_OVERRIDE = process.env.TRANSLATE_SRC;
+
 async function run() {
   for (const target of targets) {
     for (const kind of ['temples', 'circuits']) {
-      const srcDir = join(dataDir, kind, 'en');
+      if (ONLY_IDS.length && kind !== 'temples') continue;
+      const srcDir =
+        SRC_OVERRIDE && kind === 'temples' ? SRC_OVERRIDE : join(dataDir, kind, 'en');
       const outDir = join(dataDir, kind, target);
       mkdirSync(outDir, { recursive: true });
-      const files = readdirSync(srcDir).filter((f) => f.endsWith('.json')).sort();
+      let files = readdirSync(srcDir).filter((f) => f.endsWith('.json')).sort();
+      if (ONLY_IDS.length) files = files.filter((f) => ONLY_IDS.includes(f.replace(/\.json$/, '')));
       let n = 0;
       for (const file of files) {
         const en = JSON.parse(readFileSync(join(srcDir, file), 'utf8'));
