@@ -1,70 +1,40 @@
-# Jyotish rasi temples — staged English drafts (awaiting translation)
+# Jyotish rasi temples — staging area for new catalog entries
 
-These are **finished English temple entries** for two Rasi (birth-sign) temples that
-are not yet in the live catalog. They are staged here — *not* under
-`packages/content/data/temples/en/` — because `validate.mjs` enforces 9-locale
-parity: a temple must exist in all nine locales (en, ta, te, kn, ml, hi, bn, mr, or)
-or the build fails. The eight non-English locales are produced by machine
-translation (`packages/content/scripts/translate-locale.mjs`, Google Cloud
-Translation API), and **that API was not reachable in the session that wrote these
-drafts** (the egress proxy does not inject Google credentials for
-`translation.googleapis.com`), so the locale files could not be generated.
+This directory stages **English-only drafts** of new temple entries before they are
+machine-translated into the other eight locales and promoted into the live catalog
+under `packages/content/data/temples/`. Staging here (not directly in the catalog)
+keeps the deploy branch valid at all times: `validate.mjs` enforces 9-locale parity,
+so a temple must land in all nine locales at once.
 
-Each draft is complete, structurally valid, and already tagged with its `rasi`:
+## Status
 
-| Draft file | Temple | District | Rasi |
+The two Rasi (birth-sign) temples first staged here are now **live in the catalog**:
+
+| Temple | District | Rasi | id |
 |---|---|---|---|
-| `en/ekambareswarar-chettikulam.json` | Ekambareswarar, Chettikulam (**not** Kanchipuram) | Perambalur | `vrischika` (Scorpio) |
-| `en/thilakeswarar-devipattinam.json` | Thilakeswarar, Devipattinam | Ramanathapuram | `kumbha` (Aquarius) |
+| Ekambareswarar, Chettikulam (**not** Kanchipuram) | Perambalur | `vrischika` (Scorpio) | `ekambareswarar-chettikulam` |
+| Thilakeswarar, Devipattinam | Ramanathapuram | `kumbha` (Aquarius) | `thilakeswarar-devipattinam` |
 
-Facts verified in the subagent research notes under
-`research_notes/Birth star rasi lagnam temple track/`
-(`temple_ekambareswarar_chettikulam.md`, `temple_thilakeswarar_devipattinam.md`).
-Uncertainties (undated foundation, disputed dynasty, village-level coordinates,
-aggregator-level zodiac associations) are flagged honestly in the prose.
+The third missing Rasi temple — **Rishabha (Taurus)** — was already in the catalog
+as `sivayoganathar-tiruviyalur` and was simply tagged. All twelve rasis now have a
+direct catalog temple, so `RASI_OFFCATALOG` in `packages/core/src/astro.ts` is empty.
 
-The third missing Rasi temple — **Rishabha (Taurus)** — was *already* in the
-catalog as `sivayoganathar-tiruviyalur` (Tiruvisanallur, a Paadal Petra Sthalam);
-it has been tagged `rasi: ["rishabha"]` directly, no draft needed.
+Research notes: `../paadal-petra/`, `../jyotish-temples.md`, and the per-temple notes
+under `research_notes/Birth star rasi lagnam temple track/`.
 
-## How to finish (when the Translation API is reachable)
+## How to add more temples (e.g. future Natchathiram shrines)
 
-From the repo root, in an environment where `gcloud` yields a real Google access
-token (or with a `GTRANSLATE_KEY`) and `translation.googleapis.com` is reachable:
+1. Write each temple's complete **English** JSON into `en/<id>.json` here (same schema
+   as a catalog temple: all required fields + `rasi`/`nakshatra` tags; omit `audio`
+   until a media run narrates it).
+2. Dispatch the **Translate temple content** workflow (`.github/workflows/translate.yml`)
+   with `ids=<comma-separated>` (defaults point at this dir). It authenticates with the
+   `FIREBASE_SERVICE_ACCOUNT` service account, translates only those ids into the 8
+   non-English locales, and pushes the complete 9-locale set to the `claude/jyotish-xlate`
+   scratch branch (never the deploy branch).
+3. Pull those files into the catalog, run `generate` → `validate` → core tests →
+   `gen-search-index` → `build:web` → budget → `qa-translations`, bump the service worker,
+   and push. Then narrate (`audio.yml`) and render media (`media.yml`) when CC photos allow.
 
-```bash
-# 1. Move the two English drafts into the live catalog.
-mv docs/research/jyotish-drafts/en/ekambareswarar-chettikulam.json \
-   docs/research/jyotish-drafts/en/thilakeswarar-devipattinam.json \
-   packages/content/data/temples/en/
-
-# 2. Bootstrap the eight non-English locales for ONLY these two temples.
-#    translate-locale.mjs rewrites EVERY temple, which would clobber the
-#    native-reviewed catalog, so DO NOT run it across all files. Either:
-#    (a) run it in a scratch copy of data/ holding only these two en files and
-#        copy the two generated files per locale back, or
-#    (b) use a scoped wrapper that calls translateTemple() for just these two ids.
-#    nativeName stays verbatim (Tamil) across all locales; audio/video are omitted
-#    until a media run narrates them.
-
-# 3. Remove vrischika + kumbha from RASI_OFFCATALOG in packages/core/src/astro.ts
-#    (they are now real catalog temples, like rishabha already is).
-
-# 4. Regenerate + verify, then deploy:
-node packages/content/scripts/generate.mjs
-node packages/content/scripts/validate.mjs
-pnpm --filter @temple/core test
-node packages/content/scripts/gen-search-index.mjs
-pnpm --filter web build
-node apps/web/scripts/check-budget.mjs   # per-page byte budget
-node packages/content/scripts/qa-translations.mjs
-# bump VERSION in apps/web/public/sw.js, commit, push.
-
-# 5. Later: narrate the two new temples (audio.yml) and render hero/video
-#    (media.yml) if qualifying CC photos exist, then bump the SW again.
-```
-
-Until then, both temples remain surfaced honestly on their rasi landing pages via
-`RASI_OFFCATALOG` ("traditionally linked to …") and route pilgrims to the ruling
-planet's Navagraha temple, so the Kumbha and Vrischika pages are complete without a
-fabricated or half-translated entry.
+The translations are machine translations (the accepted bootstrap, as for bn/mr/or);
+a native-fluent review pass is the post-launch quality enhancement.

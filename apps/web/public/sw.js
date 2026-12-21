@@ -132,7 +132,11 @@
 // catalog entry (sivayoganathar-tiruviyalur tagged rasi: rishabha), so its rasi
 // page shows the temple instead of an off-catalog note, the temple page gains a
 // Rishabha chip, and the Scorpio/Aquarius off-catalog notes are enriched. Purge.
-const VERSION = 'v66';
+// v67: Scorpio + Aquarius temples added as full catalog entries
+// (ekambareswarar-chettikulam, thilakeswarar-devipattinam, 9 locales each) — all
+// twelve rasis now have a direct catalog temple, RASI_OFFCATALOG is empty, and the
+// two new temple pages + 30 new routes are live. Purge so visitors get them.
+const VERSION = 'v67';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

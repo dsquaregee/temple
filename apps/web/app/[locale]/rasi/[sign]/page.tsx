@@ -123,7 +123,7 @@ export default function RasiSignPage({
         </>
       )}
 
-      {offCatalog && (
+      {offCatalog && direct.length === 0 && (
         <p className="muted" style={{ marginTop: '10px' }}>
           {strings.offCatalog}: {offCatalog}.
         </p>

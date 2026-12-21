@@ -157,14 +157,12 @@ export const NAKSHATRA_RASI: Record<NakshatraKey, RasiKey[]> = {
 // catalogue — surfaced on the landing page as an honest "traditionally linked
 // to …, not yet in our catalogue" note so the page is complete without
 // fabricating a temple entry. Deity + town from docs/research/jyotish-temples.md.
-export const RASI_OFFCATALOG: Partial<Record<RasiKey, string>> = {
-  // rishabha (Taurus) is now in the catalogue: sivayoganathar-tiruviyalur
-  // (Tiruvisanallur, a Paadal Petra Sthalam) carries rasi: ['rishabha'].
-  vrischika:
-    'Ekambareswarar Temple, Chettikulam, Perambalur district (not the Kanchipuram temple of the same name) — a Kubera/wealth shrine with twelve Kubera-on-fish carvings, one per rasi',
-  kumbha:
-    'Thilakeswarar Temple, Devipattinam, Ramanathapuram district — on the shore beside the Navabashanam nine planet-stones in the sea',
-};
+// All twelve signs now have at least one direct catalogue temple, so this map is
+// empty. It is kept as the honest fallback for any future sign/star whose
+// traditional primary temple is not yet in the catalogue. Formerly off-catalogue:
+// rishabha → sivayoganathar-tiruviyalur, vrischika → ekambareswarar-chettikulam,
+// kumbha → thilakeswarar-devipattinam (all now tagged catalogue entries).
+export const RASI_OFFCATALOG: Partial<Record<RasiKey, string>> = {};
 
 // The sacred birth-star tree (Nakshatra Vriksha) for each nakshatra — common
 // name + botanical. English-only factual labels (rendered with a localized
