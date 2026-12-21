@@ -60,7 +60,18 @@ async function translateBatch(texts, target) {
   });
   if (!res.ok) throw new Error(`Translate API ${res.status}: ${await res.text()}`);
   const json = await res.json();
-  return json.data.translations.map((t) => t.text);
+  // v2 REST returns `translatedText`; fall back to `text` just in case a client
+  // library shape is ever used. (Without this, every field maps to undefined and
+  // the output silently keeps the English source.)
+  const out = (json.data?.translations ?? []).map((t) => t.translatedText ?? t.text);
+  // Fail loudly rather than silently writing untranslated files: the API must
+  // return one non-empty string per input.
+  if (out.length !== texts.length || out.some((s) => typeof s !== 'string' || !s.trim())) {
+    throw new Error(
+      `Translate API returned ${out.length} usable result(s) for ${texts.length} input(s) (${target}); response: ${JSON.stringify(json).slice(0, 300)}`,
+    );
+  }
+  return out;
 }
 
 // Translate a flat map of {path: string}, returning {path: translated}.
