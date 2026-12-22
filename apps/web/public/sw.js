@@ -136,7 +136,10 @@
 // (ekambareswarar-chettikulam, thilakeswarar-devipattinam, 9 locales each) — all
 // twelve rasis now have a direct catalog temple, RASI_OFFCATALOG is empty, and the
 // two new temple pages + 30 new routes are live. Purge so visitors get them.
-const VERSION = 'v67';
+// v68: narration audio generated for the two new temples in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their pages now reference the
+// new audio, so purge so returning visitors get the playable Listen player.
+const VERSION = 'v68';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
