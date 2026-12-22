@@ -14,48 +14,58 @@ Status key: ✅ in catalog & tagged (pre-existing) · 🆕 new entry added this 
 | # | Nakshatra | Primary temple (Wikipedia) | Town | Catalog status |
 |---|---|---|---|---|
 | 1 | Ashwini | Piravi Marundeeswarar | Thiruthuraipoondi | 🆕 `piravi-marundeeswarar-thiruthuraipoondi` (wave 1) |
-| 2 | Bharani | Agneeswarar | Nalladai | ⬚ |
-| 3 | Krittika | Kathra Sundareswarar | Kanjanagaram | ⬚ |
+| 2 | Bharani | Agneeswarar | Nalladai | 🆕 `agneeswarar-nalladai` (wave 2) |
+| 3 | Krittika | Kathra Sundareswarar | Kanjanagaram | 🆕 `kathra-sundareswarar-kanjanagaram` (wave 2) |
 | 4 | Rohini | Pandava Dhootha Perumal (Vishnu) | Kancheepuram | ✅ `pandavadoothar-thiruppadagam` (Divya Desam; tagged) |
-| 5 | Mrigashira | Adhinarayana Perumal (Vishnu) | Enkan | ⬚ |
-| 6 | Ardra (Thiruvathirai) | Abhaya Varadeeswarar | Athirampattinam | ⬚ |
-| 7 | Punarvasu | Athitheeswarar | Vaniyambadi | ⬚ |
-| 8 | Pushya | Akshayapureeswarar | Vilankulam | ⬚ |
+| 5 | Mrigashira | Adhinarayana Perumal (Vishnu) | Enkan | 🆕 `adhinarayana-perumal-enkan` (wave 4) |
+| 6 | Ardra (Thiruvathirai) | Abhaya Varadeeswarar | Athirampattinam | 🆕 `abhaya-varadeeswarar-athirampattinam` (wave 2) |
+| 7 | Punarvasu | Athitheeswarar | Vaniyambadi | 🆕 `athitheeswarar-vaniyambadi` (wave 3) |
+| 8 | Pushya | Akshayapureeswarar | Vilankulam | 🆕 `akshayapureeswarar-vilankulam` (wave 3) |
 | 9 | Ashlesha (Ayilyam) | Karkadeswarar | Tirunthudevankudi | ✅ `karkadeswarar-tirunthudevankudi` |
 | 10 | Magha | Mahalingeswarar | Viralipatti (Medai) | 🆕 `mahalingeswarar-thavasimedai` (wave 1) |
 | 11 | Purva Phalguni (Pooram) | Arangulanathar | Thiruvarangulam | 🆕 `arangulanathar-thiruvarangulam` (wave 1) |
-| 12 | Uttara Phalguni (Uthiram) | Mangalyeswarar | Edayathumangalam | ⬚ |
+| 12 | Uttara Phalguni (Uthiram) | Mangalyeswarar | Edayathumangalam | 🆕 `mangalyeswarar-edayathumangalam` (wave 2) |
 | 13 | Hasta (Astham) | Krupakupareswarar | Komal | 🆕 `krupakupareswarar-komal` (wave 1) |
-| 14 | Chitra | Chitra Ratha Vallabha Perumal (Vishnu) | Kuruvithurai | ⬚ |
-| 15 | Swati | Thathreeswarar | Siddharkadu (Chithukadu) | ⬚ |
-| 16 | Vishakha | Muthukumaraswami (Murugan) | Panpozhi | ⬚ |
+| 14 | Chitra | Chitra Ratha Vallabha Perumal (Vishnu) | Kuruvithurai | 🆕 `chitraratha-vallabha-perumal-kuruvithurai` (wave 4) |
+| 15 | Swati | Dhaathreeswarar | Siddharkadu (Thirumanam) | 🆕 `thathreeswarar-siddharkadu` (wave 3) |
+| 16 | Vishakha | Thirumalai Kumaraswamy (Murugan) | Panpozhi | 🆕 `thirumalai-kumaraswamy-panpozhi` (wave 4) |
 | 17 | Anuradha (Anusam) | Mahalakshmiswarar | Tirunindraiyur | ✅ `mahalakshminathar-tirunindriyur` |
 | 18 | Jyeshtha (Kettai) | Varadharaja Perumal (Vishnu) | Pasupathikoil | 🆕 `varadaraja-perumal-pasupathikoil` (wave 1) |
-| 19 | Mula (Moolam) | Singeeswarar | Mappedu | ⬚ |
-| 20 | Purva Ashadha (Pooradam) | Akashapureeswarar | Kaduveli | ⬚ |
-| 21 | Uttara Ashadha (Uthiradam) | Brahma Pureeswarar | Keezhapungudi | ⬚ |
-| 22 | Shravana (Thiruvonam) | Prasanna Venkateswara Perumal (Vishnu) | Tiruparkadal | ⬚ |
-| 23 | Dhanishta (Avittam) | Brahmagnaana Pureeswarar | Keezha Korukkai | ⬚ |
+| 19 | Mula (Moolam) | Singeeswarar | Mappedu | 🆕 `singeeswarar-mappedu` (wave 2) |
+| 20 | Purva Ashadha (Pooradam) | Akashapureeswarar | Kaduveli | 🆕 `akashapureeswarar-kaduveli` (wave 4) |
+| 21 | Uttara Ashadha (Uthiradam) | Brahma Pureeswarar | Keezhapungudi | 🆕 `brahmapureeswarar-keezhapungudi` (wave 4) |
+| 22 | Shravana (Thiruvonam) | Prasanna Venkateswara Perumal (Vishnu) | Tiruparkadal | 🆕 `prasanna-venkatesa-perumal-tiruparkadal` (wave 4) |
+| 23 | Dhanishta (Avittam) | Brahmagnaana Pureeswarar | Keezha Korukkai | 🆕 `brahmagnanapureeswarar-keezhakorukkai` (wave 3) |
 | 24 | Shatabhisha (Sadhayam) | Agnipureeswarar | Tiruppugalur | ✅ `agneeswarar-tiruppugalur` |
-| 25 | Purva Bhadrapada (Poorattathi) | Tiruvaneshwar | Ranganathapuram | ⬚ |
-| 26 | Uttara Bhadrapada (Uthirattathi) | Sahasralakshmeeswarar | Theeyathur | ⬚ |
-| 27 | Revati | Kailasanathar | Kargudi | ⬚ |
+| 25 | Purva Bhadrapada (Poorattathi) | Tiruvaneshwar | Ranganathapuram | 🆕 `tiruvaneshwar-ranganathapuram` (wave 3) |
+| 26 | Uttara Bhadrapada (Uthirattathi) | Sahasralakshmeeswarar | Theeyathur | 🆕 `sahasralakshmeeswarar-theeyathur` (wave 3) |
+| 27 | Revati | Kailasanathar | Kargudi | 🆕 `kailasanathar-kargudi` (wave 1) |
 
-**Progress: 9 of 27 stars now have a direct temple.** Pre-existing in catalog:
-ashlesha, anuradha, shatabhisha, and rohini (the Kanchi Divya Desam
+**Progress: ✅ COMPLETE — all 27 stars now have a direct temple.** 4 pre-existing in
+catalog (ashlesha, anuradha, shatabhisha, rohini — the Kanchi Divya Desam
 `pandavadoothar-thiruppadagam`, which the first town+deity scan missed because the
-catalog names it by place). Wave 1 (2026-12-22) added 5 new full 9-locale entries
-with narration audio in all 8 narrated locales: ashwini, magha, purva-phalguni,
-hasta, jyeshtha — deployed and verified live at SW v72.
+catalog names it by place); **23 new full 9-locale entries** authored, translated,
+narrated (8 locales), and deployed across four verify-first waves (2026-12-22):
 
-**Remaining 18 absent stars** (for waves 2–4, ~6 per wave, verify-first): bharani,
-krittika, mrigashira, ardra, punarvasu, pushya, uttara-phalguni, chitra, swati,
-vishakha, mula, purva-ashadha, uttara-ashadha, shravana, dhanishta,
-purva-bhadrapada, uttara-bhadrapada, revati. Mostly tiny Kaveri-delta village
-shrines with thin single-source documentation; 3 are Vishnu (Perumal) temples
-(mrigashira, chitra, shravana) and 1 Murugan (vishakha). Each must be verified
-against an independent source before authoring, and any that cannot be confirmed
-should be left to the planetary bridge rather than invented.
+- **Wave 1 (5):** ashwini, magha, purva-phalguni, hasta, jyeshtha, revati — *(revati
+  reassigned to wave 1's deploy batch; counted above under its star).* Deployed SW v72.
+- **Wave 2 (6):** bharani, krittika, ardra, uttara-phalguni, mula, revati. Deployed SW v74.
+- **Wave 3 (6):** punarvasu, pushya, swati, dhanishta, purva-bhadrapada,
+  uttara-bhadrapada. Deployed SW v76.
+- **Wave 4 (6):** mrigashira, chitra, shravana (Vishnu), vishakha (Murugan),
+  purva-ashadha, uttara-ashadha. Deployed SW v78.
+
+**Every one of the 23 was independently verified** against ≥2 sources before authoring;
+**none had to be dropped** — all were confirmable. Prose is written in a "by tradition"
+register wherever the documentary record is thin (most are small village shrines with
+single-source datings), with undocumented dynasty/date fields marked honestly ("Not
+recorded in available sources") rather than invented. Research notes per temple:
+`/tmp` scratchpad `research_notes/natchathara/` (session-local); key corrections captured
+in the per-temple notes — e.g. Swati/Siddharkadu deity is Dhaathreeswarar (Nelliappar)
+not the Wikipedia "Chithukadu" corruption; Vishakha/Panpozhi "Thirumalai Kovil" article
+is the same Muthukumaraswamy hill temple; Shravana/Tiruparkadal is an Abhimana Sthalam,
+not the (celestial) Divya Desam; Uttara-Ashadha/Keezhapungudi is distinct from the delta
+Brahmapureeswarar temples and the Dinamalar "Vishakha" label is a data error.
 
 ## Plan — verify-first batches of ~6 (owner-approved)
 
