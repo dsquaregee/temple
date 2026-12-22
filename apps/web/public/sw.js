@@ -169,7 +169,10 @@
 // Kumaraswamy/Panpozhi), Purva Ashadha (Akashapureeswarar/Kaduveli), Uttara Ashadha
 // (Brahma Pureeswarar/Keezhapungudi). This COMPLETES all 27 birth-star temples;
 // every natchathiram star page now lists a direct temple.
-const VERSION = 'v77';
+// v78: narration audio generated for the 6 wave-4 temples in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
+// The 27-temple birth-star program is complete: every star has a direct, narrated temple.
+const VERSION = 'v78';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
