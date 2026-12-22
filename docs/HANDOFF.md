@@ -3,17 +3,25 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-11-22.
+conversation. Last updated: 2026-12-22.
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 520 temples × 9 locales, 32 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 549 temples × 9 locales, 33 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v54**.
+  (~211/locale — the external photo ceiling). Service worker is at **v79**.
+- **Jyotish / astrology layer is complete & live** (built across several sessions; finished
+  2026-12-22). Three facets, each a first-class browse dimension in Discover + its own landing
+  pages: **parihara** (planetary remedies), **rasi** (12 zodiac / moon signs — 12/12 have a
+  direct temple), and **nakshatra / natchathiram** (27 birth stars — **27/27** now have a
+  direct temple). The 27-star program added **23 new temples** in four verify-first waves,
+  each independently source-verified, authored, translated into all 9 locales, narrated in 8,
+  and given a native-fluent translation review (218 targeted fixes). Core module:
+  `packages/core/src/astro.ts`. Tracking doc: `docs/research/natchathara-temples.md`.
 - **All five phase gates are passed** (Research → UX → Build → Test/Harden → Deploy).
   Wave C (the 275 Paadal Petra Sthalams) is content-complete and live; the translation gate
   was owner-signed 2026-10-26 (comprehensive AI review accepted for release; an optional
@@ -61,6 +69,31 @@ notes that used to live here are preserved in the historical sections further do
   - **`docs/research/paadal-petra-sthalams-list.md`** — the full verified 276 list by region.
 Hero/video coverage is at its external CC-photo ceiling (235 heroes / 207 videos of the
 audited set); not an effort gap (`docs/media/photo-audit-auto.md`).
+
+## Jyotish / astrology layer — ✅ complete, kept for provenance
+
+A three-facet astrology browse layer, built across several sessions and finished 2026-12-22.
+Each facet is a Discover filter + its own landing pages (core logic in `packages/core/src/astro.ts`,
+validated by `validate.mjs`):
+  - **Parihara** (planetary-remedy sthalams) — facet + per-remedy landing routes.
+  - **Rasi** (12 zodiac / moon signs) — slugs are the Sanskrit forms used in `astro.ts`
+    (`rishabha`, `kataka`, `dhanus`, … — NOT `vrishabha`/`karka`/`dhanu`), one landing page
+    per sign; **12/12 signs have ≥1 direct temple**.
+  - **Nakshatra / natchathiram** (27 birth stars) — one landing page per star; **27/27 now
+    have a direct temple** (`node -e` count of temples with a `nakshatra` tag = 27).
+The 27-star program added **23 new temples** (4 of the 27 were already in the catalog and were
+just tagged). They were built in four verify-first waves: each temple independently confirmed
+against ≥2 sources before authoring (none fabricated; undocumented dynasty/date fields marked
+"Not recorded in available sources"), authored in English, machine-translated into all 9 locales,
+narrated in 8 (Odia text-only), then given a **native-fluent translation review** (5 locales ×
+23 temples = 218 verified targeted edits; SW v79). Full star→temple table, per-wave list, and the
+list-error corrections (e.g. Swati = Dhaathreeswarar not the "Chithukadu" Wikipedia corruption;
+Shravana/Tiruparkadal is an Abhimana Sthalam not a Divya Desam; Uttara-Ashadha/Keezhapungudi is
+distinct from the delta Brahmapureeswarar temples): **`docs/research/natchathara-temples.md`**.
+The 3 Vishnu + 1 Murugan stars among the new 23 are noted in that doc. Media (hero/video) for the
+23 is at the external CC-photo ceiling like Wave C — most are small village shrines with no
+qualifying CC photo, so they render the placeholder gopuram + audio-only player (the designed D4
+fallback).
 
 ## How to resume in a fresh container
 
