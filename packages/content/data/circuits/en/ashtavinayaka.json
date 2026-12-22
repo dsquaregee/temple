@@ -1,0 +1,19 @@
+{
+  "id": "ashtavinayaka",
+  "locale": "en",
+  "name": "Ashtavinayaka",
+  "nativeName": "अष्टविनायक",
+  "theme": "The eight sacred abodes of Ganesha across the Maharashtra heartland",
+  "region": "Maharashtra",
+  "description": "Across the hills and river valleys around Pune lie eight ancient shrines where Ganesha is believed to have shown himself of his own accord — the Ashtavinayaka, the eight Vinayakas, the most beloved pilgrimage of the Marathi country. Each temple holds a swayambhu image, self-manifested rather than carved, and each is tied to a story of its own: Morgaon, where Ganesha rode a peacock against the demon Sindhu, and where the circuit must both begin and end; Siddhatek, the one image whose trunk turns to the right, where Vishnu gained his powers; Pali, the only shrine named for a devotee, the faithful boy Ballal; Mahad, the boon-giver nearest the coast; Theur, dearest of all to the Peshwas, where a great minister lived, worshipped and died; Lenyadri, set alone upon a hill inside an ancient Buddhist cave; Ozar, crowned with a dome of gold; and Ranjangaon, where even Shiva knelt to Ganesha before his greatest war. Walked in sequence, the eight make a journey of several days through the Deccan — raised and cherished above all by the Peshwas, for whom Ganesha was the family deity — and bring the pilgrim, shrine by shrine, before the god who is honoured before any undertaking begins.",
+  "stops": [
+    "mayureshwar-morgaon",
+    "siddhivinayak-siddhatek",
+    "ballaleshwar-pali",
+    "varadvinayak-mahad",
+    "chintamani-theur",
+    "girijatmaj-lenyadri",
+    "vighneshwar-ozar",
+    "mahaganapati-ranjangaon"
+  ]
+}

@@ -177,7 +177,13 @@
 // nakshatra-as-month confusions, garbled deity/goddess/star names, homonym and
 // meaning-flipping mistranslations, script leaks, one BCE→CE date fix). Purge caches so
 // returning visitors get the corrected prose.
-const VERSION = 'v79';
+// v80: Ashtavinayaka circuit added (34th circuit) — the eight sacred Ganesha temples of
+// Maharashtra (Morgaon, Siddhatek, Pali, Mahad, Theur, Lenyadri, Ozar, Ranjangaon) as full
+// entries in all 9 locales, plus the circuit overview + route-map page. Serves the new
+// Marathi audience; catalog now 557 temples × 9 locales, 34 circuits. Purge caches so the
+// new circuit page, route map and temple pages appear for returning visitors. (Narration
+// audio follows in the next bump once audio.yml has run.)
+const VERSION = 'v80';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
