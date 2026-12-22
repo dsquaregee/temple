@@ -139,7 +139,10 @@
 // v68: narration audio generated for the two new temples in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their pages now reference the
 // new audio, so purge so returning visitors get the playable Listen player.
-const VERSION = 'v68';
+// v69: Natchathiram (birth-star) coverage — the Shatabhisha star temple
+// (agneeswarar-tiruppugalur) is now tagged nakshatra, so its star page shows the
+// direct temple. (First of the 27-star cross-reference; more temples to follow.)
+const VERSION = 'v69';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
