@@ -17,7 +17,9 @@
     "lng": 73.2241
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "A temple stood at Pali in wood by 1640, built by Moreshwar Vitthal Sindkar, and was rebuilt in stone in 1760 during the Peshwa period, its design credited to the statesman Nana Phadnis. The builders are said to have mixed lead into the mortar, and the hall was raised with carved pillars. The temple is one of the two Ashtavinayaka shrines in the Konkan, set between the fort of Sarasgad and the Amba river.",
     "architecture": "The temple is laid out in the form of the sacred syllable and oriented to the east, so arranged that the rising sun's light falls upon the image through the year. The stone image sits on a throne against a silver backdrop with Riddhi and Siddhi, its eyes and navel set with diamonds. Before the inner shrine stands Dhundi Vinayak, the original self-manifested stone, worshipped first; a bell brought from the Portuguese campaign by Chimaji Appa hangs within.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Pali lies in Raigad district between Sarasgad fort and the Amba river; the nearest railheads are Karjat and Khopoli, with buses from Mumbai, Pune, Panvel and Khopoli"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ballaleshwar-pali.mp3",
+    "durationSec": 187
   }
 }

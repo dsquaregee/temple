@@ -17,7 +17,9 @@
     "lng": 73.8856
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "The shrine stands in the Lenyadri caves, a group of some thirty rock-cut excavations above Junnar, cut as Buddhist monastic halls in the early centuries of the common era and now protected as monuments. The Ganesha temple occupies one of these, a former vihara, consecrated in later centuries to the deity. Tradition holds that the Peshwas searched here for the image's hidden true face without success; the caves are mentioned by the ancient name Kapichita in the Ganesha lore.",
     "architecture": "The temple is a single great hall carved from the living rock, remarkable for spanning its width without any supporting pillar, lit only by daylight from its opening. Cells line the hall, relics of its monastic origin. The image is not a sculpted murti but a natural elephant-form in the rock wall, smeared with vermilion; when old armour plating was once removed, the trunk was seen to turn to the left, facing east.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; footwear suitable for the climb; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; the caves are a protected monument, so follow posted notices",
     "gettingThere": "Lenyadri lies about 5 km north of Junnar and roughly 95 km from Pune, via Narayangaon; the shrine is reached by a stairway of nearly 300 steps from the base"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/girijatmaj-lenyadri.mp3",
+    "durationSec": 183
   }
 }

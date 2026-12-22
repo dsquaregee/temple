@@ -17,7 +17,9 @@
     "lng": 73.9596
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "The shrine at Ozar is of uncertain date, but its most celebrated feature belongs to the Peshwa period: the gilding of its pinnacle, attributed to Chimaji Appa, brother of the Peshwa Baji Rao I, after his capture of the fort of Vasai from the Portuguese around 1739. A later renovation was carried out in 1967. The temple stands on the bank of the Kukadi river near the Yedagaon dam, a short way from Narayangaon.",
     "architecture": "Ozar is the only one of the eight temples crowned by a gilded dome, its shikhara overlaid in gold. A walled courtyard is entered past two guardian figures and two tall stone lamp-towers, with a colonnade of cusped arches and meditation cells along the sides. Two halls lead inward, one holding an image of Dhundiraj Ganesha and the other a mouse carved in white marble. The sanctum's self-manifested image faces east, its trunk turned to the left, with emerald eyes and a diamond-set brow.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Ozar lies about 85 km from Pune via the Pune–Nashik highway, some 9 km north of Narayangaon; reached by road and bus, with the nearest railhead at Pune"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/vighneshwar-ozar.mp3",
+    "durationSec": 191
   }
 }

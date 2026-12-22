@@ -17,7 +17,9 @@
     "lng": 73.34
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "The present temple was built in 1725 by Ramji Mahadev Biwalkar, a general of the Maratha state, enshrining an image said to be far older. Tradition records that the self-manifested stone was discovered in 1690, immersed in the lake beside the temple, by a devotee named Dhondu Paudkar. This Mahad is a village of Khalapur taluka in the north of Raigad, near Khopoli — not the larger Mahad town further south — and its nearness to the coast makes it the most accessible of the eight shrines from Mumbai.",
     "architecture": "The sanctum is modest, with a sloped roof and stone elephants at its four corners, and houses alongside Ganesha the images of his mouse, the nine planets and a Shiva linga. A lamp known for burning continuously since 1892 is kept within. Unlike most temples, Varadvinayak permits devotees to step into the garbhagriha, the inner sanctum, to make their offering directly before the deity.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Mahad village lies in Khalapur taluka, about 7 km from Khopoli; the nearest railheads are Khopoli and Karjat, with road access from Mumbai (about 74 km) and Pune (about 88 km)"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/varadvinayak-mahad.mp3",
+    "durationSec": 176
   }
 }

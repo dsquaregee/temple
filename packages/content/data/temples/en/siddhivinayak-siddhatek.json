@@ -17,7 +17,9 @@
     "lng": 74.7263
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "The present temple is widely attributed to Ahilyabai Holkar, the Maratha queen of Indore renowned for her temple-building across India in the later 18th century. The Peshwa official Haripant Phadke is remembered for building the outer gateway and the stone pathway, and tradition holds that he circled the hill as an act of devotion before a reversal of his fortunes was undone. The saint Morya Gosavi is said to have attained spiritual perfection here, and the shrine is administered by the Chinchwad Devasthan Trust.",
     "architecture": "The north-facing temple is built of black stone, with a domed sanctum roughly fifteen feet by ten and brass images of the guardians Jaya and Vijaya at the inner doorway. The self-manifested image is seated cross-legged and sheathed in brass, with the consort Siddhi beside it. Its most distinctive feature is the trunk, which turns to the right rather than the usual left — the valampuri form, considered powerful but difficult to propitiate, and unique among the eight shrines.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Siddhatek lies on the north bank of the Bhima in Ahmednagar (Ahilyanagar) district; the nearest railway station is Daund, about 19 km away, with road access from Pune and Daund"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/siddhivinayak-siddhatek.mp3",
+    "durationSec": 201
   }
 }

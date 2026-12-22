@@ -17,7 +17,9 @@
     "lng": 74.0462833
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "The temple's origin is uncertain, attributed by tradition to the saint Morya Gosavi or his descendants, but its recorded history is bound to the Peshwas. Madhavrao I, among the greatest of the Maratha ministers, held Chintamani especially dear: he built its assembly hall, came here before and after his campaigns, and died within the temple precincts in 1772, after which his wife Ramabai performed sati. His uncle Chimaji Appa gave the temple a large European bell, war booty from the capture of the Portuguese fort of Vasai in 1739. The Peshwa residence stands behind the temple.",
     "architecture": "Among the larger Ashtavinayaka temples, Chintamani has its main gate to the north and a wooden assembly hall, built by Madhavrao, set with a black-stone fountain. Subsidiary shrines to Shiva, to Vishnu and Lakshmi, and to Hanuman stand within the complex. The self-manifested image, its trunk turned to the left and its eyes set with jewels, faces east, dark with vermilion.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Theur lies about 25 km from Pune in Haveli taluka, near the confluence of the Mula-Mutha and Bhima rivers; reached by road and bus from Pune's Swargate stand"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/chintamani-theur.mp3",
+    "durationSec": 190
   }
 }

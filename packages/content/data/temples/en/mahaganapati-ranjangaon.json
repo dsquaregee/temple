@@ -17,7 +17,9 @@
     "lng": 74.233
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "Ranjangaon's temple is of debated age — some hold its origins to the early medieval centuries, while the fabric that stands today shows the hand of the Peshwa era. Madhavrao I is credited with building the chamber beneath the sanctum to house the deity, and a later renovation was carried out by the Kibe family, nobles of Indore. The visible image is said to have been the gift of a local goldsmith family. The temple faces east with a drum-house raised over its gateway.",
     "architecture": "The east-facing temple is built so that its gateway carries a nagarkhana, a drum-house, above it, and rises to a shikhara over the sanctum. The principal image is known as Mahotkata, and beneath the sanctum lies the chamber built in the Peshwa period — the basis of the tradition that speaks of a greater, hidden idol kept below. The scale and the open forecourt mark Ranjangaon as a fitting close to the circuit.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Ranjangaon lies about 50 km from Pune on the Pune–Ahmednagar highway in Shirur taluka; reached by road and bus, with the nearest railhead at Pune"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mahaganapati-ranjangaon.mp3",
+    "durationSec": 181
   }
 }

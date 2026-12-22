@@ -17,7 +17,9 @@
     "lng": 74.32139
   },
   "unesco": false,
-  "circuits": ["ashtavinayaka"],
+  "circuits": [
+    "ashtavinayaka"
+  ],
   "sections": {
     "history": "Morgaon's temple has no certain date of construction, but it stands at the heart of the Ganapatya tradition as the adhya pitha, the foremost seat of Ganesha worship in Maharashtra. Its fame is tied to the saint Morya Gosavi, who is said to have drawn his devotion from this place, and to the Peshwas, the Maratha ministers for whom Ganesha was the family deity and who lavished patronage on the Ashtavinayaka shrines in the 18th century. The central hall is attributed to the Patwardhan rulers of Kurundwad, and the temple is administered today by the Chinchwad Devasthan Trust.",
     "architecture": "The temple sits within a fortress-like enclosure, its stone boundary wall topped at each of the four corners by a minaret — a form that echoes the Deccan's Islamic-era architecture. Four gateways face the cardinal directions, each associated with a form of Ganesha and one of the four aims of life. Within stand tall stone lamp-towers, a large stone image of Ganesha's mouse, and a hall ringed with further images of the deity. The sanctum's self-manifested image is coated thickly in vermilion, a layer that is renewed only rarely across generations.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Morgaon lies about 65 km south-east of Pune on the Karha river; reached by road from Pune via Baramati, with buses and taxis serving the pilgrimage route"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mayureshwar-morgaon.mp3",
+    "durationSec": 211
   }
 }
