@@ -148,7 +148,9 @@
 // entries (Ashwini/Piravi Marundeeswarar, Purva Phalguni/Arangulanathar,
 // Jyeshtha/Varadaraja Perumal Pasupathikoil, Hasta/Krupakupareswarar Komal,
 // Magha/Mahalingeswarar Thavasi Medai); their star pages now list a direct temple.
-const VERSION = 'v71';
+// v72: narration audio generated for those 5 temples in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
+const VERSION = 'v72';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
