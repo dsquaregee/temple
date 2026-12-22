@@ -144,7 +144,11 @@
 // direct temple. (First of the 27-star cross-reference; more temples to follow.)
 // v70: Rohini star temple — the Divya Desam pandavadoothar-thiruppadagam (Pandava
 // Thoothar, Kanchipuram) tagged nakshatra, so the Rohini star page shows it.
-const VERSION = 'v70';
+// v71: Natchathiram wave 1 — 5 new birth-star temples added as full 9-locale
+// entries (Ashwini/Piravi Marundeeswarar, Purva Phalguni/Arangulanathar,
+// Jyeshtha/Varadaraja Perumal Pasupathikoil, Hasta/Krupakupareswarar Komal,
+// Magha/Mahalingeswarar Thavasi Medai); their star pages now list a direct temple.
+const VERSION = 'v71';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
