@@ -154,7 +154,9 @@
 // (Bharani/Agneeswarar Nalladai, Krittika/Kathra Sundareswarar, Ardra/Abhaya
 // Varadeeswarar, Uttara Phalguni/Mangalyeswarar, Mula/Singeeswarar Mappedu,
 // Revati/Kailasanathar Kargudi); their star pages now list a direct temple.
-const VERSION = 'v73';
+// v74: narration audio generated for the 6 wave-2 temples in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
+const VERSION = 'v74';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
