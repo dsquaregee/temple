@@ -172,7 +172,12 @@
 // v78: narration audio generated for the 6 wave-4 temples in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
 // The 27-temple birth-star program is complete: every star has a direct, narrated temple.
-const VERSION = 'v78';
+// v79: native-fluent translation review of the 23 new nakshatra temples × 5 locales
+// (ta/te/kn/ml/hi) — 218 verified targeted edits (garbled "Natchathara temple" terms,
+// nakshatra-as-month confusions, garbled deity/goddess/star names, homonym and
+// meaning-flipping mistranslations, script leaks, one BCE→CE date fix). Purge caches so
+// returning visitors get the corrected prose.
+const VERSION = 'v79';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
