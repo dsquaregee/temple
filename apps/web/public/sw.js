@@ -142,7 +142,9 @@
 // v69: Natchathiram (birth-star) coverage — the Shatabhisha star temple
 // (agneeswarar-tiruppugalur) is now tagged nakshatra, so its star page shows the
 // direct temple. (First of the 27-star cross-reference; more temples to follow.)
-const VERSION = 'v69';
+// v70: Rohini star temple — the Divya Desam pandavadoothar-thiruppadagam (Pandava
+// Thoothar, Kanchipuram) tagged nakshatra, so the Rohini star page shows it.
+const VERSION = 'v70';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
