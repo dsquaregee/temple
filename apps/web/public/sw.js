@@ -183,7 +183,10 @@
 // Marathi audience; catalog now 557 temples × 9 locales, 34 circuits. Purge caches so the
 // new circuit page, route map and temple pages appear for returning visitors. (Narration
 // audio follows in the next bump once audio.yml has run.)
-const VERSION = 'v80';
+// v81: narration audio generated for the 8 Ashtavinayaka temples in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. Purge
+// caches so returning visitors get the audio-enabled temple pages.
+const VERSION = 'v81';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
