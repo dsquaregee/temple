@@ -213,7 +213,13 @@
 // locales (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
 // (Odia stays text-only — no stable TTS voice.) Purge caches so returning visitors get the
 // audio-enabled temple pages.
-const VERSION = 'v86';
+// v87: media + a placeholder-SVG repair. Rajarani (Bhubaneswar) gained a real Creative-Commons
+// hero photo (media run). Separately, 48 temples added across recent circuits (nakshatra,
+// Ashtavinayaka, Bengal, Odisha) were shipped without committing their generated placeholder
+// hero SVGs — so /heroes/<id>.svg was 404ing and those heroes rendered as a flat colour block
+// instead of the gopuram silhouette. gen:heroes regenerated and all 572 are now committed.
+// Purge caches so returning visitors get the restored placeholders and the new hero.
+const VERSION = 'v87';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
