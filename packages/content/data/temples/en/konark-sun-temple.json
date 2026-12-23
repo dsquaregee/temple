@@ -1,0 +1,34 @@
+{
+  "id": "konark-sun-temple",
+  "locale": "en",
+  "name": "Konark Sun Temple",
+  "nativeName": "କୋଣାର୍କ ସୂର୍ଯ୍ୟ ମନ୍ଦିର",
+  "deity": "Surya, the Sun God, conceived as his colossal chariot",
+  "tradition": "Saura, the worship of the Sun; a UNESCO World Heritage monument",
+  "period": "Mid-13th century, c. 1238–1264, under the Eastern Ganga king Narasimhadeva I",
+  "century": 13,
+  "dynasty": "Eastern Ganga dynasty, built by King Narasimhadeva I",
+  "style": "Kalinga architecture, raised as a stone chariot with twelve pairs of carved wheels and seven horses",
+  "summary": "On the Odisha coast north of Puri, the Sun Temple of Konark was raised in the thirteenth century as a vast chariot of the Sun God Surya, its base carved with twenty-four great wheels and seven straining horses. The towering main sanctuary has long since fallen, but the surviving audience hall — a mountain of khondalite stone dense with sculpture — remains one of the supreme achievements of Indian temple art, inscribed by UNESCO as a World Heritage Site in 1984. European mariners knew it as the Black Pagoda; it is now a protected monument rather than a place of active worship.",
+  "location": {
+    "city": "Konark, Puri district",
+    "state": "Odisha",
+    "lat": 19.8875,
+    "lng": 86.0947
+  },
+  "unesco": true,
+  "circuits": ["sacred-temples-of-odisha"],
+  "sections": {
+    "history": "The temple was built in the mid-thirteenth century, around 1238 to 1264, by Narasimhadeva I of the Eastern Ganga dynasty. It was conceived on a colossal scale: a towering sanctuary, or deula, is thought to have risen well over sixty metres, fronted by the great hall that survives today. At some later period the main tower collapsed, and its cause is genuinely disputed — scholars variously point to structural failure in the soft coastal ground and fast-weathering stone, to iconoclastic damage, and to the loss of the crowning stone and long abandonment; no single account is settled. European sailors called it the Black Pagoda, a landmark on their charts. In 1903 the colonial Bengal government, fearing the surviving hall would fall, had its interior filled with sand and sealed; it passed into the care of the Archaeological Survey of India, which maintains it today.",
+    "architecture": "Konark is built in the Kalinga style as a representation of Surya's chariot: the plinth carries twelve pairs of intricately carved stone wheels, several of which function as sundials, and teams of seven horses are shown drawing it toward the rising sun. The bulk of the structure is khondalite, with laterite in the platform and fine-grained chlorite reserved for door frames and the most delicate carving. What stands is chiefly the jagamohana, the pyramidal audience hall roughly forty metres high; the main sanctuary behind it is lost. Every surface is worked with figures — deities, musicians, dancers, animals, scenes of court and daily life, and the frank maithuna couples characteristic of the period.",
+    "legends": "The best-known story is that of Dharmapada, the young son of the chief architect Bisu Maharana. By tradition twelve hundred artisans had laboured for years but could not set the final crowning stone; the boy, barely twelve, is said to have solved the problem and placed it, saving the craftsmen from the king's wrath — and then to have given his own life so that their honour, and his father's, might be preserved. Another tradition links the site to Samba, a son of Krishna, who is said to have been cured of an affliction by worshipping Surya here; scholars regard this as an origin-legend carried to Konark rather than history. Both are told as sacred tradition.",
+    "festivals": "The Konark Dance Festival is held each year in early December, when classical dancers perform against the floodlit temple — a fitting setting for a monument so full of carved musicians and dancers. Nearby, at the Chandrabhaga beach a few kilometres away, the Magha Saptami festival draws pilgrims before dawn in the lunar month of Magha for a ritual sea-bath in honour of the Sun. These are the great gatherings of the Konark year, though the main temple itself no longer holds daily worship.",
+    "experience": "Visitors come to a monument rather than a working shrine, and the experience is one of scale and craftsmanship: the great wheels, taller than a person, and the sculpted walls reward slow and close looking, especially in the low light of morning and evening when the carving stands out in relief. An on-site museum of the Archaeological Survey holds recovered sculpture. The temple is among the most celebrated in eastern India — its wheel is a national emblem, reproduced on the Indian ten-rupee note — and it anchors a coastal circuit with Puri and the beach at Chandrabhaga."
+  },
+  "visit": {
+    "timings": "The monument is generally open daily from around sunrise to sunset; verify current hours and ticketing locally",
+    "dressCode": "No ritual dress code as it is a monument, but modest clothing is appropriate at a sacred site",
+    "photography": "Photography is generally permitted in the grounds; a separate fee may apply for video, and posted notices should be followed",
+    "gettingThere": "Konark lies on the coast of Puri district, about 35 km from Puri and 65 km from Bhubaneswar; the nearest airport is Biju Patnaik International at Bhubaneswar, with good road connections along the Marine Drive"
+  }
+}
