@@ -13,7 +13,19 @@ conversation. Last updated: 2026-12-23 (b).
 - **Catalog: 565 temples × 9 locales, 35 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v83**.
+  (~211/locale — the external photo ceiling). Service worker is at **v84**.
+- **Per-page budget is no longer a cap on catalogue growth (perf, 2026-12-23, SW v84).** The
+  two pages that inlined the whole catalogue — the Listen tab and the festival pages — now
+  ship only a first slice and fetch the rest on mount, the same lazy-catalogue pattern Discover
+  uses (`/catalog/<locale>.json`). Listen renders the first 60 narrated rows and fetches the
+  full playlist from **`/listen/<locale>.json`** (`ListenPlayer` expands client-side; prev/next
+  still span every narrated temple) — `ml/listen` **594 KB → 107 KB**. Festival pages render
+  the first 120 cards and fetch the remainder from **`/festival/<locale>/<key>.json`**
+  (`components/FestivalTemples.tsx`) — `maha-shivaratri` **585 KB → 333 KB**. Both slices are
+  real `<a>` links (crawlable, no-JS safe). The largest page is now the fixed-size Paadal Petra
+  circuit overview at **464 KB (77%)**, so adding temples no longer risks tripping the budget.
+  Verified with Playwright (playback + next/prev + both lazy expansions) and the core/content
+  suites.
 - **Sacred Temples of Bengal circuit added & live (35th circuit, 2026-12-23).** The signature
   temples of West Bengal — Dakshineswar Kali & Kalighat (Kolkata), Taraknath/Tarakeswar
   (Hooghly), Tarapith, Bakreshwar & Kankalitala (Birbhum), Madan Mohan/Bishnupur (Bankura
@@ -25,9 +37,9 @@ conversation. Last updated: 2026-12-23 (b).
   practice stated factually, Madan Mohan an ASI monument without active worship, undated shrines
   marked honestly), machine-translated (8 locales) + natively-translated circuit, narrated in 8
   locales. Media audit: **0/8 qualify** for a CC hero photo, so all use the placeholder +
-  audio-only player (external photo ceiling). Drafts: `docs/research/bengal-drafts/en/`. NOTE:
-  the `ml/listen` hub page is now at **99% of the 600 KB per-page budget** — it grows with the
-  catalog and will need pagination/splitting before many more temples are added.
+  audio-only player (external photo ceiling). Drafts: `docs/research/bengal-drafts/en/`.
+  (The `ml/listen` budget pressure this flagged was fixed the same day — see the per-page-budget
+  bullet above; Listen now lazy-loads its playlist.)
 - **Ashtavinayaka circuit added & live (34th circuit, 2026-12-23).** The eight sacred swayambhu
   Ganesha temples of Maharashtra — Mayureshwar/Morgaon, Siddhivinayak/Siddhatek,
   Ballaleshwar/Pali, Varadvinayak/Mahad, Chintamani/Theur, Girijatmaj/Lenyadri,
