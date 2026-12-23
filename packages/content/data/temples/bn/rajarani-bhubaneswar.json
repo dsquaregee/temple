@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/bn/rajarani-bhubaneswar.mp3",
     "durationSec": 231
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/rajarani-bhubaneswar.jpg",
+    "color": "#5C3A2E",
+    "alt": "রাজারানী মন্দির, ভুবনেশ্বর",
+    "credit": "Thamizhpparithi Maari / Wikimedia Commons (CC BY-SA 3.0)"
   }
 }

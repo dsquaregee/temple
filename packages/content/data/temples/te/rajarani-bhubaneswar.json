@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/te/rajarani-bhubaneswar.mp3",
     "durationSec": 238
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/rajarani-bhubaneswar.jpg",
+    "color": "#5C3A2E",
+    "alt": "రాజారాణి ఆలయం, భువనేశ్వర్",
+    "credit": "Thamizhpparithi Maari / Wikimedia Commons (CC BY-SA 3.0)"
   }
 }
