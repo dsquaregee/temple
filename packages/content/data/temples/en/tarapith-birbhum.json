@@ -17,7 +17,9 @@
     "lng": 87.7969
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "Tarapith is an ancient Shakta-tantric site on the Dwarka river, though the present red-brick temple is not securely dated in the available sources, and its builder is not recorded. Its documented history gathers around the saint Bamakhepa, who lived from 1837 to 1911 — a contemporary of Ramakrishna — and became the shrine's spiritual head; his red samadhi stands near the temple entrance. The temple is best understood as a place of continuous living practice rather than a dated monument, and a major renovation was undertaken in recent years.",
     "architecture": "The temple is a chala-style brick structure crowned with a shikhara. Its image is twofold: a primordial stone of Tara shown suckling the infant Shiva lies beneath, and over it is set a metal image about three feet high of the four-armed goddess, garlanded with skulls, her tongue outthrust, crowned in silver beneath an umbrella — and it is this metal form that pilgrims behold. The complex holds further shrines to Shiva, Hanuman and the mother-goddess Shashthi, as well as Bamakhepa's.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally restricted within the sanctum and the cremation ground; follow posted notices and temple staff",
     "gettingThere": "Tarapith is in Birbhum district near the Dwarka river; the nearest railway stations are Rampurhat (about 6 km) and Tarapith Road, with Kolkata the nearest airport"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/tarapith-birbhum.mp3",
+    "durationSec": 221
   }
 }

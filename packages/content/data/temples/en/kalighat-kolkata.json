@@ -17,7 +17,9 @@
     "lng": 88.34194
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "Kalighat is one of the oldest and most venerated sites of Kali worship in Bengal, standing on the Adi Ganga, the old course of the river in south Kolkata. The present temple was completed in 1809 after some years of building; its patronage is traditionally linked to the Sabarna Roy Choudhury family, though sources differ on this point. Tradition holds that the sacred stone of the Goddess was recovered long before from a tank at the site. Around this shrine, over the colonial centuries, the modern city took shape.",
     "architecture": "The temple is built in the aat-chala, or eight-roofed, style of Bengal, its curved roofs worked in the brick-and-terracotta tradition of the region. The sanctum holds the celebrated image of Kali — by tradition three-eyed and four-armed, with a golden tongue and golden hands. Within the walled complex stand the Nakuleshwar Shiva temple, honoured in tradition as the Bhairava of the Peetha, a Radha-Krishna shrine, and the Kundupukur tank where pilgrims take a holy dip.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally not permitted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Kalighat is in south Kolkata on the Adi Ganga; the Kalighat Metro station on the Blue Line is a short walk from the temple"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kalighat-kolkata.mp3",
+    "durationSec": 199
   }
 }

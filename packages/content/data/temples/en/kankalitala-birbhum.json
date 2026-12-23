@@ -17,7 +17,9 @@
     "lng": 87.722815
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "Kankalitala stands on the Kopai river near Bolpur and Santiniketan, counted among the Shakti Peethas of Bengal; in Bengali tradition it is often reckoned the twenty-eighth, though the numbering of the Peethas is not fixed across texts. The standing shrine is not dated in the available sources, and its builder is unrecorded. The Goddess is worshipped as Kankaleshwari in popular devotion and as Devgarbha in the classical Shakta lists — one deity under two names.",
     "architecture": "The sanctum is small and holds no sculpted image; the Goddess is honoured as a painted image — a patachitra of Kali — set upon a stone altar, in a manner unusual among temples. A second shrine to Kanchishwar stands within the complex, and beside the temple lies the sacred pond in which the relic is believed to rest. The setting on the Kopai, among the red earth and groves of the Santiniketan country, is part of the shrine's character.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally restricted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Kankalitala is about 9 km from Bolpur on the Bolpur–Labhpur road; the nearest railway station is Bolpur Shantiniketan, with auto, cab and bus links"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kankalitala-birbhum.mp3",
+    "durationSec": 202
   }
 }

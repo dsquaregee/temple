@@ -17,7 +17,9 @@
     "lng": 87.376444
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "Bakreshwar is counted among the 51 Shakti Peethas, on the bank of the Bakreshwar river in Birbhum. The site is of great antiquity, but the standing shrine is not dated in the available sources, and no builder is recorded; a founding by the divine architect Vishwakarma belongs to legend rather than history. The place has long been known together as a seat of the Goddess and as a tirtha of hot springs, drawing pilgrims on both counts.",
     "architecture": "The present temple is a restored Bengal-style shrine with a conical tower over the sanctum. Within, the Goddess is worshipped as Mahishamardini, the slayer of the buffalo-demon, and her Bhairava is Bakranath, whose own shrine stands at the site. The town's defining feature, close by the temple, is its group of hot springs — kundas of varying heat, among which the Agni Kunda is the hottest — long held to be sacred and healing.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally restricted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Bakreshwar is in Birbhum near Dubrajpur; the gateway town is Suri (roughly 18–24 km by road, with rail and bus links), and it is about 230 km from Kolkata"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bakreshwar-birbhum.mp3",
+    "durationSec": 187
   }
 }

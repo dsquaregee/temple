@@ -17,7 +17,9 @@
     "lng": 87.3236
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "The temple was built in 1694 by Durjan Singha Dev, a king of the Malla dynasty that ruled Mallabhum from Bishnupur, and dedicated to Madana-mohana, the tutelary Krishna of the royal house. It belongs to the great cluster of brick-and-terracotta temples the Malla kings raised across their capital — Rasmancha, Jor-Bangla, Shyam Rai and others — a body of work that places Bishnupur on India's UNESCO tentative list, though it is not inscribed. Today the temple is an ASI Monument of National Importance, and ritual worship is no longer conducted within it.",
     "architecture": "Madan Mohan is a near-canonical example of the eka-ratna form — a square temple under a single pinnacle set upon the curved chala roof of Bengal, raised on a laterite plinth and facing south. Its distinction lies in its terracotta: the façade is covered in moulded panels depicting the life of Krishna, the ten avatars of Vishnu, and scenes from the Ramayana and the Mahabharata, with the entrance pillars carrying a battle of Rama and Ravana among Hanuman's host.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a heritage temple site",
     "photography": "Photography of the exterior and terracotta panels is generally permitted; follow posted ASI notices",
     "gettingThere": "Bishnupur is in Bankura district, about 130–150 km north-west of Kolkata by rail and road; the temple is a few kilometres from the town's bus stand, with a single ASI ticket covering the temple cluster"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/madan-mohan-bishnupur.mp3",
+    "durationSec": 203
   }
 }

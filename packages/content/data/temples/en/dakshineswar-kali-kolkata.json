@@ -17,7 +17,9 @@
     "lng": 88.35778
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "The temple was built between 1847 and 1855 by Rani Rashmoni, a wealthy zamindar of the Janbazar family in Kolkata, and consecrated on 31 May 1855, the day of the Snana Yatra. Tradition holds that the Mother appeared to the Rani in a dream, bidding her not to make a planned pilgrimage to Kashi but to install the Goddess on the bank of the Ganga instead. The young Ramakrishna came to the temple in 1855 as assistant to his elder brother, the head priest, and became head priest himself the following year — and it was here, over the decades that followed, that his life of devotion unfolded.",
     "architecture": "The temple rises in the Navaratna, or nine-spired, style of Bengal — a three-storeyed structure more than thirty metres tall, standing on a broad raised terrace above the river. Within the sanctum the image of Bhavatarini stands upon a reclining Shiva, set on a silver lotus. Along the riverfront ghat runs a row of twelve matching aat-chala Shiva shrines, and nearby stand a temple to Radha and Krishna and the Nahabat, the music-tower chamber where the Holy Mother, Sarada Devi, once lived.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally restricted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Dakshineswar is in Greater Kolkata on the east bank of the Hooghly; it is the northern terminus of the Kolkata Metro Blue Line, with an adjoining railway station and a skywalk to the gate"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/dakshineswar-kali-kolkata.mp3",
+    "durationSec": 228
   }
 }

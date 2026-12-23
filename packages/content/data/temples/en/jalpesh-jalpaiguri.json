@@ -17,7 +17,9 @@
     "lng": 88.86684
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "Tradition holds that Jalpesh was founded in 1524 by Bishwa Singha, founder of the Koch dynasty and father of Nara Narayan of Cooch Behar, and rebuilt in later reigns, notably under Raja Pran Narayan in the seventeenth century — though the rebuild dates differ across sources, and only the restoration of 1899, by Rani Jagadeswari Devi, is firmly fixed. An older account tells of a far more ancient shrine lost to the forest, its buried linga rediscovered by a king while hunting. The temple later lay under the Raikats of Baikunthapur, and its walls were cracked in the 2015 earthquake.",
     "architecture": "The temple's architecture is not well documented, and sources describe it variously; it is best understood as belonging to the regional masonry idiom of the Koch country in North Bengal. Its singular feature is the sanctum: the Shiva linga, called Anadi, the beginningless, sits below ground level in a sunken garbhagriha that worshippers step down into. A tradition describes a channel carrying a perennial underground spring to the linga, so that it is bathed without cease.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally restricted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Jalpesh is about 7–8 km from Maynaguri in Jalpaiguri district, in the Dooars of North Bengal; reached by road from Maynaguri and Jalpaiguri, with rail links to the region"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/jalpesh-jalpaiguri.mp3",
+    "durationSec": 198
   }
 }

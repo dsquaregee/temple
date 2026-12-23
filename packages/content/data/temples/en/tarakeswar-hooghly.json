@@ -17,7 +17,9 @@
     "lng": 88.0176
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-bengal"],
+  "circuits": [
+    "sacred-temples-of-bengal"
+  ],
   "sections": {
     "history": "Tarakeswar's shrine is traditionally founded by Raja Bharamalla Rao, with the earliest dated reference falling around 1729; the present temple was built in 1739 by Govardhan Rakshit, a zamindar of Karjana, and was later renovated by the Maharajas of Bardhaman, the hall before it added in the 19th century. The temple has long been administered by a Dashanami monastic line, and its mahantship was itself a notable institution in colonial Bengal.",
     "architecture": "The temple is built in the aat-chala, or eight-roofed, style of Bengal, with a natmandir — a pillared hall for music and assembly — standing before it. The object of worship is a swayambhu linga, a stone held to have manifested of itself rather than been installed. A tank known as the Dudhpukur, the milk pond, lies within the temple's compass and figures in its founding story.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
     "photography": "Photography is generally restricted within the sanctum; follow posted notices and temple staff",
     "gettingThere": "Tarakeswar is in Hooghly district, the terminus of the Howrah–Tarakeswar railway line (about 58 km from Howrah), and is served by state highways"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/tarakeswar-hooghly.mp3",
+    "durationSec": 187
   }
 }
