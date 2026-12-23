@@ -27,6 +27,14 @@ conversation. Last updated: 2026-12-23 (b).
   stone-derived name and Somavamshi attribution; Lingaraja khondalite + Harihara identity;
   Chausath Yogini sandstone not laterite). Machine-translated (8 locales) + natively-translated
   circuit; QA 0/0. Drafts: `docs/research/odisha-drafts/en/`.
+- **GOTCHA when adding temples — commit the placeholder hero SVGs.** The hero placeholder is
+  served from the committed `apps/web/public/heroes/<id>.svg` (the web build does NOT regenerate
+  them). After integrating new temples you must run `pnpm --filter @temple/web gen:heroes` and
+  commit the new SVGs, or `/heroes/<id>.svg` 404s in production and the hero renders as a flat
+  colour block (and `apps/web/test/heroes.test.ts` goes red). This was missed for the nakshatra,
+  Ashtavinayaka and Bengal additions — all 48 were backfilled and committed on 2026-12-23. Run
+  `node --test apps/web/test/*.test.ts` as part of the pre-deploy gate, not just the core/content
+  suites, to catch it.
 - **Per-page budget is no longer a cap on catalogue growth (perf, 2026-12-23, SW v84).** The
   two pages that inlined the whole catalogue — the Listen tab and the festival pages — now
   ship only a first slice and fetch the rest on mount, the same lazy-catalogue pattern Discover
