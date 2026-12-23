@@ -1,0 +1,34 @@
+{
+  "id": "tarakeswar-hooghly",
+  "locale": "en",
+  "name": "Taraknath Temple, Tarakeswar",
+  "nativeName": "তারকনাথ মন্দির",
+  "deity": "Shiva, worshipped as Taraknath — a swayambhu linga",
+  "tradition": "Shaivism",
+  "period": "Present temple built 1739 by Govardhan Rakshit; the shrine is traditionally founded by Raja Bharamalla Rao, referenced by 1729",
+  "century": 18,
+  "dynasty": "Present atchala temple built 1739 by Govardhan Rakshit, zamindar of Karjana; traditionally founded by Raja Bharamalla Rao; later renovated by the Bardhaman Maharajas",
+  "style": "Aat-chala — the eight-roofed Bengal form — with a natmandir hall before it",
+  "summary": "The foremost Shaiva pilgrimage of Bengal, where Shiva is worshipped as Taraknath in a self-manifested linga found, by legend, when a cow poured her milk upon a forest stone. In the month of Shravan, barefoot pilgrims carry Ganga water the long road from Baidyabati to bathe the linga, in one of the great devotional journeys of the Bengali year. The town is known simply as Baba Dham.",
+  "location": {
+    "city": "Tarakeswar, Hooghly district",
+    "state": "West Bengal",
+    "lat": 22.8854,
+    "lng": 88.0176
+  },
+  "unesco": false,
+  "circuits": ["sacred-temples-of-bengal"],
+  "sections": {
+    "history": "Tarakeswar's shrine is traditionally founded by Raja Bharamalla Rao, with the earliest dated reference falling around 1729; the present temple was built in 1739 by Govardhan Rakshit, a zamindar of Karjana, and was later renovated by the Maharajas of Bardhaman, the hall before it added in the 19th century. The temple has long been administered by a Dashanami monastic line, and its mahantship was itself a notable institution in colonial Bengal.",
+    "architecture": "The temple is built in the aat-chala, or eight-roofed, style of Bengal, with a natmandir — a pillared hall for music and assembly — standing before it. The object of worship is a swayambhu linga, a stone held to have manifested of itself rather than been installed. A tank known as the Dudhpukur, the milk pond, lies within the temple's compass and figures in its founding story.",
+    "legends": "The legend tells of a milkman, Mukunda Ghosh, who found that one of his cows would daily empty her milk of her own accord upon a particular stone in the forest. Digging at the spot revealed a shining linga; when Bharamalla could not reach its base, Shiva is said to have appeared to him in a dream and commanded that a temple be raised over it. So Shiva remained as Taraknath, the self-manifested lord of the place.",
+    "festivals": "The great festival is the Shravani Mela, through the lunar month of Shravan, when pilgrims throng the town; Shivaratri in Phalgun and the five-day Chaitra Gajan, ending at Chaitra Sankranti in mid-April, are also kept with fervour. Mondays, sacred to Shiva, carry a special observance through the year.",
+    "experience": "The devotion most bound up with Tarakeswar is the water-carrying pilgrimage: devotees fill vessels with Ganga water at Nimai Tirtha Ghat in Baidyabati and walk the road — many of them barefoot, some for the whole distance — to pour it over the linga of Baba Taraknath. The town is the terminus of a railway line from Howrah built in the colonial era, and in the month of Shravan its approaches fill with saffron-clad pilgrims bearing their pots of holy water."
+  },
+  "visit": {
+    "timings": "Open through the day with a midday break; exact hours vary and are not uniformly documented — verify locally, and expect extended hours in Shravan",
+    "dressCode": "Modest dress appropriate to a place of worship; shoulders and knees covered",
+    "photography": "Photography is generally restricted within the sanctum; follow posted notices and temple staff",
+    "gettingThere": "Tarakeswar is in Hooghly district, the terminus of the Howrah–Tarakeswar railway line (about 58 km from Howrah), and is served by state highways"
+  }
+}

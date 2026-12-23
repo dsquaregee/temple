@@ -1,0 +1,20 @@
+{
+  "id": "sacred-temples-of-bengal",
+  "locale": "en",
+  "name": "Sacred Temples of Bengal",
+  "nativeName": "বাংলার পবিত্র মন্দির",
+  "theme": "The great temples of West Bengal — Shakti Peethas, Shaiva shrines and the terracotta art of the Malla kings",
+  "region": "West Bengal",
+  "description": "Bengal's devotion has a character all its own — the worship of the Mother as Kali and Durga at its heart, the terracotta temples of its kings, and a landscape where shrine and cremation ground, the sacred and the everyday, stand close together. This circuit gathers the great temples of West Bengal: the nine-spired Kali temple of Dakshineswar on the Hooghly, where Ramakrishna did his sadhana; the ancient Shakti Peetha of Kalighat that gave Kolkata its name; the Shaiva pilgrimage of Tarakeswar, to which devotees walk barefoot bearing Ganga water; the Shakti Peetha of Pandua in the plains; the terracotta jewel of Madan Mohan among the Malla temples of Bishnupur; and the Shakta-tantric heartland of Birbhum — Tarapith, inseparable from the saint Bamakhepa, and the Peethas of Bakreshwar with its hot springs and riverside Kankalitala. Far to the north, in the Dooars, the sunken linga of Jalpesh anchors the Shaivism of the Koch country. Together they map the faith of Bengal, from the Ganga delta to the Himalayan foothills.",
+  "stops": [
+    "dakshineswar-kali-kolkata",
+    "kalighat-kolkata",
+    "tarakeswar-hooghly",
+    "shrinkhala-devi-pandua",
+    "madan-mohan-bishnupur",
+    "tarapith-birbhum",
+    "bakreshwar-birbhum",
+    "kankalitala-birbhum",
+    "jalpesh-jalpaiguri"
+  ]
+}
