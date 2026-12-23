@@ -195,7 +195,14 @@
 // v83: narration audio generated for the 8 Sacred Temples of Bengal in all 8 narrated
 // locales (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
 // Purge caches so returning visitors get the audio-enabled temple pages.
-const VERSION = 'v83';
+// v84: performance — the two O(n) index pages no longer inline the whole catalogue.
+// The Listen tab now ships only the first ~60 narrated rows and fetches the rest from
+// /listen/<locale>.json on mount (ml/listen 594 KB → 107 KB); festival pages ship the
+// first 120 cards and fetch the remainder from /festival/<locale>/<key>.json (Maha
+// Shivaratri 585 KB → 333 KB). Page HTML now stays flat as the catalogue grows, so the
+// per-page byte budget is no longer a cap on expansion. Purge caches so returning
+// visitors get the lighter, JSON-backed pages.
+const VERSION = 'v84';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

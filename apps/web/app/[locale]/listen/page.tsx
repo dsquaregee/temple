@@ -31,6 +31,12 @@ export default function ListenPage({ params }: { params: { locale: Locale } }) {
   // Project to the Listen payload (id/name/audio only) so the client player
   // doesn't serialize the full catalog prose into the page.
   const { ready, upcoming } = buildPlaylist(getTemples(locale).map(toListenItem));
+  // Server-render (and serialize for hydration) only the first slice of narrated
+  // rows; the player fetches the rest from /listen/<locale>.json on mount and
+  // expands client-side. This keeps the page HTML flat as the catalogue grows —
+  // the same lazy-catalogue pattern Discover uses (see /catalog/[file]/route.ts).
+  const INITIAL_READY = 60;
+  const initialReady = ready.slice(0, INITIAL_READY);
 
   return (
     <PageChrome locale={locale} active="listen" pathSuffix="listen/">
@@ -58,7 +64,13 @@ export default function ListenPage({ params }: { params: { locale: Locale } }) {
         </div>
       )}
 
-      <ListenPlayer locale={locale} ui={ui} ready={ready} upcoming={upcoming} />
+      <ListenPlayer
+        locale={locale}
+        ui={ui}
+        initialReady={initialReady}
+        upcoming={upcoming}
+        total={ready.length}
+      />
     </PageChrome>
   );
 }

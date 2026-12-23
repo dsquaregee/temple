@@ -21,18 +21,45 @@ import { track } from '@/lib/analytics';
 export function ListenPlayer({
   locale,
   ui,
-  ready,
+  initialReady,
   upcoming,
+  total,
 }: {
   locale: Locale;
   ui: UiStrings;
-  ready: ListenItem[];
+  // The first slice of narrated temples, server-rendered + serialized for
+  // hydration. The full playlist is fetched on mount (see below).
+  initialReady: ListenItem[];
   upcoming: ListenItem[];
+  // How many narrated temples exist in total (to know whether to fetch the rest).
+  total: number;
 }) {
   const [index, setIndex] = useState<number | null>(null);
   const [playing, setPlaying] = useState(false);
   const [elapsed, setElapsed] = useState(0);
   const [duration, setDuration] = useState(0);
+  // The page ships only `initialReady` so its HTML stays flat as the catalogue
+  // grows; fetch the whole playlist once on mount (cached, offline after first
+  // visit) so prev/next and the full scrollable list span every narrated temple.
+  // `initialReady` is the prefix of the full list in the same order, so a track
+  // selected before it loads keeps its index afterwards.
+  const [fullReady, setFullReady] = useState<ListenItem[] | null>(null);
+  const ready = fullReady ?? initialReady;
+  useEffect(() => {
+    if (total <= initialReady.length) return; // the page already has them all
+    let cancelled = false;
+    fetch(`/listen/${locale}.json`)
+      .then((r) => (r.ok ? (r.json() as Promise<ListenItem[]>) : null))
+      .then((data) => {
+        if (data && !cancelled) setFullReady(data);
+      })
+      .catch(() => {
+        /* transient — the visible slice still plays */
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [locale, total, initialReady.length]);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   // Whether the pending source change should auto-play (a user gesture just
   // selected a track), versus a passive load.

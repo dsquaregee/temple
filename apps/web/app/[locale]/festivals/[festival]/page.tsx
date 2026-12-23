@@ -16,6 +16,13 @@ import { PageChrome } from '@/components/PageChrome';
 import { JsonLd } from '@/components/JsonLd';
 import { AddToCalendar } from '@/components/AddToCalendar';
 import { ShareButton } from '@/components/ShareButton';
+import { FestivalTemples } from '@/components/FestivalTemples';
+
+// The festival page server-renders (and serializes for hydration) only its first
+// slice of temple cards; larger festivals fetch the remainder on mount. Guards
+// the per-page byte budget for the biggest festivals (Maha Shivaratri spans every
+// Shiva temple) as the catalogue grows.
+const INITIAL_FESTIVAL_TEMPLES = 120;
 
 export const dynamicParams = false;
 
@@ -148,21 +155,18 @@ export default function FestivalDetail({
 
       <section className="section" aria-labelledby="temples-h">
         <h2 id="temples-h">{ui.festivals.temples}</h2>
-        <div className="stops stops--explicit">
-          {temples.map((temple) => (
-            <a
-              key={temple.id}
-              className="card"
-              href={`/${locale}/temples/${temple.id}/`}
-            >
-              <h3>{temple.name}</h3>
-              <div className="native">{temple.nativeName}</div>
-              <div className="meta">
-                {temple.location.city}, {temple.location.state}
-              </div>
-            </a>
-          ))}
-        </div>
+        <FestivalTemples
+          locale={locale}
+          festivalKey={festival.key}
+          initial={temples.slice(0, INITIAL_FESTIVAL_TEMPLES).map((temple) => ({
+            id: temple.id,
+            name: temple.name,
+            nativeName: temple.nativeName,
+            city: temple.location.city,
+            state: temple.location.state,
+          }))}
+          total={temples.length}
+        />
       </section>
     </PageChrome>
   );
