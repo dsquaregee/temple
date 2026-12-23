@@ -3,17 +3,28 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-22.
+conversation. Last updated: 2026-12-23.
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 549 temples × 9 locales, 33 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 557 temples × 9 locales, 34 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v79**.
+  (~211/locale — the external photo ceiling). Service worker is at **v81**.
+- **Ashtavinayaka circuit added & live (34th circuit, 2026-12-23).** The eight sacred swayambhu
+  Ganesha temples of Maharashtra — Mayureshwar/Morgaon, Siddhivinayak/Siddhatek,
+  Ballaleshwar/Pali, Varadvinayak/Mahad, Chintamani/Theur, Girijatmaj/Lenyadri,
+  Vighneshwar/Ozar, Mahaganapati/Ranjangaon — as full entries in all 9 locales + the
+  `ashtavinayaka` circuit (overview + auto route-map page at `/yatra/ashtavinayaka/`, stops in
+  canonical pilgrimage order). Fills a real gap (Maharashtra had only 5 temples, none of these)
+  and serves the new Marathi audience. Authored from verified research (4 agents; legends flagged
+  as sthala purana), machine-translated (8 locales) + natively-translated circuit, narrated in 8
+  locales. Media audit: **0/8 qualify** for a CC hero photo (strict gate), so all 8 use the honest
+  placeholder gopuram + audio-only player — the external photo ceiling, folds in automatically on a
+  future full media run. Drafts: `docs/research/ashtavinayak-drafts/en/`.
 - **Jyotish / astrology layer is complete & live** (built across several sessions; finished
   2026-12-22). Three facets, each a first-class browse dimension in Discover + its own landing
   pages: **parihara** (planetary remedies), **rasi** (12 zodiac / moon signs — 12/12 have a
