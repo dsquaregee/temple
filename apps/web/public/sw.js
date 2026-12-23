@@ -209,7 +209,11 @@
 // real gap (Odisha had 0 temples + no circuit) and gives the Odia audience its home
 // temples. Catalog now 572 temples × 9 locales, 36 circuits. Purge caches so the new
 // circuit page, route map and temple pages appear. (Narration audio follows next.)
-const VERSION = 'v85';
+// v86: narration audio generated for the 7 Sacred Temples of Odisha in all 8 narrated
+// locales (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
+// (Odia stays text-only — no stable TTS voice.) Purge caches so returning visitors get the
+// audio-enabled temple pages.
+const VERSION = 'v86';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

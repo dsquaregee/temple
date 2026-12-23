@@ -10,10 +10,23 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 565 temples × 9 locales, 35 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 572 temples × 9 locales, 36 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v84**.
+  (~211/locale — the external photo ceiling). Service worker is at **v86**.
+- **Sacred Temples of Odisha circuit added & live (36th circuit, 2026-12-23).** The temples of
+  Kalinga — **Konark Sun Temple** (UNESCO, the Sun's stone chariot), the Bhubaneswar temple-city
+  (**Lingaraja**, **Ananta Vasudeva**, **Mukteshwar**, **Rajarani**), **Chausath Yogini** at
+  Hirapur (the 64-yogini hypaethral shrine), and **Sakshigopal** near Puri — as 7 new full
+  entries in all 9 locales + the `sacred-temples-of-odisha` circuit (overview + route-map at
+  `/yatra/sacred-temples-of-odisha/`, routed Puri→Konark→Bhubaneswar→Jajpur). **Jagannath Puri**
+  (from char-dham) and **Biraja/Jajpur** (from ashtadasha-shakti-peethas) are cross-linked in, 9
+  stops total. Fills a real gap — Odisha, a great temple state, had 0 temples and no circuit —
+  and gives the Odia locale its home temples. Authored from 4-agent verified research; honest
+  flags preserved (Konark's disputed collapse + 1903 sand-filling; Rajarani's empty sanctum,
+  stone-derived name and Somavamshi attribution; Lingaraja khondalite + Harihara identity;
+  Chausath Yogini sandstone not laterite). Machine-translated (8 locales) + natively-translated
+  circuit; QA 0/0. Drafts: `docs/research/odisha-drafts/en/`.
 - **Per-page budget is no longer a cap on catalogue growth (perf, 2026-12-23, SW v84).** The
   two pages that inlined the whole catalogue — the Listen tab and the festival pages — now
   ship only a first slice and fetch the rest on mount, the same lazy-catalogue pattern Discover
