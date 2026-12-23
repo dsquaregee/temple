@@ -3,17 +3,31 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-23.
+conversation. Last updated: 2026-12-23 (b).
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 557 temples × 9 locales, 34 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 565 temples × 9 locales, 35 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v81**.
+  (~211/locale — the external photo ceiling). Service worker is at **v83**.
+- **Sacred Temples of Bengal circuit added & live (35th circuit, 2026-12-23).** The signature
+  temples of West Bengal — Dakshineswar Kali & Kalighat (Kolkata), Taraknath/Tarakeswar
+  (Hooghly), Tarapith, Bakreshwar & Kankalitala (Birbhum), Madan Mohan/Bishnupur (Bankura
+  terracotta), Jalpesh (Jalpaiguri, North Bengal) — as 8 new full entries in all 9 locales +
+  the `sacred-temples-of-bengal` circuit (overview + route-map page at
+  `/yatra/sacred-temples-of-bengal/`). The existing **Shrinkhala Devi Shakti Peetha (Pandua)**
+  is cross-linked into the circuit (9 stops total). Fills a real gap (West Bengal had 0 temples)
+  and serves the Bengali audience. Authored from verified research (4 agents; Tarapith's tantric
+  practice stated factually, Madan Mohan an ASI monument without active worship, undated shrines
+  marked honestly), machine-translated (8 locales) + natively-translated circuit, narrated in 8
+  locales. Media audit: **0/8 qualify** for a CC hero photo, so all use the placeholder +
+  audio-only player (external photo ceiling). Drafts: `docs/research/bengal-drafts/en/`. NOTE:
+  the `ml/listen` hub page is now at **99% of the 600 KB per-page budget** — it grows with the
+  catalog and will need pagination/splitting before many more temples are added.
 - **Ashtavinayaka circuit added & live (34th circuit, 2026-12-23).** The eight sacred swayambhu
   Ganesha temples of Maharashtra — Mayureshwar/Morgaon, Siddhivinayak/Siddhatek,
   Ballaleshwar/Pali, Varadvinayak/Mahad, Chintamani/Theur, Girijatmaj/Lenyadri,
