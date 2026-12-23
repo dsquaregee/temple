@@ -17,7 +17,9 @@
     "lng": 85.83361
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-odisha"],
+  "circuits": [
+    "sacred-temples-of-odisha"
+  ],
   "sections": {
     "history": "The main temple is generally dated to the late eleventh century and is attributed to the Somavamshi kings, with the dance hall added around 1099 to 1104 and further halls and shrines through the twelfth century under later patronage; a minority of scholars have argued for a much earlier core, and the exact founder is debated. The temple stands at the heart of Ekamra Kshetra, the old sacred precinct of Bhubaneswar once said to hold hundreds of shrines around the Bindusagar tank. Non-Hindus are not admitted into the walled compound, and a viewing platform outside the northern wall — raised during the colonial period — allows others to see the temple.",
     "architecture": "Lingaraja is a fully developed Kalinga temple built of khondalite and laterite, its four parts set on a single axis: the towering vimana or deula, estimated at roughly forty-five to fifty-five metres; the jagamohana or assembly hall; the natamandira or dance hall; and the bhoga-mandapa, the hall of offerings. The curvilinear tower is banded with miniature replicas of itself and crowned by the great ribbed stone and pot finial. The compound holds scores of subsidiary shrines, and the sanctum enshrines the broad lingam that is bathed and dressed through the daily round of worship.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, traditional dress is expected; the inner compound is open only to Hindus",
     "photography": "Photography is restricted within the compound; an outer viewing platform is available to all",
     "gettingThere": "The temple is in the Old Town of Bhubaneswar, about 6 km from the city centre and railway station; Biju Patnaik International Airport is nearby"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/lingaraja-bhubaneswar.mp3",
+    "durationSec": 253
   }
 }

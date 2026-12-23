@@ -17,7 +17,9 @@
     "lng": 85.8376
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-odisha"],
+  "circuits": [
+    "sacred-temples-of-odisha"
+  ],
   "sections": {
     "history": "By tradition the image of Gopala was brought to Odisha in the fifteenth century by the Gajapati king Purushottama Deva, of the Suryavamsi line, following his southern campaign toward Kanchi, and it was established at the present site at Sakhigopal by his successor Prataparudra Deva in the early sixteenth century. The town, also called Satyabadi, grew around the shrine on the road between Bhubaneswar and Puri. Stray dates from some travel accounts that place the temple centuries earlier or later are unreliable; the Gajapati-period story is the one borne out by tradition.",
     "architecture": "The temple is built in the Kalinga style of Odisha, with the tiered tower and halls characteristic of the region's shrines. Within the sanctum stands the image of Gopala as a cowherd, with Radha enshrined beside him — the formal name of the deity being Gopinatha. The complex serves the steady traffic of pilgrims moving between the state capital and the great temple of Puri.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship",
     "photography": "Photography may be restricted within the sanctum; follow posted notices",
     "gettingThere": "Sakhigopal lies on the Bhubaneswar–Puri road and rail line, about 20 km from Puri, and has its own railway station; the nearest airport is at Bhubaneswar"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/sakshigopal-puri.mp3",
+    "durationSec": 232
   }
 }

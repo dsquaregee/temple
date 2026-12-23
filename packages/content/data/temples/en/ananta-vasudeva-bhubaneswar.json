@@ -17,7 +17,9 @@
     "lng": 85.83578
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-odisha"],
+  "circuits": [
+    "sacred-temples-of-odisha"
+  ],
   "sections": {
     "history": "The temple dates to the thirteenth century, with an Archaeological Survey reading placing it at 1278, in the Eastern Ganga period. It was commissioned by Chandrika Devi, a daughter of king Anangabhima Deva III; sources differ on which reigning king the work was carried out under, naming either Bhanudeva or Narasimhadeva I. Standing close to the Lingaraja and the Bindusagar, it marks Bhubaneswar as the Chakra Kshetra — the seat of Vishnu's discus — paired in tradition with Puri as the Shankha Kshetra of the conch. The temple was repaired under Maratha patronage in later centuries and remains in active worship.",
     "architecture": "Ananta Vasudeva follows the Kalinga plan and is modelled closely on the Lingaraja, with the four axial halls — vimana, jagamohana, natamandira and bhoga-mandapa — set on a cruciform platform. The sanctum holds the images of Krishna, Balarama and Subhadra carved in dark stone rather than the painted wood of Puri. The walls carry the sculptural ornament of the mature Kalinga school, and the complex includes the kitchen and offering halls that sustain its daily ritual life.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a place of worship",
     "photography": "Photography may be restricted within the sanctum; follow posted notices",
     "gettingThere": "The temple stands beside the Bindusagar tank in the Old Town of Bhubaneswar, close to the Lingaraja; the city is served by Biju Patnaik International Airport and the main railway station"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ananta-vasudeva-bhubaneswar.mp3",
+    "durationSec": 221
   }
 }

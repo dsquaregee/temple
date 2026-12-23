@@ -17,7 +17,9 @@
     "lng": 85.84352
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-odisha"],
+  "circuits": [
+    "sacred-temples-of-odisha"
+  ],
   "sections": {
     "history": "The temple is dated by its style to around the eleventh to twelfth century and is generally attributed to the Somavamshi builders, at the period when their rule was giving way to the Eastern Ganga; some popular accounts assign it to the early Gangas, but this is not well supported and the Somavamshi attribution is the sounder one. Worship here ended long ago, and the sanctum is empty; the Archaeological Survey of India maintains it as a non-living monument. Scholars have suggested the shrine was originally Shaiva, and that its old name may have been Indreshwara, on the evidence of the sculpture.",
     "architecture": "Rajarani is a Kalinga temple of the pancharatha plan, built in the distinctive reddish-gold rajarania sandstone that gives it its name. Its tower is encircled by clusters of miniature replicas of itself — anga-shikharas — that build up a rounded, tiered mass sometimes compared to the temples of Khajuraho, though the resemblance is one of form rather than any direct link. Around the tower are carved the ashta-dikpalas, the eight guardians of the directions, and the doorway is framed by entwined naga and nagini figures; the walls bear tall, slender female figures of celebrated refinement.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code; modest clothing is appropriate at a heritage site",
     "photography": "Photography is generally permitted in the grounds",
     "gettingThere": "The temple is in Bhubaneswar, near the Mukteshwar group of temples; the city has an airport and a main railway station"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/rajarani-bhubaneswar.mp3",
+    "durationSec": 225
   }
 }

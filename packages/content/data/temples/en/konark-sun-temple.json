@@ -17,7 +17,9 @@
     "lng": 86.0947
   },
   "unesco": true,
-  "circuits": ["sacred-temples-of-odisha"],
+  "circuits": [
+    "sacred-temples-of-odisha"
+  ],
   "sections": {
     "history": "The temple was built in the mid-thirteenth century, around 1238 to 1264, by Narasimhadeva I of the Eastern Ganga dynasty. It was conceived on a colossal scale: a towering sanctuary, or deula, is thought to have risen well over sixty metres, fronted by the great hall that survives today. At some later period the main tower collapsed, and its cause is genuinely disputed — scholars variously point to structural failure in the soft coastal ground and fast-weathering stone, to iconoclastic damage, and to the loss of the crowning stone and long abandonment; no single account is settled. European sailors called it the Black Pagoda, a landmark on their charts. In 1903 the colonial Bengal government, fearing the surviving hall would fall, had its interior filled with sand and sealed; it passed into the care of the Archaeological Survey of India, which maintains it today.",
     "architecture": "Konark is built in the Kalinga style as a representation of Surya's chariot: the plinth carries twelve pairs of intricately carved stone wheels, several of which function as sundials, and teams of seven horses are shown drawing it toward the rising sun. The bulk of the structure is khondalite, with laterite in the platform and fine-grained chlorite reserved for door frames and the most delicate carving. What stands is chiefly the jagamohana, the pyramidal audience hall roughly forty metres high; the main sanctuary behind it is lost. Every surface is worked with figures — deities, musicians, dancers, animals, scenes of court and daily life, and the frank maithuna couples characteristic of the period.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code as it is a monument, but modest clothing is appropriate at a sacred site",
     "photography": "Photography is generally permitted in the grounds; a separate fee may apply for video, and posted notices should be followed",
     "gettingThere": "Konark lies on the coast of Puri district, about 35 km from Puri and 65 km from Bhubaneswar; the nearest airport is Biju Patnaik International at Bhubaneswar, with good road connections along the Marine Drive"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/konark-sun-temple.mp3",
+    "durationSec": 302
   }
 }

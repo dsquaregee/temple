@@ -17,7 +17,9 @@
     "lng": 85.8756
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-odisha"],
+  "circuits": [
+    "sacred-temples-of-odisha"
+  ],
   "sections": {
     "history": "The shrine is dated to roughly the ninth or tenth century — a local tradition gives 864, while readings by the Archaeological Survey and others favour the early tenth century. It is traditionally attributed to Queen Hiradevi of the Bhauma-Kara dynasty, though this rests on tradition rather than firm inscription. Long neglected and little known, it was brought to scholarly notice in 1953 by Kedarnath Mahapatra, then curator of the Odisha State Museum, and it is now maintained as a protected monument while remaining a place of living worship.",
     "architecture": "The temple is hypaethral — deliberately open to the sky — and circular, only about seven and a half metres in diameter, built of coarse sandstone with the Yogini images carved in fine dark chlorite. Worshippers enter through a projecting passage and stand within a ring of niches set into the inner wall, each framing a Yogini, together numbering sixty-four. At the centre a small pillared shrine holds the presiding Goddess, Chandi, attended by further Yoginis and Bhairavas. The open plan and circular form belong to the esoteric tradition that set these temples apart from the towered shrines around them.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress appropriate to a living place of worship",
     "photography": "Photography inside the shrine may be restricted out of reverence; follow posted notices and local guidance",
     "gettingThere": "Hirapur village lies about 15 to 20 km south of Bhubaneswar and is reached by road; the nearest airport and railway are at Bhubaneswar"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/chausath-yogini-hirapur.mp3",
+    "durationSec": 230
   }
 }
