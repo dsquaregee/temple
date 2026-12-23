@@ -202,7 +202,14 @@
 // Shivaratri 585 KB → 333 KB). Page HTML now stays flat as the catalogue grows, so the
 // per-page byte budget is no longer a cap on expansion. Purge caches so returning
 // visitors get the lighter, JSON-backed pages.
-const VERSION = 'v84';
+// v85: Sacred Temples of Odisha circuit added (36th circuit) — 7 new temples in all 9
+// locales (Konark Sun Temple [UNESCO], Lingaraja, Ananta Vasudeva, Mukteshwar, Rajarani
+// in Bhubaneswar, Chausath Yogini at Hirapur, Sakshigopal near Puri) + the circuit
+// overview + route-map page, with Jagannath Puri and Biraja/Jajpur cross-linked. Fills a
+// real gap (Odisha had 0 temples + no circuit) and gives the Odia audience its home
+// temples. Catalog now 572 temples × 9 locales, 36 circuits. Purge caches so the new
+// circuit page, route map and temple pages appear. (Narration audio follows next.)
+const VERSION = 'v85';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

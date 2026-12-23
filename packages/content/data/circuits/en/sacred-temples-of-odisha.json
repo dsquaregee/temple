@@ -1,0 +1,20 @@
+{
+  "id": "sacred-temples-of-odisha",
+  "locale": "en",
+  "name": "Sacred Temples of Odisha",
+  "nativeName": "ଓଡ଼ିଶାର ପବିତ୍ର ମନ୍ଦିର",
+  "theme": "The temples of Kalinga — from the Sun chariot of Konark to the temple-city of Bhubaneswar and the coast of Jagannath",
+  "region": "Odisha",
+  "description": "Odisha gave India one of its great schools of temple building — the Kalinga style, whose soaring curvilinear towers and tiered halls rise in warm stone across the old land of Kalinga and Utkala. This circuit gathers its finest shrines: the colossal Sun chariot of Konark, a UNESCO World Heritage monument on the coast; the temple-city of Bhubaneswar, the ancient Ekamra Kshetra, where the great Lingaraja presides over hundreds of shrines beside the Bindusagar, the Vaishnava Ananta Vasudeva keeps its Puri-style kitchen, the jewel-like Mukteshwar marks the flowering of the style, and the Rajarani stands as pure sculpture; the rare open-air circle of the sixty-four Yoginis at Hirapur; and on the pilgrim road the witness-Krishna of Sakshigopal. They are bound at either end to the two temples that crown Odisha's devotion — Jagannath of Puri, lord of the coast, and the Shakti Peetha of Biraja at Jajpur — mapping a faith that runs from the sea to the inland plains.",
+  "stops": [
+    "jagannath-puri",
+    "konark-sun-temple",
+    "sakshigopal-puri",
+    "lingaraja-bhubaneswar",
+    "ananta-vasudeva-bhubaneswar",
+    "mukteshwar-bhubaneswar",
+    "rajarani-bhubaneswar",
+    "chausath-yogini-hirapur",
+    "biraja-jajpur"
+  ]
+}
