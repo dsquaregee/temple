@@ -1,0 +1,19 @@
+{
+  "id": "temples-of-goa",
+  "locale": "en",
+  "name": "Temples of Goa",
+  "nativeName": "गोवा के मंदिर",
+  "theme": "The Goan temples — lamp-towers, Saraswat devotion and the oldest shrine in Goa",
+  "region": "Goa",
+  "description": "Beyond the beaches and the churches, Goa keeps a devotional world of its own — the Goan temple, with its tall deepstambha lamp-towers, its carved wooden halls and its sacred tanks. This route gathers the great shrines of the Ponda temple belt — Mangueshi, Mahalasa, Nagesh, Ramnath and Shantadurga, family deities of the Saraswat community re-established in the green hills of Ponda — with Saptakoteshwar at Narve, once the state deity of the Kadamba kings and rebuilt by Shivaji, the ancient basalt Mahadeva temple of Tambdi Surla deep in the Western Ghats, the oldest surviving temple in Goa, and riverside Damodar at Zambaulim with its festival of colours. It is a pilgrimage through the quieter, older heart of Goa.",
+  "stops": [
+    "mangueshi-goa",
+    "mahalasa-mardol",
+    "nagesh-bandora",
+    "ramnath-goa",
+    "shantadurga-kavlem",
+    "saptakoteshwar-narve",
+    "mahadeva-tambdi-surla",
+    "damodar-zambaulim"
+  ]
+}

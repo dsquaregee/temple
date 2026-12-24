@@ -296,7 +296,13 @@
 // Wikimedia CC BY-SA) and synced to R2 — its page now shows a photo instead of the placeholder
 // gopuram. The other 7 J&K temples keep the honest placeholder (no qualifying CC photo — the
 // external media ceiling). Purge caches so returning visitors get the new hero.
-const VERSION = 'v104';
+// v105: new content — the 44th circuit, Temples of Goa. 8 new temples in all 9 locales (Mangueshi,
+// Mahalasa, Nagesh, Ramnath, Shantadurga — the Ponda Saraswat shrines; Saptakoteshwar [Kadamba
+// deity rebuilt by Shivaji 1668]; Mahadeva at Tambdi Surla [12th-c Kadamba basalt, the oldest
+// surviving temple in Goa]; riverside Damodar) + the temples-of-goa circuit and route map. Catalog
+// now 636 temples × 9 locales, 44 circuits. Purge caches so returning visitors get the new pages.
+// (Narration audio follows next.)
+const VERSION = 'v105';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
