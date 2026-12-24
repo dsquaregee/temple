@@ -17,7 +17,9 @@
     "lng": 76.1029
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "Chintpurni stands on a hill in Amb tehsil of Una district, near the border with Punjab, and is one of the most visited goddess shrines of the western Himalaya. It belongs to the cluster of hill Shakti temples of Himachal travelled together in popular pilgrimage. The founding of the shrine is not recorded; tradition credits a devotee named Mai Das, led to the goddess by a dream, with establishing her worship here. The name Chintpurni — she who fills, or empties, one's worry — expresses the devotion that brings pilgrims to her.",
     "architecture": "The temple is a hill shrine at the heart of Chintpurni village, its sanctum holding the goddess in aniconic form, a rounded sacred stone rather than a figural image, in keeping with her nature as Chhinnamastika. The precinct is compact and much thronged; the experience of the place is shaped by the press of pilgrims and the steep village lanes that climb to it rather than by monumental building.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally restricted at the sanctum; follow signs and guidance.",
     "gettingThere": "By road to Chintpurni village in Una district, about 40 km from Una. Nearest railheads Una and Amb Andaura; nearest airport Chandigarh or Gaggal (Kangra)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/chintpurni.mp3",
+    "durationSec": 183
   }
 }

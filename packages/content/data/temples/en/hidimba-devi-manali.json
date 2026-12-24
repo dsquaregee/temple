@@ -17,7 +17,9 @@
     "lng": 77.187
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "The Hidimba Devi temple, also called the Dhungri temple, stands in a grove of towering deodar cedars above the town of Manali. It was built in 1553 by Raja Bahadur Singh of Kullu, and honours Hidimba, a figure of the Mahabharata who became the wife of the Pandava Bhima and the mother of Ghatotkacha, worshipped here as a goddess. In the devotional life of the Kullu valley she holds a special place as the grandmother deity of its former ruling house.",
     "architecture": "The temple is a striking wooden pagoda, its roof rising in four tiers — three of timber and tile and a topmost cone of brass — to a tall wooden spire, and its doorway deeply carved with figures and ornament. It is built around a natural rock within the sanctum: there is no conventional idol, but a small brass image and a venerated footprint on the stone. Set among the great cedars of the Dhungri wood, the dark carved pagoda is one of the most beautiful temples of the hills.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; warm layers for the hill climate.",
     "photography": "Generally permitted in the grove and precinct; follow guidance at the sanctum.",
     "gettingThere": "A short way above Manali town, in the Dhungri cedar grove. Nearest airport Bhuntar (Kullu), about 50 km; road access via Kullu and the Manali highway."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/hidimba-devi-manali.mp3",
+    "durationSec": 181
   }
 }

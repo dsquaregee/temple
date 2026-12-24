@@ -17,7 +17,9 @@
     "lng": 76.27
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "Bajreshwari Devi stands in the historic town of Nagarkot, by the great Kangra fort, and is counted among the Shakti Peethas and the hill Shakti shrines of Himachal. In the medieval centuries the temple was famous for its wealth and was raided more than once, among the raiders Mahmud of Ghazni in the early eleventh century; it was later restored. In the catastrophic Kangra earthquake of 1905 the temple, the fort and much of the town were destroyed, and the present shrine was rebuilt in 1920. These events are recorded briefly here as history, without embellishment.",
     "architecture": "The rebuilt temple is a hill shrine of the Kangra region, its sanctum holding the goddess in aniconic form, the Pindi. The precinct stands within the old town near the fort, and the plain, sturdy form of the twentieth-century rebuilding reflects the earthquake that preceded it. The shrine's fame rests less on ornament than on its antiquity, its Shakti-Peetha standing and its living festivals.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
     "gettingThere": "In Kangra town, about 11 km from Kangra station; Pathankot junction for broad-gauge rail; nearest airport Gaggal (Kangra)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/brijeshwari-kangra.mp3",
+    "durationSec": 190
   }
 }
