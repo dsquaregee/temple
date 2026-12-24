@@ -1,0 +1,34 @@
+{
+  "id": "neelkanth-mahadev",
+  "locale": "en",
+  "name": "Neelkanth Mahadev Temple",
+  "nativeName": "नीलकंठ महादेव मंदिर",
+  "deity": "Shiva (Neelkanth)",
+  "tradition": "Shaiva",
+  "period": "Modern temple (ancient site)",
+  "century": 20,
+  "dynasty": "—",
+  "style": "Tiered carved tower",
+  "summary": "Set in forested hills above Rishikesh, Neelkanth Mahadev honours Shiva as the blue-throated one, at the spot where, in scripture, he drank the poison of the churned ocean to save creation. A brightly carved tower and a steady stream of pilgrims mark this hill shrine between the Nar and Narayan ranges.",
+  "location": {
+    "city": "Near Rishikesh, Pauri Garhwal district",
+    "state": "Uttarakhand",
+    "lat": 30.081,
+    "lng": 78.341
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttarakhand"],
+  "sections": {
+    "history": "Neelkanth Mahadev stands on a forested ridge above Rishikesh, in a valley ringed by the peaks called Manikoot, Brahmakoot and Vishnukoot and watered by the meeting of the Pankaja and Madhumati streams. The site's sanctity is ancient, tied to the legend of Shiva and the poison of the ocean, though the present temple is of relatively recent construction and no firm founding date is documented. It has grown into one of the most visited Shiva shrines of the Rishikesh region, especially among pilgrims walking up from the Ganga below.",
+    "architecture": "The temple rises as a tall tiered tower, its faces brightly painted and carved with figures, among them scenes of the churning of the ocean that give the shrine its name. The style is of the living hill-temple tradition rather than any single classical school, and the colour and sculpture stand vivid against the green forest. Within, Shiva is worshipped as a linga; the courtyard fills with pilgrims pouring water and milk in offering.",
+    "legends": "The shrine recalls the Samudra Manthan, the churning of the ocean of milk by gods and demons. Among the things that rose was the halahala, a poison deadly enough to destroy creation; to save the worlds Shiva drank it, and Parvati held his throat so that it should not pass further, leaving his throat stained blue — nilkantha, the blue-throated. The place is honoured as where this act of mercy occurred. It is held as scriptural tradition.",
+    "festivals": "Maha Shivaratri is the chief festival, and the month of Shravan brings great crowds, with kanwar pilgrims carrying Ganga water up from Haridwar and Rishikesh to pour over the linga. Mondays, sacred to Shiva, are especially busy through the year.",
+    "experience": "The temple is reached by road about thirty-two kilometres from Rishikesh, or on foot by a forest trail climbing from the river — a walk of some hours through woods said to shelter abundant wildlife. The approach, the painted tower appearing among the trees and the sound of bells and chanting give the shrine a lively, devotional air. It is busiest on Mondays and through Shravan; at quieter times the forest setting lends it calm."
+  },
+  "visit": {
+    "timings": "Open daily, roughly early morning to evening with a midday interval; busiest on Mondays and during Shravan.",
+    "dressCode": "Modest, respectful dress; sound footwear if walking the forest trail.",
+    "photography": "Generally permitted in the precinct; follow signs and priests' guidance at the sanctum.",
+    "gettingThere": "About 32 km by road from Rishikesh via the barrage, or a forest trek from Swargashram. Nearest railheads Rishikesh and Haridwar; nearest airport Dehradun (Jolly Grant)."
+  }
+}

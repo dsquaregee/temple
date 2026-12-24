@@ -1,0 +1,34 @@
+{
+  "id": "tungnath",
+  "locale": "en",
+  "name": "Tungnath Temple",
+  "nativeName": "तुंगनाथ मंदिर",
+  "deity": "Shiva (Tungnath)",
+  "tradition": "Shaiva (Pancha Kedar)",
+  "period": "Medieval (traditional; undated)",
+  "century": 12,
+  "dynasty": "Attributed to tradition",
+  "style": "Himalayan hill (Kedarnath group)",
+  "summary": "The highest Shiva temple in the world, Tungnath stands at about 3,680 metres below the Chandrashila peak as the third of the Pancha Kedar, where the arms of Shiva are worshipped. A short steep climb through alpine meadow leads to the small ancient stone shrine.",
+  "location": {
+    "city": "Tungnath, Rudraprayag district",
+    "state": "Uttarakhand",
+    "lat": 30.489,
+    "lng": 79.215
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttarakhand"],
+  "sections": {
+    "history": "Tungnath is one of the Pancha Kedar, the five Himalayan shrines where, by tradition, the dismembered form of Shiva as a bull reappeared — the hump at Kedarnath, the arms at Tungnath, the face at Rudranath, the navel at Madhyamaheshwar and the matted hair at Kalpeshwar. Revered as the Tritiya Kedar, the third of the five, it is counted the highest temple of Shiva anywhere. The shrine is very old and is attributed in tradition to the Pandavas, but no construction date is documented, and its antiquity is a matter of devotion rather than record.",
+    "architecture": "The temple is a small stone shrine in the North Indian Himalayan manner shared with the Kedarnath group, low and sturdy against the wind and snow of its exposed ridge. Stone slabs and a modest tower enclose the linga; the building is weathered grey by altitude and age. Around it lie alpine meadows, the bugyals, and above rises the Chandrashila summit. The austerity of the structure answers the severity of the place rather than seeking ornament.",
+    "legends": "The Pancha Kedar story tells that the Pandavas, seeking Shiva to be absolved after the great war, pursued him into the mountains; Shiva, taking the form of a bull, dived into the earth and reappeared in five parts at the five Kedar sites. At Tungnath his arms, or bahu, are worshipped. The tradition binds these high shrines into a single pilgrimage of penance and grace, and is held as sacred lore.",
+    "festivals": "Tungnath is a seasonal shrine, its doors open from around Akshaya Tritiya until after Diwali, when the deity is carried down to the winter seat at Makkumath. Maha Shivaratri is the great festival of Shiva here, and the opening and closing processions draw devotees up the mountain trail.",
+    "experience": "The temple is reached by a climb of roughly three and a half to five kilometres from the meadows of Chopta, a steep but walkable path through rhododendron and open grassland with wide Himalayan views. Many pilgrims press on another short, sharp climb to the Chandrashila summit just above, for a panorama of snow peaks. Thin air, sudden mist and the small grey shrine on its ridge give Tungnath an air of remote sanctity; in winter the trail lies under snow and the god is worshipped below."
+  },
+  "visit": {
+    "timings": "Open only in the pilgrimage season, roughly late April or May to around Diwali (dates set each year); darshan through the day.",
+    "dressCode": "Warm, windproof clothing and sound footwear for the trek; modest dress for worship.",
+    "photography": "Permitted around the temple and ridge; follow the priests' guidance at the sanctum.",
+    "gettingThere": "A trek of about 3.5–5 km from Chopta, reached by road via Ukhimath and Rudraprayag. Nearest railhead Rishikesh; nearest airport Dehradun (Jolly Grant)."
+  }
+}

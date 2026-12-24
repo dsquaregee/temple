@@ -1,0 +1,21 @@
+{
+  "id": "temples-of-uttarakhand",
+  "locale": "en",
+  "name": "Temples of Uttarakhand",
+  "nativeName": "उत्तराखंड के मंदिर",
+  "theme": "Dev Bhoomi — the Himalayan land of the gods",
+  "region": "Uttarakhand",
+  "description": "Uttarakhand is Dev Bhoomi, the land of the gods — a Himalayan country of snow peaks, sacred rivers and ancient shrines. Here rise the Char Dham sources of the Yamuna and the Ganga, the high Pancha Kedar where the arms of Shiva are worshipped, the hill goddesses who crown holy Haridwar, and the forest valley of Jageshwar with its hundred stone temples. This route gathers the river-source dhams, the great Shiva shrines of the mountains and the Siddha Peethas of Haridwar into one Himalayan pilgrimage.",
+  "stops": [
+    "yamunotri",
+    "gangotri",
+    "kedarnath",
+    "tungnath",
+    "badrinarayan-badrinath",
+    "neelkanth-mahadev",
+    "mansa-devi-haridwar",
+    "chandi-devi-haridwar",
+    "daksha-mahadev-kankhal",
+    "jageshwar-dham"
+  ]
+}

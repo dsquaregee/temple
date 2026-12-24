@@ -1,0 +1,34 @@
+{
+  "id": "mansa-devi-haridwar",
+  "locale": "en",
+  "name": "Mansa Devi Temple, Haridwar",
+  "nativeName": "मनसा देवी मंदिर",
+  "deity": "Goddess Mansa Devi",
+  "tradition": "Shakta",
+  "period": "Modern temple (undated founding)",
+  "century": 20,
+  "dynasty": "—",
+  "style": "Hilltop shrine",
+  "summary": "On Bilwa hill above Haridwar, Mansa Devi is the wish-fulfilling goddess whose name means desire. Pilgrims climb or ride the ropeway to tie threads on a sacred tree for their wishes, returning to untie them when granted, in one of the three Siddha Peethas that crown the holy city.",
+  "location": {
+    "city": "Haridwar",
+    "state": "Uttarakhand",
+    "lat": 29.9581,
+    "lng": 78.1647
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttarakhand"],
+  "sections": {
+    "history": "Mansa Devi crowns the Bilwa hill overlooking Haridwar, one of the seven sacred cities of India and a great Ganga pilgrimage and Kumbh Mela centre. With Chandi Devi and Maya Devi, it is counted among the three Siddha Peethas of Haridwar, shrines held to fulfil the prayers of devotees. The founding date of the present temple is not documented, and claims of great antiquity are matters of tradition; what is certain is its long standing as one of the most frequented shrines of the city.",
+    "architecture": "The temple is a hilltop shrine of modest scale, its white and coloured towers visible from the city and the river below. Within are enshrined forms of the goddess, and in the courtyard stands the sacred tree on which pilgrims tie their threads. The setting — the climb, the view over Haridwar and the sweep of the Ganga — is central to the experience of the place.",
+    "legends": "Mansa Devi is honoured as a form of Shakti whose name means wish or desire, and who grants the manokamna, the heart's wish, of those who pray to her. In tradition she is linked with the serpent lore as a sister of the great Naga Vasuki. The distinctive custom of the shrine is the tying of a thread upon the sacred tree while making a wish, and the untying of it in thanksgiving once the wish is fulfilled. These beliefs are held as devotional tradition.",
+    "festivals": "The two Navratris, in spring and autumn, are the great seasons of the shrine, when pilgrims throng the hill. Haridwar's Kumbh and Ardh Kumbh years bring enormous gatherings, and the temple shares in the city's constant round of Ganga worship.",
+    "experience": "Pilgrims reach the shrine on foot by a stepped path or by the ropeway, the Mansa Devi Udankhatola, which lifts them over the rooftops to the hilltop. The tying of threads, the queue for darshan and the panorama of the holy city and its river give the visit a mingled air of festivity and devotion. It is busiest at Navratri and on auspicious bathing days; the hilltop breeze and the view reward the climb at any time."
+  },
+  "visit": {
+    "timings": "Open daily, roughly early morning to evening; ropeway runs through the day (timings vary by season).",
+    "dressCode": "Modest, respectful dress for worship.",
+    "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
+    "gettingThere": "A stepped climb or the Mansa Devi ropeway from Haridwar, about 3 km from Har-ki-Pauri. Haridwar is a major railhead; nearest airport Dehradun (Jolly Grant)."
+  }
+}
