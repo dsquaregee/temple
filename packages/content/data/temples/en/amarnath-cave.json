@@ -17,7 +17,9 @@
     "lng": 75.5008
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "The Amarnath cave lies at about 3,888 metres at the head of the Lidder valley in the Himalaya of Kashmir, and is among the most revered of all Shiva pilgrimages. Its sanctity is ancient and its tradition legendary; no founding date is documented. The yatra is administered in modern times by a shrine board constituted in 2000. What draws the pilgrim is not a built temple but the cave itself and the ice lingam that forms within it.",
     "architecture": "There is no constructed sanctum: the shrine is the natural cave and the lingam of ice that forms within it, a column of frozen water that devotees revere as a manifestation of Shiva. By tradition the ice lingam waxes and wanes with the moon, reaching its fullness around the Shravan full moon — a belief held as sacred rather than a measured fact; its size varies from year to year, and it may form or melt early. Two smaller ice formations beside it are honoured as Parvati and Ganesha.",
@@ -30,5 +32,9 @@
     "dressCode": "Heavy warm clothing and sound footwear; good physical fitness required for the high-altitude trek.",
     "photography": "Follow the shrine board's rules at the cave.",
     "gettingThere": "By trek from Pahalgam (longer route) or Baltal (shorter, steeper), with mandatory advance registration and permit. Nearest airport Srinagar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/amarnath-cave.mp3",
+    "durationSec": 175
   }
 }

@@ -17,7 +17,9 @@
     "lng": 74.6
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "Shiv Khori is a long natural cave in the hills of Reasi district, counted among the most revered cave shrines of the Jammu region. Its sanctity is ancient and its tradition legendary; no founding date is documented. The cave is reached by a trek from the base village of Ransoo, and draws great numbers of Shaiva pilgrims, above all at its Maha Shivaratri fair.",
     "architecture": "The shrine is the cave itself, which runs deep into the hillside, narrowing within to the self-formed stone lingam that is its heart. Along its length the natural rock is shaped into forms that devotees revere as Parvati, Ganesha, Nandi and other deities, while water drips from above onto the lingam. There is no built sanctum; the cave and its formations are the temple.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; sound footwear for the trek and cave.",
     "photography": "Often restricted within the cave; follow local guidance.",
     "gettingThere": "A trek of a few kilometres from Ransoo in Reasi district, about 80 km from Katra. Nearest airport and railhead Jammu."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shiv-khori.mp3",
+    "durationSec": 154
   }
 }

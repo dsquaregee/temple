@@ -17,7 +17,9 @@
     "lng": 74.9482
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "The cave shrine of Mata Vaishno Devi lies in the Trikuta hills at about 1,585 metres, some kilometres above the base town of Katra in the Jammu region. Its sanctity is ancient and its origins legendary; no founding date is documented. In modern times the pilgrimage has grown into one of the largest in the country, with millions of devotees each year, and the shrine is administered by a dedicated board established in the mid-1980s. The goddess is worshipped within the cave in the form of three natural rock heads, the pindis.",
     "architecture": "The holiest part of the shrine is the cave itself, within which the three pindis — the natural rock forms of the goddess as Maha Kali, Maha Lakshmi and Maha Saraswati — are venerated; there is no conventional idol. Around the cave a large complex of halls, walkways and facilities has grown to serve the great numbers of pilgrims. The setting, high in the Trikuta mountains with the plains spread out below, is as much part of the shrine as any building.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; warm layers in the cold months and sound footwear for the climb.",
     "photography": "Restricted at and near the sanctum; follow the shrine board's rules.",
     "gettingThere": "A trek of about 12–13 km from Katra (pony, palanquin, battery car and helicopter options available); registration required. Katra has a railway station; nearest airport Jammu."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/vaishno-devi-katra.mp3",
+    "durationSec": 187
   }
 }
