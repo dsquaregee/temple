@@ -283,7 +283,13 @@
 // v101: narration audio generated for the 8 Temples of Himachal Pradesh in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v101';
+// v102: new content — the 43rd circuit, Temples of Jammu & Kashmir. 8 new temples in all 9 locales
+// (Vaishno Devi, Amarnath, Shankaracharya [Srinagar], Kheer Bhawani, Raghunath [Jammu], Martand
+// Sun Temple [8th-c ASI ruin], Shiv Khori, Bahu Mata) + the temples-of-jammu-kashmir circuit and
+// route map; the existing Sharada Peeth is cross-linked in (9 stops). Catalog now 628 temples × 9
+// locales, 43 circuits. Purge caches so returning visitors get the new pages and the updated
+// Sharada Peeth circuit list. (Narration audio follows next.)
+const VERSION = 'v102';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

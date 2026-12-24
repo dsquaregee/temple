@@ -1,0 +1,34 @@
+{
+  "id": "shiv-khori",
+  "locale": "en",
+  "name": "Shiv Khori Cave Temple",
+  "nativeName": "शिव खोड़ी गुफा मंदिर",
+  "deity": "Shiva (self-formed lingam)",
+  "tradition": "Shaiva",
+  "period": "Ancient (undated founding)",
+  "century": 15,
+  "dynasty": "—",
+  "style": "Cave shrine",
+  "summary": "In the hills of Reasi, a long natural cave holds Shiv Khori, one of the most revered Shiva shrines of the Jammu region. Deep within, a self-formed stone lingam is worshipped, and the cave's rock shapes are honoured by devotees as the forms of many gods.",
+  "location": {
+    "city": "Ransoo, Reasi district",
+    "state": "Jammu and Kashmir",
+    "lat": 33.17,
+    "lng": 74.6
+  },
+  "unesco": false,
+  "circuits": ["temples-of-jammu-kashmir"],
+  "sections": {
+    "history": "Shiv Khori is a long natural cave in the hills of Reasi district, counted among the most revered cave shrines of the Jammu region. Its sanctity is ancient and its tradition legendary; no founding date is documented. The cave is reached by a trek from the base village of Ransoo, and draws great numbers of Shaiva pilgrims, above all at its Maha Shivaratri fair.",
+    "architecture": "The shrine is the cave itself, which runs deep into the hillside, narrowing within to the self-formed stone lingam that is its heart. Along its length the natural rock is shaped into forms that devotees revere as Parvati, Ganesha, Nandi and other deities, while water drips from above onto the lingam. There is no built sanctum; the cave and its formations are the temple.",
+    "legends": "The cave is honoured as a natural abode of Shiva and the gods, its living rock seen as their self-made dwelling. A tradition connects it with the story of the demon Bhasmasura, who pursued Shiva; this is told among devotees as sacred legend. The pilgrim who passes through the narrow inner passage to the lingam shares in the cave's long sanctity.",
+    "festivals": "The great festival is Maha Shivaratri, when a fair of several days gathers crowds of pilgrims to the cave; it is one of the key Shaiva pilgrimages of the region. Worshippers come through the year, but it is at Shivaratri that the shrine is most alive.",
+    "experience": "Pilgrims reach the cave by a trek of a few kilometres from Ransoo, on foot or by pony and palanquin, then pass into the cave and along its length to the lingam deep within. The dark passage, the dripping water, the rock forms seen as gods and the final darshan give the shrine a powerful, elemental devotion. It is busiest at Maha Shivaratri; warm, careful footing serves the cave path."
+  },
+  "visit": {
+    "timings": "Open daily in daylight hours; extended during the Maha Shivaratri fair.",
+    "dressCode": "Modest, respectful dress; sound footwear for the trek and cave.",
+    "photography": "Often restricted within the cave; follow local guidance.",
+    "gettingThere": "A trek of a few kilometres from Ransoo in Reasi district, about 80 km from Katra. Nearest airport and railhead Jammu."
+  }
+}

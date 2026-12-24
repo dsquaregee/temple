@@ -1,0 +1,34 @@
+{
+  "id": "shankaracharya-srinagar",
+  "locale": "en",
+  "name": "Shankaracharya Temple, Srinagar",
+  "nativeName": "शंकराचार्य मंदिर",
+  "deity": "Shiva (Jyeshteshwara)",
+  "tradition": "Shaiva",
+  "period": "Ancient site (much rebuilt)",
+  "century": 9,
+  "dynasty": "—",
+  "style": "Ancient Kashmiri stone",
+  "summary": "Crowning a hill high above Srinagar and the Dal lake, the Shankaracharya temple is among the oldest sacred sites in Kashmir. A stone shrine to Shiva as Jyeshteshwara on a high plinth, reached by a long stair, it is linked in tradition with the sage Adi Shankaracharya.",
+  "location": {
+    "city": "Srinagar",
+    "state": "Jammu and Kashmir",
+    "lat": 34.079,
+    "lng": 74.843
+  },
+  "unesco": false,
+  "circuits": ["temples-of-jammu-kashmir"],
+  "sections": {
+    "history": "The temple crowns the Shankaracharya hill, also called Gopadri, in the Zabarwan range above Srinagar, and is often spoken of as the oldest temple site in Kashmir. Its history is layered and its dating genuinely unsettled: tradition and the chronicles reach back many centuries, while scholars hold that the present superstructure, standing on a far older plinth and stair, was rebuilt much later. It is a monument protected by the Archaeological Survey of India. The classical name of the shrine is Jyeshteshwara.",
+    "architecture": "The temple stands on a solid rock foundation and a high octagonal plinth, a square stone building reached by a long flight of steps, with a small, dark, circular inner chamber. Within, Shiva is worshipped as a lingam set on a basin raised on columns. The ancient Kashmiri stonework, the commanding hilltop and the sweep of view over Srinagar, the Jhelum and the Dal lake give the shrine its grandeur.",
+    "legends": "The hill and temple are associated in tradition with the sage Adi Shankaracharya, who is said to have stayed here, and by some accounts to have composed the Saundarya Lahari in its honour; from this the hill and shrine take their popular name. The association is devotional tradition rather than documented history. The site's long sanctity as a seat of Shiva is its deeper claim.",
+    "festivals": "Maha Shivaratri — known in Kashmir as Herath — is the great festival of Shiva here, and the shrine sees worshippers through the Amarnath yatra season. The climb to the hilltop is a part of the devotional life of Srinagar through the year.",
+    "experience": "The shrine is reached by road up the hill and then a stone stair of some two hundred and forty steps to the summit. The ascent, the ancient stonework and the panorama of the valley, the lake and the distant mountains make the visit memorable. The hilltop is high and can be cold and windy; the long view over Srinagar is among the finest in the valley."
+  },
+  "visit": {
+    "timings": "Open daily in daylight hours; access and timings may vary with local arrangements.",
+    "dressCode": "Modest, respectful dress; warm layers for the hilltop.",
+    "photography": "Often restricted at the summit and sanctum; follow local guidance.",
+    "gettingThere": "By road up Shankaracharya hill in Srinagar, then a stair of about 240 steps. Nearest airport Srinagar."
+  }
+}
