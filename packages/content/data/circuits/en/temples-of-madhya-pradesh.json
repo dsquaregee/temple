@@ -1,0 +1,22 @@
+{
+  "id": "temples-of-madhya-pradesh",
+  "locale": "en",
+  "name": "Temples of Madhya Pradesh",
+  "nativeName": "मध्य प्रदेश के मंदिर",
+  "theme": "A journey through the temple heritage of India's central state",
+  "region": "Madhya Pradesh",
+  "description": "Madhya Pradesh, the great state at the heart of India, holds a temple heritage as varied as its landscape. In the north-east rise the carved towers of Khajuraho, the UNESCO-listed masterpieces of the Chandela kings; at Gwalior stands the tall, strangely roofed Teli ka Mandir within its hill fort. Near Bhopal the unfinished colossus of Bhojpur shelters one of the largest lingams in the land, while the holy city of Ujjain on the Shipra keeps the fire of Mahakaleshwar, the guardian Kal Bhairav and the goddess Harsiddhi. On an island in the Narmada sits Omkareshwar, and far to the east the goddess Sharda crowns the hill at Maihar. This route gathers them into one journey across the state — from royal sculpture to living pilgrimage.",
+  "stops": [
+    "kandariya-mahadeva-khajuraho",
+    "lakshmana-khajuraho",
+    "vishvanatha-khajuraho",
+    "chaturbhuj-khajuraho",
+    "teli-ka-mandir-gwalior",
+    "bhojeshwar-bhojpur",
+    "mahakaleshwar-ujjain",
+    "kal-bhairav-ujjain",
+    "harsiddhi-ujjain",
+    "omkareshwar-mandhata",
+    "maihar-sharda"
+  ]
+}

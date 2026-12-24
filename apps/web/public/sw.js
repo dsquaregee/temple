@@ -236,7 +236,14 @@
 // v91: narration audio generated for the 8 Sacred Temples of Gujarat in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v91';
+// v92: new content — the 39th circuit, Temples of Madhya Pradesh. 8 new temples in all 9 locales
+// (Kandariya Mahadeva, Lakshmana, Vishvanatha, Chaturbhuj [Khajuraho, UNESCO Western Group];
+// Kal Bhairav [Ujjain]; Bhojeshwar [Bhojpur]; Sharda Devi [Maihar]; Teli ka Mandir [Gwalior]) +
+// the temples-of-madhya-pradesh circuit and route map; the existing Mahakaleshwar, Omkareshwar
+// and Harsiddhi are cross-linked in (11 stops). Catalog now 596 temples × 9 locales, 39 circuits.
+// Purge caches so returning visitors get the new pages and the updated jyotirlinga/shakti circuit
+// lists. (Narration audio follows next.)
+const VERSION = 'v92';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
