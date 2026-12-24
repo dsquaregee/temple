@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/hi/mahabodhi-bodhgaya.mp3",
     "durationSec": 174
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mahabodhi-bodhgaya.jpg",
+    "color": "#5C3A2E",
+    "alt": "महाबोधि मंदिर, बोधगया",
+    "credit": "Sumitsurai / Wikimedia Commons (CC BY-SA 4.0) · Amitabha Gupta / Wikimedia Commons (CC BY 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/hi/mahabodhi-bodhgaya.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/mahabodhi-bodhgaya.jpg",
+    "durationSec": 156,
+    "credit": "Sumitsurai / Wikimedia Commons (CC BY-SA 4.0) · Amitabha Gupta / Wikimedia Commons (CC BY 4.0)"
   }
 }
