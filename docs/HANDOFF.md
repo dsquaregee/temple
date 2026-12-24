@@ -3,19 +3,27 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-24 (d).
+conversation. Last updated: 2026-12-24 (e).
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 660 temples × 9 locales, 47 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 668 temples × 9 locales, 48 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v115**. All 8 Chhattisgarh temples
-  are narrated in all 8 locales (Odia text-only); two (bhoramdeo-kawardha, mahamaya-ratanpur) got a real
-  CC hero photo + Ken Burns video, the other 6 keep the honest placeholder (no qualifying CC photo).
+  (~212/locale — the external photo ceiling). Service worker is at **v116** (→ bump on audio/media).
+- **Temples of Haryana & Punjab circuit added & live (48th circuit, 2026-12-24).** Both states were
+  zero-coverage; this completes the north-Indian mainland gap. 8 new temples in all 9 locales + the
+  `temples-of-haryana-punjab` circuit (overview + route map at `/yatra/temples-of-haryana-punjab/`),
+  no cross-links: **Sthaneshwar Mahadev** (ancient Shiva, gives Thanesar its name) & **Devikoop Bhadrakali**
+  (Shakti Peetha, terracotta-horse votive custom) at Kurukshetra; **Mansa Devi** (Panchkula, c.1811–15);
+  **Sheetla Mata** (Gurugram's kuldevi — NOT a canonical Shakti Peeth, qualified); **Durgiana** (Amritsar,
+  Durga/Lakshmi-Narayan "Silver Temple", rebuilt 1921, Golden-Temple idiom noted neutrally); **Devi Talab**
+  (Jalandhar, Tripurmalini Shakti Peetha); **Ram Tirath** (Valmiki's ashram by tradition, present complex
+  2016); **Achaleshwar Dham** (rare northern Kartikeya shrine, Batala). Written strictly devotionally, NO
+  political/communal framing (esp. Punjab). Validate 668×9/48, QA 0/0, tests pass. All 8 narrated in all 8 locales.
 - **Temples of Chhattisgarh circuit added & live (47th circuit, 2026-12-24).** Chhattisgarh was a
   zero-coverage state. This adds 8 new temples in all 9 locales + the `temples-of-chhattisgarh`
   circuit (overview + route map at `/yatra/temples-of-chhattisgarh/`), no cross-links: **Sirpur Laxman**
