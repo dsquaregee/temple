@@ -302,7 +302,10 @@
 // surviving temple in Goa]; riverside Damodar) + the temples-of-goa circuit and route map. Catalog
 // now 636 temples × 9 locales, 44 circuits. Purge caches so returning visitors get the new pages.
 // (Narration audio follows next.)
-const VERSION = 'v105';
+// v106: narration audio generated for the 8 Temples of Goa in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
+// text-only.) Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v106';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
