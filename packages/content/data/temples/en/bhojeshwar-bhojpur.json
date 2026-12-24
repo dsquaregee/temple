@@ -1,0 +1,34 @@
+{
+  "id": "bhojeshwar-bhojpur",
+  "locale": "en",
+  "name": "Bhojeshwar Temple, Bhojpur",
+  "nativeName": "भोजेश्वर मंदिर, भोजपुर",
+  "deity": "Shiva",
+  "tradition": "Hindu (Shaiva); a protected monument that still draws worship",
+  "period": "Eleventh century, attributed to the Paramara king Bhoja",
+  "century": 11,
+  "dynasty": "Paramara, under Bhoja",
+  "style": "Nagara architecture in sandstone, its superstructure left unfinished",
+  "summary": "The Bhojeshwar temple shelters one of the largest Shiva lingams in India within a single vast stone chamber — a grand eleventh-century temple that was never finished. Beside it survive the builders' construction ramp and working drawings carved into the rock, a rare window on how such temples were raised.",
+  "location": {
+    "city": "Bhojpur, Raisen district",
+    "state": "Madhya Pradesh",
+    "lat": 23.1003,
+    "lng": 77.5797
+  },
+  "unesco": false,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "Bhojeshwar is attributed to Bhoja, the celebrated scholar-king of the Paramara dynasty, in the eleventh century; he is generally held to have reigned in the first half of that century, a span anchored by copper-plate grants and by a nearby Jain temple that shares the same masons' marks and carries a date of 1035 CE. The temple was never completed and bears no dedicatory inscription of its own. It passed into the care of the Archaeological Survey in 1951 and is a Monument of National Importance, also on India's tentative list for World Heritage status.",
+    "architecture": "The temple is built of large dressed sandstone blocks, a single massive chamber whose incomplete dome rests on four great octagonal pillars; there is no attached hall. Within stands the colossal lingam, its shaft about two and a third metres high and more than five metres around, set on a square platform that lifts the whole well above head height. Early accounts describe it as a single stone, while some scholarship reads it as built of superimposed blocks. The intended crowning form is debated — it is often classed as of the Bhumija type, but proposals differ on how its superstructure was meant to rise.",
+    "legends": "Because it was left unfinished, Bhojeshwar preserves what completed temples hide. Architectural drawings — plans and elevations for this and neighbouring structures — are engraved on the rocks of the surrounding quarry, and more than a thousand masons' marks survive across the stone. A long construction ramp, built of stone slabs under packed earth, still climbs toward the roof: it was the ramp up which the great blocks were hauled. Why the work stopped is unknown; suggestions range from war or want of resources to a flaw in the design, and none is proven. The temple's grandeur has earned it the popular epithet of a Somnath of the east.",
+    "festivals": "Maha Shivaratri brings thousands of worshippers to the great lingam, and the state holds an annual Bhojpur cultural festival at the site around that time.",
+    "experience": "Bhojeshwar impresses first by sheer scale — the lingam and its platform nearly fill the chamber, and visitors look up to them. Then the unfinished state becomes the fascination: the ramp, the quarry drawings and the masons' marks turn the monument into a lesson in medieval building. It is an open, uncrowded site a short drive from Bhopal, rewarding to those who like to read how a thing was made."
+  },
+  "visit": {
+    "timings": "Open daily as an Archaeological Survey monument, generally through daylight hours; worship continues at the lingam",
+    "dressCode": "Modest, respectful clothing is appropriate",
+    "photography": "Exterior and general photography is usually permitted at the open site",
+    "gettingThere": "At Bhojpur village in Raisen district, about 28 km from Bhopal, which has the nearest airport and major railway station"
+  }
+}

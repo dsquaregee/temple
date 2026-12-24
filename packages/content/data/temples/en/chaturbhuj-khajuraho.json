@@ -1,0 +1,34 @@
+{
+  "id": "chaturbhuj-khajuraho",
+  "locale": "en",
+  "name": "Chaturbhuj Temple, Khajuraho",
+  "nativeName": "चतुर्भुज मंदिर, खजुराहो",
+  "deity": "Vishnu (four-armed)",
+  "tradition": "Hindu (Vaishnava); a protected monument",
+  "period": "Around 1100 CE, among the latest of the Khajuraho temples, built by the late Chandelas",
+  "century": 12,
+  "dynasty": "Chandela",
+  "style": "Nagara (North Indian) architecture in sandstone",
+  "summary": "Set apart to the south of the main complex, the Chaturbhuj temple is unusual among the Khajuraho temples for its serene character and its lack of erotic carving. Its sanctum is filled by a single monumental four-armed image of Vishnu. It is one of the last temples the Chandelas built at Khajuraho.",
+  "location": {
+    "city": "Near Jatkari village, Khajuraho, Chhatarpur district",
+    "state": "Madhya Pradesh",
+    "lat": 24.83,
+    "lng": 79.93
+  },
+  "unesco": false,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "Chaturbhuj belongs to the Southern Group at Khajuraho, near the village of Jatkari a few kilometres from the main enclosure. It is one of the latest of the Chandela temples, usually dated to around 1100 CE. No patron king can be named with confidence for a temple of this date, and it is best attributed simply to the dynasty's late phase. Unlike the Western Group temples a short distance north, it lies outside the ticketed enclosure and is visited on its own.",
+    "architecture": "Built of sandstone in the Nagara style on a platform, Chaturbhuj has a modest but complete plan — an entrance porch, a hall and a sanctum without an encircling passage — beneath a single tall tower. The sanctum is dominated by a four-armed image of Vishnu some two and three-quarter metres high, one of the finest single sculptures at Khajuraho; some describe its calm, composite character as recalling other forms of the divine, a reading best offered as interpretation. The temple is distinctive as essentially the only major Khajuraho temple carved without erotic figures; its wall bands carry other sculpture instead.",
+    "legends": "The temple faces west, and visitors often say that at sunset the last light falls directly on the great Vishnu image in the sanctum. This is a much-repeated tradition rather than a documented or scheduled event, but it captures the quiet drama that draws people here at the end of the day.",
+    "festivals": "No temple-specific festival is recorded for Chaturbhuj. It shares the wider cultural season of Khajuraho, including the February dance festival staged against the monuments.",
+    "experience": "Away from the crowds of the Western Group, Chaturbhuj offers a stiller encounter: a single commanding image in a simple, well-proportioned shrine. Late afternoon is the favoured time, both for the western light on the front and for the tradition of the sunset reaching the sanctum. The surrounding village setting adds to its quieter mood."
+  },
+  "visit": {
+    "timings": "Generally open through daylight hours and freely accessible, outside the ticketed Western Group enclosure; many visitors come toward sunset",
+    "dressCode": "Modest clothing suits the shrine; no strict dress code is enforced",
+    "photography": "Still photography is generally permitted; check locally for any restriction on the sanctum image",
+    "gettingThere": "Near Jatkari village, a few kilometres south of the main Khajuraho complex, reached by road from Khajuraho town, which has the nearest airport and railway station"
+  }
+}
