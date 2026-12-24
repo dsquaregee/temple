@@ -17,7 +17,9 @@
     "lng": 82.1943
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "Ayodhya, on the Sarayu river, is honoured in the Ramayana as the capital of Rama and the place of his birth. The present temple was built by the Shri Ram Janmabhoomi Teerth Kshetra trust following a judgment of the Supreme Court of India in November 2019 that cleared the way for its construction; the foundation ceremony was held in August 2020 and the consecration, the pran pratishtha of the image of Ram Lalla, took place on 22 January 2024. The main temple is complete and work on the wider complex continues.",
     "architecture": "The temple is built in the Nagara style to a design by the Sompura family, long-established temple architects, in pink sandstone and marble and, by tradition for such a building, without structural iron or steel. It is a large three-storeyed structure, broadly some 380 feet long and rising more than 160 feet, with a sequence of five mandapas (pavilions) named for dance, assembly, prayer and song leading toward the sanctum where Ram Lalla is enshrined. Carved pillars and panels run through the halls.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is expected",
     "photography": "Phones and electronic items are not allowed inside; cloakrooms are provided outside",
     "gettingThere": "In Ayodhya, served by the new Maharishi Valmiki International Airport and the redeveloped Ayodhya Dham Junction railway station"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ram-mandir-ayodhya.mp3",
+    "durationSec": 186
   }
 }

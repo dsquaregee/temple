@@ -17,7 +17,9 @@
     "lng": 77.692
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "The temple was built in 1590 CE, funded by Raja Man Singh I of Amber, a leading general of the Mughal emperor Akbar, in partnership with the Goswamis of Vrindavan. It was raised to house the image of Govinda associated with Rupa Goswami, a founding teacher of the Gaudiya Vaishnava tradition. The original image was later moved for safety and is today worshipped at Jaipur as Govind Dev ji; the historic stone temple in Vrindavan, much reduced from its original height, survives as a protected monument of the Archaeological Survey.",
     "architecture": "Built of red sandstone, the temple is celebrated for its fusion of Hindu temple form with the arched, vaulted construction of Mughal architecture. Its great hall is laid out on a cruciform plan, carried on massive piers beneath a vaulted ceiling and adorned with a carved lotus on the central vault. By tradition it rose to as many as seven storeys; the upper levels were lost in the later seventeenth century, and it stands today much lower than when new. It was repaired in the nineteenth century and is now looked after as a heritage monument.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is appropriate",
     "photography": "Photography is generally permitted in the monument; follow any posted guidance near the shrine",
     "gettingThere": "In Vrindavan, near Mathura; Mathura Junction is the nearest major railhead, with road links from Delhi and Agra"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/govind-dev-vrindavan.mp3",
+    "durationSec": 185
   }
 }

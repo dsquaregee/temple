@@ -17,7 +17,9 @@
     "lng": 77.691
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "The deity of Banke Bihari is linked to Swami Haridas, the sixteenth-century saint and musician of Vrindavan, who by tradition worshipped the image at Nidhivan. The present temple was built around 1864 by the Goswamis, Haridas's successors and custodians, who moved the image to its new home. The name Banke Bihari — 'the one who stands bent in three places' — describes the deity's graceful tribhanga posture.",
     "architecture": "The temple is a work of the nineteenth century in the Rajasthani and North Indian manner, with an arched and ornamented façade enclosing the shrine of Banke Bihari. It is the customs of worship, more than the architecture, that set it apart. A curtain is drawn across the deity every few minutes so that the gaze of deity and devotee is never held unbroken; there are no bells and no conch, for the deity is served as a beloved child; and he is never left alone.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is expected",
     "photography": "Photography is generally not permitted inside the shrine",
     "gettingThere": "In Vrindavan, near Mathura; Mathura Junction is the nearest major railhead, with road links from Delhi and Agra"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/banke-bihari-vrindavan.mp3",
+    "durationSec": 171
   }
 }

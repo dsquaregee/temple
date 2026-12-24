@@ -17,7 +17,9 @@
     "lng": 82.503
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "The goddess of the Vindhyas is named in early Hindu tradition, including the Durga Saptashati, and the shrine at Vindhyachal has been revered since ancient times as one of the great seats of the Great Goddess — counted among the Shakti Peethas and known as a Siddhapeeth, a place where devotion bears fruit. No founding date is documented for the present temple, which is of more recent construction, but the sanctity of the site is very old. It stands on the bank of the Ganga where the river turns past the Vindhya range.",
     "architecture": "The main temple is a compact, intensely active shrine near the riverbank, at the centre of the Vindhya Kshetra. It anchors the famous Trikon Parikrama, a triangular pilgrimage joining three goddess temples — Vindhyavasini herself, the cave shrine of Kali at Kali Khoh, and the hill shrine of Ashtabhuja associated with Saraswati — walked by pilgrims as a sacred circuit. The precinct is being reshaped under a state redevelopment of the corridor around the temple.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is appropriate for the shrine and the parikrama",
     "photography": "Photography near the sanctum may be restricted; follow posted guidance",
     "gettingThere": "At Vindhyachal, about 8 km from Mirzapur; Vindhyachal has its own railway station, with Varanasi (about 65 km) and Prayagraj the nearest cities"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/vindhyavasini-vindhyachal.mp3",
+    "durationSec": 185
   }
 }
