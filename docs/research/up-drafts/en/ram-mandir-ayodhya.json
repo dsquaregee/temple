@@ -1,0 +1,34 @@
+{
+  "id": "ram-mandir-ayodhya",
+  "locale": "en",
+  "name": "Ram Mandir, Ayodhya",
+  "nativeName": "राम मंदिर, अयोध्या",
+  "deity": "Rama (Ram Lalla, the infant Rama)",
+  "tradition": "Hindu (Vaishnava)",
+  "period": "Consecrated in January 2024; built by the Shri Ram Janmabhoomi Teerth Kshetra trust",
+  "century": 21,
+  "dynasty": "Built by the Shri Ram Janmabhoomi Teerth Kshetra trust (21st century)",
+  "style": "Nagara (North Indian) architecture in sandstone and marble",
+  "summary": "Ayodhya is revered as the birthplace of Rama, and the Ram Mandir enshrines him as Ram Lalla, the divine child. A large new temple in the classical Nagara style, it was consecrated in January 2024 and has quickly become one of the most visited pilgrimage sites in India.",
+  "location": {
+    "city": "Ayodhya",
+    "state": "Uttar Pradesh",
+    "lat": 26.7956,
+    "lng": 82.1943
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "Ayodhya, on the Sarayu river, is honoured in the Ramayana as the capital of Rama and the place of his birth. The present temple was built by the Shri Ram Janmabhoomi Teerth Kshetra trust following a judgment of the Supreme Court of India in November 2019 that cleared the way for its construction; the foundation ceremony was held in August 2020 and the consecration, the pran pratishtha of the image of Ram Lalla, took place on 22 January 2024. The main temple is complete and work on the wider complex continues.",
+    "architecture": "The temple is built in the Nagara style to a design by the Sompura family, long-established temple architects, in pink sandstone and marble and, by tradition for such a building, without structural iron or steel. It is a large three-storeyed structure, broadly some 380 feet long and rising more than 160 feet, with a sequence of five mandapas (pavilions) named for dance, assembly, prayer and song leading toward the sanctum where Ram Lalla is enshrined. Carved pillars and panels run through the halls.",
+    "legends": "Rama, the prince of Ayodhya and the seventh avatar of Vishnu, is the hero of the Ramayana — his exile, the search for Sita, and his return to rule a just kingdom, the Ram Rajya. The temple honours the belief, cherished for generations, that this is the very place of his birth. In the sanctum he is worshipped as Ram Lalla, the child, a form that draws particular tenderness from devotees.",
+    "festivals": "Ram Navami, Rama's birthday in spring, is the principal festival, marked at noon when, by a designed arrangement, sunlight falls on the deity's forehead. Ayodhya's Deepotsav, a grand Diwali celebration when the riverbanks are lit with hundreds of thousands of lamps, is among the most spectacular in the country.",
+    "experience": "The temple is vast and newly built, and a visit carries the sense of a site at the centre of national attention. Darshan runs morning and evening, and some aartis require an advance pass through the trust. Security is strict and phones and electronics are not allowed inside, with cloakrooms outside. The scale of the architecture and the devotion of the crowds together make for a powerful impression."
+  },
+  "visit": {
+    "timings": "Open daily for darshan morning and evening; some aartis require an advance pass from the temple trust — confirm current arrangements",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Phones and electronic items are not allowed inside; cloakrooms are provided outside",
+    "gettingThere": "In Ayodhya, served by the new Maharishi Valmiki International Airport and the redeveloped Ayodhya Dham Junction railway station"
+  }
+}

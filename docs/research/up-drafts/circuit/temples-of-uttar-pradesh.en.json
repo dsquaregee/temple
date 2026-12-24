@@ -1,0 +1,22 @@
+{
+  "id": "temples-of-uttar-pradesh",
+  "locale": "en",
+  "name": "Temples of Uttar Pradesh",
+  "nativeName": "उत्तर प्रदेश के मंदिर",
+  "theme": "A pilgrimage through the devotional heartland of northern India",
+  "region": "Uttar Pradesh",
+  "description": "Uttar Pradesh, along the Ganga and the Yamuna, is the devotional heart of northern India — the land of Krishna's Braj, Rama's Ayodhya and Shiva's Kashi. In Mathura and Vrindavan the childhood of Krishna is relived at the Janmabhoomi, at Banke Bihari and at the great red-sandstone temple of Govind Dev. At Ayodhya the new Ram Mandir enshrines Rama as the divine child. Varanasi, the eternal city, holds Kashi Vishwanath among the Jyotirlingas, the food-giving goddess Annapurna, Hanuman at Sankat Mochan and the goddess Vishalakshi. Eastward at Gorakhpur sits the seat of the Nath yogis, in the Vindhya hills the mighty goddess Vindhyavasini, and at Prayagraj the Shakti shrine of Madhaveswari by the confluence. This route gathers them into one journey across the sacred geography of the state.",
+  "stops": [
+    "krishna-janmabhoomi-mathura",
+    "banke-bihari-vrindavan",
+    "govind-dev-vrindavan",
+    "ram-mandir-ayodhya",
+    "gorakhnath-gorakhpur",
+    "kashi-vishwanath-varanasi",
+    "annapurna-varanasi",
+    "sankat-mochan-varanasi",
+    "vishalakshi-varanasi",
+    "vindhyavasini-vindhyachal",
+    "madhaveswari-prayag"
+  ]
+}
