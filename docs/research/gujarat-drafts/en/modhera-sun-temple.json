@@ -1,0 +1,34 @@
+{
+  "id": "modhera-sun-temple",
+  "locale": "en",
+  "name": "Modhera Sun Temple",
+  "nativeName": "સૂર્ય મંદિર, મોઢેરા",
+  "deity": "Surya (the Sun)",
+  "tradition": "Hindu (Surya); now a protected monument, not an active shrine",
+  "period": "Early-to-mid eleventh century, under Bhima I, with the hall and gateways added later",
+  "century": 11,
+  "dynasty": "Chaulukya (Solanki), under Bhima I",
+  "style": "Maru-Gurjara (Solanki) architecture in sandstone",
+  "summary": "Facing the sunrise on the bank of a great stepped tank, the Sun temple of Modhera is one of the masterpieces of the Solanki age — a hall of carved pillars, a shrine, and a water tank ringed with miniature temples. No longer a place of worship, it stands as a monument to the architecture of the eleventh century.",
+  "location": {
+    "city": "Modhera, Mehsana district",
+    "state": "Gujarat",
+    "lat": 23.5838,
+    "lng": 72.1327
+  },
+  "unesco": false,
+  "circuits": ["sacred-temples-of-gujarat"],
+  "sections": {
+    "history": "The temple was raised under Bhima I of the Chaulukya (Solanki) dynasty in the early-to-mid eleventh century, with its detached dance hall and gateways added somewhat later, in the reign of Karna. A date equivalent to 1026–27 is carved on a wall of the shrine, but it is incised upside down, and scholars generally read it as marking a destruction and repair — perhaps tied to the invasions of the early eleventh century — rather than the building's completion. Worship ceased long ago; the original sun image and the main spire do not survive, and the temple is now a protected monument of the Archaeological Survey.",
+    "architecture": "Built of sandstone in the Maru-Gurjara manner and aligned to the east, the temple unfolds in three parts along a single axis. First comes the Suryakund, a great rectangular stepped tank, its terraces set with scores of miniature shrines; then the Sabhamandapa, a detached pillared hall whose carving covers every surface, entered through a carved torana; and finally the Gudhamandapa, the shrine hall and sanctum. It is often said the temple was laid out so that the rising sun would light the inner sanctum at the equinoxes — a claim repeated for centuries, though the lost sanctum image makes it hard to confirm.",
+    "legends": "By Puranic tradition the region around Modhera was Dharmaranya, a land hallowed in the Skanda Purana and associated with Rama's performance of a sacrifice — sacred memory rather than documented history. What is certain is that the Solanki builders chose to honour Surya here on a scale matched by few sun temples in India.",
+    "festivals": "The temple is no longer a site of daily worship, but it comes alive each January for the Modhera Dance Festival (the Uttarardh Mahotsav), when classical dancers perform against the carved hall — an event held here by the state since the early 1990s.",
+    "experience": "A visit moves with the temple's own geometry: down into the stepped tank among its little shrines, up to the open pillared hall where the carving rewards long looking, and on to the shrine. The warm sandstone and the eastward alignment are best met in the early light. As a monument rather than a working temple, it invites unhurried attention to the craft of the Solanki age."
+  },
+  "visit": {
+    "timings": "Open daily, generally from around sunrise to sunset as a ticketed monument; confirm current hours locally",
+    "dressCode": "No ritual dress code as it is a monument, but modest clothing suits a place once sacred",
+    "photography": "Personal photography is generally permitted in the grounds; a separate fee may apply for video",
+    "gettingThere": "Modhera is in Mehsana district, about 25 km from Mehsana and roughly 100 km from Ahmedabad, which has the nearest airport, with good road connections"
+  }
+}
