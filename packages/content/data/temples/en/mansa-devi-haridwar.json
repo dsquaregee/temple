@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mansa-devi-haridwar.mp3",
     "durationSec": 176
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mansa-devi-haridwar.jpg",
+    "color": "#5C3A2E",
+    "alt": "Mansa Devi Temple, Haridwar",
+    "credit": "pavankunar / Wikimedia Commons (CC BY-SA 4.0) · Paradise Chronicle / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/en/v4/mansa-devi-haridwar.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/mansa-devi-haridwar.jpg",
+    "durationSec": 124,
+    "credit": "pavankunar / Wikimedia Commons (CC BY-SA 4.0) · Paradise Chronicle / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
