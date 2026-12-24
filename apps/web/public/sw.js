@@ -305,7 +305,13 @@
 // v106: narration audio generated for the 8 Temples of Goa in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v106';
+// v107: new content — the 45th circuit, Temples of Northeast India. 8 new temples in all 9 locales
+// (Umananda, Navagraha, Hayagriva Madhava, Mahabhairav in Assam; Tripura Sundari + Unakoti in
+// Tripura; Govindajee in Manipur; Malinithan in Arunachal) + the temples-of-northeast-india circuit
+// and route map; the existing Kamakhya is cross-linked in (9 stops). Catalog now 644 temples × 9
+// locales, 45 circuits. Purge caches so returning visitors get the new pages and the updated
+// Kamakhya circuit list. (Narration audio follows next.)
+const VERSION = 'v107';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

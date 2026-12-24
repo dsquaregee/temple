@@ -1,0 +1,34 @@
+{
+  "id": "govindajee-imphal",
+  "locale": "en",
+  "name": "Shri Govindajee Temple, Imphal",
+  "nativeName": "श्री गोविंदजी मंदिर",
+  "deity": "Krishna (Govindaji)",
+  "tradition": "Vaishnava",
+  "period": "19th century (1846, Manipur kingdom)",
+  "century": 19,
+  "dynasty": "Manipur (Meitei) kingdom",
+  "style": "Twin-domed Vaishnava",
+  "summary": "Beside the old royal palace at Imphal stands Shri Govindajee, the great Vaishnava temple of Manipur, where Krishna is worshipped as Govindaji with Radha. Its twin gold-topped domes and wide congregation hall are the heart of Manipuri Vaishnavism and of the famed Ras Lila dance.",
+  "location": {
+    "city": "Imphal, Imphal East",
+    "state": "Manipur",
+    "lat": 24.7978,
+    "lng": 93.9485
+  },
+  "unesco": false,
+  "circuits": ["temples-of-northeast-india"],
+  "sections": {
+    "history": "Shri Govindajee stands beside the Sana Konung, the old royal palace of the Meitei kings, in Imphal, and is the foremost Vaishnava temple of Manipur. It was commissioned by Maharaja Nara Singh in 1846; damaged in the earthquake of 1868, it was rebuilt under Maharaja Chandrakirti and re-consecrated in 1876. A royal temple at the heart of Manipuri Vaishnavism, it enshrines Krishna as Govindaji with Radha, and in its side chambers the deities of Jagannath and of Balaram and Krishna.",
+    "architecture": "The temple is crowned by two gold-plated domes, each topped with a finial and flag, raised in brick and mortar on a high square platform with a path for circumambulation and an eastern entrance. Before the sanctum spreads a large open, double-storeyed, colonnaded hall for kirtan and congregation, its cornices carved with elephant-head motifs. Simple and spacious, it is built for the gathered singing and dancing that mark Manipuri devotion.",
+    "legends": "Govindaji, Krishna the cowherd lord, is the beloved deity of Manipuri Vaishnavism, and the temple is bound to the Ras Lila, the dance-drama of Krishna and the gopis, cherished as a sacred art of Manipur since the time of the devotee-king Bhagyachandra. The royal temple and the dance together carry the Krishna-devotion that shapes Manipuri culture. These are held as sacred and cultural tradition.",
+    "festivals": "Janmashtami, the birth of Krishna, is the great festival; the Rath Yatra, known here as Kang, in the rains; and above all the Ras Lila, danced at the spring full moon and at the Kartik full moon of autumn, when the temple becomes a theatre of devotion.",
+    "experience": "The temple stands by the old palace in Imphal, its gold domes rising over the congregation hall. To be present at the Ras Lila, when the sacred dance of Krishna fills the hall, is to see the devotional heart of Manipur. Traditional modest dress is expected. It is an easy and central visit in the city."
+  },
+  "visit": {
+    "timings": "Open for morning and evening worship (hours vary; verify locally).",
+    "dressCode": "Traditional modest attire; Manipuri dress is customary for many worshippers.",
+    "photography": "Often restricted at the sanctum; follow guidance.",
+    "gettingThere": "Beside the old royal palace (Sana Konung) in Imphal East. Imphal has an airport; nearest major railhead Dimapur."
+  }
+}
