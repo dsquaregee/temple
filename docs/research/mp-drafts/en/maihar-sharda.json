@@ -1,0 +1,34 @@
+{
+  "id": "maihar-sharda",
+  "locale": "en",
+  "name": "Sharda Devi Temple, Maihar",
+  "nativeName": "शारदा देवी मंदिर, मैहर",
+  "deity": "Sharda Devi (a form of Saraswati)",
+  "tradition": "Hindu (Shakta); counted by tradition among the Shakti Peethas",
+  "period": "Of undocumented antiquity; tradition links its early worship to the medieval period",
+  "century": 12,
+  "dynasty": "Not recorded; a hill shrine of traditional antiquity",
+  "style": "Hilltop shrine atop Trikuta hill",
+  "summary": "High on Trikuta hill, reached by a climb of over a thousand steps, the temple of Sharda Devi is one of the great goddess shrines of central India. The goddess is worshipped as a form of Saraswati, and the hill is counted by tradition among the Shakti Peethas. Navratri brings vast crowds of pilgrims.",
+  "location": {
+    "city": "Maihar, Satna region",
+    "state": "Madhya Pradesh",
+    "lat": 24.2612,
+    "lng": 80.7232
+  },
+  "unesco": false,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "The founding of the hill shrine at Maihar is not documented by any inscription or dated record, and its antiquity rests on tradition. The goddess, Sharda or Sharada, is worshipped as a form of Saraswati, the deity of learning. The town's name is popularly explained as 'mai ka har', the necklace of the Mother, tying it to the belief that a necklace of the goddess Sati fell here; another explanation derives the name from a devotee's address to 'Sharda Mai'. These are traditional etymologies rather than settled history.",
+    "architecture": "The temple crowns Trikuta hill and is reached by a long stairway of over a thousand steps — counted at around 1,063 — with a ropeway now serving the summit as well. The shrine itself is modest; it is the setting that gives it grandeur, with wide views over the plain from the hilltop. The climb, long a part of the pilgrimage, remains central to the experience even for those who ride up.",
+    "legends": "Maihar is bound up with the legend of the warrior-brothers Alha and Udal, heroes of a medieval epic tradition, who are held to have been among the first to worship the goddess here. Alha is said to have performed long penance and received a boon of deathlessness, and devotees believe he still comes before dawn to make the first offering, finding the sanctum already honoured. This is a cherished belief rather than a recorded fact, and it gives the shrine much of its atmosphere. The hill's counting among the Shakti Peethas, through the falling of Sati's necklace, belongs to the same realm of sacred tradition.",
+    "festivals": "Navratri, observed twice a year in spring and autumn, is the great season at Maihar, when immense crowds climb the hill. The cooler months from about October to March are the favoured time to visit.",
+    "experience": "The pilgrimage is defined by the ascent — step by step up the hillside, or by the ropeway for those who cannot climb — toward the goddess at the summit and the plain spread out below. It is a place of movement and crowd rather than quiet contemplation, especially in the Navratri seasons; coming outside the peak days gives a calmer experience of the hill and the view."
+  },
+  "visit": {
+    "timings": "Open daily to pilgrims; specific hours are not reliably published, so confirm locally, especially around the aarti times",
+    "dressCode": "Modest, respectful clothing is appropriate for the climb and the shrine",
+    "photography": "General photography is common on the hill; photography within the sanctum may be restricted",
+    "gettingThere": "Maihar has its own railway station, on the line between Katni and Satna; Satna is about 40 km away and Khajuraho, roughly 140 km off, has the nearest airport"
+  }
+}

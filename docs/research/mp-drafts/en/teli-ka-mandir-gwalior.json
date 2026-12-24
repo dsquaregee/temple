@@ -1,0 +1,34 @@
+{
+  "id": "teli-ka-mandir-gwalior",
+  "locale": "en",
+  "name": "Teli ka Mandir, Gwalior",
+  "nativeName": "तेली का मंदिर, ग्वालियर",
+  "deity": "Debated (a prominent Vishnu association, with later Shaiva worship)",
+  "tradition": "Hindu; a protected monument within Gwalior Fort",
+  "period": "Eighth to ninth century, of the Gurjara-Pratihara period",
+  "century": 9,
+  "dynasty": "Gurjara-Pratihara",
+  "style": "Nagara body with a barrel-vaulted roof, a rare and much-discussed form",
+  "summary": "The tallest of the temples within Gwalior Fort, Teli ka Mandir is famous for its unusual shape — a North Indian temple body crowned by a long barrel-vaulted roof. Built in the Gurjara-Pratihara period, its original dedication is debated. It is visited as a monument on the ticketed fort circuit.",
+  "location": {
+    "city": "Gwalior Fort, Gwalior",
+    "state": "Madhya Pradesh",
+    "lat": 26.2209,
+    "lng": 78.1649
+  },
+  "unesco": false,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "Teli ka Mandir stands inside Gwalior Fort, a work of the Gurjara-Pratihara period usually dated between the eighth and ninth centuries; scholars differ within that range, and the patron is not firmly known. The temple was reportedly plundered in the thirteenth century and fell into ruin, before being repaired in the early 1880s under a British officer during the colonial period. Its curious name, meaning the oil-merchant's temple, has never been satisfactorily explained; the explanations offered are folk guesses without documentary support.",
+    "architecture": "The temple's fame rests on its form. A North Indian temple body carries a long barrel-vaulted roof — a shape that to many eyes recalls a South Indian gateway tower, so that the building is popularly described as a blend of northern and southern styles. Scholars are cautious here: some class the roof as the indigenous barrel-vault form of the north and doubt any genuine southern influence, so the hybrid description, though widespread, is debated. The sanctum is unusually rectangular rather than square and stands on a platform, with a circumambulatory path and four entrances but no covered hall. The great carved doorway, around eleven metres high, bears the river goddesses Ganga and Yamuna, guardian figures and amorous couples, with a Garuda set above the entrance. The tower rises to roughly thirty metres, making it the tallest structure in the fort.",
+    "legends": "The Garuda above the doorway, emblem of Vishnu's mount, points to a Vishnu dedication, while a linga and later inscriptions attest Shaiva worship, and some scholars have proposed an origin as a shrine of the mother goddesses. The true original dedication is therefore uncertain, and the temple is best described as carrying a prominent Vishnu association with attested later Shaiva use.",
+    "festivals": "The temple keeps no distinct festival of its own; it is experienced as part of the monumental circuit of Gwalior Fort rather than as a site of regular worship.",
+    "experience": "Teli ka Mandir is visited for its architecture and its height. Standing beneath the long vaulted roof and the tall carved doorway, one feels the oddness that has made it a puzzle for historians. Set within the sandstone ramparts of Gwalior Fort, it is best combined with the fort's other monuments, and its elevation offers views across the stronghold."
+  },
+  "visit": {
+    "timings": "Open through the day as part of the ticketed Gwalior Fort monument complex of the Archaeological Survey; confirm current fort hours locally",
+    "dressCode": "No ritual dress code at the monument; modest clothing suits the heritage site",
+    "photography": "Photography is generally permitted within the fort grounds",
+    "gettingThere": "Within Gwalior Fort, in the city of Gwalior, which is well connected by rail and air and lies on the main routes of northern Madhya Pradesh"
+  }
+}

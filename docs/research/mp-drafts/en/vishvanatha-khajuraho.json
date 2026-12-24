@@ -1,0 +1,34 @@
+{
+  "id": "vishvanatha-khajuraho",
+  "locale": "en",
+  "name": "Vishvanatha Temple, Khajuraho",
+  "nativeName": "विश्वनाथ मंदिर, खजुराहो",
+  "deity": "Shiva (Vishvanatha)",
+  "tradition": "Hindu (Shaiva); a protected monument within a living pilgrimage landscape",
+  "period": "Around 1002 CE, in the reign of the Chandela king Dhanga",
+  "century": 11,
+  "dynasty": "Chandela",
+  "style": "Nagara (North Indian) architecture in sandstone",
+  "summary": "A developed Shiva temple of the Western Group, Vishvanatha is approached across a court where a seated Nandi faces the shrine from its own pavilion. Close in plan to the great Kandariya Mahadeva, it is tied to the Chandela king Dhanga by an inscription. It stands within a UNESCO World Heritage Site.",
+  "location": {
+    "city": "Khajuraho, Chhatarpur district",
+    "state": "Madhya Pradesh",
+    "lat": 24.8533,
+    "lng": 79.9225
+  },
+  "unesco": true,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "Vishvanatha is one of the mature temples of the Khajuraho Western Group, associated by an inscription with the Chandela king Dhanga and generally placed around 1002 CE, though a reading of 999 CE also exists. The inscription is a panegyric to Dhanga, re-engraved by a descendant in a later century, and it records the installation of two lingas — one of emerald, long lost, and one of stone, which survives. Scholars have noted that the inscribed temple cannot be matched to this building with complete certainty, so the record is best described as associated with the temple rather than as a plain dedication stone. The Western Group was inscribed by UNESCO in 1986.",
+    "architecture": "Built of sandstone and facing east, Vishvanatha was laid out as a panchayatana, though only two of its four subsidiary shrines survive. The shrine holds a Shiva lingam and is reached through the full sequence of porch, hall, great hall and vestibule, crowned by a tower clustered with miniature spires. Its proportions and plan place it close to the later and grander Kandariya Mahadeva, and it is often studied as a step toward that masterpiece. The stairway is guarded on one side by lions and on the other by elephants. Facing the shrine from the east stands a detached pavilion sheltering a large seated Nandi, Shiva's bull, about two metres high.",
+    "legends": "A tradition holds that the temple's carved gateway was the work of a craftsman inspired by Vishvakarma, the divine architect, and that the royal patron attained liberation through his devotion — stories that belong to the temple's remembered lore rather than to its history. The surviving stone linga, named in the old inscription, is the firmer thread back to its founding.",
+    "festivals": "As a living Shiva temple, Vishvanatha draws worshippers at Maha Shivaratri. Like the rest of the Western Group it provides the setting for the Khajuraho Dance Festival each February.",
+    "experience": "Vishvanatha is best met as a pair with its Nandi pavilion: standing with the bull and looking toward the shrine gives the temple its intended axis. The carving is abundant without the overwhelming scale of Kandariya Mahadeva, and the two guardian shrines and the flanking elephants and lions reward a walk around the base. Morning light suits the eastward front."
+  },
+  "visit": {
+    "timings": "Open daily, roughly sunrise to sunset, within the ticketed Western Group enclosure of the Archaeological Survey; confirm current hours locally",
+    "dressCode": "No ritual dress code at the monument, though modest clothing suits a sacred place",
+    "photography": "Still photography is generally permitted in the grounds; tripods or commercial shoots may require permission",
+    "gettingThere": "Khajuraho town has its own airport and railway station and lies in Chhatarpur district; the Western Group is in the town itself"
+  }
+}

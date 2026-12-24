@@ -1,0 +1,34 @@
+{
+  "id": "kandariya-mahadeva-khajuraho",
+  "locale": "en",
+  "name": "Kandariya Mahadeva Temple, Khajuraho",
+  "nativeName": "कंदारिया महादेव मंदिर, खजुराहो",
+  "deity": "Shiva (Mahadeva)",
+  "tradition": "Hindu (Shaiva); a protected monument within a living pilgrimage landscape",
+  "period": "First half of the eleventh century, in or around the reign of the Chandela king Vidyadhara",
+  "century": 11,
+  "dynasty": "Chandela",
+  "style": "Nagara (North Indian) architecture in sandstone",
+  "summary": "The largest and most richly carved of the Khajuraho temples, Kandariya Mahadeva is often called the high point of the North Indian temple builder's art. A forest of carved spires rises above a Shiva shrine, and bands of sculpture cover the walls. It stands within the Western Group, a UNESCO World Heritage Site.",
+  "location": {
+    "city": "Khajuraho, Chhatarpur district",
+    "state": "Madhya Pradesh",
+    "lat": 24.853,
+    "lng": 79.9197
+  },
+  "unesco": true,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "Kandariya Mahadeva belongs to the Khajuraho group raised by the Chandela dynasty between roughly the late ninth and the mid eleventh centuries. It is generally placed in the first half of the eleventh century, in or around the reign of Vidyadhara, one of the most powerful Chandela kings; an inscription on a hall pilaster names a builder read as the king himself. It is the grandest expression of a style the dynasty had been developing for a century. The Western Group, in which it stands, was inscribed on the UNESCO World Heritage List in 1986.",
+    "architecture": "Built of sandstone in the fully evolved Nagara manner, the temple rises on a shared high platform and reaches about thirty-one metres. Its sanctum holds a Shiva lingam, approached through the classic sequence of entrance porch, hall, great hall and vestibule. The temple is famous above all for its superstructure: the central tower is clustered with scores of miniature replica spires — commonly counted as eighty-four — so that the whole seems to swell upward like a mountain range. The walls carry several bands of sculpture: gods and goddesses, celestial women, musicians and, among them, the intertwined couples for which Khajuraho is popularly known. These erotic figures are a minority of a vast programme, and their meaning is debated by scholars.",
+    "legends": "Tradition links the temple's building to Vidyadhara's prestige and his resistance to the armies of Mahmud of Ghazni, though this association is remembered rather than documented. What the stone makes plain is the ambition of its patrons, who chose to honour Shiva on a scale and with a refinement rarely equalled.",
+    "festivals": "As the largest Shiva temple of the group, Kandariya Mahadeva is a focus at Maha Shivaratri. Each February the Western Group becomes the backdrop for the Khajuraho Dance Festival, when classical dancers perform before the illuminated temples.",
+    "experience": "The temple rewards slow looking. From a distance the eye follows the rising cascade of spires; up close it settles on the depth and liveliness of the carving. The warm sandstone is at its finest in the low light of morning and late afternoon. As part of a ticketed heritage enclosure, it is visited as a monument, but its scale still conveys the devotional purpose that shaped it."
+  },
+  "visit": {
+    "timings": "Open daily, roughly sunrise to sunset, within the ticketed Western Group enclosure of the Archaeological Survey; confirm current hours locally",
+    "dressCode": "No ritual dress code at the monument, though modest clothing suits a sacred place",
+    "photography": "Still photography is generally permitted in the grounds; tripods or commercial shoots may require permission",
+    "gettingThere": "Khajuraho town has its own airport and railway station and lies in Chhatarpur district; the Western Group is in the town itself"
+  }
+}

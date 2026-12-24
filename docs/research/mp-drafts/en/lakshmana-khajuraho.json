@@ -1,0 +1,34 @@
+{
+  "id": "lakshmana-khajuraho",
+  "locale": "en",
+  "name": "Lakshmana Temple, Khajuraho",
+  "nativeName": "लक्ष्मण मंदिर, खजुराहो",
+  "deity": "Vishnu (Vaikuntha)",
+  "tradition": "Hindu (Vaishnava); a protected monument within a living pilgrimage landscape",
+  "period": "Dedicated around 954 CE, under the Chandela king Yashovarman",
+  "century": 10,
+  "dynasty": "Chandela",
+  "style": "Nagara (North Indian) architecture in sandstone",
+  "summary": "One of the earliest and most complete of the Khajuraho temples, the Lakshmana temple enshrines Vishnu in his many-headed Vaikuntha form. It survives as a rare full set — a main shrine with four corner shrines on a single platform — and carries a firmly dated inscription. It stands within the Western Group, a UNESCO World Heritage Site.",
+  "location": {
+    "city": "Khajuraho, Chhatarpur district",
+    "state": "Madhya Pradesh",
+    "lat": 24.8521,
+    "lng": 79.9217
+  },
+  "unesco": true,
+  "circuits": ["temples-of-madhya-pradesh"],
+  "sections": {
+    "history": "The Lakshmana temple is among the oldest of the surviving Khajuraho temples, built under the Chandela king Yashovarman and dedicated around 954 CE; its inscription bears a date in the Vikrama calendar corresponding to the early 950s. Some accounts credit the completion or dedication to his son Dhanga. By the inscription's own tradition, Yashovarman obtained a prized image of Vishnu in his Vaikuntha form from his Pratihara overlord Devapala, and this temple was raised to house it. The Western Group was inscribed as a UNESCO World Heritage Site in 1986.",
+    "architecture": "Built of sandstone in the Nagara style on a high platform, the Lakshmana temple is a complete panchayatana — a central shrine with a subsidiary shrine at each of the four corners — a form rarely preserved so fully. The sanctum holds the Vaikuntha image of Vishnu, shown with three visible faces: a central human face flanked by the heads of a boar and a lion. The carved sanctum doorway is remarkable, its central band showing the ten avatars of Vishnu and its lintel the goddess Lakshmi between Brahma and Vishnu. A niche depicts the sculptor and his pupils at work, and the platform friezes run with processions, hunts, armies and scenes of daily life. Among the wall sculptures are the celestial couples characteristic of Khajuraho, here too a minority of a much larger programme.",
+    "legends": "The temple's foundation story — the journey of the Vaikuntha image from the Pratihara court to Khajuraho — is preserved in its inscription and retold by historians; it is best read as the tradition recorded on the temple rather than as independently documented fact. It gives the shrine its particular identity as the home of a prized and far-travelled image.",
+    "festivals": "As a Vishnu temple the Lakshmana shrine shares the devotional calendar of the group, and like the rest of the Western Group it forms part of the setting for the Khajuraho Dance Festival each February.",
+    "experience": "Smaller and earlier than Kandariya Mahadeva nearby, the Lakshmana temple invites close attention to its completeness: the ring of corner shrines, the storytelling friezes at platform level, and the finely worked doorway. Early light favours the sandstone, and the platform carvings in particular repay an unhurried circuit of the base."
+  },
+  "visit": {
+    "timings": "Open daily, roughly sunrise to sunset, within the ticketed Western Group enclosure of the Archaeological Survey; confirm current hours locally",
+    "dressCode": "No ritual dress code at the monument, though modest clothing suits a sacred place",
+    "photography": "Still photography is generally permitted in the grounds; tripods or commercial shoots may require permission",
+    "gettingThere": "Khajuraho town has its own airport and railway station and lies in Chhatarpur district; the Western Group is in the town itself"
+  }
+}
