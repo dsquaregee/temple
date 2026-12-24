@@ -17,7 +17,9 @@
     "lng": 72.85
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-gujarat"],
+  "circuits": [
+    "sacred-temples-of-gujarat"
+  ],
   "sections": {
     "history": "Ambaji is an ancient seat of the goddess, counted among the Shakti Peethas, though a precise date for its founding is not documented; it stood within the orbit of the Solanki kings and was long patronised by the Parmar rulers of the Danta state. The temple seen today is a modern reconstruction in white marble, crowned with a gold-plated spire, raised over the old and much-rebuilt shrine. The hill of Gabbar nearby is revered as the goddess's original seat.",
     "architecture": "The present temple is a gleaming white-marble structure with gilded cones, built in recent decades. Its distinction lies not in a sculpted image but in the sanctum itself: there is no idol, and the goddess is worshipped in the form of a sacred inscribed yantra set on a gilded plate and kept veiled. The shrine is dressed each day so that devotees perceive the Mother enthroned, while the object of worship remains the hidden yantra.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress",
     "photography": "Photography of the sanctum and the yantra is strictly prohibited; cameras and phones are deposited at lockers",
     "gettingThere": "Ambaji is in Banaskantha district near the Gujarat–Rajasthan border; the nearest railhead is Abu Road (about 20 km), with Ahmedabad (around 180 km) the main airport"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ambaji-temple.mp3",
+    "durationSec": 175
   }
 }

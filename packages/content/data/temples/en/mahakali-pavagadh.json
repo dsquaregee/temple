@@ -17,7 +17,9 @@
     "lng": 73.51
   },
   "unesco": true,
-  "circuits": ["sacred-temples-of-gujarat"],
+  "circuits": [
+    "sacred-temples-of-gujarat"
+  ],
   "sections": {
     "history": "A shrine of the goddess has crowned Pavagadh since the medieval centuries, traced by tradition to about the tenth or eleventh century, making it the oldest temple on the hill, which had earlier been a Jain pilgrimage site as well. The hill was the stronghold of the Khichi Chauhan Rajputs, who ruled under the title Patai Rawal, until Sultan Mahmud Begada took it in 1484 and shifted his capital to Champaner at its foot. The temple and the ruined city below were together inscribed as the Champaner-Pavagadh Archaeological Park, a UNESCO World Heritage Site, in 2004.",
     "architecture": "The temple is a compact stone shrine set near the summit of the roughly eight-hundred-metre hill, reached historically by a long forest climb and, since the 1980s, by a ropeway. For centuries the dargah of the Sufi saint Sadan Shah stood directly above the Hindu sanctum, a shared structure remembered in the hill's history; a redevelopment completed in 2022 relocated the dargah to a site nearby and raised a new spire over the temple.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; a climb, so comfortable footwear helps",
     "photography": "Photography rules vary; follow posted notices at the sanctum",
     "gettingThere": "Pavagadh hill is in Panchmahal district near Halol, about 45 km from Vadodara, which has the nearest airport and railhead; a ropeway runs toward the summit"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mahakali-pavagadh.mp3",
+    "durationSec": 165
   }
 }

@@ -17,7 +17,9 @@
     "lng": 73.387
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-gujarat"],
+  "circuits": [
+    "sacred-temples-of-gujarat"
+  ],
   "sections": {
     "history": "Shamlaji sits in an ancient sacred landscape on the Meshwo river, near the early Buddhist remains of Devni Mori; loose sculptures at the site reach back to the early medieval centuries. The temple itself is usually placed as largely of the fifteenth and sixteenth centuries, though its origins may run earlier, and a firm single date and builder are not recorded. The deity is honoured as a form of Vishnu, the image carrying a Krishna-like character.",
     "architecture": "The temple is a two-storeyed stone building in the Nagara manner, its curvilinear shikhara and sculptured outer walls densely worked with figures, set within a walled compound entered through a gateway. Built of light sandstone, it is among the more ornate temples of the region, its carving earning it long renown.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress",
     "photography": "Follow posted notices near the sanctum",
     "gettingThere": "Shamlaji lies in Aravalli district (formerly Sabarkantha) off the Ahmedabad–Udaipur highway, roughly 115–130 km north of Ahmedabad, with road access via Himmatnagar or Modasa"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shamlaji.mp3",
+    "durationSec": 153
   }
 }
