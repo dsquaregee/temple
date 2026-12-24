@@ -17,7 +17,9 @@
     "lng": 75.2203
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "The Martand Sun Temple was raised in the eighth century CE, about 725 to 756, by King Lalitaditya Muktapida of the Karkota dynasty, whose reign is recorded in Kalhana's chronicle of Kashmir. Dedicated to Surya, the Sun — Martand is a name of the Sun god — it was the grandest of the ancient temples of the valley. It stands today as a celebrated ruin, a monument of national importance protected by the Archaeological Survey of India, and among the most important surviving works of early Kashmiri architecture.",
     "architecture": "The temple is laid out as a great colonnaded quadrangle — the largest in Kashmir — enclosing a central shrine and ringed by many small cells, built of local grey stone. Its architecture is the distinctive ancient Kashmiri style, with trefoil arches, fluted columns and a once-pyramidal roof, blending influences that scholars trace to Gandhara, Gupta India and the classical world. Set on an elevated plateau with wide views over the Kashmir valley and the mountains, even in ruin it conveys the grandeur of its age.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code; respectful dress appropriate to a heritage site.",
     "photography": "Generally permitted at the monument; follow ASI signage.",
     "gettingThere": "On the Mattan plateau near Anantnag, in the Kashmir valley. Nearest airport Srinagar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/martand-sun-temple.mp3",
+    "durationSec": 173
   }
 }

@@ -17,7 +17,9 @@
     "lng": 74.88
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "The shrine of Bawe Wali Mata stands within Bahu Fort, an old fortress on a rocky height above the Tawi river, opposite the city of Jammu. The fort's origins are traced in tradition to very early times; its present fabric was rebuilt in later centuries and reconstructed under the Dogra rulers in the nineteenth century, and the temple within it has long been revered. The goddess, worshipped here as Mahakali, is widely held to be the presiding deity of Jammu, the city of temples. Precise dates for the shrine are a matter of tradition.",
     "architecture": "The temple is a shrine of white marble raised on a low platform within the walls of Bahu Fort, the goddess Mahakali enshrined within. The fort stands on a plateau above the river, and the Bagh-e-Bahu gardens spread below it, so that the shrine joins devotion with one of the green and historic places of the city. The setting — the old fort, the height above the Tawi, the gardens — gives the shrine much of its character.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the fort and gardens; follow guidance at the sanctum.",
     "gettingThere": "Within Bahu Fort, a few kilometres from Jammu city centre across the Tawi. Jammu has a railway station and airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bahu-mata-jammu.mp3",
+    "durationSec": 168
   }
 }

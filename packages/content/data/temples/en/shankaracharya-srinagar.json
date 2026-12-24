@@ -17,7 +17,9 @@
     "lng": 74.843
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "The temple crowns the Shankaracharya hill, also called Gopadri, in the Zabarwan range above Srinagar, and is often spoken of as the oldest temple site in Kashmir. Its history is layered and its dating genuinely unsettled: tradition and the chronicles reach back many centuries, while scholars hold that the present superstructure, standing on a far older plinth and stair, was rebuilt much later. It is a monument protected by the Archaeological Survey of India. The classical name of the shrine is Jyeshteshwara.",
     "architecture": "The temple stands on a solid rock foundation and a high octagonal plinth, a square stone building reached by a long flight of steps, with a small, dark, circular inner chamber. Within, Shiva is worshipped as a lingam set on a basin raised on columns. The ancient Kashmiri stonework, the commanding hilltop and the sweep of view over Srinagar, the Jhelum and the Dal lake give the shrine its grandeur.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; warm layers for the hilltop.",
     "photography": "Often restricted at the summit and sanctum; follow local guidance.",
     "gettingThere": "By road up Shankaracharya hill in Srinagar, then a stair of about 240 steps. Nearest airport Srinagar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shankaracharya-srinagar.mp3",
+    "durationSec": 169
   }
 }

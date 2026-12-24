@@ -17,7 +17,9 @@
     "lng": 74.73
   },
   "unesco": false,
-  "circuits": ["temples-of-jammu-kashmir"],
+  "circuits": [
+    "temples-of-jammu-kashmir"
+  ],
   "sections": {
     "history": "Kheer Bhawani stands at the village of Tulmul in Ganderbal district, some twenty-five kilometres northeast of Srinagar, set among ancient chinar trees. The sanctity of the spring here is old — it is named in Kalhana's chronicle of Kashmir — but the present built shrine is of the early twentieth century, commonly associated with Maharaja Pratap Singh and later renovation. The goddess Ragnya Devi, worshipped over the spring, is especially revered as the kuladevi, the family deity, of the Kashmiri Pandits.",
     "architecture": "The shrine is a small temple standing within a multi-sided sacred spring, the water held in a stone basin that devotees circle in worship. The shrine is commonly described as of white marble. Around it spread the old chinar groves that shade the site. The spring and its waters, rather than any great tower, are the heart of the place.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the precinct; follow guidance at the spring and sanctum.",
     "gettingThere": "By road to Tulmul (Tullamulla) in Ganderbal, about 25 km northeast of Srinagar. Nearest airport Srinagar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kheer-bhawani.mp3",
+    "durationSec": 170
   }
 }
