@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/te/mahamaya-ratanpur.mp3",
     "durationSec": 166
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mahamaya-ratanpur.jpg",
+    "color": "#5C3A2E",
+    "alt": "మహామాయ దేవాలయం, రతన్‌పూర్",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC0) · Singhonkarnath / Wikimedia Commons (CC BY-SA 4.0) · Deven2105 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/te/mahamaya-ratanpur.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/mahamaya-ratanpur.jpg",
+    "durationSec": 182,
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC0) · Singhonkarnath / Wikimedia Commons (CC BY-SA 4.0) · Deven2105 / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

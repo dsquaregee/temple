@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/hi/bhoramdeo-kawardha.mp3",
     "durationSec": 165
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/bhoramdeo-kawardha.jpg",
+    "color": "#5C3A2E",
+    "alt": "भोरमदेव मंदिर, कवर्धा",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0) · Pankaj Oudhia / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/hi/bhoramdeo-kawardha.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/bhoramdeo-kawardha.jpg",
+    "durationSec": 148,
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0) · Pankaj Oudhia / Wikimedia Commons (CC BY-SA 3.0)"
   }
 }
