@@ -17,7 +17,9 @@
     "lng": 78.1458
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Kankhal is among the most ancient tirthas of the Haridwar region, honoured as the place of Daksha Prajapati's yagna. The present temple, dedicated to Shiva as Daksheshwar Mahadev, was built by Queen Dhankaur of the Landaura estate and completed in 1810, and was rebuilt in the twentieth century. Though the structure is comparatively recent, the sanctity of the site reaches back into the oldest layers of the tradition, and it remains a revered stop on the Haridwar pilgrimage.",
     "architecture": "The temple is built in the North Indian Nagara manner, its tower rising above a walled riverside complex near the Ganga. Within the precinct are the sanctum with its Shiva linga and a yajna kund marking the ancient sacrifice. Nearby lies the Sati Kund, the spot associated in tradition with Sati giving up her body. The complex is calm and compact, its atmosphere one of old sanctity rather than grandeur.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
     "gettingThere": "About 4 km from Haridwar centre, in Kankhal. Haridwar is a major railhead; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/daksha-mahadev-kankhal.mp3",
+    "durationSec": 187
   }
 }

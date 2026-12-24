@@ -17,7 +17,9 @@
     "lng": 78.941
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Gangotri venerates the Ganga as Bhagirathi, the name the river bears in its mountain youth, at the place held sacred as the origin of her descent to the world. The physical glacial source, Gaumukh at the snout of the Gangotri glacier, lies some nineteen kilometres further upstream; the temple marks the hallowed beginning, not the ice itself. The present white stone shrine, at about 3,100 metres, is credited to the Gorkha general Amar Singh Thapa in the eighteenth century, around the 1790s, and was later renovated under the patronage of the Jaipur royal house. It is the second stop of the Chota Char Dham.",
     "architecture": "The temple is a compact shrine of white stone standing close to the rushing Bhagirathi, its pale walls set against grey rock and snow. Near it in the river lies the Bhagirath Shila, the stone on which King Bhagirath is said to have meditated, and the submerged Shivling, a natural rock visible when the water runs low, understood as the place where Shiva received the falling river. The setting — a narrow valley of stone and glacier-fed water — is as much the shrine as the building.",
@@ -30,5 +32,9 @@
     "dressCode": "Warm clothing is essential at high altitude; modest, respectful dress for worship.",
     "photography": "Permitted around the temple and riverbank; follow the priests' guidance at the sanctum.",
     "gettingThere": "Road reaches Gangotri via Uttarkashi and Bhatwari. Nearest railheads are Rishikesh and Dehradun; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/gangotri.mp3",
+    "durationSec": 208
   }
 }

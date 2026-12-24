@@ -17,7 +17,9 @@
     "lng": 78.45
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Yamunotri marks the revered source region of the Yamuna, one of the holiest rivers of the Indian plains, and has drawn pilgrims to these high valleys for centuries. The present shrine, at roughly 3,290 metres below the peak of Kalind Parvat, has been built and rebuilt more than once after damage by snow and flood. Its construction is credited in different accounts to the rulers of Tehri Garhwal and to patrons from Jaipur, and a single builder cannot be stated with confidence. As the first stop of the Chota Char Dham — Yamunotri, Gangotri, Kedarnath and Badrinath — it opens the great Himalayan pilgrimage traditionally travelled from west to east.",
     "architecture": "The temple is a modest stone shrine suited to its severe mountain setting, rebuilt in durable form to withstand avalanche and weather rather than for ornament. Within, the goddess Yamuna is worshipped as an image of black marble. The site's wonder lies as much in its surroundings as its masonry: thermal springs break from the rock beside the temple, the most famous being Surya Kund, whose near-boiling water pilgrims use to cook rice and potatoes that are then carried away as the goddess's prasad. A rock called the Divya Shila is venerated before the shrine is entered.",
@@ -30,5 +32,9 @@
     "dressCode": "Warm layers are essential at over 3,000 metres; modest, respectful dress for worship.",
     "photography": "Permitted in the temple surroundings; follow the priests' guidance at the sanctum.",
     "gettingThere": "A six-kilometre trek from Janki Chatti, the last motorable point, reached by road via Barkot and Uttarkashi. Nearest railheads are Rishikesh and Dehradun; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/yamunotri.mp3",
+    "durationSec": 227
   }
 }

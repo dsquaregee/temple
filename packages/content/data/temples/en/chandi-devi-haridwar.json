@@ -17,7 +17,9 @@
     "lng": 78.1794
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Chandi Devi stands atop the Neel hill on the far bank of the Ganga from Haridwar, one of the three Siddha Peethas of the holy city along with Mansa Devi and Maya Devi. The present temple was built in 1929 by Suchat Singh, a ruler of Kashmir; by tradition the central image of the goddess was established far earlier, in the eighth century, by Adi Shankaracharya. The hill itself is woven into the legend of the goddess's victory over the demons, giving the modern shrine an ancient sanctity.",
     "architecture": "The temple is a compact hilltop shrine, white-walled and crowned with towers, commanding a wide view of Haridwar, the Ganga and the plains beyond. At the foot of the hill stands the Neeleshwar Mahadev temple, traditionally honoured before the ascent. The building is plain in form, its power lying in its setting on the summit and its place in the devotional landscape of the city rather than in elaborate ornament.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; leather articles are to be left aside at the shrine.",
     "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
     "gettingThere": "A trek of about 3 km from Chandighat or the Chandi Devi ropeway, a few kilometres from Har-ki-Pauri. Haridwar is a major railhead; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/chandi-devi-haridwar.mp3",
+    "durationSec": 174
   }
 }

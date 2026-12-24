@@ -17,7 +17,9 @@
     "lng": 78.341
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Neelkanth Mahadev stands on a forested ridge above Rishikesh, in a valley ringed by the peaks called Manikoot, Brahmakoot and Vishnukoot and watered by the meeting of the Pankaja and Madhumati streams. The site's sanctity is ancient, tied to the legend of Shiva and the poison of the ocean, though the present temple is of relatively recent construction and no firm founding date is documented. It has grown into one of the most visited Shiva shrines of the Rishikesh region, especially among pilgrims walking up from the Ganga below.",
     "architecture": "The temple rises as a tall tiered tower, its faces brightly painted and carved with figures, among them scenes of the churning of the ocean that give the shrine its name. The style is of the living hill-temple tradition rather than any single classical school, and the colour and sculpture stand vivid against the green forest. Within, Shiva is worshipped as a linga; the courtyard fills with pilgrims pouring water and milk in offering.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; sound footwear if walking the forest trail.",
     "photography": "Generally permitted in the precinct; follow signs and priests' guidance at the sanctum.",
     "gettingThere": "About 32 km by road from Rishikesh via the barrage, or a forest trek from Swargashram. Nearest railheads Rishikesh and Haridwar; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/neelkanth-mahadev.mp3",
+    "durationSec": 187
   }
 }

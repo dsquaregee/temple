@@ -17,7 +17,9 @@
     "lng": 78.1647
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Mansa Devi crowns the Bilwa hill overlooking Haridwar, one of the seven sacred cities of India and a great Ganga pilgrimage and Kumbh Mela centre. With Chandi Devi and Maya Devi, it is counted among the three Siddha Peethas of Haridwar, shrines held to fulfil the prayers of devotees. The founding date of the present temple is not documented, and claims of great antiquity are matters of tradition; what is certain is its long standing as one of the most frequented shrines of the city.",
     "architecture": "The temple is a hilltop shrine of modest scale, its white and coloured towers visible from the city and the river below. Within are enshrined forms of the goddess, and in the courtyard stands the sacred tree on which pilgrims tie their threads. The setting — the climb, the view over Haridwar and the sweep of the Ganga — is central to the experience of the place.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
     "gettingThere": "A stepped climb or the Mansa Devi ropeway from Haridwar, about 3 km from Har-ki-Pauri. Haridwar is a major railhead; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mansa-devi-haridwar.mp3",
+    "durationSec": 176
   }
 }
