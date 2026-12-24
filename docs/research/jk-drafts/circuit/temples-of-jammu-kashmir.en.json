@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-jammu-kashmir",
+  "locale": "en",
+  "name": "Temples of Jammu & Kashmir",
+  "nativeName": "जम्मू और कश्मीर के मंदिर",
+  "theme": "The Himalayan shrines of Jammu and the Kashmir valley",
+  "region": "Jammu and Kashmir",
+  "description": "From the temple-filled city of Jammu to the high valleys of Kashmir, this route gathers some of the most revered shrines of the western Himalaya. It joins the great pilgrimages of Mata Vaishno Devi in the Trikuta hills and the ice lingam of Amarnath with the Dogra-built Raghunath complex, the guardian goddess of Bahu Fort, the cave shrine of Shiv Khori, the ancient hilltop temple of Shankaracharya above Srinagar, the sacred spring of Kheer Bhawani, the eighth-century Sun temple of Martand and the far shrine of Sharada. It is a pilgrimage through the devotional heart of the Himalaya.",
+  "stops": [
+    "raghunath-jammu",
+    "bahu-mata-jammu",
+    "vaishno-devi-katra",
+    "shiv-khori",
+    "amarnath-cave",
+    "martand-sun-temple",
+    "shankaracharya-srinagar",
+    "kheer-bhawani",
+    "sharada-peeth-kashmir"
+  ]
+}

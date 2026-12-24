@@ -1,0 +1,34 @@
+{
+  "id": "raghunath-jammu",
+  "locale": "en",
+  "name": "Raghunath Temple, Jammu",
+  "nativeName": "रघुनाथ मंदिर",
+  "deity": "Rama (Raghunath)",
+  "tradition": "Vaishnava",
+  "period": "19th century (c. 1835–1860)",
+  "century": 19,
+  "dynasty": "Dogra (Gulab Singh, Ranbir Singh)",
+  "style": "North Indian shikhara complex",
+  "summary": "In the heart of old Jammu stands one of the largest temple complexes of northern India — the Raghunath temple, a cluster of seven shrines dedicated to Rama. Built by the Dogra rulers in the nineteenth century, its gold-spired towers and image-filled galleries make it the devotional centre of the city.",
+  "location": {
+    "city": "Jammu",
+    "state": "Jammu and Kashmir",
+    "lat": 32.7304,
+    "lng": 74.8623
+  },
+  "unesco": false,
+  "circuits": ["temples-of-jammu-kashmir"],
+  "sections": {
+    "history": "The Raghunath temple complex rises in the old city of Jammu, north of the Tawi river, and is among the largest temple complexes of northern India. It was begun under Maharaja Gulab Singh, the founder of the Dogra house, and completed under his son Maharaja Ranbir Singh in the middle decades of the nineteenth century, roughly between 1835 and 1860. Under Ranbir Singh the complex also held a Sanskrit school and a great library of thousands of manuscripts, marking it as a centre of learning as well as worship.",
+    "architecture": "The complex gathers seven shrines, each crowned with a gold-plated spire, around the main temple to Rama, whose dome is in a style recalling Sikh architecture. The inner sanctum is finished in gold leaf, and galleries and niches hold a vast number of deities — some three hundred images, many of Rama and Krishna — while painted panels depict scenes from the Ramayana, the Mahabharata and the Gita in the Jammu school of painting. Surrounding shrines honour Gayatri, Hanuman, Shiva and others.",
+    "legends": "The complex is dedicated above all to Rama, the Raghunath — the lord of the house of Raghu — and the epic of the Ramayana is its devotional heart, told in the images and paintings that fill its halls. Its wealth of deities makes it a gathering of much of the Hindu pantheon under one great roof. These are presented as devotional tradition.",
+    "festivals": "Rama Navami, the birth of Rama, is the principal festival, celebrated with great fervour; Janmashtami and Diwali are also marked. At these times the gold-spired complex in the old city fills with worshippers.",
+    "experience": "The temple stands in the busy heart of old Jammu, a city so rich in shrines it is called the city of temples. To pass through its galleries, lined with images and bright with gold leaf and painting, is to feel the devotional centre of the Dogra capital. It is busiest at Rama Navami; through the year it remains the living hub of the city's worship."
+  },
+  "visit": {
+    "timings": "Open daily, morning and evening with a midday interval.",
+    "dressCode": "Modest, respectful dress for worship.",
+    "photography": "Often restricted inside the shrines; follow local guidance.",
+    "gettingThere": "In the heart of old Jammu city, north of the Tawi. Jammu has a railway station and airport."
+  }
+}

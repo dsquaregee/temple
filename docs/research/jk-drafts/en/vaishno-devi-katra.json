@@ -1,0 +1,34 @@
+{
+  "id": "vaishno-devi-katra",
+  "locale": "en",
+  "name": "Mata Vaishno Devi",
+  "nativeName": "माता वैष्णो देवी मंदिर",
+  "deity": "Mata Vaishno Devi",
+  "tradition": "Shakta",
+  "period": "Ancient (undated founding)",
+  "century": 15,
+  "dynasty": "—",
+  "style": "Cave shrine",
+  "summary": "High in the Trikuta mountains above Katra, Mata Vaishno Devi is among the most visited shrines in all India. The goddess is worshipped not as an image but as three natural rock forms, the pindis, honouring Maha Kali, Maha Lakshmi and Maha Saraswati, reached by a long mountain pilgrimage.",
+  "location": {
+    "city": "Katra, Reasi district",
+    "state": "Jammu and Kashmir",
+    "lat": 33.0299,
+    "lng": 74.9482
+  },
+  "unesco": false,
+  "circuits": ["temples-of-jammu-kashmir"],
+  "sections": {
+    "history": "The cave shrine of Mata Vaishno Devi lies in the Trikuta hills at about 1,585 metres, some kilometres above the base town of Katra in the Jammu region. Its sanctity is ancient and its origins legendary; no founding date is documented. In modern times the pilgrimage has grown into one of the largest in the country, with millions of devotees each year, and the shrine is administered by a dedicated board established in the mid-1980s. The goddess is worshipped within the cave in the form of three natural rock heads, the pindis.",
+    "architecture": "The holiest part of the shrine is the cave itself, within which the three pindis — the natural rock forms of the goddess as Maha Kali, Maha Lakshmi and Maha Saraswati — are venerated; there is no conventional idol. Around the cave a large complex of halls, walkways and facilities has grown to serve the great numbers of pilgrims. The setting, high in the Trikuta mountains with the plains spread out below, is as much part of the shrine as any building.",
+    "legends": "Tradition tells of the goddess pursued by Bhairon Nath, whom she had warned to desist; she took refuge in the Trikuta hills and at last slew him near the cave. In his repentance, it is said, she granted that his own shrine, the Bhairon temple above the cave, should be honoured, and that a pilgrimage to her is complete only when the devotee has also visited Bhairon. These accounts are held as sacred tradition.",
+    "festivals": "The shrine is open throughout the year, but Navratri in spring and autumn is the great season, when the pilgrim numbers swell to their height. The chant of Jai Mata Di accompanies the pilgrims up the mountain path in every season.",
+    "experience": "The pilgrimage begins at Katra, from where devotees climb a path of roughly twelve to thirteen kilometres to the cave, on foot or by pony, palanquin or battery car; a helicopter service reaches part of the way. Registration is required before the climb. The ascent through the hills, the night-time lights of the path, the chant of the pilgrims and the final darshan of the pindis within the cave make the journey itself the heart of the experience. Warm clothing is needed in the colder months."
+  },
+  "visit": {
+    "timings": "Open year-round, through the day and much of the night; busiest at Navratri.",
+    "dressCode": "Modest, respectful dress; warm layers in the cold months and sound footwear for the climb.",
+    "photography": "Restricted at and near the sanctum; follow the shrine board's rules.",
+    "gettingThere": "A trek of about 12–13 km from Katra (pony, palanquin, battery car and helicopter options available); registration required. Katra has a railway station; nearest airport Jammu."
+  }
+}

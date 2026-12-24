@@ -1,0 +1,34 @@
+{
+  "id": "amarnath-cave",
+  "locale": "en",
+  "name": "Amarnath Cave Temple",
+  "nativeName": "अमरनाथ गुफा मंदिर",
+  "deity": "Shiva (Amarnath, the ice lingam)",
+  "tradition": "Shaiva",
+  "period": "Ancient (undated founding)",
+  "century": 15,
+  "dynasty": "—",
+  "style": "Himalayan cave shrine",
+  "summary": "In a Himalayan cave at nearly 3,900 metres, Shiva is worshipped at Amarnath as a lingam of ice that forms naturally each year. One of the most sacred Shiva pilgrimages, it is a strictly seasonal yatra through the high mountains, culminating around the full moon of Shravan.",
+  "location": {
+    "city": "Lidder valley, Anantnag district",
+    "state": "Jammu and Kashmir",
+    "lat": 34.2149,
+    "lng": 75.5008
+  },
+  "unesco": false,
+  "circuits": ["temples-of-jammu-kashmir"],
+  "sections": {
+    "history": "The Amarnath cave lies at about 3,888 metres at the head of the Lidder valley in the Himalaya of Kashmir, and is among the most revered of all Shiva pilgrimages. Its sanctity is ancient and its tradition legendary; no founding date is documented. The yatra is administered in modern times by a shrine board constituted in 2000. What draws the pilgrim is not a built temple but the cave itself and the ice lingam that forms within it.",
+    "architecture": "There is no constructed sanctum: the shrine is the natural cave and the lingam of ice that forms within it, a column of frozen water that devotees revere as a manifestation of Shiva. By tradition the ice lingam waxes and wanes with the moon, reaching its fullness around the Shravan full moon — a belief held as sacred rather than a measured fact; its size varies from year to year, and it may form or melt early. Two smaller ice formations beside it are honoured as Parvati and Ganesha.",
+    "legends": "The cave is honoured as the place where Shiva revealed to Parvati the amar katha, the secret of immortality. The ice lingam is understood as the self-manifest, the swayambhu form of Shiva, appearing of itself in the cold of the high cave. These accounts are held as sacred tradition.",
+    "festivals": "The pilgrimage is strictly seasonal, open for only a few weeks in the summer, roughly July to August, with the dates set each year by the lunar calendar; it culminates around Shravan Purnima, the full moon of the sacred month, close to Raksha Bandhan. Outside this window the cave is snowbound and inaccessible.",
+    "experience": "Pilgrims reach the cave by one of two mountain routes — the longer, gentler path from Pahalgam or the shorter, steeper climb from Baltal — through some of the highest country any Indian pilgrimage crosses. Advance registration and a health certificate are required, and warm clothing and fitness are essential. The austere beauty of the high valleys, the cold thin air and the sight of the ice lingam within the cave give the yatra its profound character."
+  },
+  "visit": {
+    "timings": "Open only during the annual yatra window (a few weeks, roughly July–August; dates set yearly). Snowbound and closed the rest of the year.",
+    "dressCode": "Heavy warm clothing and sound footwear; good physical fitness required for the high-altitude trek.",
+    "photography": "Follow the shrine board's rules at the cave.",
+    "gettingThere": "By trek from Pahalgam (longer route) or Baltal (shorter, steeper), with mandatory advance registration and permit. Nearest airport Srinagar."
+  }
+}
