@@ -17,7 +17,9 @@
     "lng": 77.6698
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "Mathura has been revered as Krishna's birthplace since ancient times, and a succession of temples is said to have stood here over the centuries. The present complex is a twentieth-century work: land was acquired in the 1940s and the Shri Krishna Janmabhoomi Trust was formed in 1951, with support from the industrialist Jugal Kishore Birla, to build the temples that stand today. The Keshavdeva temple was completed in the late 1950s and the larger Bhagavata Bhavan was finished by the early 1980s. The site adjoins the Shahi Idgah, and questions about the land have been the subject of long-running litigation; the temple is best approached simply as the living centre of Krishna devotion in the city of his birth.",
     "architecture": "The complex gathers several structures around the revered birthplace. The Keshavdeva temple enshrines Krishna; the Bhagavata Bhavan, a larger modern temple, houses Radha and Krishna along with other deities and is decorated with scenes from the scriptures. At the heart of the site is the Garbha Griha, a small cell-like shrine held by tradition to mark the very spot of Krishna's birth, where by the sacred story his parents Vasudeva and Devaki were imprisoned by the tyrant Kamsa. The buildings are of modern construction in a North Indian temple idiom.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is expected",
     "photography": "Phones and cameras are generally not permitted inside; cloakrooms are provided",
     "gettingThere": "In the city of Mathura, on the Delhi–Agra railway line and expressway; Mathura Junction is the main railhead, with Agra the nearest major airport"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/krishna-janmabhoomi-mathura.mp3",
+    "durationSec": 212
   }
 }

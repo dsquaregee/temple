@@ -17,7 +17,9 @@
     "lng": 83.358
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "The temple is a math, a temple and monastery together, and the chief seat of the Nath sampradaya, the order of yogis tracing to Guru Gorakhnath and his teacher Matsyendranath. The site is ancient by the tradition of the order, though the present complex is largely a rebuilding of the eighteenth to twentieth centuries. The saint's own dates are not settled — he is variously placed between the eleventh and the fourteenth centuries — and he is honoured here at his seat, where the city of Gorakhpur bears his name.",
     "architecture": "The temple stands within a large walled complex of some fifty acres in the heart of Gorakhpur, with the main shrine, galleries including a hall of the nine Nath masters, a cattle-shed and a sacred tank. The order runs allied institutions of learning and healthcare in and around the grounds. The scale and the monastic character — a working centre of the Nath tradition — set it apart from an ordinary temple.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is appropriate",
     "photography": "Photography policy varies within the complex; follow posted guidance",
     "gettingThere": "In the city of Gorakhpur, a major junction of eastern Uttar Pradesh; about 4 km from Gorakhpur railway station, with an airport nearby"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/gorakhnath-gorakhpur.mp3",
+    "durationSec": 167
   }
 }

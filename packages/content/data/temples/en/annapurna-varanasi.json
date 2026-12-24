@@ -17,7 +17,9 @@
     "lng": 82.974
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "The present temple was built around 1729 CE by the Maratha Peshwa Baji Rao I, in the precinct of the Kashi Vishwanath temple, and is today looked after by the Annapurna Math. Annapurna — 'she who is full of food' — is a form of Parvati revered as the one who feeds all beings, and her shrine beside Vishwanath expresses the belief that in Kashi none goes hungry.",
     "architecture": "Built in the Nagara style, the temple has a sanctum and a pillared porch with carved walls. It keeps two images of the goddess: a brass image for daily darshan, beside which Shiva is shown coming to her as a suppliant for food, and a golden image, seated on a lotus and holding a vessel of food and a ladle, which is shown to the public only once a year. By tradition the temple is laid out on the pattern of the Shri Yantra.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is expected",
     "photography": "Photography is generally restricted in the Vishwanath precinct; follow posted guidance",
     "gettingThere": "In the Kashi Vishwanath precinct in the old city of Varanasi; the city is served by Varanasi Junction and its airport"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/annapurna-varanasi.mp3",
+    "durationSec": 161
   }
 }

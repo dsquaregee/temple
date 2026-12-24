@@ -14,10 +14,12 @@
     "city": "Varanasi",
     "state": "Uttar Pradesh",
     "lat": 25.282,
-    "lng": 83.0
+    "lng": 83
   },
   "unesco": false,
-  "circuits": ["temples-of-uttar-pradesh"],
+  "circuits": [
+    "temples-of-uttar-pradesh"
+  ],
   "sections": {
     "history": "By tradition the temple was founded by Tulsidas, the sixteenth-century poet-saint and author of the Ramcharitmanas, at the place where he is said to have had a vision of Hanuman; the inner image is held to date from his time. The present temple structures are largely of the twentieth century, built as the southern part of the city grew around Banaras Hindu University. Hanuman is worshipped here as Sankat Mochan, facing his lord Rama.",
     "architecture": "The temple stands within a semi-wild wooded preserve on the Assi, among old trees and resident monkeys, which gives it a character quite different from the crowded lanes of the old city. The shrine holds the image of Hanuman; the setting of garden and grove is as much a part of the experience as the building itself.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress is expected",
     "photography": "Photography and phones are often restricted; follow posted guidance and security instructions",
     "gettingThere": "In southern Varanasi near Banaras Hindu University; Varanasi Junction and the airport serve the city"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/sankat-mochan-varanasi.mp3",
+    "durationSec": 167
   }
 }
