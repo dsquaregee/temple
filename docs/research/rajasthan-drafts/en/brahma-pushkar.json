@@ -1,0 +1,34 @@
+{
+  "id": "brahma-pushkar",
+  "locale": "en",
+  "name": "Jagatpita Brahma Temple, Pushkar",
+  "nativeName": "जगत्पिता ब्रह्मा मंदिर, पुष्कर",
+  "deity": "Brahma",
+  "tradition": "Hindu (Brahma)",
+  "period": "Present structure usually dated to about the 14th century, with later rebuilding; its religious origins held far older by tradition",
+  "century": 14,
+  "dynasty": "Not recorded with certainty; later additions attributed to Maharaja Jawat Raj of Ratlam",
+  "style": "North Indian temple architecture in marble and stone",
+  "summary": "On the shore of the sacred Pushkar lake stands one of the very few temples anywhere dedicated to Brahma, the creator — and by tradition the most important of them. A red spire, a swan at the gate and a four-faced image mark a shrine that pilgrims reach only after bathing at the ghats.",
+  "location": {
+    "city": "Pushkar, Ajmer district",
+    "state": "Rajasthan",
+    "lat": 26.4872,
+    "lng": 74.5542
+  },
+  "unesco": false,
+  "circuits": ["sacred-temples-of-rajasthan"],
+  "sections": {
+    "history": "Brahma, who with Vishnu and Shiva forms the Hindu triad, is almost never enshrined as a presiding deity; Pushkar is the great exception, and its temple is counted the foremost Brahma shrine in India. Tradition carries the site back to remote antiquity — a founding by the sage Vishwamitra, a renovation ascribed to Adi Shankara — but these belong to sacred memory rather than documented record. The standing temple is usually dated to about the 14th century, with later repair and additions, among them work attributed to Maharaja Jawat Raj of Ratlam; claims of a two-thousand-year age are traditional, not established.",
+    "architecture": "The temple rises on a high marble-stepped plinth above the lake, crowned by a distinctive red shikhara. A hamsa — the goose or swan that is Brahma's mount — marks the gateway, and the floor of black-and-white marble is studded with silver coins offered by devotees, many inscribed in memory of the dead. Within the sanctum the central image shows Brahma four-faced and four-armed, with his consort enshrined beside him, while a silver turtle set in the hall floor faces the shrine. Sources differ on the building's precise style and materials, but these devotional features are its signature.",
+    "legends": "The lake itself is said to have formed where Brahma let fall the petals of a lotus while subduing a demon, giving Pushkar — \"born of a flower\" — its name. The temple's uniqueness is explained by the legend of the fire sacrifice Brahma performed here: when his consort Savitri arrived too late for the rite, he completed it beside the goddess Gayatri, and the slighted Savitri cursed him never to be worshipped — relenting only so far as to allow that worship at Pushkar alone. The story is told as the reason this shore holds what almost no other place does.",
+    "festivals": "The great occasion is Kartik Purnima, the full moon of the month of Kartik (October–November), when pilgrims bathe in the lake and throng the temple; the days around it coincide with the famous Pushkar Fair, when the town fills with livestock, traders and pilgrims. Rites are also observed at every full and new moon, and the lake's fifty-two ghats draw bathers through the year.",
+    "experience": "A visit begins at the water: devotees bathe at the ghats of the Pushkar lake before climbing the marble steps to the shrine. The red tower above the water, the swan at the gate and the coin-set floor give the small temple an atmosphere unlike any other, heightened by the knowledge that one stands before a deity honoured almost nowhere else. The surrounding town, with its ghats and bazaars, keeps the unhurried rhythm of a pilgrimage place."
+  },
+  "visit": {
+    "timings": "Generally open daily from early morning until evening, with a midday break (commonly around 1:30–3:00 pm); hours shift with the season, so confirm locally",
+    "dressCode": "Modest dress is expected at this sacred bathing and temple site",
+    "photography": "Photography is generally restricted around the sanctum; follow posted notices and priests' guidance",
+    "gettingThere": "Pushkar lies in Ajmer district, about 11–14 km from Ajmer, whose junction is the nearest major railhead; Kishangarh and Jaipur are the closest airports, with good road links over the hill from Ajmer"
+  }
+}
