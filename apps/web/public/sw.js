@@ -274,7 +274,13 @@
 // video (Wikimedia, CC BY-SA) from the scoped Uttarakhand media run, synced to R2; the other 7
 // Uttarakhand temples had no qualifying CC photo and keep the placeholder + audio-only player.
 // Purge caches so returning visitors see the new hero/video.
-const VERSION = 'v99';
+// v100: new content — the 42nd circuit, Temples of Himachal Pradesh. 8 new temples in all 9 locales
+// (Naina Devi, Chintpurni, Chamunda Devi, Brijeshwari [Kangra], Baijnath [1204 CE Nagara], Bijli
+// Mahadev [Kullu], Bhimakali [Sarahan kath-kuni tower], Hidimba Devi [1553 Manali pagoda]) + the
+// temples-of-himachal-pradesh circuit and route map; the existing Jwalamukhi is cross-linked in
+// (9 stops). Catalog now 620 temples × 9 locales, 42 circuits. Purge caches so returning visitors
+// get the new pages and the updated Jwalamukhi circuit list. (Narration audio follows next.)
+const VERSION = 'v100';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
