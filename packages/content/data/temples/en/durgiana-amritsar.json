@@ -1,0 +1,34 @@
+{
+  "id": "durgiana-amritsar",
+  "locale": "en",
+  "name": "Durgiana Temple, Amritsar",
+  "nativeName": "दुर्गियाना मंदिर",
+  "deity": "Durga & Lakshmi-Narayan",
+  "tradition": "Shakta-Vaishnava",
+  "period": "Rebuilt 1921",
+  "century": 20,
+  "dynasty": "—",
+  "style": "Domed shrine amid a sacred tank",
+  "summary": "The Durgiana temple of Amritsar rises on an island in the midst of a sacred tank, its gilded dome and causeway recalling the devotional architecture of the city. Dedicated to Durga and to Lakshmi-Narayan, it is known for its ornate silver doors.",
+  "location": {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "lat": 31.6400,
+    "lng": 74.8600
+  },
+  "unesco": false,
+  "circuits": ["temples-of-haryana-punjab"],
+  "sections": {
+    "history": "The Durgiana temple is a major Hindu shrine of Amritsar, dedicated to the goddess Durga and to Lakshmi and Narayan — from which it is also called the Lakshmi-Narayan temple. The temple as it stands was rebuilt in 1921; set on an island in a sacred tank, with a gilded dome and a causeway, it follows the warm devotional architecture of the city, and is beautified with the ornate silver doors for which it is sometimes called the Silver Temple.",
+    "architecture": "The shrine stands on an island in the middle of a large sacred tank, reached by a causeway, beneath a gilded dome — the shared Punjabi idiom of the dome, the causeway and the surrounding sarovar. Within and about it are extensive marble and the celebrated engraved silver doors; shrines of Sheetala Mata and of Hanuman stand within the complex.",
+    "legends": "The temple is dedicated to Durga, the goddess, and to Lakshmi-Narayan, the lord and lady of fortune. Set in its tank like the great shrines of the city, it draws the devotion of Amritsar's pilgrims through the year. These are kept in living worship.",
+    "festivals": "Navaratri and Dussehra are the great occasions — a Langur fair spans them — and Janmashtami, Rama Navami and Diwali are kept with fervour; a festival in the monsoon month of Sawan is held for the newly wed.",
+    "experience": "To come to the Durgiana temple is to find a goddess-shrine set like a jewel in its tank, its gilded dome mirrored in the water, its silver doors worked in fine detail — the devotional architecture of Amritsar turned to the worship of Durga and Lakshmi-Narayan. It is busiest in Navaratri and at Diwali. Modest dress is expected, and the causeway crosses the still water to the shrine."
+  },
+  "visit": {
+    "timings": "Open daily, early morning to night (verify locally).",
+    "dressCode": "Modest, respectful attire; head covering appreciated.",
+    "photography": "Follow guidance within the shrine.",
+    "gettingThere": "In central Amritsar, Punjab, near Hathi Gate, within easy reach of the railway station. Nearest airport Amritsar."
+  }
+}
