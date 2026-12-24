@@ -14,10 +14,12 @@
     "city": "Dantewada",
     "state": "Chhattisgarh",
     "lat": 18.8966,
-    "lng": 81.3450
+    "lng": 81.345
   },
   "unesco": false,
-  "circuits": ["temples-of-chhattisgarh"],
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
   "sections": {
     "history": "The Danteshwari temple stands at Dantewada, at the confluence of the Dankini and Shankini rivers, built around the fourteenth century and bound to the rulers of Bastar, who traced their line to the Kakatiyas and honoured Danteshwari as their family goddess. She is the presiding deity of the whole Bastar region; parts of the temple are later rebuildings. By tradition the place is counted among the Shakti Peethas.",
     "architecture": "The temple is a stone shrine of several halls — the sanctum opening through its mandapas — set within a walled court by the river confluence, with a Garuda pillar standing at the entrance and a sculptured tower above. Within, the goddess is enshrined as a black-stone image, served in the old manner of the Bastar shrine.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, traditional attire.",
     "photography": "Restricted within the sanctum.",
     "gettingThere": "At Dantewada, about 80 km from Jagdalpur, southern Chhattisgarh. Nearest airports Jagdalpur and Raipur."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/danteshwari-dantewada.mp3",
+    "durationSec": 169
   }
 }

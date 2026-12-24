@@ -17,7 +17,9 @@
     "lng": 80.7525
   },
   "unesco": false,
-  "circuits": ["temples-of-chhattisgarh"],
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
   "sections": {
     "history": "The temple of Maa Bamleshwari crowns a hill above the town of Dongargarh in western Chhattisgarh. Its origin is held in tradition to be very old, though no founding date is documented and the present structures are much later; devotional telling ties it to kings of old who raised or restored it in gratitude to the goddess. There are two shrines — the Badi (greater) Bamleshwari atop the hill and the Chhoti (lesser) Bamleshwari in the town below.",
     "architecture": "The hilltop temple is a Nagara-style shrine, reshaped by later renovation, reached by a long flight of steps — some sixteen hundred feet above the plain — or by a ropeway, the first in the state. The lower temple stands about half a kilometre away in the town, with a pond before the complex. From the summit the view runs far over the surrounding country.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "At Dongargarh, Rajnandgaon district, on the Mumbai–Howrah main rail line; about 107 km from Raipur. Hilltop by steps or ropeway."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bamleshwari-dongargarh.mp3",
+    "durationSec": 154
   }
 }

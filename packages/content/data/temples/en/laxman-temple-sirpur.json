@@ -17,7 +17,9 @@
     "lng": 82.1848
   },
   "unesco": false,
-  "circuits": ["temples-of-chhattisgarh"],
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
   "sections": {
     "history": "The Laxman temple stands at Sirpur — ancient Sripura, a great capital of Dakshina Kosala in the early medieval age, visited by the Chinese pilgrim Xuanzang around 639. It was built in the seventh century by Queen Vasata, a Maukhari princess and widowed mother of the Panduvamshi king Mahashivagupta Balarjuna, in memory of her late husband King Harshagupta — a patronage that is well attested. Long buried, it was brought back to notice in the nineteenth century, and the wider site has since been extensively excavated.",
     "architecture": "The temple is a masterwork in carved brick, raised on a stone platform, famed as one of the earliest and finest brick temples of the land. Its glory is the ornately carved brick doorway — with the ten avatars of Vishnu, scenes of daily life and amorous couples — and its early curvilinear brick tower, remarkably advanced for its time. The sanctum doorframe is of stone; within, the lord is honoured as Lakshmana, and the lintel bears Vishnu reclining upon the serpent Shesha.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Generally permitted at the site; follow guidance.",
     "gettingThere": "At Sirpur, Mahasamund district, about 85 km from Raipur, Chhattisgarh, on the Mahanadi. Nearest railhead and airport Raipur."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/laxman-temple-sirpur.mp3",
+    "durationSec": 174
   }
 }
