@@ -17,7 +17,9 @@
     "lng": 82.1599
   },
   "unesco": false,
-  "circuits": ["temples-of-chhattisgarh"],
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
   "sections": {
     "history": "The Mahamaya temple stands at Ratanpur, once the capital of the Kalachuri (Haihaya) kings of Dakshina Kosala, whose guardian goddess she was. Tradition traces the shrine to the founding of Ratanpur in the eleventh century, with the temple as it stands of the twelfth to thirteenth century under Kalachuri patronage and a major rebuilding in 1492. The goddess is honoured here as Kosaleswari, the lady of Kosala, and counted by tradition among the Shakti Peethas.",
     "architecture": "The temple is a Nagara-style shrine facing north beside a great water tank, much rebuilt over the centuries and cared for in modern times. Within, the sanctum holds the image of the goddess; a shrine of Kal Bhairava, her guardian, stands on the approach. Nearby lie other old shrines of the former capital — the Kanti Deval and the ruined Shiva temple of the Kalachuri age.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "At Ratanpur, about 25 km from Bilaspur on the Bilaspur–Ambikapur road, Chhattisgarh. Nearest railhead Bilaspur."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mahamaya-ratanpur.mp3",
+    "durationSec": 163
   }
 }

@@ -13,11 +13,13 @@
   "location": {
     "city": "Shivrinarayan",
     "state": "Chhattisgarh",
-    "lat": 21.7300,
-    "lng": 82.5800
+    "lat": 21.73,
+    "lng": 82.58
   },
   "unesco": false,
-  "circuits": ["temples-of-chhattisgarh"],
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
   "sections": {
     "history": "Shivrinarayan is a pilgrimage town at the triveni, the meeting of the Mahanadi, Shivnath and Jonk rivers, in eastern Chhattisgarh. Its shrines — the Narayan temple foremost, with those of Keshava-Narayan and Chandrachud Mahadev — rose under the patronage of the Kalachuri kings of Ratanpur, whose inscriptions here are dated to the twelfth century; the Chandrachud Mahadev, bearing the oldest of them, may be the earliest shrine. The outer structures have been much rebuilt, but the carved stone sanctums and doorways remain of the old work.",
     "architecture": "The temples are Nagara-style works of carved stone, set in the town by the river confluence. Their sanctums and doorframes carry the old carving — the river goddesses Ganga and Yamuna, the door-guardians, and the figure of Vishnu above the lintel — beneath towers and halls renewed in later ages. The sacred bathing-place at the confluence, the Triveni Dhara, is the heart of the pilgrimage.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Generally permitted; follow guidance at the sanctum.",
     "gettingThere": "At Shivrinarayan, Janjgir-Champa district, about 64 km from Bilaspur, Chhattisgarh. Nearest railheads Janjgir-Naila and Akaltara."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shivrinarayan.mp3",
+    "durationSec": 172
   }
 }

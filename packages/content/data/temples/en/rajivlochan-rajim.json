@@ -13,11 +13,13 @@
   "location": {
     "city": "Rajim",
     "state": "Chhattisgarh",
-    "lat": 20.9640,
+    "lat": 20.964,
     "lng": 81.8775
   },
   "unesco": false,
-  "circuits": ["temples-of-chhattisgarh"],
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
   "sections": {
     "history": "The Rajivlochan temple stands at Rajim, a sacred town at the meeting of the Mahanadi, Pairi and Sondur rivers — called the Prayag of Chhattisgarh for its confluence. An early temple, it is placed by scholars around the seventh to eighth century, its founding inscription naming a king, Vilasatunga, of the Nala line; the exact date and dynasty are debated, and the temple was much renovated in later ages. It gives the town its very name.",
     "architecture": "The temple is a work of brick and stone — brick walls and tower rising from a stone base, with carved stone pillars and doorframes. Its flat-roofed hall stands on two rows of pillars, and about it are set some twelve life-size sculpted figures — Narasimha and Varaha, the river goddesses Ganga and Yamuna on their mounts, an eight-armed Durga and more. The square sanctum rises beneath a pyramidal brick tower; around it, in a panchayatana plan, stand four corner shrines of the forms of Vishnu.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Generally permitted; follow guidance at the sanctum.",
     "gettingThere": "At Rajim, about 45 km from Raipur, Chhattisgarh, at the Mahanadi–Pairi–Sondur confluence. Nearest railhead and airport Raipur."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/rajivlochan-rajim.mp3",
+    "durationSec": 168
   }
 }
