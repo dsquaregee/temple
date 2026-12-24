@@ -1,0 +1,34 @@
+{
+  "id": "dilwara-mount-abu",
+  "locale": "en",
+  "name": "Dilwara Jain Temples, Mount Abu",
+  "nativeName": "दिलवाड़ा जैन मंदिर, माउंट आबू",
+  "deity": "Jain Tirthankaras (Rishabhanatha / Adinatha and Neminatha foremost)",
+  "tradition": "Svetambara Jain",
+  "period": "Built between the 11th and 16th centuries; the two principal temples completed in 1031 and 1230",
+  "century": 11,
+  "dynasty": "Patrons under the Chaulukya (Solanki) and Vaghela courts of Gujarat",
+  "style": "Maru-Gurjara (Solanki) marble architecture",
+  "summary": "High in the hills at Mount Abu, five Jain temples of white marble are carved so finely that the stone seems almost translucent. Plain without and overwhelming within, they are among the supreme achievements of Indian temple craft.",
+  "location": {
+    "city": "Mount Abu, Sirohi district",
+    "state": "Rajasthan",
+    "lat": 24.6093,
+    "lng": 72.7231
+  },
+  "unesco": false,
+  "circuits": ["sacred-temples-of-rajasthan"],
+  "sections": {
+    "history": "The Dilwara group grew over five centuries as successive Jain patrons raised temples to the Tirthankaras. The oldest and best known, the Vimal Vasahi, was built in 1031 and dedicated to Rishabhanatha (Adinatha), the first Tirthankara, by Vimal Shah, a minister of the Chaulukya (Solanki) king Bhima I; its elephant hall was added by a descendant in the following century. The Luna Vasahi, dedicated to Neminatha, the twenty-second Tirthankara, was completed in 1230 by the brothers Vastupala and Tejpal, ministers of the Vaghela ruler Virdhaval. Three further temples — the Pittalhar, the Parshvanatha and the Mahavira Swami — were added across the fifteenth and sixteenth centuries.",
+    "architecture": "The five temples are built entirely of white marble in the Maru-Gurjara manner, their severe outer walls giving no hint of the interiors. Within, every surface — pillars, doorways, panels and above all the domed ceilings — is worked into lacework so delicate that the marble is said to let light through. The Luna Vasahi is especially celebrated: its central dome descends in concentric rings of carving, and a ring of seated Tirthankara figures and finely cut marble elephants fill the hall. It is said the carvers were paid in gold by the weight of the marble dust they removed — a story told to convey the labour, if not as sober record.",
+    "legends": "The temples are remembered as much for the devotion and wealth of their builders as for any single miracle. Vimal Shah's shrine and the later temple of Vastupala and Tejpal are held up as acts of piety that turned a minister's fortune into enduring beauty, and the tradition of the gold-for-dust payment survives as a measure of the care lavished on the stone.",
+    "festivals": "As living Jain temples, Dilwara keeps the observances of the Svetambara calendar, Mahavir Jayanti — the birth anniversary of the twenty-fourth Tirthankara — foremost among them, alongside days of fasting and worship marked by the community.",
+    "experience": "Reached from the hill station of Mount Abu, the temples ask to be entered slowly, eyes turned upward to ceilings that reward long looking. Because they remain places of worship, visitors observe strict rules on dress and conduct, and the hush within sharpens the astonishment of the carving. The cool of the hills and the restraint of the plain exteriors make the interior richness all the more striking."
+  },
+  "visit": {
+    "timings": "Opening hours commonly reserve the morning for Jain worshippers and admit other visitors from around midday until late afternoon; hours vary, so confirm at the gate",
+    "dressCode": "Modest dress covering shoulders and knees; leather items — belts, bags, footwear — must be left at the entrance, and by Jain custom menstruating women are asked not to enter",
+    "photography": "Photography inside the temples is prohibited; cameras and phones are deposited at the entrance",
+    "gettingThere": "Dilwara is about 2.5 km from Mount Abu town in Sirohi district; the nearest railhead is Abu Road (roughly 27 km), with Udaipur the closest airport"
+  }
+}

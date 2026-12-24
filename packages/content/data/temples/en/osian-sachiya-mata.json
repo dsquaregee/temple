@@ -1,0 +1,34 @@
+{
+  "id": "osian-sachiya-mata",
+  "locale": "en",
+  "name": "Sachiya Mata Temple, Osian",
+  "nativeName": "सच्चियाय माता मंदिर, ओसियां",
+  "deity": "Sachiya Mata (the Mother Goddess)",
+  "tradition": "Shakta; venerated by Hindus and Jains alike",
+  "period": "Gurjara-Pratihara temple town of the 8th–12th centuries; present Sachiya Mata shrine largely medieval",
+  "century": 12,
+  "dynasty": "Gurjara-Pratihara and later Mewar-era rebuilding",
+  "style": "Gurjara-Pratihara (Maha-Gurjara) sandstone architecture",
+  "summary": "The desert town of Osian, north of Jodhpur, holds the largest group of early Hindu and Jain temples in Rajasthan, a cradle of the Gurjara-Pratihara style. Above them rises the hilltop shrine of Sachiya Mata, reached through a climbing series of carved archways and revered by Hindus and Jains together.",
+  "location": {
+    "city": "Osian, Jodhpur district",
+    "state": "Rajasthan",
+    "lat": 26.72,
+    "lng": 72.89
+  },
+  "unesco": false,
+  "circuits": ["sacred-temples-of-rajasthan"],
+  "sections": {
+    "history": "Under the Gurjara-Pratiharas, Osian was a prosperous centre of Marwar, and between the eighth and twelfth centuries its builders raised a remarkable cluster of shrines — temples of Surya and of Harihara, and a Jain temple of Mahavira founded in the Pratihara age — making the town a cradle of the Maha-Gurjara manner of building. The Sachiya Mata temple on the hill belongs to this long tradition, its present structure medieval, with rebuilding in later centuries; the town declined after it was sacked at the close of the twelfth century. Precise dates and builders for the goddess's shrine are not firmly recorded.",
+    "architecture": "Osian's temples are of golden sandstone in the Gurjara-Pratihara style, rich in early sculpture, ornate doorways and carved toranas. The Sachiya Mata temple crowns a low hill and is approached by a flight of steps that passes beneath a succession of carved archways, each framing the climb. Around it the older shrines of the town — Surya, Harihara, the Jain Mahavira temple — show the range of an early medieval sacred centre in stone.",
+    "legends": "Sachiya Mata is honoured by both Hindu and Jain communities, and her identity is told in more than one way, linked to the fierce goddess Chamunda and to the broader Mother Goddess. A cherished tradition holds that the Jain teacher Ratnaprabhasuri revived a dying prince here, upon which the townsfolk embraced Jainism — the origin, it is said, of the Oswal community — and the once-fierce goddess became their gentle, vegetarian protector, Sachiya Mata. These accounts are carried as sacred memory.",
+    "festivals": "Navratri is the great season at the hilltop shrine, when pilgrims climb to the goddess in large numbers; the wider temple town draws visitors through the cooler months for its early architecture.",
+    "experience": "A visit joins two things at once — the devotional climb through the archways to Sachiya Mata, and a walk among some of the oldest standing temples in Rajasthan. The golden stone and the open desert light suit the early carving, and the hilltop gives a wide view over the town. Modest dress and the usual courtesies of a living shrine apply at the goddess's temple."
+  },
+  "visit": {
+    "timings": "Generally open daily from morning to evening, with a midday lull; confirm locally",
+    "dressCode": "Modest, respectful dress; footwear removed at the shrine",
+    "photography": "Photography is generally permitted around the temple town; follow notices at the goddess's sanctum",
+    "gettingThere": "Osian lies about 65 km north of Jodhpur, which has the nearest airport and main railhead, with road and rail links out into the desert"
+  }
+}
