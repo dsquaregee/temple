@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ta/pandharpur-vithoba.mp3",
     "durationSec": 244
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/pandharpur-vithoba.jpg",
+    "color": "#5C3A2E",
+    "alt": "விட்டல்-ருக்மணி கோயில், பந்தலூர்",
+    "credit": "Rahul godase / Wikimedia Commons (CC BY-SA 4.0) · A.Murali / Wikimedia Commons (CC0) · Udaykumar PR / Wikimedia Commons (CC BY 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/ta/pandharpur-vithoba.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/pandharpur-vithoba.jpg",
+    "durationSec": 229,
+    "credit": "Rahul godase / Wikimedia Commons (CC BY-SA 4.0) · A.Murali / Wikimedia Commons (CC0) · Udaykumar PR / Wikimedia Commons (CC BY 3.0)"
   }
 }

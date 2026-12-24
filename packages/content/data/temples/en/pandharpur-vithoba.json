@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/pandharpur-vithoba.mp3",
     "durationSec": 209
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/pandharpur-vithoba.jpg",
+    "color": "#5C3A2E",
+    "alt": "Vitthal-Rukmini Temple, Pandharpur",
+    "credit": "Rahul godase / Wikimedia Commons (CC BY-SA 4.0) · A.Murali / Wikimedia Commons (CC0) · Udaykumar PR / Wikimedia Commons (CC BY 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/en/v4/pandharpur-vithoba.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/pandharpur-vithoba.jpg",
+    "durationSec": 159,
+    "credit": "Rahul godase / Wikimedia Commons (CC BY-SA 4.0) · A.Murali / Wikimedia Commons (CC0) · Udaykumar PR / Wikimedia Commons (CC BY 3.0)"
   }
 }

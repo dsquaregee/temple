@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/te/pandharpur-vithoba.mp3",
     "durationSec": 211
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/pandharpur-vithoba.jpg",
+    "color": "#5C3A2E",
+    "alt": "విఠల్-రుక్మిణి దేవాలయం, పండర్పూర్",
+    "credit": "Rahul godase / Wikimedia Commons (CC BY-SA 4.0) · A.Murali / Wikimedia Commons (CC0) · Udaykumar PR / Wikimedia Commons (CC BY 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/te/pandharpur-vithoba.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/pandharpur-vithoba.jpg",
+    "durationSec": 231,
+    "credit": "Rahul godase / Wikimedia Commons (CC BY-SA 4.0) · A.Murali / Wikimedia Commons (CC0) · Udaykumar PR / Wikimedia Commons (CC BY 3.0)"
   }
 }
