@@ -13,11 +13,13 @@
   "location": {
     "city": "Batala",
     "state": "Punjab",
-    "lat": 31.7800,
-    "lng": 75.1900
+    "lat": 31.78,
+    "lng": 75.19
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "Achaleshwar Dham — also called Achal Sahib — stands at Achal near Batala, in Gurdaspur district. It is an old pilgrimage centre honouring Kartikeya, the son of Shiva and Parvati, worshipped here as Achalji, with Shiva; the name Achaleshwar means the immovable Lord. Its antiquity is traditional, reaching in devotional telling to the ages of old; the present structures are of later date, and no firm founding date is documented.",
     "architecture": "The temple stands about a sacred tank, where pilgrims take the ritual dip, with shrines of Shiva and of Kartikeya. Much renewed over time, it keeps the plain form of a pilgrimage shrine, the tank and the sanctuaries its heart rather than carved grandeur.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "At Achal, near Batala, Gurdaspur district, Punjab. Nearest railhead Batala Junction; nearest airport Amritsar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/achaleshwar-batala.mp3",
+    "durationSec": 137
   }
 }

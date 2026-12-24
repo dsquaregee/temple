@@ -13,11 +13,13 @@
   "location": {
     "city": "Amritsar",
     "state": "Punjab",
-    "lat": 31.6340,
-    "lng": 74.7480
+    "lat": 31.634,
+    "lng": 74.748
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "Ram Tirath — officially the Bhagwan Valmiki Tirath Sthal — lies some twelve kilometres west of Amritsar. By tradition it is the place of the ashram of the sage-poet Valmiki, author of the Ramayana; a pilgrimage of long standing, its monumental complex was raised anew and inaugurated in 2016, built around the ancient sacred tank at its heart. The sanctity is held to reach back to the age of the Ramayana, kept as sacred tradition rather than dated history.",
     "architecture": "The complex is built around a great sacred tank, the sarovar, with a path of circumambulation and a bridge across the water; at its centre stands a tall gilded image of Valmiki. About it are a great hall for the devout, a library, a museum and the broad ground of the fair.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Generally permitted in the grounds; follow guidance.",
     "gettingThere": "About 12 km west of Amritsar, Punjab, on the Chogawan road. Amritsar is the nearest city, railhead and airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ram-tirath-amritsar.mp3",
+    "durationSec": 156
   }
 }
