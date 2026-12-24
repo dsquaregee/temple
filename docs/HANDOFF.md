@@ -3,17 +3,29 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-24 (f).
+conversation. Last updated: 2026-12-24 (g).
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 668 temples × 9 locales, 48 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 676 temples × 9 locales, 49 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v116** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v119** (→ bump on audio/media).
+- **Sacred Temples of Maharashtra circuit added & live (49th circuit, 2026-12-24).** Maharashtra was
+  heavily under-represented (its 13 temples were almost all the Ashtavinayaka Ganesha set + 3 Jyotirlingas).
+  This adds 8 new temples in all 9 locales + the `sacred-temples-of-maharashtra` circuit (overview + route
+  map at `/yatra/sacred-temples-of-maharashtra/`), no cross-links: **Pandharpur Vithoba** (Varkari heart,
+  firm 1273-77 build, not the dubious Vishnuvardhana claim); **Tulja Bhavani** (Tuljapur — Shivaji-kuldevi
+  & Bhavani-sword as tradition, "3.5 peethas" as tradition); **Saptashrungi** (Vani — 18-armed swayambhu
+  rock murti, NOT 8); **Khandoba** (Jejuri — folk Shaiva, bhandara/golden-hill); **Shani Shingnapur**
+  (open-air swayambhu, doorless-village tradition, strictly devotional — no entry-dispute framing);
+  **Shirdi Sai** (firm 1918/1954 dates, teachings as tradition, revered across faiths); **Siddhivinayak
+  Mumbai** (Prabhadevi, 1801/1990s, right-trunk murti); **Aundha Nagnath** (13th-c Yadava Hemadpanti,
+  Nageshwar-Jyotirlinga identity hedged as ONE contested tradition — Dwarka the common default). Validate
+  676×9/49, QA 0/0, tests pass. All 8 narrated in all 8 locales (SW **v119**).
 - **Temples of Haryana & Punjab circuit added & live (48th circuit, 2026-12-24).** Both states were
   zero-coverage; this completes the north-Indian mainland gap. 8 new temples in all 9 locales + the
   `temples-of-haryana-punjab` circuit (overview + route map at `/yatra/temples-of-haryana-punjab/`),
