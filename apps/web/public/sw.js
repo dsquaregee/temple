@@ -250,7 +250,14 @@
 // CC BY-SA) from the scoped MP media run and it is synced to R2; the other 7 MP temples had no
 // qualifying CC photo and keep the placeholder + audio-only player. Purge caches so returning
 // visitors see the new hero.
-const VERSION = 'v94';
+// v95: new content — the 40th circuit, Temples of Uttar Pradesh. 8 new temples in all 9 locales
+// (Krishna Janmabhoomi [Mathura], Ram Mandir [Ayodhya], Banke Bihari + Govind Dev [Vrindavan],
+// Sankat Mochan + Annapurna [Varanasi], Gorakhnath [Gorakhpur], Vindhyavasini [Vindhyachal]) +
+// the temples-of-uttar-pradesh circuit and route map; the existing Kashi Vishwanath, Vishalakshi
+// and Madhaveswari (Prayag) are cross-linked in (11 stops). Catalog now 604 temples × 9 locales,
+// 40 circuits. Purge caches so returning visitors get the new pages and the updated Kashi/Prayag
+// circuit lists. (Narration audio follows next.)
+const VERSION = 'v95';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

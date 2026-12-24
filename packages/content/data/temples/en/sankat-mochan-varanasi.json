@@ -1,0 +1,34 @@
+{
+  "id": "sankat-mochan-varanasi",
+  "locale": "en",
+  "name": "Sankat Mochan Hanuman Temple, Varanasi",
+  "nativeName": "संकट मोचन हनुमान मंदिर, वाराणसी",
+  "deity": "Hanuman (Sankat Mochan)",
+  "tradition": "Hindu (Vaishnava; Hanuman and Rama devotion)",
+  "period": "By tradition founded by the saint-poet Tulsidas in the sixteenth century; the present structure is of the twentieth century",
+  "century": 16,
+  "dynasty": "Founded by tradition by Tulsidas; present structure modern",
+  "style": "Temple set in a wooded garden preserve",
+  "summary": "Sankat Mochan — 'the reliever of troubles' — is one of Varanasi's most beloved temples, dedicated to Hanuman and linked by tradition to the saint-poet Tulsidas. Set in a wooded garden on the Assi, it is thronged on Tuesdays and Saturdays and famed for its annual festival of classical music.",
+  "location": {
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "lat": 25.282,
+    "lng": 83.0
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "By tradition the temple was founded by Tulsidas, the sixteenth-century poet-saint and author of the Ramcharitmanas, at the place where he is said to have had a vision of Hanuman; the inner image is held to date from his time. The present temple structures are largely of the twentieth century, built as the southern part of the city grew around Banaras Hindu University. Hanuman is worshipped here as Sankat Mochan, facing his lord Rama.",
+    "architecture": "The temple stands within a semi-wild wooded preserve on the Assi, among old trees and resident monkeys, which gives it a character quite different from the crowded lanes of the old city. The shrine holds the image of Hanuman; the setting of garden and grove is as much a part of the experience as the building itself.",
+    "legends": "The founding story ties the temple to Tulsidas and his devotion to Rama and Hanuman — a tradition first set down a little over a century after the saint's lifetime, and cherished as the temple's origin. Hanuman, the tireless servant and the dispeller of distress, is appealed to here by name as the one who relieves his devotees' troubles.",
+    "festivals": "Hanuman Jayanti is the chief festival. The temple is also known for the Sankat Mochan Sangeet Samaroh, a celebrated festival of Hindustani classical music and dance held each year around Hanuman Jayanti, at which leading artists perform without fee. Tuesdays and Saturdays, sacred to Hanuman, bring the largest weekly crowds.",
+    "experience": "The wooded setting makes Sankat Mochan a calmer, greener place of worship than many in Varanasi, though it fills on Tuesdays and Saturdays and during its music festival. Security is tight — the temple was among the places struck in the 2006 bombings in the city, and worship resumed at once — and phones and cameras are often restricted. Devotees come for a quiet word with Hanuman as much as for grand ritual."
+  },
+  "visit": {
+    "timings": "Open daily from early morning until night, with a midday break; confirm current timings locally",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Photography and phones are often restricted; follow posted guidance and security instructions",
+    "gettingThere": "In southern Varanasi near Banaras Hindu University; Varanasi Junction and the airport serve the city"
+  }
+}
