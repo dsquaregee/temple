@@ -359,7 +359,11 @@
 // v120: narration audio generated for the 8 Sacred Temples of Maharashtra in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia text-only.)
 // Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v120';
+// v121: real Creative-Commons hero photos + Ken Burns videos landed for 2 of the 8 Maharashtra temples
+// (pandharpur-vithoba, aundha-nagnath) and synced to R2 — their pages now show a photo and video. The
+// other 6 keep the honest placeholder gopuram SVG (no qualifying CC photo — the external media ceiling).
+// Purge caches for the new media.
+const VERSION = 'v121';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

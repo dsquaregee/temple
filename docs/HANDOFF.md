@@ -3,7 +3,7 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-24 (g).
+conversation. Last updated: 2026-12-24 (h).
 
 ## TL;DR — where things stand
 
@@ -25,7 +25,9 @@ conversation. Last updated: 2026-12-24 (g).
   **Shirdi Sai** (firm 1918/1954 dates, teachings as tradition, revered across faiths); **Siddhivinayak
   Mumbai** (Prabhadevi, 1801/1990s, right-trunk murti); **Aundha Nagnath** (13th-c Yadava Hemadpanti,
   Nageshwar-Jyotirlinga identity hedged as ONE contested tradition — Dwarka the common default). Validate
-  676×9/49, QA 0/0, tests pass. All 8 narrated in all 8 locales (SW **v119**).
+  676×9/49, QA 0/0, tests pass. All 8 narrated in all 8 locales (SW **v121**). Real CC hero photos +
+  Ken Burns videos landed for 2 (pandharpur-vithoba, aundha-nagnath); the other 6 keep the honest
+  placeholder — the external media ceiling.
 - **Temples of Haryana & Punjab circuit added & live (48th circuit, 2026-12-24).** Both states were
   zero-coverage; this completes the north-Indian mainland gap. 8 new temples in all 9 locales + the
   `temples-of-haryana-punjab` circuit (overview + route map at `/yatra/temples-of-haryana-punjab/`),
