@@ -323,7 +323,10 @@
 // Basukinath, Jagannath/Ranchi, Deori) + the temples-of-bihar-jharkhand circuit (overview + route
 // map), with Mangala Gauri (Gaya) and Baidyanath (Deoghar) cross-linked (10 stops). Catalog now
 // 652 temples × 9 locales, 46 circuits. Purge caches so returning visitors get the new pages.
-const VERSION = 'v110';
+// v111: narration audio generated for the 8 Temples of Bihar & Jharkhand in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
+// text-only.) Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v111';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
