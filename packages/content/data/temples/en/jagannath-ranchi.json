@@ -17,7 +17,9 @@
     "lng": 85.2817
   },
   "unesco": false,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "The Jagannath temple of Ranchi crowns a small hill at Jagannathpur, built in 1691 by Thakur Ani Nath Shahdeo, the ruler of Barkagarh, in the likeness of the great temple of Puri. Its main tower fell in 1990 and was rebuilt and reopened soon after, the worship continuing unbroken. From its first years it has held its own Rath Yatra, the chariot festival that is the foremost celebration of the city.",
     "architecture": "The temple follows the Kalinga or Odishan style of Puri on a smaller scale — a tall curvilinear deul rising above its sanctum, set on a hillock reached by a flight of steps and a motorable road. Within, the worship is of Jagannath in the Puri manner, the lord served with his companions as at the great coastal shrine on which the temple is modelled.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Generally permitted in the grounds; follow guidance at the sanctum.",
     "gettingThere": "At Jagannathpur, near Dhurwa in south-west Ranchi, Jharkhand, about 10 km from the centre. Ranchi has a railway station and an airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/jagannath-ranchi.mp3",
+    "durationSec": 147
   }
 }

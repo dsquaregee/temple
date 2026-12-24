@@ -17,7 +17,9 @@
     "lng": 87.1525
   },
   "unesco": false,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "Basukinath — Baba Basukinath Dham — is a revered Shiva temple at Jarmundi in Dumka district, long bound in devotion to Baidyanath Dham at Deoghar some distance away. By established custom the pilgrim worships first at Baidyanath and then at Basukinath, and the journey is held complete only when the water-offering has been made here. The site is old in tradition, its present structures of later date.",
     "architecture": "The temple stands in a complex of many shrines in the Nagara manner, the chief of them the sanctum of Shiva as Basukinath. Facing it across the way is the shrine of Parvati — and by a cherished evening custom the doorways are left clear, that the divine couple, so devotion holds, may meet. A sacred tank, the Van Ganga, lies nearby.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted at the sanctum; follow guidance.",
     "gettingThere": "At Basukinath, Jarmundi, Dumka district, Jharkhand, on the Dumka–Deoghar road, about 24 km from Deoghar. Nearest railheads Jasidih/Deoghar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/basukinath-jharkhand.mp3",
+    "durationSec": 152
   }
 }

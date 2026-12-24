@@ -17,7 +17,9 @@
     "lng": 85.6828
   },
   "unesco": false,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "The Deori temple stands near Tamar, some way south-east of Ranchi, enshrining Maa Dewri — a sixteen-armed form of the goddess, identified with Durga, in a stone image. The shrine is locally held to be very old, though its exact age is not documented; what is distinctive is its living worship, in which tribal and Hindu Brahmanical traditions meet, served by both a Pahan, the tribal priest, and a Brahmin. In recent years its following has grown greatly and its management passed to a committee.",
     "architecture": "The temple is built of interlocking stones set without mortar — a dry-stone shrine on a raised platform — enshrining the sixteen-armed goddess, who bears bow, shield and flower among her hands. A compound and renovation are of recent date; the stone sanctum and its image are the heart of the place.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "Near Tamar, about 60 km from Ranchi on the Ranchi–Jamshedpur road, Jharkhand. Nearest city Ranchi, with rail and air connections."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/deori-mandir-ranchi.mp3",
+    "durationSec": 156
   }
 }

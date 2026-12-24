@@ -17,7 +17,9 @@
     "lng": 83.5647
   },
   "unesco": false,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "The Mundeshwari temple stands on Mundeshwari hill in Kaimur district, western Bihar, and is among the oldest stone temples of the region — by some accounts one of the oldest functioning temples in the land, though its exact age is debated. An inscription found at the site has been read variously, and the temple is generally dated by its surviving art to about the sixth or seventh century; it has been protected by the Archaeological Survey since the early twentieth century. It is a joint shrine of the goddess Mundeshwari and of Shiva.",
     "architecture": "The temple is built on an unusual octagonal plan in stone, counted among the earliest Nagara-style works of Bihar. Its original tower is lost, a later roof standing in its place, but its carved doorways — with their guardian figures and the river goddesses Ganga and Yamuna — survive. In the sanctum stands a four-faced chaturmukha Shiva lingam, with an image of the goddess Mundeshwari as the ten-armed slayer of the buffalo-demon nearby.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Often restricted at the sanctum; follow guidance.",
     "gettingThere": "On Mundeshwari hill, Kaimur district, western Bihar, reached by road near Bhabua/Mohania. Nearest railhead Bhabua Road; nearest airports Varanasi/Gaya."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mundeshwari-bihar.mp3",
+    "durationSec": 173
   }
 }

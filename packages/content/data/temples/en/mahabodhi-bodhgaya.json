@@ -17,7 +17,9 @@
     "lng": 84.9914
   },
   "unesco": true,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "The Mahabodhi Temple stands at Bodh Gaya, the place where, by the Buddhist tradition, Prince Siddhartha attained enlightenment beneath the Bodhi tree and became the Buddha. A first shrine here is traced to the Emperor Ashoka in the third century before the common era; the great temple that stands today is largely of the Gupta age, the fifth to sixth century, and was extensively restored in the nineteenth century. It is a UNESCO World Heritage Site, inscribed in 2002, and the foremost place of Buddhist pilgrimage. It is held in reverence by Hindus as well, who honour the Buddha among the forms of the divine.",
     "architecture": "The temple is a great work in brick — among the earliest and grandest brick temples of the land — its tall, straight-sided tower rising in a pyramid some fifty-five metres high, with a smaller tower at each of its four corners. Within is a gilded image of the Buddha. The wider precinct holds the Bodhi tree, grown from the lineage of the original; the Vajrasana or Diamond Throne, a sandstone seat set here in Ashoka's time; a lotus tank; and many votive stupas left by pilgrims over the centuries.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress; footwear removed within the precinct; quiet conduct.",
     "photography": "Permitted in the grounds; follow posted guidance near the sanctum.",
     "gettingThere": "At Bodh Gaya, about 15 km from Gaya, Bihar. Gaya has a railway junction and an international airport serving pilgrims."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mahabodhi-bodhgaya.mp3",
+    "durationSec": 183
   }
 }

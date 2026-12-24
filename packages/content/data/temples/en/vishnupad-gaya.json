@@ -17,7 +17,9 @@
     "lng": 85.0092
   },
   "unesco": false,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "The Vishnupad temple rises on the bank of the Falgu (Phalgu) river at Gaya, an ancient place of pilgrimage. Its sanctum is built around a footprint of Vishnu set in a block of stone — the sign, by tradition, of the god's presence here. The present temple was raised in 1787 by Rani Ahilyabai Holkar of Indore, the Maratha queen whose piety rebuilt shrines across the land; the age of worship at the site is far older, though no firm founding date survives.",
     "architecture": "The temple is an octagonal shrine of dark stone, its tall shikhara rising some thirty metres, built of close-fitting blocks clamped with iron and crowned with a gilded finial. Within, the footprint of Vishnu lies in a silver-plated basin, ringed by rows of carved pillars. The whole stands east-facing above the riverbank, among the ghats where pilgrims gather.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted within the sanctum; follow guidance.",
     "gettingThere": "On the Falgu riverbank in Gaya city, Bihar. Gaya has a railway junction and an airport; the temple is central to the city."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/vishnupad-gaya.mp3",
+    "durationSec": 163
   }
 }
