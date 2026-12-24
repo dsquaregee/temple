@@ -341,7 +341,11 @@
 // mahamaya-ratanpur (Wikimedia CC) and synced to R2 — their pages now show a photo and video. The
 // other 6 Chhattisgarh temples keep the honest placeholder (no qualifying CC photo — the external
 // media ceiling). Purge caches for the new media.
-const VERSION = 'v115';
+// v116: Temples of Haryana & Punjab added (48th circuit) — 8 new temples in all 9 locales
+// (Sthaneshwar & Bhadrakali/Kurukshetra, Mansa Devi/Panchkula, Sheetla Mata/Gurugram, Durgiana/Amritsar,
+// Devi Talab/Jalandhar, Ram Tirath, Achaleshwar/Batala) + the temples-of-haryana-punjab circuit
+// (overview + route map). Catalog now 668 temples × 9 locales, 48 circuits. Purge caches for the new pages.
+const VERSION = 'v116';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
