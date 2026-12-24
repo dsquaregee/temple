@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ta/raghunath-jammu.mp3",
     "durationSec": 197
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/raghunath-jammu.jpg",
+    "color": "#5C3A2E",
+    "alt": "ரகுநாத் கோயில், ஜம்மு",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

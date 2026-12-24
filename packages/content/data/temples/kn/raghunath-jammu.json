@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/kn/raghunath-jammu.mp3",
     "durationSec": 175
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/raghunath-jammu.jpg",
+    "color": "#5C3A2E",
+    "alt": "ರಘುನಾಥ ದೇವಾಲಯ, ಜಮ್ಮು",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

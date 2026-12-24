@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/hi/raghunath-jammu.mp3",
     "durationSec": 169
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/raghunath-jammu.jpg",
+    "color": "#5C3A2E",
+    "alt": "रघुनाथ मंदिर, जम्मू",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
