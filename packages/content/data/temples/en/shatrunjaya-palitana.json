@@ -17,7 +17,9 @@
     "lng": 71.794
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-gujarat"],
+  "circuits": [
+    "sacred-temples-of-gujarat"
+  ],
   "sections": {
     "history": "Shatrunjaya has been built up over the better part of a thousand years, its temples raised, destroyed and raised again by generations of Jain patrons; the surviving fabric runs from about the eleventh and twelfth centuries, but most of what stands today dates from the sixteenth century and later, after earlier losses. The chief shrine is the temple of Adishwar — Rishabhanatha, the first Tirthankara. The great complex has long been cared for by the Anandji Kalyanji Trust.",
     "architecture": "The temples are of white marble in the Maru-Gurjara manner, their Nagara spires clustered within nine walled enclosures, the tuks, spread across two ridges of the hill. A long stone stairway of some three and a half thousand steps climbs from Palitana at the foot to the summit shrines. The effect from the top — a city of marble temples against the sky — is among the most striking in Jain India.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress; by Jain custom leather items are not carried on the hill",
     "photography": "Photography is restricted and generally not permitted inside the shrines; follow posted notices",
     "gettingThere": "Palitana town lies at the foot of the hill, about 50 km south-west of Bhavnagar, which has the nearest airport and main railhead"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shatrunjaya-palitana.mp3",
+    "durationSec": 172
   }
 }

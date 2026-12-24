@@ -17,7 +17,9 @@
     "lng": 72.1327
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-gujarat"],
+  "circuits": [
+    "sacred-temples-of-gujarat"
+  ],
   "sections": {
     "history": "The temple was raised under Bhima I of the Chaulukya (Solanki) dynasty in the early-to-mid eleventh century, with its detached dance hall and gateways added somewhat later, in the reign of Karna. A date equivalent to 1026–27 is carved on a wall of the shrine, but it is incised upside down, and scholars generally read it as marking a destruction and repair — perhaps tied to the invasions of the early eleventh century — rather than the building's completion. Worship ceased long ago; the original sun image and the main spire do not survive, and the temple is now a protected monument of the Archaeological Survey.",
     "architecture": "Built of sandstone in the Maru-Gurjara manner and aligned to the east, the temple unfolds in three parts along a single axis. First comes the Suryakund, a great rectangular stepped tank, its terraces set with scores of miniature shrines; then the Sabhamandapa, a detached pillared hall whose carving covers every surface, entered through a carved torana; and finally the Gudhamandapa, the shrine hall and sanctum. It is often said the temple was laid out so that the rising sun would light the inner sanctum at the equinoxes — a claim repeated for centuries, though the lost sanctum image makes it hard to confirm.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code as it is a monument, but modest clothing suits a place once sacred",
     "photography": "Personal photography is generally permitted in the grounds; a separate fee may apply for video",
     "gettingThere": "Modhera is in Mehsana district, about 25 km from Mehsana and roughly 100 km from Ahmedabad, which has the nearest airport, with good road connections"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/modhera-sun-temple.mp3",
+    "durationSec": 194
   }
 }

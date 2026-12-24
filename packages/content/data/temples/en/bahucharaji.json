@@ -17,7 +17,9 @@
     "lng": 72.043
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-gujarat"],
+  "circuits": [
+    "sacred-temples-of-gujarat"
+  ],
   "sections": {
     "history": "Worship of Bahuchara Mata at this site is far older than the standing temple, carried in inscriptions and tradition over several centuries. The main temple is attributed to Manajirao Gaekwad of the Maratha house of Baroda, built in the late eighteenth century — the exact year is given variously around 1779 to 1783 — reportedly in thanks for a cure. The shrine is counted, by long tradition, among the most revered Devi seats of Gujarat alongside Ambaji and Mahakali of Pavagadh.",
     "architecture": "The temple is a walled complex rather than a single tall shrine, its devotion gathered at three sanctums of tradition — the original seat, a middle shrine, and the main temple, which houses the sacred yantra of the goddess. The scale is modest, the significance great, the compound busy with pilgrims and offerings.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress",
     "photography": "Follow posted notices near the sanctum",
     "gettingThere": "Becharaji is in Mehsana district, about 35 km west of Mehsana and roughly 80 km from Ahmedabad, which has the nearest airport, with road and rail access"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bahucharaji.mp3",
+    "durationSec": 161
   }
 }
