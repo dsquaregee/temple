@@ -17,7 +17,9 @@
     "lng": 79.9197
   },
   "unesco": true,
-  "circuits": ["temples-of-madhya-pradesh"],
+  "circuits": [
+    "temples-of-madhya-pradesh"
+  ],
   "sections": {
     "history": "Kandariya Mahadeva belongs to the Khajuraho group raised by the Chandela dynasty between roughly the late ninth and the mid eleventh centuries. It is generally placed in the first half of the eleventh century, in or around the reign of Vidyadhara, one of the most powerful Chandela kings; an inscription on a hall pilaster names a builder read as the king himself. It is the grandest expression of a style the dynasty had been developing for a century. The Western Group, in which it stands, was inscribed on the UNESCO World Heritage List in 1986.",
     "architecture": "Built of sandstone in the fully evolved Nagara manner, the temple rises on a shared high platform and reaches about thirty-one metres. Its sanctum holds a Shiva lingam, approached through the classic sequence of entrance porch, hall, great hall and vestibule. The temple is famous above all for its superstructure: the central tower is clustered with scores of miniature replica spires — commonly counted as eighty-four — so that the whole seems to swell upward like a mountain range. The walls carry several bands of sculpture: gods and goddesses, celestial women, musicians and, among them, the intertwined couples for which Khajuraho is popularly known. These erotic figures are a minority of a vast programme, and their meaning is debated by scholars.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code at the monument, though modest clothing suits a sacred place",
     "photography": "Still photography is generally permitted in the grounds; tripods or commercial shoots may require permission",
     "gettingThere": "Khajuraho town has its own airport and railway station and lies in Chhatarpur district; the Western Group is in the town itself"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kandariya-mahadeva-khajuraho.mp3",
+    "durationSec": 200
   }
 }

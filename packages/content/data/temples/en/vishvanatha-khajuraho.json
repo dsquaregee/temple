@@ -17,7 +17,9 @@
     "lng": 79.9225
   },
   "unesco": true,
-  "circuits": ["temples-of-madhya-pradesh"],
+  "circuits": [
+    "temples-of-madhya-pradesh"
+  ],
   "sections": {
     "history": "Vishvanatha is one of the mature temples of the Khajuraho Western Group, associated by an inscription with the Chandela king Dhanga and generally placed around 1002 CE, though a reading of 999 CE also exists. The inscription is a panegyric to Dhanga, re-engraved by a descendant in a later century, and it records the installation of two lingas — one of emerald, long lost, and one of stone, which survives. Scholars have noted that the inscribed temple cannot be matched to this building with complete certainty, so the record is best described as associated with the temple rather than as a plain dedication stone. The Western Group was inscribed by UNESCO in 1986.",
     "architecture": "Built of sandstone and facing east, Vishvanatha was laid out as a panchayatana, though only two of its four subsidiary shrines survive. The shrine holds a Shiva lingam and is reached through the full sequence of porch, hall, great hall and vestibule, crowned by a tower clustered with miniature spires. Its proportions and plan place it close to the later and grander Kandariya Mahadeva, and it is often studied as a step toward that masterpiece. The stairway is guarded on one side by lions and on the other by elephants. Facing the shrine from the east stands a detached pavilion sheltering a large seated Nandi, Shiva's bull, about two metres high.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code at the monument, though modest clothing suits a sacred place",
     "photography": "Still photography is generally permitted in the grounds; tripods or commercial shoots may require permission",
     "gettingThere": "Khajuraho town has its own airport and railway station and lies in Chhatarpur district; the Western Group is in the town itself"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/vishvanatha-khajuraho.mp3",
+    "durationSec": 198
   }
 }
