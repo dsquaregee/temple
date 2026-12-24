@@ -219,7 +219,12 @@
 // hero SVGs — so /heroes/<id>.svg was 404ing and those heroes rendered as a flat colour block
 // instead of the gopuram silhouette. gen:heroes regenerated and all 572 are now committed.
 // Purge caches so returning visitors get the restored placeholders and the new hero.
-const VERSION = 'v87';
+// v88: new content — the 37th circuit, Sacred Temples of Rajasthan. 8 new temples in all 9
+// locales (Brahma Pushkar, Dilwara, Ranakpur, Shrinathji Nathdwara, Eklingji, Karni Mata
+// Deshnoke, Osian Sachiya Mata, Govind Dev Ji Jaipur) + the sacred-temples-of-rajasthan
+// circuit page and route map. Catalog now 580 temples × 9 locales, 37 circuits. Purge caches
+// so returning visitors get the new pages. (Narration audio follows next.)
+const VERSION = 'v88';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
