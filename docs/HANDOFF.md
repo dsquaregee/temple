@@ -10,10 +10,25 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 612 temples × 9 locales, 41 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 620 temples × 9 locales, 42 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v97**.
+  (~212/locale — the external photo ceiling). Service worker is at **v100**.
+- **Temples of Himachal Pradesh circuit added & live (42nd circuit, 2026-12-24).** Himachal had
+  only 1 temple (Jwalamukhi). This adds 8 new temples in all 9 locales + the
+  `temples-of-himachal-pradesh` circuit (overview + route map at `/yatra/temples-of-himachal-pradesh/`),
+  with the existing **Jwalamukhi** cross-linked in → 9 stops: the hill **Shakti Peethas** — **Naina
+  Devi** (Bilaspur), **Chintpurni** (Una), **Brijeshwari** (Kangra/Nagarkot) and **Chamunda Devi**
+  (Kangra) — plus **Baijnath** (the inscription-dated **1204 CE** Nagara Shiva temple, ASI), **Bijli
+  Mahadev** (the lightning shrine above Kullu), and the two great timber temples **Bhimakali** (Sarahan,
+  kath-kuni towers) and **Hidimba Devi** (Manali, the 1553 cedar-wood pagoda). Contested/undated
+  material handled per the research flags: Baijnath's **Jyotirlinga** identity framed as contested
+  (Deoghar, Jharkhand named as the principal Vaidyanath), Sati body-part traditions left as tradition,
+  Brijeshwari's medieval raids (Ghazni etc.) + 1905 earthquake stated factually and briefly, and the
+  Naina Devi / Chintpurni / Bijli Mahadev / Bhimakali founding dates not asserted. One real CC hero/
+  video landed (**Mansa Devi**, from the prior Uttarakhand run); Himachal media covered by the next
+  scoped run. Machine-translated (8 locales) + native-translated circuit; QA 0/0. Drafts:
+  `docs/research/himachal-drafts/en/`.
 - **Temples of Uttarakhand circuit added & live (41st circuit, 2026-12-24).** Uttarakhand — Dev
   Bhoomi, the Himalayan land of the gods — had only 6 temples (mostly as divya-desam/jyotirlinga
   entries) and no circuit. This adds 8 new temples in all 9 locales + the `temples-of-uttarakhand`
