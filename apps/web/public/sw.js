@@ -356,7 +356,10 @@
 // (Pandharpur Vithoba, Tuljapur Bhavani, Saptashrungi/Vani, Khandoba/Jejuri, Shani Shingnapur,
 // Shirdi Sai, Siddhivinayak/Mumbai, Aundha Nagnath) + the sacred-temples-of-maharashtra circuit
 // (overview + route map). Catalog now 676 temples × 9 locales, 49 circuits. Purge caches for new pages.
-const VERSION = 'v119';
+// v120: narration audio generated for the 8 Sacred Temples of Maharashtra in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia text-only.)
+// Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v120';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
