@@ -326,7 +326,11 @@
 // v111: narration audio generated for the 8 Temples of Bihar & Jharkhand in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v111';
+// v112: real Creative-Commons hero photo + Ken Burns video rendered for mahabodhi-bodhgaya (the
+// UNESCO World Heritage temple at Bodh Gaya; Wikimedia CC BY-SA / CC BY) and synced to R2 — its
+// page now shows a photo and video. The other 7 Bihar & Jharkhand temples keep the honest
+// placeholder (no qualifying CC photo — the external media ceiling). Purge caches for the new media.
+const VERSION = 'v112';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
