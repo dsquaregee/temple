@@ -1,0 +1,34 @@
+{
+  "id": "shivrinarayan",
+  "locale": "en",
+  "name": "Shivrinarayan Temple",
+  "nativeName": "शिवरीनारायण मंदिर",
+  "deity": "Narayan (Vishnu)",
+  "tradition": "Vaishnava",
+  "period": "Kalachuri era (12th century)",
+  "century": 12,
+  "dynasty": "Kalachuri",
+  "style": "Nagara (carved stone)",
+  "summary": "Where the Mahanadi, Shivnath and Jonk rivers meet stands the pilgrimage town of Shivrinarayan, its chief shrine the temple of Nar-Narayan. A revered tirtha tied in tradition to Shabari of the Ramayana, it draws a great fair at the Magha full moon.",
+  "location": {
+    "city": "Shivrinarayan",
+    "state": "Chhattisgarh",
+    "lat": 21.7300,
+    "lng": 82.5800
+  },
+  "unesco": false,
+  "circuits": ["temples-of-chhattisgarh"],
+  "sections": {
+    "history": "Shivrinarayan is a pilgrimage town at the triveni, the meeting of the Mahanadi, Shivnath and Jonk rivers, in eastern Chhattisgarh. Its shrines — the Narayan temple foremost, with those of Keshava-Narayan and Chandrachud Mahadev — rose under the patronage of the Kalachuri kings of Ratanpur, whose inscriptions here are dated to the twelfth century; the Chandrachud Mahadev, bearing the oldest of them, may be the earliest shrine. The outer structures have been much rebuilt, but the carved stone sanctums and doorways remain of the old work.",
+    "architecture": "The temples are Nagara-style works of carved stone, set in the town by the river confluence. Their sanctums and doorframes carry the old carving — the river goddesses Ganga and Yamuna, the door-guardians, and the figure of Vishnu above the lintel — beneath towers and halls renewed in later ages. The sacred bathing-place at the confluence, the Triveni Dhara, is the heart of the pilgrimage.",
+    "legends": "The chief shrine honours Narayan, Vishnu in his form of Nar-Narayan. By a cherished tradition the place is tied to Shabari, the devotee of the Ramayana, from whom the name Shabari-Narayan is drawn — a telling held in local devotion rather than in the older epic; the town lies on the remembered path of Rama's forest journey. These accounts are kept as sacred tradition.",
+    "festivals": "The great occasion is the fair at the Magha full moon — a fortnight of pilgrimage and bathing at the confluence, from Magha Purnima toward Maha Shivaratri, in February and March; Ram Navami and Kartik Purnima are also kept, and the town is a noted bathing-pilgrimage throughout.",
+    "experience": "To come to Shivrinarayan is to reach a quiet river-town of temples where three waters meet — the carved sanctums of Nar-Narayan, the bathing-place of the Triveni, the memory of Shabari's devotion. In the Magha fair the confluence fills with pilgrims; at other times it keeps the calm of a sacred backwater. Modest dress is expected, and the Magha full moon is the busiest time."
+  },
+  "visit": {
+    "timings": "Open daily, morning to evening (verify locally).",
+    "dressCode": "Modest, respectful attire.",
+    "photography": "Generally permitted; follow guidance at the sanctum.",
+    "gettingThere": "At Shivrinarayan, Janjgir-Champa district, about 64 km from Bilaspur, Chhattisgarh. Nearest railheads Janjgir-Naila and Akaltara."
+  }
+}

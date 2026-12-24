@@ -330,7 +330,11 @@
 // UNESCO World Heritage temple at Bodh Gaya; Wikimedia CC BY-SA / CC BY) and synced to R2 — its
 // page now shows a photo and video. The other 7 Bihar & Jharkhand temples keep the honest
 // placeholder (no qualifying CC photo — the external media ceiling). Purge caches for the new media.
-const VERSION = 'v112';
+// v113: Temples of Chhattisgarh added (47th circuit) — 8 new temples in all 9 locales (Sirpur Laxman,
+// Rajivlochan/Rajim, Bhoramdeo, Mahamaya/Ratanpur, Shivrinarayan, Bamleshwari, Danteshwari, Bhuteshwarnath)
+// + the temples-of-chhattisgarh circuit (overview + route map). Catalog now 660 temples × 9 locales,
+// 47 circuits. Purge caches so returning visitors get the new pages.
+const VERSION = 'v113';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
