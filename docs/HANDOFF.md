@@ -10,10 +10,24 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 596 temples × 9 locales, 39 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 604 temples × 9 locales, 40 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v92**.
+  (~211/locale — the external photo ceiling). Service worker is at **v95**.
+- **Temples of Uttar Pradesh circuit added & live (40th circuit, 2026-12-24).** UP — the Braj–
+  Ayodhya–Kashi heartland — had only 7 scattered temples and no circuit. This adds 8 new temples
+  in all 9 locales + the `temples-of-uttar-pradesh` circuit (overview + route map at
+  `/yatra/temples-of-uttar-pradesh/`), with the existing **Kashi Vishwanath**, **Vishalakshi** and
+  **Madhaveswari** (Prayag) cross-linked in → 11 stops: **Krishna Janmabhoomi** (Mathura), **Banke
+  Bihari** + **Govind Dev** (Vrindavan — the 1590 Man Singh red-sandstone temple), **Ram Mandir**
+  (Ayodhya, consecrated Jan 2024), **Gorakhnath** (Gorakhpur, seat of the Nath yogis), **Annapurna**
+  + **Sankat Mochan** (Varanasi), **Vindhyavasini** (Vindhyachal). The two sensitive janmabhoomi
+  sites (Mathura, Ayodhya) were written factually and NEUTRALLY per the research briefs — deity/
+  worship/festivals led, disputed history brief + attributed + no communal framing, the Ayodhya
+  Supreme Court verdict stated only as neutral legal fact. Other flags honored (Tulsidas founding
+  as tradition; Malaviya-builder not asserted; Annapurna "vessel of food" not kheer; Govind Dev
+  Vrindavan-vs-Jaipur image distinction; Vindhyavasini/Gorakhnath undocumented founding). Machine-
+  translated (8 locales) + native-translated circuit; QA 0/0. Drafts: `docs/research/up-drafts/en/`.
 - **Temples of Madhya Pradesh circuit added & live (39th circuit, 2026-12-24).** MP had only 3
   temples (Ujjain's Mahakaleshwar + Harsiddhi, and Omkareshwar — all in the jyotirlinga/shakti
   circuits). This adds the state's wider temple heritage. 8 new temples in all 9 locales + the
