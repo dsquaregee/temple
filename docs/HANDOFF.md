@@ -13,7 +13,9 @@ conversation. Last updated: 2026-12-23 (b).
 - **Catalog: 628 temples × 9 locales, 43 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v102**.
+  (~212/locale — the external photo ceiling). Service worker is at **v104**. One of the 8 new J&K
+  temples (raghunath-jammu) got a real CC hero photo; the other 7 keep the honest placeholder (no
+  qualifying CC photo — the external media ceiling). All 8 narrated in all 8 locales (Odia text-only).
 - **Temples of Jammu & Kashmir circuit added & live (43rd circuit, 2026-12-24).** J&K had only 1
   temple (Sharada Peeth). This adds 8 new temples in all 9 locales + the `temples-of-jammu-kashmir`
   circuit (overview + route map at `/yatra/temples-of-jammu-kashmir/`), with the existing **Sharada
