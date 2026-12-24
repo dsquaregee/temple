@@ -13,7 +13,9 @@ conversation. Last updated: 2026-12-23 (b).
 - **Catalog: 636 temples × 9 locales, 44 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v105** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v106**. All 8 Goa temples are
+  narrated in all 8 locales (Odia text-only); none qualified for a real CC hero/video (no Wikimedia
+  photo passed the ≥2 MP CC landscape gate — the external media ceiling), so all keep the placeholder.
 - **Temples of Goa circuit added & live (44th circuit, 2026-12-24).** Goa had 0 temples. This adds 8
   new temples in all 9 locales + the `temples-of-goa` circuit (overview + route map at
   `/yatra/temples-of-goa/`): **Mangueshi**, **Mahalasa Narayani** (Mardol), **Nagesh** (Bandora, the
