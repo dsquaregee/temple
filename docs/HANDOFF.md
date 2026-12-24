@@ -13,7 +13,9 @@ conversation. Last updated: 2026-12-23 (b).
 - **Catalog: 644 temples × 9 locales, 45 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v107** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v109**. All 8 Northeast temples
+  are narrated in all 8 locales (Odia text-only); one (hayagriva-madhava-hajo) got a real CC hero
+  photo, the other 7 keep the honest placeholder (no qualifying CC photo — the external media ceiling).
 - **Temples of Northeast India circuit added & live (45th circuit, 2026-12-24).** The Northeast had
   only 1 temple (Kamakhya). This adds 8 new temples in all 9 locales + the `temples-of-northeast-india`
   circuit (overview + route map at `/yatra/temples-of-northeast-india/`), with the existing **Kamakhya**
