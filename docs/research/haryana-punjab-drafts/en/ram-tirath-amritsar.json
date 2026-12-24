@@ -1,0 +1,34 @@
+{
+  "id": "ram-tirath-amritsar",
+  "locale": "en",
+  "name": "Ram Tirath Temple, Amritsar",
+  "nativeName": "राम तीर्थ मंदिर",
+  "deity": "Valmiki",
+  "tradition": "Vaishnava (Ramayana tradition)",
+  "period": "Ancient tirtha; present complex 2016",
+  "century": 21,
+  "dynasty": "—",
+  "style": "Temple complex around a sacred tank",
+  "summary": "West of Amritsar lies Ram Tirath — the Bhagwan Valmiki Tirath Sthal — held by tradition to be the ashram of the sage Valmiki, where Sita sheltered and the twins Lava and Kusha were born. A great sacred tank lies at its heart, and a vast fair gathers here after Diwali.",
+  "location": {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "lat": 31.6340,
+    "lng": 74.7480
+  },
+  "unesco": false,
+  "circuits": ["temples-of-haryana-punjab"],
+  "sections": {
+    "history": "Ram Tirath — officially the Bhagwan Valmiki Tirath Sthal — lies some twelve kilometres west of Amritsar. By tradition it is the place of the ashram of the sage-poet Valmiki, author of the Ramayana; a pilgrimage of long standing, its monumental complex was raised anew and inaugurated in 2016, built around the ancient sacred tank at its heart. The sanctity is held to reach back to the age of the Ramayana, kept as sacred tradition rather than dated history.",
+    "architecture": "The complex is built around a great sacred tank, the sarovar, with a path of circumambulation and a bridge across the water; at its centre stands a tall gilded image of Valmiki. About it are a great hall for the devout, a library, a museum and the broad ground of the fair.",
+    "legends": "By tradition this was the ashram of Valmiki, where Sita took shelter after leaving Ayodhya and where her sons, the twins Lava and Kusha, were born and raised; the sacred tank is said to have been dug by Hanuman. Here, the telling holds, Valmiki composed the Ramayana. These are cherished as sacred tradition.",
+    "festivals": "The great occasion is the Ram Tirath fair, held in the month of Kartik after Diwali and reaching its height near Kartik Purnima — one of the major fairs of Punjab, with a mass holy dip in the sarovar; Valmiki Jayanti, on the full moon of Ashwin, is a great day of honour.",
+    "experience": "To come to Ram Tirath is to walk the ground tradition gives to Valmiki's ashram — the great tank said to be Hanuman's work, the gilded image of the poet-sage, the memory of Sita's shelter and the birth of Lava and Kusha. In the Kartik fair it fills with pilgrims for the holy dip; at other times it keeps the calm of its wide water. Modest dress is expected, and the sarovar is the heart of the pilgrimage."
+  },
+  "visit": {
+    "timings": "Open daily; greatly extended during the Kartik fair (verify locally).",
+    "dressCode": "Modest, respectful attire.",
+    "photography": "Generally permitted in the grounds; follow guidance.",
+    "gettingThere": "About 12 km west of Amritsar, Punjab, on the Chogawan road. Amritsar is the nearest city, railhead and airport."
+  }
+}
