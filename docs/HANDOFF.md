@@ -10,10 +10,26 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 572 temples × 9 locales, 36 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 580 temples × 9 locales, 37 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v86**.
+  (~211/locale — the external photo ceiling). Service worker is at **v88** (v89 if a Rajasthan
+  media run lands real hero/video).
+- **Sacred Temples of Rajasthan circuit added & live (37th circuit, 2026-12-24).** Rajasthan had
+  been entirely absent from the catalog (0 temples) despite a world-class temple heritage; this
+  fills it on the Bengal/Odisha regional model. 8 new temples in all 9 locales + the
+  `sacred-temples-of-rajasthan` circuit (overview + route map at `/yatra/sacred-temples-of-rajasthan/`):
+  **Brahma Pushkar** (one of the only Brahma temples anywhere), **Dilwara** (the white-marble Jain
+  temples of Mount Abu), **Ranakpur** (the 1,444-pillar Adinatha temple), **Shrinathji/Nathdwara**
+  (the Pushtimarg Krishna haveli), **Eklingji** (four-faced Shiva, tutelary deity of Mewar),
+  **Karni Mata/Deshnoke** (the sacred-rats temple), **Osian/Sachiya Mata** (Gurjara-Pratihara temple
+  town), **Govind Dev Ji/Jaipur** (the Gaudiya Krishna of the royal house). Authored from 4-agent
+  verified research with uncertainty flags preserved (Brahma's disputed ~14th-c. dating vs. older
+  tradition; Ranakpur's "no two pillars alike" as tradition; Dilwara patrons kept distinct —
+  Chaulukya vs. Vaghela; Govind Dev Ji's "no shikhara so the king could see the deity" as local
+  tradition; Karni Mata's "Laxman" kinship as varying; Sachiya Mata's mixed Hindu/Jain veneration).
+  Machine-translated (8 locales) + native-translated circuit; QA 0/0. Drafts:
+  `docs/research/rajasthan-drafts/en/`.
 - **Sacred Temples of Odisha circuit added & live (36th circuit, 2026-12-23).** The temples of
   Kalinga — **Konark Sun Temple** (UNESCO, the Sun's stone chariot), the Bhubaneswar temple-city
   (**Lingaraja**, **Ananta Vasudeva**, **Mukteshwar**, **Rajarani**), **Chausath Yogini** at
