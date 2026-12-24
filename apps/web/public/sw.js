@@ -280,7 +280,10 @@
 // temples-of-himachal-pradesh circuit and route map; the existing Jwalamukhi is cross-linked in
 // (9 stops). Catalog now 620 temples × 9 locales, 42 circuits. Purge caches so returning visitors
 // get the new pages and the updated Jwalamukhi circuit list. (Narration audio follows next.)
-const VERSION = 'v100';
+// v101: narration audio generated for the 8 Temples of Himachal Pradesh in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
+// text-only.) Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v101';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
