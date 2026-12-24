@@ -10,10 +10,25 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 588 temples × 9 locales, 38 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 596 temples × 9 locales, 39 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v90**.
+  (~211/locale — the external photo ceiling). Service worker is at **v92**.
+- **Temples of Madhya Pradesh circuit added & live (39th circuit, 2026-12-24).** MP had only 3
+  temples (Ujjain's Mahakaleshwar + Harsiddhi, and Omkareshwar — all in the jyotirlinga/shakti
+  circuits). This adds the state's wider temple heritage. 8 new temples in all 9 locales + the
+  `temples-of-madhya-pradesh` circuit (overview + route map at `/yatra/temples-of-madhya-pradesh/`),
+  with the existing **Mahakaleshwar**, **Omkareshwar** and **Harsiddhi** cross-linked in → 11 stops
+  spanning the state: **Kandariya Mahadeva**, **Lakshmana**, **Vishvanatha** and **Chaturbhuj**
+  (Khajuraho — the UNESCO Western/Southern Group Chandela temples), **Kal Bhairav** (Ujjain, the
+  liquor-offering guardian shrine), **Bhojeshwar** (Bhojpur — the unfinished colossus with the great
+  lingam and surviving construction ramp/drawings), **Sharda Devi** (Maihar hill, over 1,000 steps),
+  **Teli ka Mandir** (Gwalior Fort, the barrel-vaulted hybrid). Authored from 4-agent verified
+  research with uncertainty flags honored (no marble asserted for Kandariya's lingam; Chaturbhuj
+  patron left unnamed + sunset tradition hedged; Vishvanatha inscription "associated with"; Bhojeshwar
+  lingam composition + unfinished cause hedged; Kal Bhairav liquor rite as practice/belief; Maihar
+  founding undocumented; Teli ka Mandir dedication + Dravidian-hybrid debate flagged). Machine-
+  translated (8 locales) + native-translated circuit; QA 0/0. Drafts: `docs/research/mp-drafts/en/`.
 - **Sacred Temples of Gujarat circuit added & live (38th circuit, 2026-12-24).** Gujarat had only
   3 temples, all on the Saurashtra coast (Dwarka ×2, Somnath); this adds the mainland. 8 new
   temples in all 9 locales + the `sacred-temples-of-gujarat` circuit (overview + route map at
