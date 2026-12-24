@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-northeast-india",
+  "locale": "en",
+  "name": "Temples of Northeast India",
+  "nativeName": "पूर्वोत्तर भारत के मंदिर",
+  "theme": "The shrines of the Northeast — Assam, Tripura, Manipur and Arunachal",
+  "region": "Northeast India",
+  "description": "The hills and great rivers of Northeast India hold a devotional world of their own. This route gathers its shrines across four states: in Assam, the mighty Kamakhya of the goddess on the Nilachal hill, Umananda on its island in the Brahmaputra, the Navagraha temple of the nine planets, Hayagriva Madhava at Hajo revered by Hindus and Buddhists alike, and ancient Mahabhairav at Tezpur; in Tripura, the Shakti Peetha of Tripura Sundari at Matabari and the colossal rock-carvings of Unakoti; in Manipur, the gold-domed Govindajee of Imphal, home of the Ras Lila; and in Arunachal, the carved granite ruins of Malinithan at the foot of the Siang hills. It is a pilgrimage through the devotional heart of the Northeast.",
+  "stops": [
+    "kamakhya-guwahati",
+    "umananda-guwahati",
+    "navagraha-guwahati",
+    "hayagriva-madhava-hajo",
+    "mahabhairav-tezpur",
+    "tripura-sundari-udaipur",
+    "unakoti-tripura",
+    "govindajee-imphal",
+    "malinithan-arunachal"
+  ]
+}
