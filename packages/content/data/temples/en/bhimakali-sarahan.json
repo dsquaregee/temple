@@ -17,7 +17,9 @@
     "lng": 77.631
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "Bhimakali presides over Sarahan, once a seat of the Bushahr kingdom, on the old Hindustan–Tibet road beyond Rampur in the upper Sutlej country. The goddess is the kuldevi, the family deity, of the former Bushahr royal house, and the shrine is revered among the Shakta temples of the hills. Its origin is placed by tradition around the thirteenth century; the complex has been rebuilt over the centuries, and the tower that houses the goddess today was raised in the early twentieth century after the older tower was damaged, a contribution of the Bushahr ruler Padam Singh.",
     "architecture": "The temple is a celebrated example of the kath-kuni style of the western Himalaya — tall towers built of timber and stone interlocked without mortar, roofed in slate, blending Hindu and Himalayan forms. Two towers rise within a walled complex of courtyards and carved wooden gateways, the goddess now enshrined in the newer of the two; the old palace of the Bushahr kings adjoins. The silver-grey towers against the snow peaks make Sarahan one of the most striking temple sites of the hills.",
@@ -30,5 +32,9 @@
     "dressCode": "Warm layers for the high climate; modest dress for worship; head covering as asked at the sanctum.",
     "photography": "Often restricted within the towers; follow the temple's guidance.",
     "gettingThere": "By road to Sarahan, beyond Rampur on the Hindustan–Tibet road, in the upper Sutlej valley. Nearest airport Shimla or Bhuntar (Kullu); railhead Shimla or Kalka."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bhimakali-sarahan.mp3",
+    "durationSec": 197
   }
 }

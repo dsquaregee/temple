@@ -17,7 +17,9 @@
     "lng": 76.536
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "Naina Devi crowns a hill in Bilaspur district, looking out over the reservoir of Gobind Sagar, and is one of the most frequented goddess shrines of Himachal Pradesh. It is counted among the hill Shakti temples of the state, traditionally travelled together with Jwalamukhi, Chintpurni, Chamunda Devi and Brijeshwari. The founding of the shrine is not documented; tradition credits an early ruler and tells a folk tale of a cowherd boy named Naina who first found the goddess here. Its antiquity is a matter of devotion rather than record.",
     "architecture": "The temple is a hilltop shrine of modest scale, its domes and courtyard set on the summit with wide views of the surrounding hills and the broad sheet of Gobind Sagar below. Within the sanctum the goddess is worshipped with the forms of Mahakali and Saraswati beside her. The setting — the climb, the ropeway car swinging up the slope and the panorama from the top — is as much part of the pilgrimage as the shrine itself.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
     "gettingThere": "A stepped climb or ropeway to the hilltop, by road from Bilaspur and Anandpur Sahib. Nearest railheads Anandpur Sahib and Una; nearest airport Chandigarh."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/naina-devi-himachal.mp3",
+    "durationSec": 187
   }
 }

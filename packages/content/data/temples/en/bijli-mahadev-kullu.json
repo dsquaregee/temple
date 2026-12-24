@@ -17,7 +17,9 @@
     "lng": 77.17
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "Bijli Mahadev crowns a ridge of Mathan hill, high above the meeting of the Beas and Parvati valleys across the river from Kullu town. The shrine is old, with a tradition reaching back into legend, but no founding date is documented and its antiquity is a matter of devotion rather than record. It is one of the many village deities, the devtas, honoured in the Kullu valley, and takes its place among the gods gathered for the famous Kullu Dussehra.",
     "architecture": "The temple is a modest hill shrine in the Himachali manner, its distinction being the tall wooden staff — a mast of deodar, told of as rising some sixty feet — that stands above it on the bare ridge. Around it open some of the widest views in the Kullu region, over valley and snow peak. The simplicity of the building answers the grandeur of its high, exposed setting.",
@@ -30,5 +32,9 @@
     "dressCode": "Warm, windproof clothing and sound footwear for the climb; modest dress for worship.",
     "photography": "Generally permitted on the ridge and precinct; follow guidance at the sanctum.",
     "gettingThere": "By road to Chansari (about 20 km from Kullu), then a trek of a few kilometres up the ridge. Nearest airport Bhuntar (Kullu); railhead Joginder Nagar or Chandigarh."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bijli-mahadev-kullu.mp3",
+    "durationSec": 171
   }
 }

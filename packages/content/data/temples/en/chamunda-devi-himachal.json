@@ -17,7 +17,9 @@
     "lng": 76.419
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "Chamunda Devi stands by the Baner river in the Kangra valley, backed by the snows of the Dhauladhar, one of the hill Shakti temples of Himachal travelled together on the Nau Devi pilgrimage. The present temple is dated in tradition to around the sixteenth century, and a folk account tells of the goddess's image being brought down from an older shrine high on the mountain — the Aadi Himani Chamunda — to its present, more accessible site. The dating and the story are matters of tradition rather than record.",
     "architecture": "The temple sits in a walled riverside complex, its sanctum housing the fierce goddess, with painted scenes of the Devi's deeds about the precinct. The shrine is called Chamunda Nandikeshwar Dham for the Shiva who dwells here with the Goddess: a marble stair descends to a cave where a Shiva linga is worshipped, so that the place honours Shakti and Shiva together. The Dhauladhar rising behind and the river before it set the shrine in a dramatic mountain frame.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
     "gettingThere": "By road in the Kangra valley, near Palampur. Nearest railhead Pathankot (or the Kangra Valley Railway); nearest airport Gaggal (Kangra)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/chamunda-devi-himachal.mp3",
+    "durationSec": 170
   }
 }

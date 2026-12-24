@@ -17,7 +17,9 @@
     "lng": 76.65
   },
   "unesco": false,
-  "circuits": ["temples-of-himachal-pradesh"],
+  "circuits": [
+    "temples-of-himachal-pradesh"
+  ],
   "sections": {
     "history": "The temple at Baijnath, in the old town of Kiragrama in the Kangra valley, is firmly dated by an inscription to 1204 CE, built by two merchants named Ahuka and Manyuka. Dedicated to Shiva as Vaidyanath, the lord of physicians, it is among the oldest and best-preserved stone temples of Himachal, and is a monument protected by the Archaeological Survey of India. It was renovated under the Kangra ruler Sansar Chand in the late eighteenth century. Though the shared name has led some to link it with the Vaidyanath Jyotirlinga, that great Jyotirlinga is most commonly placed at Deoghar in Jharkhand; the Baijnath temple is honoured on its own long merit as an ancient and beautiful Shiva shrine.",
     "architecture": "Baijnath is a classic North Indian Nagara temple, its curved shikhara tower rising over a sanctum and a pillared porch, built of dressed stone and carved with figures and foliage. The proportions and the restrained ornament make it a model of the hill temples of its age, and its survival in good condition — through earthquake country — is itself remarkable. Within, Shiva is worshipped as a linga named Vaidyanath.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress for worship.",
     "photography": "Generally permitted in the monument precinct; follow guidance at the active sanctum.",
     "gettingThere": "On NH-154 in the Kangra valley near Palampur; the Kangra Valley Railway serves the area; Pathankot junction for broad-gauge rail; nearest airport Gaggal (Kangra)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/baijnath-himachal.mp3",
+    "durationSec": 188
   }
 }
