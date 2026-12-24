@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ml/ram-tirath-amritsar.mp3",
     "durationSec": 171
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/ram-tirath-amritsar.jpg",
+    "color": "#5C3A2E",
+    "alt": "രാം തിറത് ക്ഷേത്രം, അമൃത്സർ",
+    "credit": "Rupeshsarkar / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

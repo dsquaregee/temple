@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ml/mansa-devi-panchkula.mp3",
     "durationSec": 175
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mansa-devi-panchkula.jpg",
+    "color": "#5C3A2E",
+    "alt": "മാതാ മാനസ ദേവി ക്ഷേത്രം, പഞ്ച്കുള",
+    "credit": "Aerorahulraj / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ta/mansa-devi-panchkula.mp3",
     "durationSec": 191
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mansa-devi-panchkula.jpg",
+    "color": "#5C3A2E",
+    "alt": "மாதா மானசா தேவி கோவில், பஞ்ச்குலா",
+    "credit": "Aerorahulraj / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

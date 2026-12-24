@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ram-tirath-amritsar.mp3",
     "durationSec": 156
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/ram-tirath-amritsar.jpg",
+    "color": "#5C3A2E",
+    "alt": "Ram Tirath Temple, Amritsar",
+    "credit": "Rupeshsarkar / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
