@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/bn/hayagriva-madhava-hajo.mp3",
     "durationSec": 172
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/hayagriva-madhava-hajo.jpg",
+    "color": "#5C3A2E",
+    "alt": "হায়গ্রীব মাধব মন্দির, হাজো",
+    "credit": "Jyotishmita Bhagawati / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

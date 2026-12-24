@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/te/hayagriva-madhava-hajo.mp3",
     "durationSec": 183
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/hayagriva-madhava-hajo.jpg",
+    "color": "#5C3A2E",
+    "alt": "హయగ్రీవ మాధవ ఆలయం, హజో",
+    "credit": "Jyotishmita Bhagawati / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
