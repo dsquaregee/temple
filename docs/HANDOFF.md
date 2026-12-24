@@ -10,12 +10,25 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 636 temples × 9 locales, 44 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 644 temples × 9 locales, 45 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v106**. All 8 Goa temples are
-  narrated in all 8 locales (Odia text-only); none qualified for a real CC hero/video (no Wikimedia
-  photo passed the ≥2 MP CC landscape gate — the external media ceiling), so all keep the placeholder.
+  (~212/locale — the external photo ceiling). Service worker is at **v107** (→ bump on audio/media).
+- **Temples of Northeast India circuit added & live (45th circuit, 2026-12-24).** The Northeast had
+  only 1 temple (Kamakhya). This adds 8 new temples in all 9 locales + the `temples-of-northeast-india`
+  circuit (overview + route map at `/yatra/temples-of-northeast-india/`), with the existing **Kamakhya**
+  cross-linked in → 9 stops, across 4 states: **Umananda** (Peacock Island, Brahmaputra), **Navagraha**
+  (the nine-planet temple), **Hayagriva Madhava** (Hajo) and **Mahabhairav** (Tezpur) in **Assam**;
+  **Tripura Sundari / Matabari** (a Shakti Peetha) and **Unakoti** (the colossal rock-cut reliefs) in
+  **Tripura**; **Govindajee** (Imphal, home of the Ras Lila) in **Manipur**; and **Malinithan** (carved
+  granite temple-ruins) in **Arunachal Pradesh**. **Written strictly devotionally/historically with NO
+  political framing.** Sensitive items: **Hajo's shared Hindu-Buddhist veneration** written as respectful
+  shared reverence (Buddha tradition as belief); **Unakoti** as heritage rock-art (on UNESCO's *Tentative*
+  List only — `unesco:false`, not overstated), dating given as a 7th–9th-c. range; **Malinithan's deity
+  contested** (popular Durga/Malini vs scholarly tribal-goddess view) — presented both ways, treated as a
+  heritage ruin, ASI attribution not asserted, Inner Line Permit noted; **Mahabhairav** dating left
+  unasserted (ancient lingam, modern structure); promotional "largest lingam"/"smallest island" claims
+  avoided. Machine-translated (8 locales) + native-translated circuit; QA 0/0. Drafts: `docs/research/ne-drafts/en/`.
 - **Temples of Goa circuit added & live (44th circuit, 2026-12-24).** Goa had 0 temples. This adds 8
   new temples in all 9 locales + the `temples-of-goa` circuit (overview + route map at
   `/yatra/temples-of-goa/`): **Mangueshi**, **Mahalasa Narayani** (Mardol), **Nagesh** (Bandora, the
