@@ -10,10 +10,26 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 604 temples × 9 locales, 40 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 612 temples × 9 locales, 41 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v95**.
+  (~211/locale — the external photo ceiling). Service worker is at **v97**.
+- **Temples of Uttarakhand circuit added & live (41st circuit, 2026-12-24).** Uttarakhand — Dev
+  Bhoomi, the Himalayan land of the gods — had only 6 temples (mostly as divya-desam/jyotirlinga
+  entries) and no circuit. This adds 8 new temples in all 9 locales + the `temples-of-uttarakhand`
+  circuit (overview + route map at `/yatra/temples-of-uttarakhand/`), with the existing **Kedarnath**
+  and **Badrinath** cross-linked in → 10 stops: **Yamunotri** + **Gangotri** (the Char Dham river-
+  sources of the Yamuna and Ganga), **Tungnath** (the highest Shiva temple, a Pancha Kedar),
+  **Neelkanth Mahadev** (Rishikesh), **Mansa Devi** + **Chandi Devi** (the Haridwar Siddha Peethas),
+  **Daksheshwar Mahadev** (Kankhal, the Daksha-yagna site), **Jageshwar Dham** (the ancient Kumaon
+  stone-temple cluster). Contested/undated material handled per the research flags: Yamunotri's patron
+  left open (Tehri Garhwal vs Jaipur), Jageshwar's Nagesh-Jyotirlinga claim framed as a **contested
+  local tradition** naming the Gujarat (Daresar) and Maharashtra (Aundha Nagnath) rivals, Daksha
+  marked as the yagna site and **not** the Shakti Peetha (that is Haridwar's Maya Devi), and the
+  Tungnath/Neelkanth/Mansa founding dates not asserted (traditions flagged as such). The Chota Char
+  Dham shrines (Yamunotri, Gangotri) were deliberately kept OUT of the `char-dham` circuit, which is
+  the *great* Char Dham (Badrinath/Puri/Rameswaram/Dwarka) — a different set. Machine-translated
+  (8 locales) + native-translated circuit; QA 0/0. Drafts: `docs/research/uttarakhand-drafts/en/`.
 - **Temples of Uttar Pradesh circuit added & live (40th circuit, 2026-12-24).** UP — the Braj–
   Ayodhya–Kashi heartland — had only 7 scattered temples and no circuit. This adds 8 new temples
   in all 9 locales + the `temples-of-uttar-pradesh` circuit (overview + route map at
