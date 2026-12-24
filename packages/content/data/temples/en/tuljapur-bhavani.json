@@ -17,7 +17,9 @@
     "lng": 76.1256
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-maharashtra"],
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
   "sections": {
     "history": "The temple of Tulja Bhavani stands on the Yamunachala hill at Tuljapur, in Dharashiv district. The goddess is honoured as Bhavani, a form of Durga and the Adi Shakti, and her shrine is among the great Shakti seats of Maharashtra. Tradition ascribes the temple to the twelfth century, with additions in later ages; the deeper history is carried more in tradition than in dated record. By the much-loved telling of the 'three and a half' Shakti seats of Maharashtra, Tuljapur is counted a full seat alongside Kolhapur and Mahur.",
     "architecture": "The temple is built in the Hemadpanti manner of dark stone, entered through gateways that bear the names of the family of Shivaji — the Sardar Nimbalkar gate, and the gates named for Shahaji and Jijabai. The image of the goddess is a granite figure of about three feet, eight-armed, bearing weapons and the head of the buffalo-demon, adorned with vermilion and ornament. Two sacred tanks, Gomukh and Kallol, serve the pilgrim's bath, and a fire-altar stands before the shrine.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; footwear removed.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "At Tuljapur, Dharashiv (Osmanabad) district, Maharashtra, on the Yamunachala hill. Solapur (about 45 km) is the nearest major railhead and airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/tuljapur-bhavani.mp3",
+    "durationSec": 193
   }
 }

@@ -13,11 +13,13 @@
   "location": {
     "city": "Pandharpur",
     "state": "Maharashtra",
-    "lat": 17.6730,
-    "lng": 75.3300
+    "lat": 17.673,
+    "lng": 75.33
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-maharashtra"],
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
   "sections": {
     "history": "The temple of Vitthal and Rukmini at Pandharpur, on the Chandrabhaga river, is the spiritual centre of the Varkari sampradaya of Maharashtra. An inscription of 1189 records a small shrine of Vithoba already on the site; a temple was built here in the 1270s, and the standing structure grew by additions through later centuries in the Deccan manner. For eight hundred years and more the saints of the Varkari way — Jnaneshwar, Namdev, Eknath, Tukaram — have sung the praises of the Pandharpur lord, and the first step of the temple bears the name of Namdev.",
     "architecture": "The temple stands within high stone walls on a low rise above the river, entered through a long axis of halls — the hall of liberation, the assembly hall, the hall of sixteen pillars and the hall of four — leading to the deep sanctum where the image of Vitthal stands. Shrines of Rukmini, Mahalakshmi and others stand about it, each with its tower. By a custom cherished at Pandharpur, the devout are allowed to come near and touch the feet of the image — a closeness rare among the great shrines.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; footwear removed.",
     "photography": "Restricted in the sanctum; follow guidance.",
     "gettingThere": "At Pandharpur, Solapur district, Maharashtra, on the Chandrabhaga (Bhima) river. Pandharpur has a railway station; Solapur (about 70 km) is the nearest major junction and airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/pandharpur-vithoba.mp3",
+    "durationSec": 209
   }
 }

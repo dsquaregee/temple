@@ -14,10 +14,12 @@
     "city": "Shirdi",
     "state": "Maharashtra",
     "lat": 19.7662,
-    "lng": 74.4770
+    "lng": 74.477
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-maharashtra"],
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
   "sections": {
     "history": "The Samadhi Mandir at Shirdi, in Ahilyanagar (formerly Ahmednagar) district, enshrines the resting place of Sai Baba of Shirdi, the saint who lived in the village until his passing on Vijayadashami, the 15th of October 1918, and who is revered across communities. The hall, first built as the Butti Wada, became his samadhi on his passing; in 1954 a life-size image of white marble was set above the tomb. The shrine is cared for by the Shri Saibaba Sansthan Trust and draws pilgrims in their millions.",
     "architecture": "The Samadhi Mandir is built about the marble-clad tomb of the saint, over which stands the seated white-marble image, carved in 1954. Around it lie the places of his life: the Dwarkamai, the old mosque where he dwelt for decades and where the sacred fire, the dhuni, is kept ever burning; the Chavadi, where he rested on alternate nights and to which the Thursday palanquin processes; and the Gurusthan and the Lendi garden. Marble, gilding and a steady round of worship mark the shrine.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted within the Samadhi Mandir; follow guidance.",
     "gettingThere": "At Shirdi, Ahilyanagar district, Maharashtra. Shirdi has its own airport (about 15 km) and the Sainagar Shirdi railway station close by; well linked by road from Nashik, Aurangabad, Pune and Mumbai."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shirdi-sai.mp3",
+    "durationSec": 189
   }
 }

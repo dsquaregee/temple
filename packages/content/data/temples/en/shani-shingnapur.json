@@ -13,11 +13,13 @@
   "location": {
     "city": "Shingnapur",
     "state": "Maharashtra",
-    "lat": 19.4000,
+    "lat": 19.4,
     "lng": 74.8167
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-maharashtra"],
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
   "sections": {
     "history": "The shrine of Shani at Shingnapur, in Newasa taluka of Ahilyanagar (formerly Ahmednagar) district, honours Shani or Shaneshwara, the deity of the planet Saturn. Worship centres on a self-manifested black stone held in tradition to be of great antiquity, reaching back by the common telling to ancient ages; no founding date is recorded, and the organised shrine as it stands is of later times. It is honoured as a living shrine, resorted to above all on Saturdays, the day of Shani.",
     "architecture": "The sacred stone — some five and a half feet high, held to be swayambhu, self-manifested — rises from the earth upon an open platform beneath the open sky, with no roof above it, which is the shrine's defining and unusual character; tradition holds that Shani wished to remain under the open heaven. A trident stands at the side, with Nandi and small images of Shiva and Hanuman before it. The deity is worshipped with the pouring of water and of sesame oil.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; follow guidance on the platform.",
     "photography": "Follow guidance at the shrine.",
     "gettingThere": "At Shingnapur, Newasa taluka, Ahilyanagar district, Maharashtra, commonly visited with Shirdi (about 70 km). Nearest airport Shirdi; railheads at Rahuri, Shrirampur and Ahilyanagar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shani-shingnapur.mp3",
+    "durationSec": 184
   }
 }
