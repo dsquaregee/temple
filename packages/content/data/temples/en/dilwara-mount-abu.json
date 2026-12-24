@@ -17,7 +17,9 @@
     "lng": 72.7231
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "The Dilwara group grew over five centuries as successive Jain patrons raised temples to the Tirthankaras. The oldest and best known, the Vimal Vasahi, was built in 1031 and dedicated to Rishabhanatha (Adinatha), the first Tirthankara, by Vimal Shah, a minister of the Chaulukya (Solanki) king Bhima I; its elephant hall was added by a descendant in the following century. The Luna Vasahi, dedicated to Neminatha, the twenty-second Tirthankara, was completed in 1230 by the brothers Vastupala and Tejpal, ministers of the Vaghela ruler Virdhaval. Three further temples — the Pittalhar, the Parshvanatha and the Mahavira Swami — were added across the fifteenth and sixteenth centuries.",
     "architecture": "The five temples are built entirely of white marble in the Maru-Gurjara manner, their severe outer walls giving no hint of the interiors. Within, every surface — pillars, doorways, panels and above all the domed ceilings — is worked into lacework so delicate that the marble is said to let light through. The Luna Vasahi is especially celebrated: its central dome descends in concentric rings of carving, and a ring of seated Tirthankara figures and finely cut marble elephants fill the hall. It is said the carvers were paid in gold by the weight of the marble dust they removed — a story told to convey the labour, if not as sober record.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress covering shoulders and knees; leather items — belts, bags, footwear — must be left at the entrance, and by Jain custom menstruating women are asked not to enter",
     "photography": "Photography inside the temples is prohibited; cameras and phones are deposited at the entrance",
     "gettingThere": "Dilwara is about 2.5 km from Mount Abu town in Sirohi district; the nearest railhead is Abu Road (roughly 27 km), with Udaipur the closest airport"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/dilwara-mount-abu.mp3",
+    "durationSec": 200
   }
 }

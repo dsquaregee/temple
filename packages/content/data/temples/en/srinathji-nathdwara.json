@@ -17,7 +17,9 @@
     "lng": 73.815
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "The self-manifested image of Shrinathji was long worshipped at Govardhan near Mathura, the centre of the devotional path founded by Vallabhacharya. To shield it in a time of danger under Aurangzeb, the deity was carried westward; by tradition the cart bearing it sank into the earth at the village of Sihad, which was read as the Lord's wish to stay. There, under the protection of Maharana Raj Singh I of Mewar, the temple was established in 1672, and the place took the name Nathdwara, \"the gateway of the Lord.\"",
     "architecture": "Shrinathji's temple is built not as a towered shrine but as a haveli — a mansion — for the deity is tended as a living lord in a royal home, with chambers and stores for his milk, sweets, treasury and service. Modelled in spirit on the house of Nanda at Gokul, the complex turns daily life into worship. The focus is the black image of Krishna with his left arm raised to bear up Mount Govardhan, revealed to devotees only during the appointed viewings.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, traditional dress is expected",
     "photography": "Photography of the deity is strictly prohibited; cameras and phones are deposited at the entrance",
     "gettingThere": "Nathdwara is in Rajsamand district, about 48 km north of Udaipur, which has the nearest airport, with frequent road service along the highway"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/srinathji-nathdwara.mp3",
+    "durationSec": 199
   }
 }

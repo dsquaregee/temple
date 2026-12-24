@@ -17,7 +17,9 @@
     "lng": 72.89
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "Under the Gurjara-Pratiharas, Osian was a prosperous centre of Marwar, and between the eighth and twelfth centuries its builders raised a remarkable cluster of shrines — temples of Surya and of Harihara, and a Jain temple of Mahavira founded in the Pratihara age — making the town a cradle of the Maha-Gurjara manner of building. The Sachiya Mata temple on the hill belongs to this long tradition, its present structure medieval, with rebuilding in later centuries; the town declined after it was sacked at the close of the twelfth century. Precise dates and builders for the goddess's shrine are not firmly recorded.",
     "architecture": "Osian's temples are of golden sandstone in the Gurjara-Pratihara style, rich in early sculpture, ornate doorways and carved toranas. The Sachiya Mata temple crowns a low hill and is approached by a flight of steps that passes beneath a succession of carved archways, each framing the climb. Around it the older shrines of the town — Surya, Harihara, the Jain Mahavira temple — show the range of an early medieval sacred centre in stone.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; footwear removed at the shrine",
     "photography": "Photography is generally permitted around the temple town; follow notices at the goddess's sanctum",
     "gettingThere": "Osian lies about 65 km north of Jodhpur, which has the nearest airport and main railhead, with road and rail links out into the desert"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/osian-sachiya-mata.mp3",
+    "durationSec": 188
   }
 }
