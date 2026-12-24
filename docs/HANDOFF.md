@@ -3,19 +3,28 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-23 (b).
+conversation. Last updated: 2026-12-24 (c).
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 644 temples × 9 locales, 45 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 652 temples × 9 locales, 46 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v109**. All 8 Northeast temples
-  are narrated in all 8 locales (Odia text-only); one (hayagriva-madhava-hajo) got a real CC hero
-  photo, the other 7 keep the honest placeholder (no qualifying CC photo — the external media ceiling).
+  (~212/locale — the external photo ceiling). Service worker is at **v110** (→ bump on audio/media).
+- **Temples of Bihar & Jharkhand circuit added & live (46th circuit, 2026-12-24).** Bihar and
+  Jharkhand had only 1 temple each. This adds 8 new temples in all 9 locales + the
+  `temples-of-bihar-jharkhand` circuit (overview + route map at `/yatra/temples-of-bihar-jharkhand/`),
+  with **Mangala Gauri** (Gaya) and **Baidyanath** (Deoghar) cross-linked → 10 stops: **Mundeshwari**
+  (Kaimur, among the oldest, dating hedged), **Vishnupad** (Gaya, Vishnu's footprint, Pitripaksha
+  pind-daan), **Patan Devi** (Patna's guardian goddess, a Shakti Peetha), **Mahabodhi** (Bodh Gaya —
+  the Buddhist UNESCO site, `unesco:true`, written respectfully with Hindu shared reverence noted
+  neutrally), **Rajrappa Chhinnamasta** (Dasha Mahavidya at the Damodar–Bhairavi confluence, fierce
+  iconography handled with dignity), **Basukinath** (Shiva, paired with Baidyanath), **Jagannath**
+  (Ranchi, Kalinga-style, 1691), **Deori** (Tamar, sixteen-armed goddess, tribal-Hindu worship
+  neutral). Validate 652×9/46, QA 0/0, 524 unit tests pass. All 8 narrated in all 8 locales.
 - **Temples of Northeast India circuit added & live (45th circuit, 2026-12-24).** The Northeast had
   only 1 temple (Kamakhya). This adds 8 new temples in all 9 locales + the `temples-of-northeast-india`
   circuit (overview + route map at `/yatra/temples-of-northeast-india/`), with the existing **Kamakhya**
