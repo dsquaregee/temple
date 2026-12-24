@@ -10,12 +10,25 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 628 temples × 9 locales, 43 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 636 temples × 9 locales, 44 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v104**. One of the 8 new J&K
-  temples (raghunath-jammu) got a real CC hero photo; the other 7 keep the honest placeholder (no
-  qualifying CC photo — the external media ceiling). All 8 narrated in all 8 locales (Odia text-only).
+  (~212/locale — the external photo ceiling). Service worker is at **v105** (→ bump on audio/media).
+- **Temples of Goa circuit added & live (44th circuit, 2026-12-24).** Goa had 0 temples. This adds 8
+  new temples in all 9 locales + the `temples-of-goa` circuit (overview + route map at
+  `/yatra/temples-of-goa/`): **Mangueshi**, **Mahalasa Narayani** (Mardol), **Nagesh** (Bandora, the
+  1413 Vijayanagara inscription), **Ramnath** (the carved silver screen) and **Shantadurga** (Kavlem)
+  — the Saraswat family deities of the **Ponda temple belt**, in the Goan temple style (deepstambha
+  lamp-towers); **Saptakoteshwar** (Narve, the Kadamba state deity rebuilt by Chhatrapati Shivaji in
+  1668); **Mahadeva at Tambdi Surla** (12th-c. Kadamba basalt, the **oldest surviving temple in Goa**,
+  ASI); and riverside **Damodar** (Zambaulim, the Shigmo Gulal festival). **Written strictly
+  devotionally/historically with NO polemical or anti-colonial framing** (a standing constraint on
+  every research agent and in authoring): the 16th-c. relocation of the Ponda deities is stated as
+  neutral historical fact. Hedges applied: relocation years as "16th c."; Tambdi Surla "~12th–13th c."
+  + Mollem/Bhagwan Mahaveer Sanctuary framing; Damodar kept as **Shiva, not Vishnu** (naming overlap);
+  curative-water and deity-identity traditions as belief; unverified "destroyed" claims omitted.
+  Machine-translated (8 locales, one bn city field hand-fixed) + native-translated circuit; QA 0/0.
+  Drafts: `docs/research/goa-drafts/en/`.
 - **Temples of Jammu & Kashmir circuit added & live (43rd circuit, 2026-12-24).** J&K had only 1
   temple (Sharada Peeth). This adds 8 new temples in all 9 locales + the `temples-of-jammu-kashmir`
   circuit (overview + route map at `/yatra/temples-of-jammu-kashmir/`), with the existing **Sharada
