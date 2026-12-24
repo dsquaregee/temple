@@ -292,7 +292,11 @@
 // v103: narration audio generated for the 8 Temples of Jammu & Kashmir in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v103';
+// v104: real Creative-Commons hero photo rendered for raghunath-jammu (the Dogra temple complex;
+// Wikimedia CC BY-SA) and synced to R2 — its page now shows a photo instead of the placeholder
+// gopuram. The other 7 J&K temples keep the honest placeholder (no qualifying CC photo — the
+// external media ceiling). Purge caches so returning visitors get the new hero.
+const VERSION = 'v104';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
