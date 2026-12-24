@@ -17,7 +17,9 @@
     "lng": 85.2064
   },
   "unesco": false,
-  "circuits": ["temples-of-bihar-jharkhand"],
+  "circuits": [
+    "temples-of-bihar-jharkhand"
+  ],
   "sections": {
     "history": "Patan Devi — honoured as Sarvanand Kari Patneshwari — is revered as the guardian goddess of Patna, the city held by tradition to take its very name from her. The shrine counts among the Shakti Peethas, the places hallowed where, in the ancient telling, parts of the body of Sati fell to earth. There are two temples, the larger (Bari) and the smaller (Choti); the present structures are of later and not well-recorded date, though the devotion is old. The temple stands in the old city, facing north toward the Ganga.",
     "architecture": "The temple is a modest city shrine rather than a towered one, its small sanctum facing north toward the river. Within, on a shared throne, stand the black-stone images of the goddess in her three great forms — Mahakali, Mahalakshmi and Mahasaraswati — attended by Bhairava, with a large fire-altar set before them for the offering of worship.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Not permitted inside the sanctum.",
     "gettingThere": "In the old city of Patna (Patna City area), Bihar, near Patna Sahib. Patna has a major railway junction and an airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/patan-devi-patna.mp3",
+    "durationSec": 151
   }
 }
