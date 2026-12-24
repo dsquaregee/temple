@@ -17,7 +17,9 @@
     "lng": 73.9086
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-maharashtra"],
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
   "sections": {
     "history": "The temple of Saptashrungi Devi crowns the Saptashrung Gad, a hill of seven peaks in the Sahyadri range near Vani, in Nashik district. The goddess — Saptashrungi Nivasini, 'she who dwells on the seven peaks' — is honoured as a form of Durga and counted in tradition among the Shakti seats of Maharashtra. The worship is held to be very old, but the earliest firmly dated work is the stone stairway, built in 1710; the shrine's deeper antiquity lives in tradition rather than in a recorded date.",
     "architecture": "The image of the goddess is swayambhu — self-manifested — carved into a sheer rock face in a recess of the hill, not a free-standing idol. She is shown with eighteen arms, bearing the trident, sword, discus, bow, conch, bell and the other weapons of the gods, her form coated in vermilion and rising some eight feet. About the hill lie a hundred and eight water-pools, and across a ravine stands the hill of the sage Markandeya; a long climb of stone steps, now eased by a funicular, carries the pilgrim up to the shrine.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; footwear removed at the shrine.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "On the Saptashrung Gad near Vani, about 60 km from Nashik, Maharashtra. Nashik is the nearest railhead and airport; a funicular and a stepped climb reach the shrine."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/saptashrungi-vani.mp3",
+    "durationSec": 201
   }
 }

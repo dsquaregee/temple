@@ -17,7 +17,9 @@
     "lng": 72.8304
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-maharashtra"],
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
   "sections": {
     "history": "The Siddhivinayak temple at Prabhadevi in Mumbai — the shrine of the wish-granting Ganesha — was first raised as a small brick shrine, completed in 1801, by Laxman Vithu and Deubai Patil. By tradition Deubai, who had no child of her own, endowed it in the wish that Ganesha would grant children to the childless. From these modest beginnings the shrine grew into one of the most frequented temples of the land; the present multi-storey temple was built in the early 1990s around the old image, which was left untouched.",
     "architecture": "The present temple rises in several tiers faced with marble and pink granite, crowned with gilded domes and a golden finial, the roof of the inner sanctum itself plated in gold. The sanctum doors are carved with the Ashtavinayaka, the eight Ganesha shrines of Maharashtra. At its heart stands the image, carved from a single block of black stone, about two and a half feet tall, its trunk turned to the right — an uncommon and specially revered form — flanked by the goddesses Riddhi and Siddhi, a serpent across its form and a third eye upon its brow.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted in the sanctum; follow guidance.",
     "gettingThere": "At Prabhadevi, central Mumbai, Maharashtra, near Dadar and Prabhadevi stations; the city airport is Chhatrapati Shivaji Maharaj International."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/siddhivinayak-mumbai.mp3",
+    "durationSec": 193
   }
 }
