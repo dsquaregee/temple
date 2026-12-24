@@ -1,0 +1,34 @@
+{
+  "id": "banke-bihari-vrindavan",
+  "locale": "en",
+  "name": "Banke Bihari Temple, Vrindavan",
+  "nativeName": "बांके बिहारी मंदिर, वृंदावन",
+  "deity": "Krishna (Banke Bihari)",
+  "tradition": "Hindu (Vaishnava; the Haridasi tradition)",
+  "period": "Built around 1864 by the Goswami custodians; the deity's worship traces to the sixteenth-century saint Swami Haridas",
+  "century": 19,
+  "dynasty": "Built by the Goswami custodians (19th century)",
+  "style": "Nineteenth-century Rajasthani and North Indian temple architecture",
+  "summary": "One of the most beloved and thronged temples of Vrindavan, Banke Bihari enshrines Krishna in a gently three-bent pose, worshipped with customs all its own — the curtain drawn across the deity every few minutes, no bells, no conch. Its tradition goes back to the saint-musician Swami Haridas.",
+  "location": {
+    "city": "Vrindavan, Mathura district",
+    "state": "Uttar Pradesh",
+    "lat": 27.58,
+    "lng": 77.691
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "The deity of Banke Bihari is linked to Swami Haridas, the sixteenth-century saint and musician of Vrindavan, who by tradition worshipped the image at Nidhivan. The present temple was built around 1864 by the Goswamis, Haridas's successors and custodians, who moved the image to its new home. The name Banke Bihari — 'the one who stands bent in three places' — describes the deity's graceful tribhanga posture.",
+    "architecture": "The temple is a work of the nineteenth century in the Rajasthani and North Indian manner, with an arched and ornamented façade enclosing the shrine of Banke Bihari. It is the customs of worship, more than the architecture, that set it apart. A curtain is drawn across the deity every few minutes so that the gaze of deity and devotee is never held unbroken; there are no bells and no conch, for the deity is served as a beloved child; and he is never left alone.",
+    "legends": "By devotional tradition the image of Banke Bihari arose of itself to Swami Haridas, in answer to his song, as a single form combining Radha and Krishna. The temple keeps several once-a-year moments precious to devotees: the Mangala aarti is held only on Janmashtami, the deity holds a flute only on Sharad Purnima, and takes to a swing during the month of Shravan. These rare glimpses draw great crowds.",
+    "festivals": "Janmashtami and Holi are celebrated with enormous fervour, as are Radhashtami, Sharad Purnima, the Jhulan swing festival and Kartik Purnima. On these days the temple and the lanes of Vrindavan around it are packed with pilgrims.",
+    "experience": "The temple is small and the devotion intense, and on major days the crowds are very large — the authorities have at times revised the timings and arrangements for crowd safety, and visitors are wise to go early and with care. Photography is generally not allowed inside. The repeated drawing of the curtain gives darshan here a distinctive rhythm, each brief sight of the deity felt as a gift."
+  },
+  "visit": {
+    "timings": "Open daily with seasonal morning and evening hours that are adjusted for crowds; confirm current timings with the temple",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Photography is generally not permitted inside the shrine",
+    "gettingThere": "In Vrindavan, near Mathura; Mathura Junction is the nearest major railhead, with road links from Delhi and Agra"
+  }
+}

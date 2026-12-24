@@ -1,0 +1,34 @@
+{
+  "id": "govind-dev-vrindavan",
+  "locale": "en",
+  "name": "Govind Dev Temple, Vrindavan",
+  "nativeName": "गोविंद देव मंदिर, वृंदावन",
+  "deity": "Krishna (Govinda)",
+  "tradition": "Hindu (Gaudiya Vaishnava)",
+  "period": "Built in 1590 CE, under Raja Man Singh I of Amber",
+  "century": 16,
+  "dynasty": "Built under Raja Man Singh I of Amber, in the Mughal era",
+  "style": "Mughal-era red sandstone temple with a cruciform hall",
+  "summary": "The great red-sandstone Govind Dev temple is one of the finest works of Mughal-era temple architecture, built in 1590 by Raja Man Singh of Amber. Its towering form was later reduced, and the deity it once housed is now worshipped at Jaipur, but the historic structure in Vrindavan remains a landmark of the Gaudiya Vaishnava tradition.",
+  "location": {
+    "city": "Vrindavan, Mathura district",
+    "state": "Uttar Pradesh",
+    "lat": 27.585,
+    "lng": 77.692
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "The temple was built in 1590 CE, funded by Raja Man Singh I of Amber, a leading general of the Mughal emperor Akbar, in partnership with the Goswamis of Vrindavan. It was raised to house the image of Govinda associated with Rupa Goswami, a founding teacher of the Gaudiya Vaishnava tradition. The original image was later moved for safety and is today worshipped at Jaipur as Govind Dev ji; the historic stone temple in Vrindavan, much reduced from its original height, survives as a protected monument of the Archaeological Survey.",
+    "architecture": "Built of red sandstone, the temple is celebrated for its fusion of Hindu temple form with the arched, vaulted construction of Mughal architecture. Its great hall is laid out on a cruciform plan, carried on massive piers beneath a vaulted ceiling and adorned with a carved lotus on the central vault. By tradition it rose to as many as seven storeys; the upper levels were lost in the later seventeenth century, and it stands today much lower than when new. It was repaired in the nineteenth century and is now looked after as a heritage monument.",
+    "legends": "The tradition holds that Rupa Goswami recovered the lost image of Govinda at Vrindavan, and that Man Singh built this temple to enshrine it. The deity's later journey — carried away ahead of the upheavals of the late seventeenth century and installed in time at Jaipur — is part of the cherished history of the Gaudiya tradition, which keeps the Vrindavan temple and the Jaipur image as two chapters of one story.",
+    "festivals": "Janmashtami and Holi are the great days here, within the wider festival calendar of Braj. As a heritage temple the building also draws visitors for its architecture throughout the year.",
+    "experience": "Govind Dev rewards those who come for both devotion and architecture. The red sandstone, the lofty vaulted hall and the carved detail speak of the ambition of its builders, while its reduced height tells of a longer history. Quieter than the thronged living temples of Vrindavan, it offers space to take in one of the finest stone temples of its age."
+  },
+  "visit": {
+    "timings": "Open daily, generally morning and evening; as an ASI-protected monument the hall is also open to visitors during the day",
+    "dressCode": "Modest, respectful dress is appropriate",
+    "photography": "Photography is generally permitted in the monument; follow any posted guidance near the shrine",
+    "gettingThere": "In Vrindavan, near Mathura; Mathura Junction is the nearest major railhead, with road links from Delhi and Agra"
+  }
+}

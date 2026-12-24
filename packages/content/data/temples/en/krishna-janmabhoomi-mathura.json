@@ -1,0 +1,34 @@
+{
+  "id": "krishna-janmabhoomi-mathura",
+  "locale": "en",
+  "name": "Shri Krishna Janmabhoomi Temple, Mathura",
+  "nativeName": "श्री कृष्ण जन्मभूमि मंदिर, मथुरा",
+  "deity": "Krishna",
+  "tradition": "Hindu (Vaishnava)",
+  "period": "The present temple complex was built in the twentieth century on the site revered as Krishna's birthplace",
+  "century": 20,
+  "dynasty": "Built by the Shri Krishna Janmabhoomi Trust (20th century)",
+  "style": "Modern North Indian temple complex",
+  "summary": "Mathura is honoured across the Hindu world as the birthplace of Krishna, and the Krishna Janmasthan marks the spot held sacred as his place of birth. The present complex — the Keshavdeva temple, the Bhagavata Bhavan and the shrine of the birth-chamber — was built in the twentieth century and draws immense crowds at Janmashtami.",
+  "location": {
+    "city": "Mathura",
+    "state": "Uttar Pradesh",
+    "lat": 27.5047,
+    "lng": 77.6698
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "Mathura has been revered as Krishna's birthplace since ancient times, and a succession of temples is said to have stood here over the centuries. The present complex is a twentieth-century work: land was acquired in the 1940s and the Shri Krishna Janmabhoomi Trust was formed in 1951, with support from the industrialist Jugal Kishore Birla, to build the temples that stand today. The Keshavdeva temple was completed in the late 1950s and the larger Bhagavata Bhavan was finished by the early 1980s. The site adjoins the Shahi Idgah, and questions about the land have been the subject of long-running litigation; the temple is best approached simply as the living centre of Krishna devotion in the city of his birth.",
+    "architecture": "The complex gathers several structures around the revered birthplace. The Keshavdeva temple enshrines Krishna; the Bhagavata Bhavan, a larger modern temple, houses Radha and Krishna along with other deities and is decorated with scenes from the scriptures. At the heart of the site is the Garbha Griha, a small cell-like shrine held by tradition to mark the very spot of Krishna's birth, where by the sacred story his parents Vasudeva and Devaki were imprisoned by the tyrant Kamsa. The buildings are of modern construction in a North Indian temple idiom.",
+    "legends": "The birth of Krishna is one of the best-loved stories of Hindu tradition: born at midnight in Kamsa's prison, the infant was carried across the Yamuna to safety in Gokul, the river parting to let his father pass. The Garbha Griha shrine keeps this memory alive as devotional tradition. Mathura, with neighbouring Vrindavan and Gokul, forms the heart of the Braj country where Krishna's childhood is relived through the year.",
+    "festivals": "Janmashtami, Krishna's birthday, is the supreme festival, when the city fills with pilgrims and the midnight hour of his birth is celebrated with great devotion. Holi, played across Braj with special fervour, and the other festivals of the Krishna calendar also draw large crowds.",
+    "experience": "A visit centres on the quiet of the birth-chamber shrine amid the scale and colour of the surrounding temples. Security is tight and phones and cameras are generally not allowed inside, so the complex is best entered unencumbered. The atmosphere is at its most intense around Janmashtami; at quieter times the site allows a more reflective sense of standing at a place held sacred for Krishna's birth."
+  },
+  "visit": {
+    "timings": "Open daily morning and evening with a midday break; hours are extended around Janmashtami — confirm current timings locally",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Phones and cameras are generally not permitted inside; cloakrooms are provided",
+    "gettingThere": "In the city of Mathura, on the Delhi–Agra railway line and expressway; Mathura Junction is the main railhead, with Agra the nearest major airport"
+  }
+}

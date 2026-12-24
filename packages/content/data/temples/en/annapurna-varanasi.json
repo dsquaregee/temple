@@ -1,0 +1,34 @@
+{
+  "id": "annapurna-varanasi",
+  "locale": "en",
+  "name": "Annapurna Devi Temple, Varanasi",
+  "nativeName": "अन्नपूर्णा देवी मंदिर, वाराणसी",
+  "deity": "Annapurna (Parvati, giver of food)",
+  "tradition": "Hindu (Shakta and Shaiva; consort of Vishwanath)",
+  "period": "Built around 1729 CE by the Maratha Peshwa Baji Rao I",
+  "century": 18,
+  "dynasty": "Maratha (Peshwa Baji Rao I)",
+  "style": "Nagara (North Indian) architecture",
+  "summary": "Beside the great Kashi Vishwanath temple stands the shrine of Annapurna, the goddess who gives food and nourishment to the world. Worshipped as the consort of Vishwanath, she is one of the most important goddess temples of Kashi, and her festival of Annakut is a feast of abundance.",
+  "location": {
+    "city": "Varanasi",
+    "state": "Uttar Pradesh",
+    "lat": 25.318,
+    "lng": 82.974
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "The present temple was built around 1729 CE by the Maratha Peshwa Baji Rao I, in the precinct of the Kashi Vishwanath temple, and is today looked after by the Annapurna Math. Annapurna — 'she who is full of food' — is a form of Parvati revered as the one who feeds all beings, and her shrine beside Vishwanath expresses the belief that in Kashi none goes hungry.",
+    "architecture": "Built in the Nagara style, the temple has a sanctum and a pillared porch with carved walls. It keeps two images of the goddess: a brass image for daily darshan, beside which Shiva is shown coming to her as a suppliant for food, and a golden image, seated on a lotus and holding a vessel of food and a ladle, which is shown to the public only once a year. By tradition the temple is laid out on the pattern of the Shri Yantra.",
+    "legends": "A loved story of Kashi tells that when Shiva declared the world an illusion, Parvati — as the nourishing Annapurna — reminded him that food is no illusion, and Shiva himself came to her door with his begging bowl. The daily image, with Shiva begging beside the goddess, keeps this teaching before worshippers: that the divine mother sustains even the great ascetic, and through him the world.",
+    "festivals": "Annakut, around Diwali, is the temple's signature festival — a 'mountain of food' offered to the goddess and distributed to devotees, with the golden image opened to public view for a few days around Dhanteras. Navratri is also observed with devotion.",
+    "experience": "The temple sits in the dense, newly reshaped precinct around Kashi Vishwanath, and a visit naturally joins the two. The daily brass image and its scene of Shiva begging reward a moment's attention; the once-a-year opening of the golden image draws long, eager queues. As with the whole Vishwanath area, security is tight and the lanes crowded."
+  },
+  "visit": {
+    "timings": "Open daily morning and evening; the golden image is shown only around Annakut — confirm current timings locally",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Photography is generally restricted in the Vishwanath precinct; follow posted guidance",
+    "gettingThere": "In the Kashi Vishwanath precinct in the old city of Varanasi; the city is served by Varanasi Junction and its airport"
+  }
+}

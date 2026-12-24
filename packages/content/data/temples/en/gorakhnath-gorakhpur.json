@@ -1,0 +1,34 @@
+{
+  "id": "gorakhnath-gorakhpur",
+  "locale": "en",
+  "name": "Gorakhnath Temple, Gorakhpur",
+  "nativeName": "गोरखनाथ मंदिर, गोरखपुर",
+  "deity": "Guru Gorakhnath (Gorakshanath)",
+  "tradition": "Hindu (the Nath sampradaya; Shaiva yogic tradition)",
+  "period": "An ancient seat of the Nath order; the present complex is of the eighteenth to twentieth centuries",
+  "century": 18,
+  "dynasty": "Seat of the Nath order; present complex of the 18th–20th centuries",
+  "style": "Large walled temple-monastery (math) complex",
+  "summary": "The Gorakhnath temple is the principal seat of the Nath yogis, a great walled monastery dedicated to Guru Gorakhnath, the medieval master credited with shaping the Nath order and spreading Hatha yoga. The city of Gorakhpur takes its name from him, and his Khichdi Mela at Makar Sankranti draws pilgrims in their lakhs.",
+  "location": {
+    "city": "Gorakhpur",
+    "state": "Uttar Pradesh",
+    "lat": 26.774,
+    "lng": 83.358
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttar-pradesh"],
+  "sections": {
+    "history": "The temple is a math, a temple and monastery together, and the chief seat of the Nath sampradaya, the order of yogis tracing to Guru Gorakhnath and his teacher Matsyendranath. The site is ancient by the tradition of the order, though the present complex is largely a rebuilding of the eighteenth to twentieth centuries. The saint's own dates are not settled — he is variously placed between the eleventh and the fourteenth centuries — and he is honoured here at his seat, where the city of Gorakhpur bears his name.",
+    "architecture": "The temple stands within a large walled complex of some fifty acres in the heart of Gorakhpur, with the main shrine, galleries including a hall of the nine Nath masters, a cattle-shed and a sacred tank. The order runs allied institutions of learning and healthcare in and around the grounds. The scale and the monastic character — a working centre of the Nath tradition — set it apart from an ordinary temple.",
+    "legends": "The lore of the Naths centres on Gorakhnath and Matsyendranath, the great siddhas whose powers and travels fill the tradition's stories, told here as cherished tradition rather than chronicle. Gorakhnath is revered as a master of yoga and an immortal adept, and his seat is treated as a living centre of that path.",
+    "festivals": "The great festival is the Khichdi Mela at Makar Sankranti in mid-January, when pilgrims — many from across the region and from Nepal — offer khichdi to Baba Gorakhnath over a fair that runs for weeks. The Nath calendar brings other observances through the year.",
+    "experience": "A visit is as much to a monastic institution as to a temple: the broad walled grounds, the galleries of the Nath masters and the sense of an active order give the place its atmosphere. It is busiest by far at the Khichdi Mela. At other times the wide spaces allow an unhurried walk among the shrines and halls."
+  },
+  "visit": {
+    "timings": "Open daily, generally from early morning to evening; confirm current timings locally",
+    "dressCode": "Modest, respectful dress is appropriate",
+    "photography": "Photography policy varies within the complex; follow posted guidance",
+    "gettingThere": "In the city of Gorakhpur, a major junction of eastern Uttar Pradesh; about 4 km from Gorakhpur railway station, with an airport nearby"
+  }
+}
