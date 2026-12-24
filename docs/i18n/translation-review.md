@@ -13,7 +13,7 @@
 | `te` | Telugu | 100.0% | 0 | 0 |
 | `kn` | Kannada | 100.0% | 0 | 0 |
 | `ml` | Malayalam | 100.0% | 0 | 0 |
-| `hi` | Hindi (Devanagari) | 100.0% | 0 | 0 |
+| `hi` | Hindi (Devanagari) | 100.0% | 0 | 1 |
 | `bn` | Bengali | 100.0% | 0 | 0 |
 | `mr` | Marathi (Devanagari) | 100.0% | 0 | 0 |
 | `or` | Odia | 100.0% | 0 | 0 |
@@ -27,7 +27,9 @@ _None._ Every prose field contains characters in its target script.
 
 ## Warnings (spot-check)
 
-_None._
+| Locale | File | Field | Note |
+|---|---|---|---|
+| `hi` | temples/shivrinarayan | `location.city` | low target-script ratio 0% (check for leftover English; proper nouns may be fine) |
 
 ## Human reviewer checklist (per language)
 

@@ -3,19 +3,28 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-24 (c).
+conversation. Last updated: 2026-12-24 (d).
 
 ## TL;DR — where things stand
 
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 652 temples × 9 locales, 46 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 660 temples × 9 locales, 47 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v112**. All 8 Bihar & Jharkhand
-  temples are narrated in all 8 locales (Odia text-only); one (mahabodhi-bodhgaya) got a real CC hero
-  photo + Ken Burns video, the other 7 keep the honest placeholder (no qualifying CC photo).
+  (~212/locale — the external photo ceiling). Service worker is at **v113** (→ bump on audio/media).
+- **Temples of Chhattisgarh circuit added & live (47th circuit, 2026-12-24).** Chhattisgarh was a
+  zero-coverage state. This adds 8 new temples in all 9 locales + the `temples-of-chhattisgarh`
+  circuit (overview + route map at `/yatra/temples-of-chhattisgarh/`), no cross-links: **Sirpur Laxman**
+  (7th-c carved-brick Vishnu temple, Queen Vasata — confidently attested), **Rajivlochan** (Rajim,
+  the "Prayag of Chhattisgarh", 7th–8th c, Nala attribution hedged), **Bhoramdeo** (11th-c Nagvanshi
+  Shiva, "Khajuraho of Chhattisgarh", sculpture framed as medieval temple art), **Mahamaya** (Ratanpur,
+  Adi Shakti/Kosaleswari, a Shakti Peetha), **Shivrinarayan** (Nar-Narayan tirtha at the triveni, Shabari
+  tradition noted as tradition), **Bamleshwari** (Dongargarh hilltop Devi), **Danteshwari** (Bastar's
+  guardian goddess — written strictly devotionally, NO political/security framing), **Bhuteshwarnath**
+  (giant natural rock lingam, "growing lingam" as belief, "among the largest" not "largest in world").
+  Validate 660×9/47, QA 0/0, tests pass. All 8 narrated in all 8 locales.
 - **Temples of Bihar & Jharkhand circuit added & live (46th circuit, 2026-12-24).** Bihar and
   Jharkhand had only 1 temple each. This adds 8 new temples in all 9 locales + the
   `temples-of-bihar-jharkhand` circuit (overview + route map at `/yatra/temples-of-bihar-jharkhand/`),
