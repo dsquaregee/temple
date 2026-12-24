@@ -13,7 +13,9 @@ conversation. Last updated: 2026-12-24 (d).
 - **Catalog: 660 temples × 9 locales, 47 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v113** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v115**. All 8 Chhattisgarh temples
+  are narrated in all 8 locales (Odia text-only); two (bhoramdeo-kawardha, mahamaya-ratanpur) got a real
+  CC hero photo + Ken Burns video, the other 6 keep the honest placeholder (no qualifying CC photo).
 - **Temples of Chhattisgarh circuit added & live (47th circuit, 2026-12-24).** Chhattisgarh was a
   zero-coverage state. This adds 8 new temples in all 9 locales + the `temples-of-chhattisgarh`
   circuit (overview + route map at `/yatra/temples-of-chhattisgarh/`), no cross-links: **Sirpur Laxman**
