@@ -345,7 +345,10 @@
 // (Sthaneshwar & Bhadrakali/Kurukshetra, Mansa Devi/Panchkula, Sheetla Mata/Gurugram, Durgiana/Amritsar,
 // Devi Talab/Jalandhar, Ram Tirath, Achaleshwar/Batala) + the temples-of-haryana-punjab circuit
 // (overview + route map). Catalog now 668 temples × 9 locales, 48 circuits. Purge caches for the new pages.
-const VERSION = 'v116';
+// v117: narration audio generated for the 8 Temples of Haryana & Punjab in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
+// text-only.) Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v117';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
