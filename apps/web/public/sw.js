@@ -270,7 +270,11 @@
 // v98: narration audio generated for the 8 Temples of Uttarakhand in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v98';
+// v99: the Mansa Devi (Haridwar) temple gained a real Creative-Commons hero photo + Ken Burns
+// video (Wikimedia, CC BY-SA) from the scoped Uttarakhand media run, synced to R2; the other 7
+// Uttarakhand temples had no qualifying CC photo and keep the placeholder + audio-only player.
+// Purge caches so returning visitors see the new hero/video.
+const VERSION = 'v99';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
