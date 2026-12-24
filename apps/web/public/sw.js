@@ -233,7 +233,10 @@
 // and route map; the existing Somnath and Dwarkadhish are cross-linked in (10 stops). Catalog
 // now 588 temples × 9 locales, 38 circuits. Purge caches so returning visitors get the new
 // pages and the updated Somnath/Dwarka circuit lists. (Narration audio follows next.)
-const VERSION = 'v90';
+// v91: narration audio generated for the 8 Sacred Temples of Gujarat in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
+// text-only.) Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v91';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
