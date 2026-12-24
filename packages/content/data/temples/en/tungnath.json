@@ -17,7 +17,9 @@
     "lng": 79.215
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Tungnath is one of the Pancha Kedar, the five Himalayan shrines where, by tradition, the dismembered form of Shiva as a bull reappeared — the hump at Kedarnath, the arms at Tungnath, the face at Rudranath, the navel at Madhyamaheshwar and the matted hair at Kalpeshwar. Revered as the Tritiya Kedar, the third of the five, it is counted the highest temple of Shiva anywhere. The shrine is very old and is attributed in tradition to the Pandavas, but no construction date is documented, and its antiquity is a matter of devotion rather than record.",
     "architecture": "The temple is a small stone shrine in the North Indian Himalayan manner shared with the Kedarnath group, low and sturdy against the wind and snow of its exposed ridge. Stone slabs and a modest tower enclose the linga; the building is weathered grey by altitude and age. Around it lie alpine meadows, the bugyals, and above rises the Chandrashila summit. The austerity of the structure answers the severity of the place rather than seeking ornament.",
@@ -30,5 +32,9 @@
     "dressCode": "Warm, windproof clothing and sound footwear for the trek; modest dress for worship.",
     "photography": "Permitted around the temple and ridge; follow the priests' guidance at the sanctum.",
     "gettingThere": "A trek of about 3.5–5 km from Chopta, reached by road via Ukhimath and Rudraprayag. Nearest railhead Rishikesh; nearest airport Dehradun (Jolly Grant)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/tungnath.mp3",
+    "durationSec": 189
   }
 }

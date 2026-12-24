@@ -17,7 +17,9 @@
     "lng": 79.8547
   },
   "unesco": false,
-  "circuits": ["temples-of-uttarakhand"],
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
   "sections": {
     "history": "Jageshwar is a valley of ancient temples on the Jata Ganga stream, one of the most important early stone-temple centres of the central Himalaya and a historic seat of Shaiva worship. The shrines were raised broadly between the seventh and twelfth centuries, with patronage attributed in tradition to the Katyuri dynasty and later rulers, though firm epigraphic dating is lacking. The group — the Jageshwar and Dandeshwar clusters together — is protected by the Archaeological Survey of India, and a site museum preserves many of its early sculptures.",
     "architecture": "The site holds a remarkable concentration of Nagara shikhara temples, over a hundred in number — commonly reckoned around a hundred and twenty-five, with roughly a hundred and fifty under ASI protection — ranging from small shrines to larger sanctuaries, built of grey stone and clustered close together. Their curved towers, carved doorways and weathered images stand amid tall deodar cedars at about 1,870 metres, the forest and the stone together giving the valley its celebrated atmosphere. It is counted among the finest ensembles of early Himalayan temple building.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; warm layers for the hill climate.",
     "photography": "Generally permitted in the monument complex; follow guidance at the active sanctum.",
     "gettingThere": "About 35 km from Almora by road, in the Kumaon hills. Nearest railhead Kathgodam (about 125 km); nearest airport Pantnagar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/jageshwar-dham.mp3",
+    "durationSec": 206
   }
 }
