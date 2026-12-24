@@ -17,7 +17,9 @@
     "lng": 91.5265
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "The Hayagriva Madhava temple stands on Manikut hill at Hajo, west of Guwahati, where Vishnu is worshipped as Madhava in a dark stone image, identified by tradition with Hayagriva, the horse-headed form of the Lord. The sacred site is old, its origins traced by tradition to the Pala age, but the present stone temple was completed in 1583 by the Koch king Raghudeva Narayan, with later Ahom patronage. The temple is cherished not only by Hindus but by some Buddhists of the Himalayan lands, who by their own tradition hold the place sacred to the Buddha — a shared reverence that gives Hajo a rare and gentle breadth of devotion.",
     "architecture": "The stone temple is reached by a flight of steps up Manikut hill. Its best-loved feature is a continuous carved frieze of elephants running along the base, often likened to the sculpture of Ellora, with reliefs of the ten avatars of Vishnu and scenes from the epics. A sacred tank, the Madhab Pukhuri, lies below. The grey stone, the carvings and the hilltop setting give the temple its dignity.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Often restricted at the sanctum; follow guidance.",
     "gettingThere": "At Hajo, Kamrup district, about 30 km northwest of Guwahati by road. Guwahati has a railway station and airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/hayagriva-madhava-hajo.mp3",
+    "durationSec": 176
   }
 }

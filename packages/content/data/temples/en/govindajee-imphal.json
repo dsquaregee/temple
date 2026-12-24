@@ -17,7 +17,9 @@
     "lng": 93.9485
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "Shri Govindajee stands beside the Sana Konung, the old royal palace of the Meitei kings, in Imphal, and is the foremost Vaishnava temple of Manipur. It was commissioned by Maharaja Nara Singh in 1846; damaged in the earthquake of 1868, it was rebuilt under Maharaja Chandrakirti and re-consecrated in 1876. A royal temple at the heart of Manipuri Vaishnavism, it enshrines Krishna as Govindaji with Radha, and in its side chambers the deities of Jagannath and of Balaram and Krishna.",
     "architecture": "The temple is crowned by two gold-plated domes, each topped with a finial and flag, raised in brick and mortar on a high square platform with a path for circumambulation and an eastern entrance. Before the sanctum spreads a large open, double-storeyed, colonnaded hall for kirtan and congregation, its cornices carved with elephant-head motifs. Simple and spacious, it is built for the gathered singing and dancing that mark Manipuri devotion.",
@@ -30,5 +32,9 @@
     "dressCode": "Traditional modest attire; Manipuri dress is customary for many worshippers.",
     "photography": "Often restricted at the sanctum; follow guidance.",
     "gettingThere": "Beside the old royal palace (Sana Konung) in Imphal East. Imphal has an airport; nearest major railhead Dimapur."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/govindajee-imphal.mp3",
+    "durationSec": 169
   }
 }

@@ -17,7 +17,9 @@
     "lng": 92.0659
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "Unakoti is an ancient Shaiva site on a forested hillside near Kailashahar in northern Tripura, where colossal figures of Shiva and the gods are carved into and from the living rock. Its sculptures are dated by their style to roughly the seventh to ninth centuries, though their origin and makers are not certainly known. It is a protected site of national heritage and has been placed on the tentative list for World Heritage recognition. The name Unakoti means one less than a crore — one less than ten million — from the legend of its images.",
     "architecture": "The site is not a built temple but a gallery of rock art and stone sculpture across a hillside of streams and waterfalls. Its centre is the great Shiva head, the Unakotiswara Kal Bhairava, standing some thirty feet high with its tall headdress, flanked by figures of Durga upon her lion and Ganga upon her crocodile. Three huge images of Nandi, the bull, lie half-buried nearby, and giant figures of Ganesha and other deities are carved across the slope. The scale and the forest setting give Unakoti its awe.",
@@ -30,5 +32,9 @@
     "dressCode": "Respectful dress; sturdy footwear for the hillside paths.",
     "photography": "Generally permitted; follow site signage.",
     "gettingThere": "About 8 km from Kailashahar, Unakoti district, northern Tripura, by road then a descent on foot. Nearest railhead Dharmanagar; nearest airport Agartala."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/unakoti-tripura.mp3",
+    "durationSec": 181
   }
 }
