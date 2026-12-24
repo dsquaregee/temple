@@ -1,0 +1,34 @@
+{
+  "id": "vishnupad-gaya",
+  "locale": "en",
+  "name": "Vishnupad Temple, Gaya",
+  "nativeName": "विष्णुपद मंदिर",
+  "deity": "Vishnu",
+  "tradition": "Vaishnava",
+  "period": "Rebuilt 1787 (Ahilyabai Holkar)",
+  "century": 18,
+  "dynasty": "Holkar patronage",
+  "style": "Nagara (octagonal shikhara)",
+  "summary": "On the bank of the Falgu river at Gaya stands the Vishnupad temple, built around a footprint of Vishnu pressed into stone. The heart of Gaya's great rite for the ancestors, its present shrine was raised in 1787 by Rani Ahilyabai Holkar of Indore.",
+  "location": {
+    "city": "Gaya",
+    "state": "Bihar",
+    "lat": 24.6103,
+    "lng": 85.0092
+  },
+  "unesco": false,
+  "circuits": ["temples-of-bihar-jharkhand"],
+  "sections": {
+    "history": "The Vishnupad temple rises on the bank of the Falgu (Phalgu) river at Gaya, an ancient place of pilgrimage. Its sanctum is built around a footprint of Vishnu set in a block of stone — the sign, by tradition, of the god's presence here. The present temple was raised in 1787 by Rani Ahilyabai Holkar of Indore, the Maratha queen whose piety rebuilt shrines across the land; the age of worship at the site is far older, though no firm founding date survives.",
+    "architecture": "The temple is an octagonal shrine of dark stone, its tall shikhara rising some thirty metres, built of close-fitting blocks clamped with iron and crowned with a gilded finial. Within, the footprint of Vishnu lies in a silver-plated basin, ringed by rows of carved pillars. The whole stands east-facing above the riverbank, among the ghats where pilgrims gather.",
+    "legends": "Tradition holds that Vishnu set his foot here upon the chest of the demon Gayasura, whose devotion had made him so holy that his body itself became a place of pilgrimage — and Gaya takes its name from him. The footprint in the sanctum is honoured as the mark of that moment. These accounts are cherished as sacred tradition.",
+    "festivals": "The great season is Pitripaksha, the fortnight of the ancestors in the lunar month around September, when lakhs of pilgrims come to Gaya to offer pind-daan and shraddha for their forebears on the banks of the Falgu — a rite for which Gaya is renowned across the land. Worship continues through the year.",
+    "experience": "To come to Vishnupad is to join one of the oldest living rites of the land — the offering to the ancestors, made generation after generation on the Falgu's bank. The dark octagonal tower, the silver basin about the footprint, the murmur of the ghats: it is a place heavy with remembrance. Modest dress is expected, and the rites are conducted with the help of the traditional priests of Gaya."
+  },
+  "visit": {
+    "timings": "Open daily, early morning to evening (verify locally).",
+    "dressCode": "Modest, respectful attire.",
+    "photography": "Restricted within the sanctum; follow guidance.",
+    "gettingThere": "On the Falgu riverbank in Gaya city, Bihar. Gaya has a railway junction and an airport; the temple is central to the city."
+  }
+}
