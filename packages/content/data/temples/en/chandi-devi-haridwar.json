@@ -1,0 +1,34 @@
+{
+  "id": "chandi-devi-haridwar",
+  "locale": "en",
+  "name": "Chandi Devi Temple, Haridwar",
+  "nativeName": "चंडी देवी मंदिर",
+  "deity": "Goddess Chandi (Chandika)",
+  "tradition": "Shakta",
+  "period": "20th century (present temple)",
+  "century": 20,
+  "dynasty": "Suchat Singh of Kashmir",
+  "style": "Hilltop shrine",
+  "summary": "On the Neel hill across the Ganga from Haridwar, Chandi Devi honours the fierce goddess Chandika who, in scripture, slew the demons Shumbha and Nishumbha. One of the city's three Siddha Peethas, the shrine is reached by a steep path or by ropeway over the river.",
+  "location": {
+    "city": "Haridwar",
+    "state": "Uttarakhand",
+    "lat": 29.9342,
+    "lng": 78.1794
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttarakhand"],
+  "sections": {
+    "history": "Chandi Devi stands atop the Neel hill on the far bank of the Ganga from Haridwar, one of the three Siddha Peethas of the holy city along with Mansa Devi and Maya Devi. The present temple was built in 1929 by Suchat Singh, a ruler of Kashmir; by tradition the central image of the goddess was established far earlier, in the eighth century, by Adi Shankaracharya. The hill itself is woven into the legend of the goddess's victory over the demons, giving the modern shrine an ancient sanctity.",
+    "architecture": "The temple is a compact hilltop shrine, white-walled and crowned with towers, commanding a wide view of Haridwar, the Ganga and the plains beyond. At the foot of the hill stands the Neeleshwar Mahadev temple, traditionally honoured before the ascent. The building is plain in form, its power lying in its setting on the summit and its place in the devotional landscape of the city rather than in elaborate ornament.",
+    "legends": "In the Devi tradition, Chandika — a fierce form of the Goddess — was called upon to destroy the demon brothers Shumbha and Nishumbha, who had conquered the three worlds. After the battle she is said to have rested upon this hill, and two nearby peaks are named for the slain demons. The shrine thus marks a seat of the Goddess's victory. The account is drawn from scripture and held as sacred tradition.",
+    "festivals": "Navratri, in both its spring and autumn observances, is the chief season, with great crowds climbing to the shrine; Chandi Chaudas is specially marked here. As throughout Haridwar, Kumbh and Ardh Kumbh years bring vast gatherings of pilgrims.",
+    "experience": "Pilgrims reach the shrine by a trek of about three kilometres from Chandighat or by the Chandi Devi ropeway, which rises over the Ganga to the hilltop. The climb, the river far below and the fierce yet protective presence of the goddess give the visit its character. Leather articles, alcohol and non-vegetarian food are set aside at the shrine; the hilltop is busiest during Navratri and on auspicious days."
+  },
+  "visit": {
+    "timings": "Open daily, roughly early morning to evening; ropeway runs through the day (timings vary by season).",
+    "dressCode": "Modest, respectful dress; leather articles are to be left aside at the shrine.",
+    "photography": "Generally permitted in the precinct; follow guidance at the sanctum.",
+    "gettingThere": "A trek of about 3 km from Chandighat or the Chandi Devi ropeway, a few kilometres from Har-ki-Pauri. Haridwar is a major railhead; nearest airport Dehradun (Jolly Grant)."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "jageshwar-dham",
+  "locale": "en",
+  "name": "Jageshwar Dham",
+  "nativeName": "जागेश्वर धाम",
+  "deity": "Shiva (Jageshwar)",
+  "tradition": "Shaiva",
+  "period": "7th–12th century",
+  "century": 9,
+  "dynasty": "Katyuri (attributed)",
+  "style": "Nagara (shikhara cluster)",
+  "summary": "In a deodar valley of the Kumaon hills stands one of the great early stone-temple sites of the Himalaya — a dense cluster of over a hundred shrines to Shiva as Jageshwar, raised between about the seventh and twelfth centuries and now protected by the Archaeological Survey of India.",
+  "location": {
+    "city": "Jageshwar, Almora district",
+    "state": "Uttarakhand",
+    "lat": 29.6373,
+    "lng": 79.8547
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttarakhand"],
+  "sections": {
+    "history": "Jageshwar is a valley of ancient temples on the Jata Ganga stream, one of the most important early stone-temple centres of the central Himalaya and a historic seat of Shaiva worship. The shrines were raised broadly between the seventh and twelfth centuries, with patronage attributed in tradition to the Katyuri dynasty and later rulers, though firm epigraphic dating is lacking. The group — the Jageshwar and Dandeshwar clusters together — is protected by the Archaeological Survey of India, and a site museum preserves many of its early sculptures.",
+    "architecture": "The site holds a remarkable concentration of Nagara shikhara temples, over a hundred in number — commonly reckoned around a hundred and twenty-five, with roughly a hundred and fifty under ASI protection — ranging from small shrines to larger sanctuaries, built of grey stone and clustered close together. Their curved towers, carved doorways and weathered images stand amid tall deodar cedars at about 1,870 metres, the forest and the stone together giving the valley its celebrated atmosphere. It is counted among the finest ensembles of early Himalayan temple building.",
+    "legends": "The shrines honour Shiva as Jageshwar, with the popular epithets Yogeshwar and Nagesh, and the valley is held in tradition to have been a place of worship for sages and, in some accounts, the Pandavas. A local tradition names Jageshwar among the claimants to the Nagesh or Nageshwar Jyotirlinga; this claim is contested, the Jyotirlinga being more commonly placed at Daresar near Dwarka in Gujarat, with Aundha Nagnath in Maharashtra also named. The site's sanctity as a great Shaiva centre, however, is undisputed. These accounts are presented as tradition.",
+    "festivals": "The Jageshwar Monsoon Festival, or Shravani Mela, in the month of Shravan is the principal gathering, and Maha Shivaratri draws its own fair and crowds. The cool forest setting makes the monsoon observances especially atmospheric.",
+    "experience": "Jageshwar lies about thirty-five kilometres from Almora, reached by a winding road through the Kumaon hills into the shaded deodar valley. Wandering among the clustered stone towers, cool under the tall cedars with the stream running by, is as much the experience as darshan at the main shrine. The ASI museum nearby gathers sculptures from the site. The valley's quiet, its antiquity and its forest give it a character apart from the busier plains shrines."
+  },
+  "visit": {
+    "timings": "Main shrine open daily, roughly early morning to evening with a midday interval; the monument group is open through the day.",
+    "dressCode": "Modest, respectful dress; warm layers for the hill climate.",
+    "photography": "Generally permitted in the monument complex; follow guidance at the active sanctum.",
+    "gettingThere": "About 35 km from Almora by road, in the Kumaon hills. Nearest railhead Kathgodam (about 125 km); nearest airport Pantnagar."
+  }
+}

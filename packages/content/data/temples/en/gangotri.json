@@ -1,0 +1,34 @@
+{
+  "id": "gangotri",
+  "locale": "en",
+  "name": "Gangotri Dham",
+  "nativeName": "गंगोत्री धाम",
+  "deity": "Goddess Ganga (Bhagirathi)",
+  "tradition": "Shakta (river goddess)",
+  "period": "18th century (present temple)",
+  "century": 18,
+  "dynasty": "Gorkha / Jaipur patronage",
+  "style": "Himalayan hill shrine (white stone)",
+  "summary": "On the banks of the Bhagirathi in the high Garhwal Himalaya, Gangotri honours the goddess Ganga at the sacred origin of her descent to earth. A white stone temple marks the spot where, in scripture, King Bhagirath's long penance brought the river down and Shiva caught her in his locks.",
+  "location": {
+    "city": "Gangotri, Uttarkashi district",
+    "state": "Uttarakhand",
+    "lat": 30.994,
+    "lng": 78.941
+  },
+  "unesco": false,
+  "circuits": ["temples-of-uttarakhand"],
+  "sections": {
+    "history": "Gangotri venerates the Ganga as Bhagirathi, the name the river bears in its mountain youth, at the place held sacred as the origin of her descent to the world. The physical glacial source, Gaumukh at the snout of the Gangotri glacier, lies some nineteen kilometres further upstream; the temple marks the hallowed beginning, not the ice itself. The present white stone shrine, at about 3,100 metres, is credited to the Gorkha general Amar Singh Thapa in the eighteenth century, around the 1790s, and was later renovated under the patronage of the Jaipur royal house. It is the second stop of the Chota Char Dham.",
+    "architecture": "The temple is a compact shrine of white stone standing close to the rushing Bhagirathi, its pale walls set against grey rock and snow. Near it in the river lies the Bhagirath Shila, the stone on which King Bhagirath is said to have meditated, and the submerged Shivling, a natural rock visible when the water runs low, understood as the place where Shiva received the falling river. The setting — a narrow valley of stone and glacier-fed water — is as much the shrine as the building.",
+    "legends": "The great legend of Gangotri is the bringing-down of the Ganga. King Bhagirath, by tradition, performed austerities for generations to bring the celestial river to earth to redeem his ancestors; when she consented to descend, her force would have shattered the world, and so Shiva caught her in his matted locks and released her gently. For this the river in these reaches is called Bhagirathi, after the king. The account is cherished as sacred tradition rather than recorded history.",
+    "festivals": "Like the other Himalayan dhams, Gangotri is seasonal, opening around Akshaya Tritiya and closing near Bhai Dooj after Diwali, when the goddess is carried to her winter seat at Mukhba village near Harsil. The opening and closing ceremonies draw great gatherings, and Ganga Dussehra, celebrating the river's descent, is observed with special devotion.",
+    "experience": "Unlike Yamunotri, the road reaches Gangotri town itself, and pilgrims walk only a short way to the temple on the riverbank. Many bathe in or sprinkle themselves with the icy Bhagirathi and fill vessels with its water to carry home as the holiest of offerings. The roar of the river, the cold clean air and the white shrine against the peaks give the place a stern, luminous quiet. Some pilgrims continue on the long trek towards Gaumukh and the glacier beyond."
+  },
+  "visit": {
+    "timings": "Open only in the pilgrimage season, roughly late April or early May to late October or November (dates set each year by the Hindu calendar); darshan through the day with a midday interval.",
+    "dressCode": "Warm clothing is essential at high altitude; modest, respectful dress for worship.",
+    "photography": "Permitted around the temple and riverbank; follow the priests' guidance at the sanctum.",
+    "gettingThere": "Road reaches Gangotri via Uttarkashi and Bhatwari. Nearest railheads are Rishikesh and Dehradun; nearest airport Dehradun (Jolly Grant)."
+  }
+}
