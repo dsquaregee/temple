@@ -314,7 +314,11 @@
 // v108: narration audio generated for the 8 Temples of Northeast India in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v108';
+// v109: real Creative-Commons hero photo rendered for hayagriva-madhava-hajo (the stone temple at
+// Hajo; Wikimedia CC BY-SA) and synced to R2 — its page now shows a photo. The other 7 Northeast
+// temples keep the honest placeholder (no qualifying CC photo — the external media ceiling). Purge
+// caches so returning visitors get the new hero.
+const VERSION = 'v109';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
