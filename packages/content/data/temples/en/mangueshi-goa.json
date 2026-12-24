@@ -1,0 +1,34 @@
+{
+  "id": "mangueshi-goa",
+  "locale": "en",
+  "name": "Shri Manguesh Temple, Mangueshi",
+  "nativeName": "श्री मंगेश मंदिर",
+  "deity": "Shiva (Manguesh)",
+  "tradition": "Shaiva",
+  "period": "Re-established 1560; present temple Maratha-era (18th c.)",
+  "century": 18,
+  "dynasty": "Maratha (Peshwa patronage)",
+  "style": "Goan temple",
+  "summary": "At Priol in Ponda, Shri Manguesh is among the most beloved temples of Goa — the home of Shiva as Manguesh, worshipped as a lingam, and the family deity of many Goud Saraswat Brahmins. Its tall white seven-storeyed lamp tower is one of the great images of the Goan temple.",
+  "location": {
+    "city": "Priol, Ponda taluka",
+    "state": "Goa",
+    "lat": 15.445,
+    "lng": 73.97
+  },
+  "unesco": false,
+  "circuits": ["temples-of-goa"],
+  "sections": {
+    "history": "Shri Manguesh honours Shiva in the form of Manguesh, or Mangirish, worshipped as a lingam, and is the kuladevata — the family deity — of many Goud Saraswat Brahmin families. By tradition the deity was earlier venerated at Kushasthali, the present-day Cortalim in Salcete, and was re-established at Priol in Ponda taluka; temple records place the relocation around 1560. The present temple is largely of the Maratha era: the Peshwas granted the village of Mangeshi to the deity in 1739, and the complex has been renovated several times since. It stands today among the richest and most visited temples of Goa.",
+    "architecture": "The temple is a fine example of the Goan temple style. Its best-known feature is the tall white deepstambha, the seven-storeyed lamp tower at the entrance, lit at festivals into a pillar of light. The complex gathers domes, pilasters and balustrades in the distinctive Goan-Hindu idiom, a large spacious sabhamandap that seats several hundred, a prominent Nandi, a temple chariot and a sacred water tank — the oldest surviving part of the site. Agrashalas for pilgrims ring the courtyard.",
+    "legends": "Manguesh is honoured as a form of Shiva particular to Goa, the Lord of this place, and his lingam is revered as self-manifest in devotional tradition. The name is told in a legend of Parvati and Shiva and the cry Trahi Mam Girisha — save me, O Lord of the mountains. These accounts are held as sacred lore, the deeper truth being the long devotion of the Saraswat community to their family lord.",
+    "festivals": "The great festival is the Magha Jatra, the temple car festival of the bright fortnight of Magha, drawing vast crowds. Rama Navami, Akshaya Tritiya, Navaratri, Dussehra, Diwali and Maha Shivaratri are all kept, and a palanquin procession is held each Monday, the day of Shiva.",
+    "experience": "Set on a low hill at Priol, about twenty kilometres from Panaji, the temple is bright, spacious and welcoming, its white lamp tower rising over the courtyard. To join the throng at the Magha Jatra, or to come on a quiet Monday for the palanquin, is to feel the devotional heart of Goa's Saraswat community. Modest dress is required. It is among the easiest of the Ponda temples to reach and the most visited."
+  },
+  "visit": {
+    "timings": "Open daily, early morning to night (hours vary; check locally).",
+    "dressCode": "Modest, respectful attire required (dress code in force).",
+    "photography": "Restricted inside the sanctum; follow temple signage.",
+    "gettingThere": "At Priol, Ponda taluka, about 20 km from Panaji on the Panaji–Ponda road. Nearest airport Goa (Dabolim/Mopa); nearest railhead Karmali."
+  }
+}
