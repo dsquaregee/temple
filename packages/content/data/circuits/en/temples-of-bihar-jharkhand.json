@@ -1,0 +1,21 @@
+{
+  "id": "temples-of-bihar-jharkhand",
+  "locale": "en",
+  "name": "Temples of Bihar & Jharkhand",
+  "nativeName": "बिहार और झारखंड के मंदिर",
+  "theme": "The sacred sites of the eastern Gangetic plain and the Chotanagpur plateau",
+  "region": "Bihar & Jharkhand",
+  "description": "From the banks of the Ganga and the Falgu to the forests of the Chotanagpur plateau, Bihar and Jharkhand hold some of the oldest and most revered shrines of eastern India. This circuit gathers the guardian goddess of Patna and the footprint of Vishnu at Gaya; the great brick temple at Bodh Gaya where the Buddha found enlightenment; the ancient octagonal shrine of Mundeshwari; the Shiva courts of Baidyanath and Basukinath; the goddess at the river-meeting of Rajrappa; and the Jagannath of Ranchi — a journey across the devotional heart of the east.",
+  "stops": [
+    "patan-devi-patna",
+    "vishnupad-gaya",
+    "mangala-gauri-gaya",
+    "mahabodhi-bodhgaya",
+    "mundeshwari-bihar",
+    "vaidyanath-deoghar",
+    "basukinath-jharkhand",
+    "rajrappa-chhinnamasta",
+    "jagannath-ranchi",
+    "deori-mandir-ranchi"
+  ]
+}

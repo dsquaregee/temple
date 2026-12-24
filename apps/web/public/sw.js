@@ -318,7 +318,12 @@
 // Hajo; Wikimedia CC BY-SA) and synced to R2 — its page now shows a photo. The other 7 Northeast
 // temples keep the honest placeholder (no qualifying CC photo — the external media ceiling). Purge
 // caches so returning visitors get the new hero.
-const VERSION = 'v109';
+// v110: Temples of Bihar & Jharkhand added (46th circuit) — 8 new temples in all 9 locales
+// (Mundeshwari, Vishnupad/Gaya, Patan Devi/Patna, Mahabodhi/Bodh Gaya, Rajrappa Chhinnamasta,
+// Basukinath, Jagannath/Ranchi, Deori) + the temples-of-bihar-jharkhand circuit (overview + route
+// map), with Mangala Gauri (Gaya) and Baidyanath (Deoghar) cross-linked (10 stops). Catalog now
+// 652 temples × 9 locales, 46 circuits. Purge caches so returning visitors get the new pages.
+const VERSION = 'v110';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
