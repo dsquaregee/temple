@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/mr/vishvanatha-khajuraho.mp3",
     "durationSec": 208
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/vishvanatha-khajuraho.jpg",
+    "color": "#5C3A2E",
+    "alt": "विश्वनाथ मंदिर, खजुराहो",
+    "credit": "juggadery / Wikimedia Commons (CC BY-SA 2.0)"
   }
 }

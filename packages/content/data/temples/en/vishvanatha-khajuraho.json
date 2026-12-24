@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/vishvanatha-khajuraho.mp3",
     "durationSec": 198
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/vishvanatha-khajuraho.jpg",
+    "color": "#5C3A2E",
+    "alt": "Vishvanatha Temple, Khajuraho",
+    "credit": "juggadery / Wikimedia Commons (CC BY-SA 2.0)"
   }
 }

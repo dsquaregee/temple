@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ml/vishvanatha-khajuraho.mp3",
     "durationSec": 229
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/vishvanatha-khajuraho.jpg",
+    "color": "#5C3A2E",
+    "alt": "വിശ്വനാഥ ക്ഷേത്രം, ഖജുരാഹോ",
+    "credit": "juggadery / Wikimedia Commons (CC BY-SA 2.0)"
   }
 }
