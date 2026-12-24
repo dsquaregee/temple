@@ -13,11 +13,13 @@
   "location": {
     "city": "Kurukshetra",
     "state": "Haryana",
-    "lat": 29.9810,
-    "lng": 76.8280
+    "lat": 29.981,
+    "lng": 76.828
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "Sthaneshwar Mahadev stands at Thanesar in Kurukshetra, an ancient and famous shrine of Shiva — the town itself takes its name from Sthaneshwar, the lord of the place. Thanesar was the capital of the Vardhana (Pushyabhuti) kings, the line of the emperor Harsha in the sixth and seventh centuries, and the temple's sanctity is of that age and older; the structure as it stands is much later, ascribed to the eighteenth century. A sacred tank, the Sthaneshwar tirtha, is held holy beside it.",
     "architecture": "The temple enshrines a revered Shiva lingam, with the holy tank of Sthaneshwar beside it, its waters held sacred by pilgrims. Much rebuilt over the centuries, the present shrine is of the north Indian manner of its later age; the deeper antiquity of the site lies in its sanctity rather than its surviving stone.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "At Thanesar, old Kurukshetra city, Haryana. Kurukshetra Junction is the railhead; nearest airport Chandigarh."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/sthaneshwar-kurukshetra.mp3",
+    "durationSec": 157
   }
 }

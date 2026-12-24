@@ -17,7 +17,9 @@
     "lng": 75.5831
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "The Devi Talab Mandir at Jalandhar is built around an old sacred tank, the devi talab, from which it takes its name. Dedicated to the goddess, honoured here as Tripurmalini, it is counted by tradition among the Shakti Peethas; an older shrine of Kali adjoins it. The tank is of great age — some two centuries and more — and the present temple was rebuilt and enlarged in the modern era.",
     "architecture": "The temple stands beside the old sacred tank, its halls worked with gilding, carved wooden doors, carvings and wall-paintings. The precinct holds subsidiary shrines and, in recent times, a model of the Amarnath ice-cave and a replica of the cave-shrine of Vaishno Devi, so that pilgrims may honour them here.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "In central Jalandhar, Punjab, in the Devi Talab area, reachable by road from the city. Nearest airport Amritsar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/devi-talab-jalandhar.mp3",
+    "durationSec": 143
   }
 }

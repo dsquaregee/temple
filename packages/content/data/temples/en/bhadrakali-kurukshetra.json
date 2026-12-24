@@ -17,7 +17,9 @@
     "lng": 76.8315
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "The Devikoop Bhadrakali temple at Kurukshetra is a revered shrine of the goddess as Bhadrakali, a form of the Devi, counted by tradition among the Shakti Peethas. The shrine is built around a sacred well, the Devikoop, from which it takes its name; its tradition is ancient, the present structures of later date. It stands in the sacred landscape of Kurukshetra, near the great Brahma Sarovar.",
     "architecture": "The temple is built about the sacred well, the Devikoop, with the sanctum of the goddess honouring a marble relic. Its courts are filled with votive horses — of terracotta, metal and silver — left by the devout in thanksgiving, a living custom that gives the shrine its distinctive character.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "On Jhansa Road, Thanesar, Kurukshetra, Haryana, near the Brahma Sarovar. Kurukshetra Junction is the railhead; nearest airport Chandigarh."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/bhadrakali-kurukshetra.mp3",
+    "durationSec": 165
   }
 }

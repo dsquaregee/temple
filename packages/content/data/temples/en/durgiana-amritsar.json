@@ -13,11 +13,13 @@
   "location": {
     "city": "Amritsar",
     "state": "Punjab",
-    "lat": 31.6400,
-    "lng": 74.8600
+    "lat": 31.64,
+    "lng": 74.86
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "The Durgiana temple is a major Hindu shrine of Amritsar, dedicated to the goddess Durga and to Lakshmi and Narayan — from which it is also called the Lakshmi-Narayan temple. The temple as it stands was rebuilt in 1921; set on an island in a sacred tank, with a gilded dome and a causeway, it follows the warm devotional architecture of the city, and is beautified with the ornate silver doors for which it is sometimes called the Silver Temple.",
     "architecture": "The shrine stands on an island in the middle of a large sacred tank, reached by a causeway, beneath a gilded dome — the shared Punjabi idiom of the dome, the causeway and the surrounding sarovar. Within and about it are extensive marble and the celebrated engraved silver doors; shrines of Sheetala Mata and of Hanuman stand within the complex.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; head covering appreciated.",
     "photography": "Follow guidance within the shrine.",
     "gettingThere": "In central Amritsar, Punjab, near Hathi Gate, within easy reach of the railway station. Nearest airport Amritsar."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/durgiana-amritsar.mp3",
+    "durationSec": 147
   }
 }

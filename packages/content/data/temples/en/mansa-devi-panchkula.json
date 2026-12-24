@@ -17,7 +17,9 @@
     "lng": 76.8269
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "The temple of Mata Mansa Devi stands at Bilaspur in Panchkula, in the Shivalik foothills near Chandigarh — a leading shrine of the goddess in this corner of the plains (distinct from the Mansa Devi of Haridwar). The main temple was built about 1811 to 1815 by Maharaja Gopal Singh of Manimajra; close by stands a Shiva temple raised in 1840 under the patronage of Maharaja Karam Singh of Patiala, its walls painted with murals bearing an inscription of around 1813.",
     "architecture": "The temple stands in a large walled complex at the foot of the hills, with a broad courtyard that serves as the ground for its great fairs. The sanctum of the goddess is richly adorned; the neighbouring Patiala shrine is notable for its many painted mural panels. The setting against the Shivaliks gives the complex its character.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "At Bilaspur, Panchkula, Haryana, in the Shivalik foothills near Chandigarh. Nearest rail and air at Chandigarh."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mansa-devi-panchkula.mp3",
+    "durationSec": 154
   }
 }

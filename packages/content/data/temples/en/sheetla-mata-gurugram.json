@@ -17,7 +17,9 @@
     "lng": 77.0305
   },
   "unesco": false,
-  "circuits": ["temples-of-haryana-punjab"],
+  "circuits": [
+    "temples-of-haryana-punjab"
+  ],
   "sections": {
     "history": "The Sheetla Mata temple at Gurugram honours the goddess Sheetla, revered as Masani — a mother goddess held across the land to be the protector against pox and affliction — and counted the guardian goddess of Gurugram. The origin is traditional and the present complex much expanded in modern times; devotional tradition identifies the goddess here with Kripi, wife of Dronacharya of the Mahabharata, though this is kept as tradition.",
     "architecture": "The temple stands in a large complex with a sacred tank and a central sanctum, much enlarged in recent times with extensive facilities for the great crowds of pilgrims. Its scale and its tank mark it as one of the major goddess-shrines of the region around the capital.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Follow guidance at the sanctum.",
     "gettingThere": "In Gurugram, Haryana, about 3 km from the railway station and some 16 km from Delhi airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/sheetla-mata-gurugram.mp3",
+    "durationSec": 151
   }
 }
