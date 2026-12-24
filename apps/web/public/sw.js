@@ -311,7 +311,10 @@
 // and route map; the existing Kamakhya is cross-linked in (9 stops). Catalog now 644 temples × 9
 // locales, 45 circuits. Purge caches so returning visitors get the new pages and the updated
 // Kamakhya circuit list. (Narration audio follows next.)
-const VERSION = 'v107';
+// v108: narration audio generated for the 8 Temples of Northeast India in all 8 narrated locales
+// (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
+// text-only.) Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v108';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
