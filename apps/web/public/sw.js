@@ -352,7 +352,11 @@
 // (mansa-devi-panchkula, ram-tirath-amritsar) and synced to R2 — their pages now show a photo.
 // The other 6 keep the honest placeholder gopuram SVG (no qualifying CC photo — the external media
 // ceiling); no videos (none reached the ≥3-photo bar). Purge caches for the new media.
-const VERSION = 'v118';
+// v119: Sacred Temples of Maharashtra added (49th circuit) — 8 new temples in all 9 locales
+// (Pandharpur Vithoba, Tuljapur Bhavani, Saptashrungi/Vani, Khandoba/Jejuri, Shani Shingnapur,
+// Shirdi Sai, Siddhivinayak/Mumbai, Aundha Nagnath) + the sacred-temples-of-maharashtra circuit
+// (overview + route map). Catalog now 676 temples × 9 locales, 49 circuits. Purge caches for new pages.
+const VERSION = 'v119';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
