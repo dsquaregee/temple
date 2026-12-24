@@ -10,11 +10,26 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 580 temples × 9 locales, 37 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 588 temples × 9 locales, 38 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~211/locale — the external photo ceiling). Service worker is at **v88** (v89 if a Rajasthan
-  media run lands real hero/video).
+  (~211/locale — the external photo ceiling). Service worker is at **v90**.
+- **Sacred Temples of Gujarat circuit added & live (38th circuit, 2026-12-24).** Gujarat had only
+  3 temples, all on the Saurashtra coast (Dwarka ×2, Somnath); this adds the mainland. 8 new
+  temples in all 9 locales + the `sacred-temples-of-gujarat` circuit (overview + route map at
+  `/yatra/sacred-temples-of-gujarat/`), with the existing **Somnath** and **Dwarkadhish**
+  cross-linked in → 10 stops spanning the whole state: **Modhera Sun Temple** (the Solanki solar
+  masterpiece, an ASI monument), **Taranga** (the Solanki Jain temple of Ajitanatha), **Shatrunjaya/
+  Palitana** (one of Jainism's holiest hills, hundreds of marble temples, the no-overnight rule),
+  **Shamlaji** (Vishnu, beloved of the Bhil people), **Ambaji** (the great goddess worshipped as a
+  veiled yantra, no idol), **Mahakali/Pavagadh** (UNESCO Champaner-Pavagadh), **Dakor Ranchhodrai**
+  (the 1772 Krishna shrine of the full-moon pilgrimages), **Bahucharaji** (the goddess whose emblem
+  is the rooster, patron of the Hijra community). Authored from 4-agent verified research with
+  uncertainty flags preserved (Modhera's inverted-inscription dating; Ambaji's no-photography
+  yantra; Pavagadh's dargah relocated 2022; Bahuchara Mata's breast-cutting legend and Hijra-patron
+  material written as respectful tradition; corrected coords for Shamlaji/Taranga/Bahucharaji).
+  Machine-translated (8 locales) + native-translated circuit; QA 0/0. Drafts:
+  `docs/research/gujarat-drafts/en/`.
 - **Sacred Temples of Rajasthan circuit added & live (37th circuit, 2026-12-24).** Rajasthan had
   been entirely absent from the catalog (0 temples) despite a world-class temple heritage; this
   fills it on the Bengal/Odisha regional model. 8 new temples in all 9 locales + the
