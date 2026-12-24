@@ -1,0 +1,34 @@
+{
+  "id": "ambaji-temple",
+  "locale": "en",
+  "name": "Ambaji Temple (Arasuri Ambaji)",
+  "nativeName": "અંબાજી મંદિર",
+  "deity": "Amba (Arasuri Ambika), worshipped as a sacred yantra",
+  "tradition": "Shakta (Shakti Peetha)",
+  "period": "Ancient shrine of undocumented date; the present marble temple a modern reconstruction",
+  "century": 11,
+  "dynasty": "Honoured under the Solankis and the Parmar rulers of Danta; present temple modern",
+  "style": "Modern white-marble temple with a gold-plated shikhara",
+  "summary": "At Ambaji, near the Rajasthan border, the goddess Amba is worshipped not through any image but in the form of a sacred inscribed yantra, veiled in the sanctum. One of the great Shakti shrines of western India, it draws immense pilgrim crowds at the Bhadarvi fair and through Navratri.",
+  "location": {
+    "city": "Ambaji, Banaskantha district",
+    "state": "Gujarat",
+    "lat": 24.33,
+    "lng": 72.85
+  },
+  "unesco": false,
+  "circuits": ["sacred-temples-of-gujarat"],
+  "sections": {
+    "history": "Ambaji is an ancient seat of the goddess, counted among the Shakti Peethas, though a precise date for its founding is not documented; it stood within the orbit of the Solanki kings and was long patronised by the Parmar rulers of the Danta state. The temple seen today is a modern reconstruction in white marble, crowned with a gold-plated spire, raised over the old and much-rebuilt shrine. The hill of Gabbar nearby is revered as the goddess's original seat.",
+    "architecture": "The present temple is a gleaming white-marble structure with gilded cones, built in recent decades. Its distinction lies not in a sculpted image but in the sanctum itself: there is no idol, and the goddess is worshipped in the form of a sacred inscribed yantra set on a gilded plate and kept veiled. The shrine is dressed each day so that devotees perceive the Mother enthroned, while the object of worship remains the hidden yantra.",
+    "legends": "By the tradition of the Shakti Peethas, this is the Hridaya Peetha, where the heart of Sati is held to have fallen when her body was scattered across the land — sacred memory rather than recorded history. The veiling of the yantra and the custom by which priests avert their eyes at its worship give the shrine its particular awe, and Gabbar hill is woven into the same tradition as the goddess's primordial home.",
+    "festivals": "The Bhadarvi Poonam fair, on the full moon of Bhadrapada (around September), is the flagship pilgrimage, drawing vast crowds; Navratri is celebrated with great fervour, Ambaji being among the foremost Garba destinations, and every full moon brings pilgrims through the year.",
+    "experience": "Pilgrims come for darshan of the veiled sanctum, the air thick with devotion especially at the Bhadarvi fair and through the nine nights of Navratri. Photography of the sanctum and the yantra is strictly forbidden, and cameras and phones are left at the lockers, so attention rests on the moment before the Mother. A walk up Gabbar hill completes the pilgrimage for many."
+  },
+  "visit": {
+    "timings": "Open daily in darshan slots morning and evening, with a midday closure; hours shift with the season, so confirm locally",
+    "dressCode": "Modest, respectful dress",
+    "photography": "Photography of the sanctum and the yantra is strictly prohibited; cameras and phones are deposited at lockers",
+    "gettingThere": "Ambaji is in Banaskantha district near the Gujarat–Rajasthan border; the nearest railhead is Abu Road (about 20 km), with Ahmedabad (around 180 km) the main airport"
+  }
+}

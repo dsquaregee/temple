@@ -1,0 +1,21 @@
+{
+  "id": "sacred-temples-of-gujarat",
+  "locale": "en",
+  "name": "Sacred Temples of Gujarat",
+  "nativeName": "ગુજરાતનાં પવિત્ર મંદિરો",
+  "theme": "From the Saurashtra coast to the northern hills — the Sun of Modhera, the marble of the Jains, the great goddesses, and Krishna on the plains",
+  "region": "Gujarat",
+  "description": "Gujarat holds a devotion as varied as its land, from the Arabian Sea coast to the hills of the north. This circuit gathers its great shrines: on the Saurashtra coast, Somnath, first of the Jyotirlingas, and Dwarka, the city of Krishna; in the north, the eleventh-century Sun temple of Modhera, a masterpiece of the Solanki age, and the soaring Jain temple of Ajitanatha at Taranga; on the hill of Shatrunjaya above Palitana, hundreds of white-marble Jain temples, among the holiest of all Jain pilgrimages, where none may stay past nightfall; the great goddesses of the land — Amba at Ambaji, worshipped as a veiled yantra; Mahakali crowning the UNESCO hill of Pavagadh above the ruined city of Champaner; and Bahuchara Mata at Becharaji, whose emblem is the rooster; and on the plains, the carved Vishnu of Shamlaji, beloved of the Bhil people, and Ranchhodrai of Dakor, the Krishna to whom pilgrims walk in their thousands at every full moon. Together they map a state where the Sun, the Tirthankaras, the Mother Goddess, Shiva and Krishna are each honoured in stone and marble.",
+  "stops": [
+    "somnath-prabhas-patan",
+    "dwarakadhish-dwarka",
+    "shatrunjaya-palitana",
+    "modhera-sun-temple",
+    "taranga-jain",
+    "bahucharaji",
+    "ambaji-temple",
+    "shamlaji",
+    "dakor-ranchhodrai",
+    "mahakali-pavagadh"
+  ]
+}
