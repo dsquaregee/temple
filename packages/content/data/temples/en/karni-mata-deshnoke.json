@@ -17,7 +17,9 @@
     "lng": 73.341
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "Karni Mata was a female sage, born in the late fourteenth century, long revered as an incarnation of the goddess — linked by tradition to Hinglaj and equated with Durga — and honoured as the clan deity, the kuldevi, of the Rathore rulers of Bikaner and Jodhpur, whom she is said to have blessed in the founding of their forts. Worship at Deshnoke is traced to the early sixteenth century, but the temple as seen today, with its marble front and silver doors, was built in the early twentieth century by Maharaja Ganga Singh of Bikaner.",
     "architecture": "The temple presents a carved marble façade and great silver doors and gates, the gift of Maharaja Ganga Singh, their panels worked with scenes from the goddess's legends. Within, the courtyard and halls are given over as much to the resident rats as to the worshippers, and the setting is one of ornamented stone, silver and the constant movement of the kabas. The image of Karni Mata is enshrined within, flanked by her devotees' offerings.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress; footwear is removed, and visitors walk barefoot within",
     "photography": "Photography is generally permitted in the courtyard; avoid flash and follow posted notices",
     "gettingThere": "Deshnoke lies about 30 km south of Bikaner on the Jodhpur road; Bikaner is the nearest railhead and airport, with regular road service"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/karni-mata-deshnoke.mp3",
+    "durationSec": 185
   }
 }

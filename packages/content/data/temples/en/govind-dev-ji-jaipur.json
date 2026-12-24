@@ -17,7 +17,9 @@
     "lng": 75.824
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "Govind Dev is one of the principal deities of the Gaudiya Vaishnava tradition established at Vrindavan by the followers of Chaitanya, his worship there associated with Rupa Goswami; the original Vrindavan temple was built by Man Singh of Amber in the sixteenth century. In a time of danger under Aurangzeb the image was carried for safety across the Kachhwaha lands, and in 1727 — the year he founded his new capital — Sawai Jai Singh II installed it at Jaipur, in the garden beside his palace. There Jai Singh declared Govind Dev the sovereign of his realm, himself serving as the deity's chief minister.",
     "architecture": "Unlike a classic towered temple, Govind Dev Ji is a great open hall, a pavilion without a shikhara, able to hold several thousand worshippers at once; by local tradition it was built low and open so that the king could behold the deity from the Chandra Mahal of his palace on the same axis. A modern hall added to the complex is among the widest pillarless spans of its kind. The deity, Govinda with Radha, is set at the focus of the hall, revealed to the gathered devotees at each viewing.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress",
     "photography": "Photography of the deity may be restricted; follow notices and temple guidance",
     "gettingThere": "The temple is in central Jaipur, in the City Palace quarter near Jantar Mantar; Jaipur has a major airport and railway station, with the old city easily reached across the city"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/govind-dev-ji-jaipur.mp3",
+    "durationSec": 193
   }
 }

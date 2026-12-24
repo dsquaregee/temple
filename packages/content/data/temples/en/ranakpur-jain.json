@@ -17,7 +17,9 @@
     "lng": 73.4728
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "The temple was raised in the fifteenth century by Dharna Shah, a Jain merchant, on land granted by Rana Kumbha of Mewar, for whom the settlement of Ranakpur is named; its architect is remembered as Depa. Inscriptions of the 1430s anchor the work, though sources differ on exactly when it began and was finished, and it is best placed across several decades of that century rather than fixed to a single year. Its formal name, Chaturmukha Dharana Vihara, records both its patron and the four-faced image at its centre.",
     "architecture": "Built of light marble on a basement covering some forty-eight thousand square feet, the temple is famous for its pillars — by tradition fourteen hundred and forty-four, and, it is said, no two alike — which carry a maze of some twenty-nine halls, domes and shikharas. Light moves through the open structure as the day turns, and the carved ceilings and brackets draw the eye upward at every turn. At the core stands the chaumukha image of Adinatha, four identical figures facing the cardinal directions so that the Tirthankara looks out on all the world at once.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress covering shoulders and knees; by Jain custom leather items are not carried inside",
     "photography": "Photography is generally permitted for a small camera fee; follow posted guidance near the sanctum",
     "gettingThere": "Ranakpur lies in Pali district on the road between Jodhpur and Udaipur, each about three hours away; Udaipur is the nearest airport"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ranakpur-jain.mp3",
+    "durationSec": 186
   }
 }

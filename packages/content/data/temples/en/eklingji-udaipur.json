@@ -17,7 +17,9 @@
     "lng": 73.722
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "By tradition the shrine goes back to the eighth century and to Bappa Rawal, founder of the Mewar line, who is said to have received it through the grace of the sage Harita — an origin preserved in sacred texts rather than in independent record. The site was destroyed and rebuilt more than once through the medieval centuries, and the temple as it now stands dates largely to the fifteenth century, the present image installed under Rana Raimal after earlier work by his predecessors. Through all its rebuildings Eklingnath remained the dynasty's own deity.",
     "architecture": "The main temple, of sandstone and marble, rises beneath a pyramidal roof within a walled enclosure that gathers a great many subsidiary shrines — a hundred and eight by tradition. The sanctum holds a four-faced black lingam, its faces turned to the four directions and identified with Brahma, Vishnu, Surya and Shiva, before which stands a silver Nandi in the hall. Generations of Mewar rulers enriched the temple with silverwork, so that the enclosure has something of the character of a royal family shrine.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful dress; footwear removed at the entrance",
     "photography": "Photography and mobile phones are not permitted inside the temple complex",
     "gettingThere": "Kailashpuri lies about 22 km north of Udaipur on the Nathdwara road; Udaipur has the nearest airport and railhead, with frequent road service"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/eklingji-udaipur.mp3",
+    "durationSec": 183
   }
 }

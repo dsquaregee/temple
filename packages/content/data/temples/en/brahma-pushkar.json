@@ -17,7 +17,9 @@
     "lng": 74.5542
   },
   "unesco": false,
-  "circuits": ["sacred-temples-of-rajasthan"],
+  "circuits": [
+    "sacred-temples-of-rajasthan"
+  ],
   "sections": {
     "history": "Brahma, who with Vishnu and Shiva forms the Hindu triad, is almost never enshrined as a presiding deity; Pushkar is the great exception, and its temple is counted the foremost Brahma shrine in India. Tradition carries the site back to remote antiquity — a founding by the sage Vishwamitra, a renovation ascribed to Adi Shankara — but these belong to sacred memory rather than documented record. The standing temple is usually dated to about the 14th century, with later repair and additions, among them work attributed to Maharaja Jawat Raj of Ratlam; claims of a two-thousand-year age are traditional, not established.",
     "architecture": "The temple rises on a high marble-stepped plinth above the lake, crowned by a distinctive red shikhara. A hamsa — the goose or swan that is Brahma's mount — marks the gateway, and the floor of black-and-white marble is studded with silver coins offered by devotees, many inscribed in memory of the dead. Within the sanctum the central image shows Brahma four-faced and four-armed, with his consort enshrined beside him, while a silver turtle set in the hall floor faces the shrine. Sources differ on the building's precise style and materials, but these devotional features are its signature.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest dress is expected at this sacred bathing and temple site",
     "photography": "Photography is generally restricted around the sanctum; follow posted notices and priests' guidance",
     "gettingThere": "Pushkar lies in Ajmer district, about 11–14 km from Ajmer, whose junction is the nearest major railhead; Kishangarh and Jaipur are the closest airports, with good road links over the hill from Ajmer"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/brahma-pushkar.mp3",
+    "durationSec": 225
   }
 }
