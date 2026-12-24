@@ -17,7 +17,9 @@
     "lng": 79.93
   },
   "unesco": false,
-  "circuits": ["temples-of-madhya-pradesh"],
+  "circuits": [
+    "temples-of-madhya-pradesh"
+  ],
   "sections": {
     "history": "Chaturbhuj belongs to the Southern Group at Khajuraho, near the village of Jatkari a few kilometres from the main enclosure. It is one of the latest of the Chandela temples, usually dated to around 1100 CE. No patron king can be named with confidence for a temple of this date, and it is best attributed simply to the dynasty's late phase. Unlike the Western Group temples a short distance north, it lies outside the ticketed enclosure and is visited on its own.",
     "architecture": "Built of sandstone in the Nagara style on a platform, Chaturbhuj has a modest but complete plan — an entrance porch, a hall and a sanctum without an encircling passage — beneath a single tall tower. The sanctum is dominated by a four-armed image of Vishnu some two and three-quarter metres high, one of the finest single sculptures at Khajuraho; some describe its calm, composite character as recalling other forms of the divine, a reading best offered as interpretation. The temple is distinctive as essentially the only major Khajuraho temple carved without erotic figures; its wall bands carry other sculpture instead.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest clothing suits the shrine; no strict dress code is enforced",
     "photography": "Still photography is generally permitted; check locally for any restriction on the sanctum image",
     "gettingThere": "Near Jatkari village, a few kilometres south of the main Khajuraho complex, reached by road from Khajuraho town, which has the nearest airport and railway station"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/chaturbhuj-khajuraho.mp3",
+    "durationSec": 171
   }
 }

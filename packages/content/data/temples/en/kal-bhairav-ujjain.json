@@ -17,7 +17,9 @@
     "lng": 75.7686
   },
   "unesco": false,
-  "circuits": ["temples-of-madhya-pradesh"],
+  "circuits": [
+    "temples-of-madhya-pradesh"
+  ],
   "sections": {
     "history": "Kal Bhairav is woven into the ancient sacred geography of Ujjain, the old Avantika, and is named in the Avanti section of the Skanda Purana. Images of the Paramara period, between about the ninth and thirteenth centuries, have been recovered at the site, pointing to its long antiquity, but no precise founding date is documented and the present building belongs to the Maratha period; by local tradition it was restored by the Scindia house in the eighteenth century. The deity is counted the chief of the eight Bhairavas and the guardian of the city.",
     "architecture": "The temple stands on the bank of the Shipra river at Bhairavgarh. The image of Bhairava is a rock-like face, layered over time with vermilion and crowned with a silver head wearing a Maratha-style turban. The walls once carried paintings in the Malwa style, of which only traces now survive. The setting — riverside, compact, thick with the colour of offerings — matters as much as any single architectural feature.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful clothing is appropriate",
     "photography": "No single policy is published; follow signs and priests' guidance, especially near the sanctum",
     "gettingThere": "At Bhairavgarh, about 7 km from Ujjain city and its railway junction; the nearest airport is at Indore"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kal-bhairav-ujjain.mp3",
+    "durationSec": 187
   }
 }

@@ -17,7 +17,9 @@
     "lng": 78.1649
   },
   "unesco": false,
-  "circuits": ["temples-of-madhya-pradesh"],
+  "circuits": [
+    "temples-of-madhya-pradesh"
+  ],
   "sections": {
     "history": "Teli ka Mandir stands inside Gwalior Fort, a work of the Gurjara-Pratihara period usually dated between the eighth and ninth centuries; scholars differ within that range, and the patron is not firmly known. The temple was reportedly plundered in the thirteenth century and fell into ruin, before being repaired in the early 1880s under a British officer during the colonial period. Its curious name, meaning the oil-merchant's temple, has never been satisfactorily explained; the explanations offered are folk guesses without documentary support.",
     "architecture": "The temple's fame rests on its form. A North Indian temple body carries a long barrel-vaulted roof — a shape that to many eyes recalls a South Indian gateway tower, so that the building is popularly described as a blend of northern and southern styles. Scholars are cautious here: some class the roof as the indigenous barrel-vault form of the north and doubt any genuine southern influence, so the hybrid description, though widespread, is debated. The sanctum is unusually rectangular rather than square and stands on a platform, with a circumambulatory path and four entrances but no covered hall. The great carved doorway, around eleven metres high, bears the river goddesses Ganga and Yamuna, guardian figures and amorous couples, with a Garuda set above the entrance. The tower rises to roughly thirty metres, making it the tallest structure in the fort.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code at the monument; modest clothing suits the heritage site",
     "photography": "Photography is generally permitted within the fort grounds",
     "gettingThere": "Within Gwalior Fort, in the city of Gwalior, which is well connected by rail and air and lies on the main routes of northern Madhya Pradesh"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/teli-ka-mandir-gwalior.mp3",
+    "durationSec": 203
   }
 }

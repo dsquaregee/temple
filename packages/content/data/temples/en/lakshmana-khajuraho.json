@@ -17,7 +17,9 @@
     "lng": 79.9217
   },
   "unesco": true,
-  "circuits": ["temples-of-madhya-pradesh"],
+  "circuits": [
+    "temples-of-madhya-pradesh"
+  ],
   "sections": {
     "history": "The Lakshmana temple is among the oldest of the surviving Khajuraho temples, built under the Chandela king Yashovarman and dedicated around 954 CE; its inscription bears a date in the Vikrama calendar corresponding to the early 950s. Some accounts credit the completion or dedication to his son Dhanga. By the inscription's own tradition, Yashovarman obtained a prized image of Vishnu in his Vaikuntha form from his Pratihara overlord Devapala, and this temple was raised to house it. The Western Group was inscribed as a UNESCO World Heritage Site in 1986.",
     "architecture": "Built of sandstone in the Nagara style on a high platform, the Lakshmana temple is a complete panchayatana — a central shrine with a subsidiary shrine at each of the four corners — a form rarely preserved so fully. The sanctum holds the Vaikuntha image of Vishnu, shown with three visible faces: a central human face flanked by the heads of a boar and a lion. The carved sanctum doorway is remarkable, its central band showing the ten avatars of Vishnu and its lintel the goddess Lakshmi between Brahma and Vishnu. A niche depicts the sculptor and his pupils at work, and the platform friezes run with processions, hunts, armies and scenes of daily life. Among the wall sculptures are the celestial couples characteristic of Khajuraho, here too a minority of a much larger programme.",
@@ -30,5 +32,9 @@
     "dressCode": "No ritual dress code at the monument, though modest clothing suits a sacred place",
     "photography": "Still photography is generally permitted in the grounds; tripods or commercial shoots may require permission",
     "gettingThere": "Khajuraho town has its own airport and railway station and lies in Chhatarpur district; the Western Group is in the town itself"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/lakshmana-khajuraho.mp3",
+    "durationSec": 201
   }
 }
