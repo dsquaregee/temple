@@ -10,10 +10,25 @@ conversation. Last updated: 2026-12-23 (b).
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 620 temples × 9 locales, 42 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 628 temples × 9 locales, 43 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v100**.
+  (~212/locale — the external photo ceiling). Service worker is at **v102**.
+- **Temples of Jammu & Kashmir circuit added & live (43rd circuit, 2026-12-24).** J&K had only 1
+  temple (Sharada Peeth). This adds 8 new temples in all 9 locales + the `temples-of-jammu-kashmir`
+  circuit (overview + route map at `/yatra/temples-of-jammu-kashmir/`), with the existing **Sharada
+  Peeth** cross-linked in → 9 stops: **Mata Vaishno Devi** (Katra, among the most-visited shrines in
+  India), **Amarnath** (the natural ice lingam, a seasonal yatra), **Shankaracharya** (the ancient
+  hilltop Shiva temple above Srinagar), **Kheer Bhawani** (the sacred-spring goddess at Tulmul),
+  **Raghunath** (the Dogra-built Jammu complex), **Martand Sun Temple** (8th-c. Karkota, now an ASI
+  heritage ruin), **Shiv Khori** (the Reasi cave shrine) and **Bahu Mata** (Jammu's guardian goddess).
+  **Written strictly devotionally/historically with NO political or territorial framing** (a standing
+  constraint given to every research agent and applied in authoring). Contested/undated material
+  handled: Vaishno Devi / Amarnath / Shiv Khori founding dates not asserted, Shankaracharya's dating
+  left explicitly unsettled (old plinth, much-later superstructure), Martand's ruin treated factually
+  with the cause omitted, and corrected coordinates used for Shiv Khori (33.17/74.60) and Kheer
+  Bhawani (74.73). Machine-translated (8 locales) + native-translated circuit; QA 0/0. Drafts:
+  `docs/research/jk-drafts/en/`.
 - **Temples of Himachal Pradesh circuit added & live (42nd circuit, 2026-12-24).** Himachal had
   only 1 temple (Jwalamukhi). This adds 8 new temples in all 9 locales + the
   `temples-of-himachal-pradesh` circuit (overview + route map at `/yatra/temples-of-himachal-pradesh/`),
