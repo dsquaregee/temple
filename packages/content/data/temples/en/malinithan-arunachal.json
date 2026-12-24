@@ -17,7 +17,9 @@
     "lng": 94.7058
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "Malinithan is an old temple site at the foot of the Siang hills, near Likabali in Arunachal Pradesh, now surviving as ruins — a carved stone plinth and a wealth of granite sculpture, unusual in a land where temples were built of brick. Its sculptures are most often dated to about the thirteenth or fourteenth century and attributed to the Chutia kings, though the dating and origins are not certain. The deity is honoured as the goddess Malini; scholars note that the historical cult here may have been that of a local goddess, and both the popular and the scholarly understandings are held together at the site. It was brought to light by excavation in the twentieth century.",
     "architecture": "What remains is the carved granite basement of the temple and a remarkable group of stone sculptures: corner figures of lions standing over elephants, and finely worked images of Indra upon his elephant Airavata, Kartikeya upon his peacock, Surya in his chariot, Ganesha upon his mouse, and a large Nandi. The all-granite work, resembling in style the sculpture of eastern India, is rare and accomplished for the region, and marks Malinithan as a place of real artistic importance.",
@@ -30,5 +32,9 @@
     "dressCode": "Respectful dress appropriate to a heritage site.",
     "photography": "Generally permitted; follow site signage.",
     "gettingThere": "About 1 km from Likabali, Lower Siang district, at the foot of the Siang hills. Entry to Arunachal Pradesh requires an Inner Line Permit. Nearest railhead/airport via Assam (Guwahati/North Lakhimpur)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/malinithan-arunachal.mp3",
+    "durationSec": 186
   }
 }

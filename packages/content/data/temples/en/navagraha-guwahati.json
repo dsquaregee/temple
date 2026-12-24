@@ -17,7 +17,9 @@
     "lng": 91.7653
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "The Navagraha temple crowns Chitrachal hill in Guwahati, honouring the Navagraha — the nine celestial bodies of Indian astronomy and astrology: the Sun and Moon, Mars, Mercury, Jupiter, Venus, Saturn, and the shadow-planets Rahu and Ketu. The present temple was built in the middle of the eighteenth century, around 1752, by the Ahom king Rajeswar Singha, on a site of old renown; Guwahati's ancient name, Pragjyotishpura, the city of eastern light, marks its long association with the study of the heavens. The temple was damaged by a major earthquake and afterwards restored.",
     "architecture": "Within a domed shrine stand nine Shiva-lingams representing the nine planets, the Sun at the centre, each lingam draped in a cloth of its own distinct colour. Below the hill lies a tank. The temple is at once a place of worship and a monument to the astronomical learning for which this city was famed in antiquity.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Often restricted at the sanctum; follow guidance.",
     "gettingThere": "On Chitrachal (Navagraha) hill within Guwahati, by road. Guwahati has a railway station and airport."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/navagraha-guwahati.mp3",
+    "durationSec": 158
   }
 }

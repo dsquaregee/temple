@@ -17,7 +17,9 @@
     "lng": 92.7964
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "The Mahabhairav temple stands on a small hillock on the northern edge of Tezpur, in the country known in legend as Sonitpur, the city of the demon-king Bana. Shiva is worshipped here as Mahabhairav, the fierce aspect of the Lord, over a very large stone lingam that is the ancient sacred heart of the shrine. By tradition the site's origin is attributed to King Bana, a great devotee of Shiva; its dating is unsettled and the present temple is a modern reconstruction, but the lingam it enshrines is of deep antiquity. Later dynasties, including the Ahoms, endowed the temple, which is today cared for by a public committee.",
     "architecture": "The present temple is a modern structure of concrete, raised over the ancient lingam on its hillock above Tezpur; images of Ganesha and Hanuman stand as guardians at the door. It is the lingam, large and old, rather than the building, that carries the sanctity of the place, and the hillock gives it a quiet prominence over the town.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Often restricted at the sanctum; follow guidance.",
     "gettingThere": "On a hillock at the northern edge of Tezpur, Sonitpur district. Tezpur has an airport; nearest major railhead Rangapara/Tezpur."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mahabhairav-tezpur.mp3",
+    "durationSec": 160
   }
 }

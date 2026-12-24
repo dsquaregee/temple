@@ -17,7 +17,9 @@
     "lng": 91.4983
   },
   "unesco": false,
-  "circuits": ["temples-of-northeast-india"],
+  "circuits": [
+    "temples-of-northeast-india"
+  ],
   "sections": {
     "history": "The temple of Tripura Sundari stands at Udaipur in southern Tripura, and is lovingly known as Matabari, the home of the Mother. It is counted among the fifty-one Shakti Peethas, the holy places of the goddess, and is the presiding deity of Tripura, patronised through the centuries by the Manikya kings. The temple was built in 1501 by Maharaja Dhanya Manikya, with later repairs, and remains one of the great Shakta shrines of eastern India.",
     "architecture": "The temple is built in the Bengali ek-ratna style — a cubical sanctum crowned by a single tower in the tiered chala form of the region's roofs, reddish in hue. Before it spreads the great sacred tank, the Kalyan Sagar, whose large fish and protected turtles are fed by pilgrims and never taken. The goddess is enshrined within as Tripura Sundari, with a smaller image honoured beside her.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted at the sanctum; follow temple guidance.",
     "gettingThere": "At Matabari, Udaipur, Gomati district, about 55 km south of Agartala by road. Agartala has the nearest airport; Udaipur has a railway station."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/tripura-sundari-udaipur.mp3",
+    "durationSec": 159
   }
 }
