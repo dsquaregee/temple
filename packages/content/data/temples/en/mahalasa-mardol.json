@@ -17,7 +17,9 @@
     "lng": 73.973
   },
   "unesco": false,
-  "circuits": ["temples-of-goa"],
+  "circuits": [
+    "temples-of-goa"
+  ],
   "sections": {
     "history": "Shri Mahalasa Narayani is venerated at Mardol in Ponda taluka. By tradition the deity was earlier worshipped at an older site — commonly held to be Verna in Salcete — and was re-established at Mardol; the present temple is largely of the sixteenth to eighteenth centuries, the seventeenth being the form best attested. Mahalasa is a kuladevata, a family deity, of many Goud Saraswat and other Saraswat families, who have carried her devotion across Goa and the Konkan coast.",
     "architecture": "The temple is built in the classic Goan style, with an ornamental deepstambha, the oil-lamp tower, rising at the entrance. Its glory is the well-preserved wooden sabhamandap, the assembly hall, whose carved panels depict scenes from the Ramayana and the epics. A notable brass oil-lamp and a great brass bell stand in the precinct, and shrines to Shantadurga and Lakshmi Narayan share the complex.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted inside the sanctum; follow temple signage.",
     "gettingThere": "At Mardol, Ponda taluka, roughly 20 km from Panaji, near the Mangueshi temple. Nearest airport Goa; nearest railhead Karmali."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mahalasa-mardol.mp3",
+    "durationSec": 167
   }
 }

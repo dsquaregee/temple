@@ -17,7 +17,9 @@
     "lng": 73.9815
   },
   "unesco": false,
-  "circuits": ["temples-of-goa"],
+  "circuits": [
+    "temples-of-goa"
+  ],
   "sections": {
     "history": "Shri Ramnath honours Shiva as Ramnath, the Lord to whom Rama offered worship, revered as a lingam. By tradition the deity was earlier venerated at Loutolim in Salcete and was re-established at the present site in Ponda in the sixteenth century, around the 1560s; a major reconstruction followed in 1905. Ramnath is worshipped by Goud Saraswat and Daivadnya Brahmins and by other communities, and the temple is a panchayatana, housing a family of deities around the central Lord.",
     "architecture": "The temple is built in the Goan style, with a deepstambha, a sabhagriha and a sacred tank. Its most admired feature is the ornate silver screen, the carved doorway that stands before the sanctum: its panels show devotees worshipping the Shivalinga, and Vishnu with Lakshmi reclining upon the coiled serpent — an image that joins the Shaiva and Vaishnava devotion of the temple. Around the central shrine stand the subsidiary deities of the panchayatana, including a black-stone Lakshmi Narayan.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted inside the sanctum; follow temple signage.",
     "gettingThere": "At Ramnathi, Ponda taluka, about 30 km from Panaji, near the Nagesh temple. Nearest airport Goa; nearest railhead Karmali."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ramnath-goa.mp3",
+    "durationSec": 162
   }
 }

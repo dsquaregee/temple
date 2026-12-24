@@ -17,7 +17,9 @@
     "lng": 74.0948
   },
   "unesco": false,
-  "circuits": ["temples-of-goa"],
+  "circuits": [
+    "temples-of-goa"
+  ],
   "sections": {
     "history": "Shri Damodar honours Shiva in the form of Damodar, worshipped in the tradition of the Goud Saraswat Brahmins and cared for by the Shri Damodar Sansthaan. By tradition the deity was earlier venerated at Madgaon — the present-day Margao — and was re-established at Zambaulim on the bank of the Kushavati river in the sixteenth century, the local landholders of Rivona granting the land. The temple on its riverbank has since been a gathering place for devotion and for one of South Goa's great festivals.",
     "architecture": "The temple stands in the Goan style on the bank of the Kushavati, the river and its bathing ghat as much a part of the shrine as the building. The water of the Kushavati here is held sacred, and is believed by devotees to carry healing power. The precinct is simple and riverside, its life turning on the sacred stream beside it.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted inside the sanctum; follow temple signage.",
     "gettingThere": "At Zambaulim, on the Quepem–Sanguem border, South Goa, about 22 km from Margao. Nearest railhead Margao/Sanvordem; nearest airport Goa."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/damodar-zambaulim.mp3",
+    "durationSec": 169
   }
 }

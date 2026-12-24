@@ -17,7 +17,9 @@
     "lng": 73.937
   },
   "unesco": false,
-  "circuits": ["temples-of-goa"],
+  "circuits": [
+    "temples-of-goa"
+  ],
   "sections": {
     "history": "Shri Saptakoteshwar honours Shiva as a lingam, and was the kuladevata and state deity of the Kadamba dynasty that ruled Goa — the Kadamba kings bore his name in their titles and struck it on their coins. By tradition the deity's earlier home was on the island of Divar, a major shrine of the Kadamba age. The deity was later moved, and the present temple at Narve was built by Chhatrapati Shivaji in 1668; a restoration was completed in recent years. It stands among the most historic temples of Goa.",
     "architecture": "The temple carries the stamp of its Maratha rebuilding: a shallow dome on an octagonal drum, sloping tiled roofs and a mandapa in a style touched by the influences of its age, with a tall deepastambha, the lamp tower, before it. The sacred tank, the Panchaganga tirtha, lies nearby, and smaller shrines stand within the precinct. The whole sits in green country near the Mandovi's upper reaches.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire.",
     "photography": "Restricted inside the sanctum; follow temple signage.",
     "gettingThere": "At Narve (Naroa), Bicholim taluka, about 35 km from Panaji, reached via the Divar ferry. Nearest airport Goa; nearest railhead Thivim/Karmali."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/saptakoteshwar-narve.mp3",
+    "durationSec": 165
   }
 }
