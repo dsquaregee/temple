@@ -1,0 +1,34 @@
+{
+  "id": "laxman-temple-sirpur",
+  "locale": "en",
+  "name": "Laxman Temple, Sirpur",
+  "nativeName": "लक्ष्मण मंदिर",
+  "deity": "Vishnu (Lakshmana)",
+  "tradition": "Vaishnava",
+  "period": "c. 7th century (Queen Vasata)",
+  "century": 7,
+  "dynasty": "Panduvamshi (Somavamshi)",
+  "style": "Carved brick (on stone base)",
+  "summary": "At Sirpur — ancient Sripura, a great capital of Dakshina Kosala — rises the Laxman temple, one of the finest early brick temples of India. Built in the seventh century by Queen Vasata, its ornately carved brick doorway and tower are a marvel of their age.",
+  "location": {
+    "city": "Sirpur",
+    "state": "Chhattisgarh",
+    "lat": 21.3452,
+    "lng": 82.1848
+  },
+  "unesco": false,
+  "circuits": ["temples-of-chhattisgarh"],
+  "sections": {
+    "history": "The Laxman temple stands at Sirpur — ancient Sripura, a great capital of Dakshina Kosala in the early medieval age, visited by the Chinese pilgrim Xuanzang around 639. It was built in the seventh century by Queen Vasata, a Maukhari princess and widowed mother of the Panduvamshi king Mahashivagupta Balarjuna, in memory of her late husband King Harshagupta — a patronage that is well attested. Long buried, it was brought back to notice in the nineteenth century, and the wider site has since been extensively excavated.",
+    "architecture": "The temple is a masterwork in carved brick, raised on a stone platform, famed as one of the earliest and finest brick temples of the land. Its glory is the ornately carved brick doorway — with the ten avatars of Vishnu, scenes of daily life and amorous couples — and its early curvilinear brick tower, remarkably advanced for its time. The sanctum doorframe is of stone; within, the lord is honoured as Lakshmana, and the lintel bears Vishnu reclining upon the serpent Shesha.",
+    "legends": "The temple takes its name from Lakshmana, shown upon the coils of the serpent Shesha, and its doorway carries Vishnu in his cosmic sleep upon the same serpent, Anantashayana — the lord reclining upon eternity between the ages of the world. Around it the old capital of Sripura holds the remains of shrines of many faiths, a meeting-ground of traditions in its day. These are kept in the memory of the place.",
+    "festivals": "An annual Sirpur festival draws visitors to the temple and the excavated capital; Maha Shivaratri is kept at the nearby living Gandheshwar temple on the Mahanadi bank.",
+    "experience": "To stand before the Laxman temple is to meet the art of the seventh century almost unchanged — the carved brick of its doorway sharp after thirteen centuries, the early tower rising above, the quiet of a vanished capital around. It is a place for the lover of history as much as the pilgrim. Modest dress is expected; the site keeps the hours of the archaeological custodians, with a museum nearby."
+  },
+  "visit": {
+    "timings": "Open daily, roughly sunrise to sunset (archaeological site hours; verify locally).",
+    "dressCode": "Modest, respectful attire.",
+    "photography": "Generally permitted at the site; follow guidance.",
+    "gettingThere": "At Sirpur, Mahasamund district, about 85 km from Raipur, Chhattisgarh, on the Mahanadi. Nearest railhead and airport Raipur."
+  }
+}
