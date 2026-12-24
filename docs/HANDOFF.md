@@ -3,7 +3,7 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-24 (e).
+conversation. Last updated: 2026-12-24 (f).
 
 ## TL;DR — where things stand
 
@@ -23,7 +23,9 @@ conversation. Last updated: 2026-12-24 (e).
   Durga/Lakshmi-Narayan "Silver Temple", rebuilt 1921, Golden-Temple idiom noted neutrally); **Devi Talab**
   (Jalandhar, Tripurmalini Shakti Peetha); **Ram Tirath** (Valmiki's ashram by tradition, present complex
   2016); **Achaleshwar Dham** (rare northern Kartikeya shrine, Batala). Written strictly devotionally, NO
-  political/communal framing (esp. Punjab). Validate 668×9/48, QA 0/0, tests pass. All 8 narrated in all 8 locales.
+  political/communal framing (esp. Punjab). Validate 668×9/48, QA 0/0, tests pass. All 8 narrated in all 8
+  locales (SW **v118**). Real CC hero photos landed for 2 (mansa-devi-panchkula, ram-tirath-amritsar); the
+  other 6 keep the honest placeholder, no videos (none reached the ≥3-photo bar) — the external media ceiling.
 - **Temples of Chhattisgarh circuit added & live (47th circuit, 2026-12-24).** Chhattisgarh was a
   zero-coverage state. This adds 8 new temples in all 9 locales + the `temples-of-chhattisgarh`
   circuit (overview + route map at `/yatra/temples-of-chhattisgarh/`), no cross-links: **Sirpur Laxman**

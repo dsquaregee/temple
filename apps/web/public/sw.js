@@ -348,7 +348,11 @@
 // v117: narration audio generated for the 8 Temples of Haryana & Punjab in all 8 narrated locales
 // (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play. (Odia stays
 // text-only.) Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v117';
+// v118: real Creative-Commons hero photos landed for 2 of the 8 Haryana & Punjab temples
+// (mansa-devi-panchkula, ram-tirath-amritsar) and synced to R2 — their pages now show a photo.
+// The other 6 keep the honest placeholder gopuram SVG (no qualifying CC photo — the external media
+// ceiling); no videos (none reached the ≥3-photo bar). Purge caches for the new media.
+const VERSION = 'v118';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
