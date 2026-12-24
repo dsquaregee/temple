@@ -17,7 +17,9 @@
     "lng": 73.9678
   },
   "unesco": false,
-  "circuits": ["temples-of-goa"],
+  "circuits": [
+    "temples-of-goa"
+  ],
   "sections": {
     "history": "Shri Shantadurga honours the goddess as Shantadurga, a peace-bringing form of Durga, the kuldevi of many Goud Saraswat Brahmin families. By tradition the deity was earlier worshipped at Quelossim in Salcete and was re-established at Kavlem in Ponda taluka. The present temple was built in the first decades of the eighteenth century, roughly between 1713 and 1738, under Maratha patronage — the patron Naroram Mantri helped secure the village of Kavlem, and the Maratha house endowed the shrine. It is among the grandest and most visited temples of Goa.",
     "architecture": "The temple stands on a hillside at Kavlem, its roofs rising in a pyramidal cluster crowned by a dome in the Goan idiom. Pillars and floors of imported stone, a large sacred tank, a tall deepstambha — the lamp tower — and pilgrim agrashalas make up the spacious complex. The main temple of the goddess is joined by smaller shrines within the precinct.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire required.",
     "photography": "Restricted inside the sanctum; follow temple signage.",
     "gettingThere": "At Kavlem (Kavale), Ponda taluka, about 30 km from Panaji. Nearest airport Goa; nearest railhead Karmali."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/shantadurga-kavlem.mp3",
+    "durationSec": 169
   }
 }

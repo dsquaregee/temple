@@ -17,7 +17,9 @@
     "lng": 73.97
   },
   "unesco": false,
-  "circuits": ["temples-of-goa"],
+  "circuits": [
+    "temples-of-goa"
+  ],
   "sections": {
     "history": "Shri Manguesh honours Shiva in the form of Manguesh, or Mangirish, worshipped as a lingam, and is the kuladevata — the family deity — of many Goud Saraswat Brahmin families. By tradition the deity was earlier venerated at Kushasthali, the present-day Cortalim in Salcete, and was re-established at Priol in Ponda taluka; temple records place the relocation around 1560. The present temple is largely of the Maratha era: the Peshwas granted the village of Mangeshi to the deity in 1739, and the complex has been renovated several times since. It stands today among the richest and most visited temples of Goa.",
     "architecture": "The temple is a fine example of the Goan temple style. Its best-known feature is the tall white deepstambha, the seven-storeyed lamp tower at the entrance, lit at festivals into a pillar of light. The complex gathers domes, pilasters and balustrades in the distinctive Goan-Hindu idiom, a large spacious sabhamandap that seats several hundred, a prominent Nandi, a temple chariot and a sacred water tank — the oldest surviving part of the site. Agrashalas for pilgrims ring the courtyard.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire required (dress code in force).",
     "photography": "Restricted inside the sanctum; follow temple signage.",
     "gettingThere": "At Priol, Ponda taluka, about 20 km from Panaji on the Panaji–Ponda road. Nearest airport Goa (Dabolim/Mopa); nearest railhead Karmali."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/mangueshi-goa.mp3",
+    "durationSec": 191
   }
 }
