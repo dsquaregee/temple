@@ -3,7 +3,32 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (n).
+conversation. Last updated: 2026-12-27 (o).
+
+## Latest: Celebrated Narasimha Temples of India (57th circuit, 2026-12-27, SW v134)
+
+The famous standalone Narasimha (man-lion) kshetras had no unifying circuit — Ahobilam's nine were
+already a circuit, but the great individual shrines were scattered. This adds **8 new temples across
+Andhra Pradesh, Telangana, Tamil Nadu and Odisha** + the existing **simhachalam-narasimha**,
+**yadadri-lakshmi-narasimha** and **yoga-narasimha-sholinghur** cross-linked, in all 9 locales, and
+the `celebrated-narasimha-temples` circuit (11 stops): **mangalagiri-narasimha** (Panakala, AP —
+swayambhu mouth that drinks panakam), **antarvedi-narasimha** (AP, river-sea confluence),
+**kadiri-narasimha** (AP — eight-armed swayambhu, sweating idol), **vedadri-narasimha** (AP, Yoga
+Narasimha on the Krishna), **dharmapuri-narasimha** (Telangana, Godavari "Dakshina Kashi"),
+**mattapalli-narasimha** (Telangana, Yogananda on the Krishna), **namakkal-narasimha** (TN — rock-cut
+cave with the facing Anjaneyar), **nrusinghanath** (Odisha, Gandhamardan — rare Marjara-Kesari
+lion-cat form). Pipeline mirrored Sun/Devi: 2 research subagents → authored 8 en + circuit en
+(`src=docs/research/narasimha-drafts/en`) → translate.yml (8 ids → 9 locales) → circuit translated to
+8 locales by subagent → the 3 existing cross-linked (9 locales each) → full gate → audio.yml (8
+narrated locales; Odia text-only) → R2 backup → media.yml (only= the 8) → **no qualifying CC photos
+for any of the 8 → all placeholder (external media ceiling); no new hero/video** → photo-audit
+restored → SW v134. Research caveats applied: **Kadiri = eight-armed (Ashtabahu) swayambhu, NOT
+nine-faced** (the nine forms are Ahobilam's, a separate circuit); **Namakkal cave = Adiyaman milieu,
+NOT Pallava royal patronage** (~8th c., range 6th–8th); Dharmapuri/Mattapalli/Vedadri/Nrusinghanath
+dates contested → hedged; Antarvedi/Kadiri/Vedadri/Mattapalli coordinates kept town/village-level.
+Validate **723×9/57**, QA 0/0, 639 tests, build 7980 pages within budget. Verified live: circuit 200
+(11 stops+map), new temple pages 200, audio 200.
+
 
 ## Latest: Celebrated Sun Temples of India (56th circuit, 2026-12-27, SW v132)
 
