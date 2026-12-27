@@ -14,7 +14,7 @@
     "city": "Nagercoil",
     "state": "Tamil Nadu",
     "lat": 8.187617,
-    "lng": 77.433130
+    "lng": 77.43313
   },
   "unesco": false,
   "circuits": [
@@ -32,5 +32,9 @@
     "dressCode": "Traditional, modest temple dress; men may be asked to remove shirts in the sanctum",
     "photography": "Restricted in the sanctum; follow posted rules",
     "gettingThere": "In Nagercoil town, Kanyakumari district; rail and road from Kanyakumari, Thiruvananthapuram and Tirunelveli"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/nagaraja-nagercoil.mp3",
+    "durationSec": 151
   }
 }

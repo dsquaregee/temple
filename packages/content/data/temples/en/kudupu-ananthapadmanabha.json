@@ -14,7 +14,7 @@
     "city": "Kudupu, Mangaluru",
     "state": "Karnataka",
     "lat": 12.92,
-    "lng": 74.90
+    "lng": 74.9
   },
   "unesco": false,
   "circuits": [
@@ -32,5 +32,9 @@
     "dressCode": "Traditional, modest temple dress is expected",
     "photography": "Follow posted rules, especially around the Naga grove",
     "gettingThere": "At Kudupu near Mangaluru in Dakshina Kannada district; road and rail from Mangaluru"
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kudupu-ananthapadmanabha.mp3",
+    "durationSec": 154
   }
 }
