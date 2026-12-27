@@ -3,7 +3,37 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (o).
+conversation. Last updated: 2026-12-27 (p).
+
+## Latest: Celebrated Rama Temples of India (58th circuit, 2026-12-27, SW v136)
+
+Rama was under-represented despite being a flagship deity; the famous Rama temples and the places
+his story hallowed were scattered. This adds **8 new Rama/Sita temples across UP, MP, Maharashtra,
+AP, TN and Bihar** + the existing **ram-mandir-ayodhya**, **bhadrachalam-rama**, **triprayar-rama**,
+**raghunath-jammu** and **kodandarama-hampi** cross-linked, in all 9 locales, and the
+`celebrated-rama-temples` circuit (13 stops): **kalaram-nashik** (MH, Panchavati — black-stone Rama),
+**ramtek-rama** (MH, Nagpur — hilltop Gad Mandir, Kalidasa's Ramagiri), **orchha-ram-raja** (MP —
+Rama worshipped as a reigning KING with a daily guard of honour), **chitrakoot-kamadgiri** (MP —
+the sacred exile hill + 5 km parikrama), **vontimitta-kodandarama** (AP — grand Vijayanagara temple,
+Pothana's Bhagavatham), **ramaswamy-kumbakonam** (TN — Nayaka coronation shrine, Ramayana murals),
+**kothandaramar-rameswaram** (TN, Dhanushkodi — Vibhishana sharanagati, survived the 1964 cyclone),
+**sitamarhi-janaki** (Bihar — Sita's birthplace, Punaura Dham). Pipeline mirrored Sun/Narasimha: 2
+research subagents → authored 8 en + circuit en (`src=docs/research/rama-drafts/en`) → translate.yml
+(8 ids → 9 locales) → circuit translated to 8 locales by subagent (the circuit subagent stalled at
+its self-verify step after writing all 8 files correctly; files were validated + script-purity
+scanned manually → clean, zero leakage) → the 5 existing cross-linked (9 locales each) → full gate →
+audio.yml (8 narrated locales; Odia text-only) → R2 backup → media.yml (only= the 8) → **no
+qualifying CC photos for any of the 8 → all placeholder (external media ceiling); no new hero/video**
+→ photo-audit restored → SW v136. **Strictly devotional framing throughout — no Ayodhya-dispute or
+communal content** (both research subagents were given an explicit guardrail; the Ayodhya reference
+is purely to the birthplace temple). Research caveats applied: Kalaram date-range hedged (late 18th
+c., 1780s–90s); Ramtek dating layered (Vakataka→Yadava→Bhonsle, century 18 for the standing
+fort-temple); Chitrakoot/Vontimitta/Kothandaramar coordinates town-level; Kothandaramar (undated,
+c16 marker) and Sitamarhi (c19 standing structure, birthplace itself Treta-Yuga tradition) dates as
+flagged markers; dual Sita-birthplace tradition (Punaura Dham vs Janaki Sthan) noted without
+asserting sole site. Validate **731×9/58**, QA 0/0, 648 tests, build 8061 pages within budget.
+Verified live: circuit 200 (13 stops+map), new temple pages 200, audio 200.
+
 
 ## Latest: Celebrated Narasimha Temples of India (57th circuit, 2026-12-27, SW v134)
 

@@ -423,7 +423,10 @@
 // Kothandaramar Dhanushkodi, Sitamarhi Janaki) + the existing Ayodhya Ram Mandir, Bhadrachalam,
 // Triprayar, Jammu Raghunath and Hampi Kodandarama cross-linked, all 9 locales. Strictly devotional.
 // Catalog now 731 temples × 9 locales, 58 circuits. Purge for the new pages.
-const VERSION = 'v135';
+// v136: Rama circuit narration audio (8 narrated locales; Odia text-only) synced to R2. No
+// qualifying CC photos for any of the 8 new temples → all keep the placeholder gopuram SVG +
+// audio-only player (external media ceiling); no new hero/video. Restores the photo-audit index.
+const VERSION = 'v136';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
