@@ -415,7 +415,10 @@
 // Nrusinghanath Odisha) across AP/TG/TN/Odisha + the existing Simhachalam, Yadadri and Sholingur
 // cross-linked, all 9 locales. Distinct from the nine Ahobilam shrines. Catalog now 723 temples ×
 // 9 locales, 57 circuits. Purge for the new pages.
-const VERSION = 'v133';
+// v134: Narasimha circuit narration audio (8 narrated locales; Odia text-only) synced to R2. No
+// qualifying CC photos for any of the 8 new temples → all keep the placeholder gopuram SVG +
+// audio-only player (external media ceiling); no new hero/video. Restores the photo-audit index.
+const VERSION = 'v134';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
