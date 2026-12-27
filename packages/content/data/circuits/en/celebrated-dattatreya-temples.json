@@ -1,0 +1,19 @@
+{
+  "id": "celebrated-dattatreya-temples",
+  "locale": "en",
+  "name": "Celebrated Dattatreya Temples of India",
+  "nativeName": "भारत के प्रसिद्ध दत्तात्रेय मंदिर",
+  "theme": "The great seats of Dattatreya, the three-in-one guru, and his avatars Sripada Srivallabha, Narasimha Saraswati and Swami Samarth",
+  "region": "Pan-India (Gujarat, Maharashtra, Karnataka, Andhra Pradesh)",
+  "description": "Dattatreya, the guru who unites in himself Brahma, Vishnu and Shiva, is venerated across India at a chain of kshetras hallowed by his presence and by the lives of his avatars. This circuit gathers the most celebrated of them: the footprint shrine atop Mount Girnar; the hill of Mahur where the deathless guru is said to come to rest; the seats of the saint-avatars Sripada Srivallabha, at his birthplace Pithapuram and his river-island of Kuravpur, and Narasimha Saraswati, at Audumbar, Narsobawadi and Ganagapur; and Akkalkot, the seat of Swami Samarth. River confluences, sacred trees and padukas mark a tradition of living devotion, the madhukari and the Guru Charitra.",
+  "stops": [
+    "girnar-dattatreya",
+    "mahur-dattatreya",
+    "akkalkot-swami-samarth",
+    "audumbar-dattatreya",
+    "narasobawadi-dattatreya",
+    "ganagapur-dattatreya",
+    "kuravpur-dattatreya",
+    "pithapuram-dattatreya"
+  ]
+}

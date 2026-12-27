@@ -1,0 +1,36 @@
+{
+  "id": "girnar-dattatreya",
+  "locale": "en",
+  "name": "Dattatreya Temple, Mount Girnar",
+  "nativeName": "શ્રી દત્તાત્રેય મંદિર, ગિરનાર",
+  "deity": "Dattatreya, worshipped in his paduka (footprints) at the mountain summit",
+  "tradition": "Hindu (Datta sampradaya; Dattatreya worship)",
+  "period": "Of legendary antiquity; a long-standing medieval Datta and Nath seat",
+  "century": 12,
+  "dynasty": "No recorded founder; a seat of the Datta and Nath traditions",
+  "style": "Small summit shrine atop a stone stairway",
+  "summary": "At the summit of Mount Girnar, reached by a stone stairway of some ten thousand steps, a small white shrine enshrines the footprints of Dattatreya, held to mark the spot of his penance on the highest peak. One of the most revered Datta and Nath pilgrimage points of western India, the climb to the paduka is itself undertaken as an act of devotion to the guru.",
+  "location": {
+    "city": "Junagadh",
+    "state": "Gujarat",
+    "lat": 21.4947,
+    "lng": 70.5056
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-dattatreya-temples"
+  ],
+  "sections": {
+    "history": "The paduka tradition at the Girnar summit is of legendary, undated antiquity, consolidated over the medieval centuries as a seat of the Datta and Nath sampradayas; the present Dattatreya icon at the top was installed in 2004, though the footprint veneration is far older. There is no recorded patron or construction date. Mount Girnar is sacred to more than one tradition, and its coordinates here are those of the massif, not a precise shrine point.",
+    "architecture": "A small white shrine perches on the topmost rock, or tonk, of the peak, housing the paduka and the Dattatreya idol — a dramatic pinnacle rather than a large built temple. The architecture is really the ascent: the monumental stone stairway of roughly ten thousand steps threading past intermediate peaks and shrines to the exposed summit.",
+    "legends": "Girnar’s highest peak is revered as a place where Dattatreya performed penance, his footprints remaining there to be worshipped; in the Datta and Nath traditions the mountain is counted among the guru’s great seats, and the arduous climb is a devotion in itself.",
+    "festivals": "Datta Jayanti, on the full-moon of Margashirsha, is the principal Datta festival, and the great Girnar Parikrama, the circumambulation of the hill in Kartik, draws vast crowds; the Bhavnath fair at the base around Maha Shivaratri is a major pilgrimage.",
+    "experience": "A demanding mountain pilgrimage of thousands of steps to the summit paduka, with sweeping views over the Girnar massif. A ropeway now shortens the lower section to the Ambaji shrine, but the final stretch to the Dattatreya summit is on foot. Junagadh, just west of the hill, is the nearest town and railhead; start early, carry water, and allow a full morning."
+  },
+  "visit": {
+    "timings": "Summit shrine roughly 08:00–18:00; confirm locally and start the climb early",
+    "dressCode": "Modest, respectful dress; sturdy footwear for the climb",
+    "photography": "Follow posted rules at the shrine",
+    "gettingThere": "Mount Girnar east of Junagadh; stairway from Girnar Taleti, ropeway to Ambaji then on foot"
+  }
+}
