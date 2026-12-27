@@ -390,7 +390,12 @@
 // v127: narration audio for the 8 new Hanuman temples (8 narrated locales; Odia text-only) +
 // a real hero photo and Ken Burns video for Jakhu (Shimla) where qualifying CC photos exist;
 // the other 7 keep the placeholder gopuram SVG + audio-only player (external media ceiling).
-const VERSION = 'v127';
+// v128: Celebrated Ganesha Temples of India circuit (54th) — 8 new temples beyond the
+// Ashtavinayaka (Dagdusheth Pune, Moti Dungri Jaipur, Trinetra Ranthambore, Khajrana Indore,
+// Kanipakam, Ucchi Pillayar Trichy, Manakula Vinayagar Puducherry, Pillayarpatti) across 6
+// states + the existing Siddhivinayak, all 9 locales. Catalog now 699 temples × 9 locales, 54
+// circuits. Purge for the new pages.
+const VERSION = 'v128';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
