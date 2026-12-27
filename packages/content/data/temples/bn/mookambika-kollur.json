@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/bn/mookambika-kollur.mp3",
     "durationSec": 209
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "color": "#5C3A2E",
+    "alt": "শ্রী মুকাম্বিকা মন্দির, কোল্লুর",
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/bn/mookambika-kollur.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "durationSec": 206,
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
   }
 }

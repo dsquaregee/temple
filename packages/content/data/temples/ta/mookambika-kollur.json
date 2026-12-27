@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ta/mookambika-kollur.mp3",
     "durationSec": 262
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "color": "#5C3A2E",
+    "alt": "ஸ்ரீ மூகாம்பிகா கோவில், கொல்லூர்",
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/ta/mookambika-kollur.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "durationSec": 244,
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
   }
 }

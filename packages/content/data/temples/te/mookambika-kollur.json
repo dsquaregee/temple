@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/te/mookambika-kollur.mp3",
     "durationSec": 209
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "color": "#5C3A2E",
+    "alt": "శ్రీ మూకాంబిక దేవాలయం, కొల్లూరు",
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/te/mookambika-kollur.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "durationSec": 225,
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
   }
 }
