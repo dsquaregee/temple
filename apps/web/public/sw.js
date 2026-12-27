@@ -395,7 +395,12 @@
 // Kanipakam, Ucchi Pillayar Trichy, Manakula Vinayagar Puducherry, Pillayarpatti) across 6
 // states + the existing Siddhivinayak, all 9 locales. Catalog now 699 temples × 9 locales, 54
 // circuits. Purge for the new pages.
-const VERSION = 'v128';
+// v129: Celebrated Devi Temples of India circuit (55th) — 8 new Goddess shrines beyond the
+// Shakti Peethas (Attukal Thiruvananthapuram, Mookambika Kollur, Mangaladevi Mangaluru, Gnana
+// Saraswati Basar, Vindhyavasini Vindhyachal, Annapurna Varanasi, Kaila Devi Karauli, Mumba Devi
+// Mumbai) across 6 states + the existing Chamundeshwari, all 9 locales. Catalog now 707 temples
+// × 9 locales, 55 circuits. Purge for the new pages.
+const VERSION = 'v129';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
