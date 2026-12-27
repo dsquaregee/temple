@@ -410,7 +410,12 @@
 // v132: Sun circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a real
 // hero photo + Ken Burns video for Jhalrapatan where qualifying CC photos exist; the other 7 Sun
 // temples keep the placeholder gopuram SVG + audio-only player (external media ceiling).
-const VERSION = 'v132';
+// v133: Celebrated Narasimha Temples of India circuit (57th) — 8 new standalone man-lion kshetras
+// (Mangalagiri Panakala, Antarvedi, Kadiri, Vedadri, Dharmapuri, Mattapalli, Namakkal rock-cut cave,
+// Nrusinghanath Odisha) across AP/TG/TN/Odisha + the existing Simhachalam, Yadadri and Sholingur
+// cross-linked, all 9 locales. Distinct from the nine Ahobilam shrines. Catalog now 723 temples ×
+// 9 locales, 57 circuits. Purge for the new pages.
+const VERSION = 'v133';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
