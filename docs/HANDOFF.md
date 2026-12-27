@@ -3,7 +3,37 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (r).
+conversation. Last updated: 2026-12-27 (s).
+
+## Latest: Sacred Naga Temples of India (61st circuit, 2026-12-27, SW v141→v142)
+
+Serpent (Naga) worship is one of India's most distinctive living traditions and had no circuit. This
+adds **8 new serpent temples across Kerala, Tamil Nadu, Karnataka, Telangana, Madhya Pradesh,
+Rajasthan and Uttar Pradesh** + the existing **kukke-subramanya** cross-linked, all 9 locales, in the
+`sacred-naga-temples` circuit (**9 stops**): **mannarasala-nagaraja** (KL — the great forest grove of
+100,000 serpent images, tended by its women priests; legendary antiquity, nominal c5), **nagaraja-nagercoil**
+(TN — sand-floored sanctum on a former Jain site, the temple that names the town; c11 epigraphic),
+**ananthapura-lake-kasaragod** (KL — the only lake temple of Kerala, believed moolasthanam of
+Thiruvananthapuram's Padmanabhaswamy; nominal c9), **kudupu-ananthapadmanabha** (KA — Tulu Nadu Naga
+Bana grove + tank; traditional c13, **coords area-level only, flagged**), **nagoba-keslapur** (TG —
+the Mesram Raj Gond clan's Nagoba and the Nagoba Jatara; **living Gond/Adivasi tradition, handled
+respectfully, no political framing; built shrine c20, worship ancient; coords village-level**),
+**nagchandreshwar-ujjain** (MP — the shrine atop Mahakaleshwar that opens only on Nag Panchami; idol
+traditionally c11/King Bhoj, single-sourced, flagged), **gogaji-gogamedi** (RJ — the folk serpent-saint
+Gogaji / Jahar Veer Goga, protector against snakebite; **cross-community folk tradition, no communal
+framing**; medieval c12, uncertain), **naga-vasuki-prayagraj** (UP — Vasuki the naga-king on the Ganga
+at the Sangam, Samudra Manthan legend; present fabric c18). Pipeline mirrored Krishna/Dattatreya:
+2 research subagents → authored 8 en + circuit en (kukke `circuits` patched across all 9 locales for
+bidirectional consistency) → translate.yml (8 ids → 9 locales, `src=docs/research/naga-drafts/en`) →
+circuit translated to 8 locales **inline** (controlled generator, zero-Latin-leak verified) → full gate
+→ audio.yml (8 narrated locales; Odia text-only) → media.yml. **Research caveats applied:** centuries
+honestly mark legendary vs datable (Mannarasala c5 and Ananthapura c9 nominal/legendary; Nagoba c20 =
+built shrine, worship undated; Nagchandreshwar c11 flagged single-source); coordinates honest — Kudupu
+and Keslapur village/area-level, flagged, the rest precise. Validate **755×9/61**, QA 0 errors (3
+pre-existing warnings on unrelated temples), 675 tests, build 8424 pages within budget. **Media:**
+narration audio complete all 8 locales; **nagaraja-nagercoil got a real Ken Burns video** from
+qualifying CC photos, the other 7 use the placeholder gopuram SVG + audio-only player (external photo
+ceiling). Strictly devotional throughout; tribal and folk serpent traditions presented with respect.
 
 ## Latest: Celebrated Krishna Temples of India (60th circuit, 2026-12-27, SW v139)
 
