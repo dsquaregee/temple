@@ -15,8 +15,8 @@
 | `ml` | Malayalam | 100.0% | 0 | 0 |
 | `hi` | Hindi (Devanagari) | 100.0% | 0 | 1 |
 | `bn` | Bengali | 100.0% | 0 | 0 |
-| `mr` | Marathi (Devanagari) | 100.0% | 0 | 0 |
-| `or` | Odia | 100.0% | 0 | 0 |
+| `mr` | Marathi (Devanagari) | 100.0% | 0 | 1 |
+| `or` | Odia | 100.0% | 0 | 1 |
 
 (Target-script ratio = share of letters in the language's own script vs
 Latin. Below 100% is expected — proper nouns stay in Latin.)
@@ -30,6 +30,8 @@ _None._ Every prose field contains characters in its target script.
 | Locale | File | Field | Note |
 |---|---|---|---|
 | `hi` | temples/shivrinarayan | `location.city` | low target-script ratio 0% (check for leftover English; proper nouns may be fine) |
+| `mr` | temples/panchamukhi-anjaneya-mantralayam | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `or` | temples/sarangpur-kashtabhanjan | `tradition` | much shorter than English (14% of source length — possible truncation) |
 
 ## Human reviewer checklist (per language)
 
