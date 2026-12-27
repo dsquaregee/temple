@@ -3,7 +3,33 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (s).
+conversation. Last updated: 2026-12-27 (t).
+
+## Latest: Celebrated Lakshmi Temples of India (62nd circuit, 2026-12-27, SW v143→v144)
+
+Lakshmi — goddess of fortune and prosperity, hugely popular — had no dedicated circuit. This adds
+**8 new Lakshmi/Mahalakshmi temples across Tamil Nadu, Andhra Pradesh, Karnataka, Telangana,
+Maharashtra and Delhi** + the existing **mahalakshmi-kolhapur** cross-linked, all 9 locales, in the
+`celebrated-lakshmi-temples` circuit (**9 stops**): **ashtalakshmi-chennai** (TN — tiered seaside
+Ashtalakshmi, 1976, built at the Kanchi Sage's wish), **padmavathi-tiruchanur** (AP — Padmavathi/Alamelu
+Manga, consort of Venkateswara; a Tirumala journey is incomplete without her; c13 on a dated Krishna
+sub-shrine), **sripuram-vellore** (TN — gold-clad Sri Lakshmi Narayani on a 1.8 km Sri Chakra path,
+2007; **no gold tonnage asserted**, per research caveat), **kanaka-mahalakshmi-visakhapatnam** (AP —
+open-air roofless sanctum, Margasira Thursdays; family-deity tradition kept as *local tradition* only),
+**mahalakshmi-mumbai** (MH — Tridevi by the sea, images recovered during the Hornby Vellard; **dual
+dating c19 structure / late-c18 image tradition**), **ashtalakshmi-hyderabad** (TG — modern Ashtalakshmi,
+1996), **mahalakshmi-doddagaddavalli** (KA — early **Hoysala** Lakshmi Devi temple, c1114, chatushkuta
+plan), **lakshminarayan-birla-delhi** (Delhi — Birla Mandir Lakshmi-Narayan, 1939, Nagara style). Pipeline
+mirrored Naga/Krishna: 2 research subagents → authored 8 en + circuit en (kukke-style kolhapur `circuits`
+patched across 9 locales) → translate.yml (`src=docs/research/lakshmi-drafts/en`) → circuit to 8 locales
+**inline** → full gate → audio.yml (8 narrated; Odia text-only) → media.yml. **Research caveats applied:**
+Chennai is a 1970s temple not "500 years" (Dinamalar error rejected); Sripuram gold weight left unstated
+(Wikipedia gives none); Mumbai's two dating layers kept distinct; Vizag's royal-family-deity claim framed
+as local tradition, strictly devotional; Birla temple's open-to-all founding kept devotional, no political
+framing; all 8 coordinates precise/sourced. Validate **763×9/62**, QA 0 errors (3 pre-existing warnings),
+684 tests, build 8385 pages within budget. **Media:** narration audio complete all 8 locales;
+**lakshminarayan-birla-delhi got a real Ken Burns video** from qualifying CC photos, the other 7 use the
+placeholder gopuram SVG + audio-only player (external photo ceiling). Strictly devotional throughout.
 
 ## Latest: Sacred Naga Temples of India (61st circuit, 2026-12-27, SW v141→v142)
 

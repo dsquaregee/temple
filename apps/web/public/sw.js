@@ -456,7 +456,10 @@
 // Mahalakshmi Mumbai, Ashtalakshmi Hyderabad, Lakshmi Devi Doddagaddavalli, Lakshmi-Narayan Birla
 // Delhi) + Kolhapur Mahalakshmi cross-linked, all 9 locales. Strictly devotional; modern foundations
 // honestly dated. Purge for the new circuit + temple pages + the Kolhapur page (new circuit chip).
-const VERSION = 'v143';
+// v144: Lakshmi circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a real
+// Ken Burns video for lakshminarayan-birla-delhi (qualifying CC photos). The other 7 new temples keep
+// the placeholder gopuram SVG + audio-only player (external media ceiling). Restores photo-audit.
+const VERSION = 'v144';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
