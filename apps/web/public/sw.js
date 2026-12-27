@@ -368,7 +368,12 @@
 // request). Maps improved: clearer state boundary lines + state names, and a new major-cities
 // layer (dots + labels) on every circuit route map and per-temple locator for orientation.
 // Cached HTML + CSS changed, so purge so returning visitors get the new layout and maps.
-const VERSION = 'v122';
+// v123: Panch Kedar & Panch Badri circuit added (50th circuit) — 7 new Garhwal Himalayan
+// shrines in all 9 locales (Rudranath, Madhyamaheshwar, Kalpeshwar; Adi Badri, Yogdhyan Badri,
+// Bhavishya Badri, Vriddha Badri) + the panch-kedar-panch-badri circuit (overview + route map),
+// cross-linking the existing Kedarnath, Tungnath and Badrinath. Catalog now 683 temples × 9
+// locales, 50 circuits. Purge caches for the new pages.
+const VERSION = 'v123';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

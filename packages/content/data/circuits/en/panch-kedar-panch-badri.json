@@ -1,0 +1,21 @@
+{
+  "id": "panch-kedar-panch-badri",
+  "locale": "en",
+  "name": "Panch Kedar & Panch Badri",
+  "nativeName": "पंच केदार और पंच बद्री",
+  "theme": "The ten sacred shrines of Garhwal — five of Shiva (Panch Kedar) and five of Vishnu (Panch Badri) — threaded through the high Himalaya of Uttarakhand",
+  "region": "Garhwal Himalaya, Uttarakhand",
+  "description": "The mountains of Garhwal hold two great fivefold circuits of Himalayan devotion. The Panch Kedar are five shrines of Shiva — Kedarnath, Tungnath, Rudranath, Madhyamaheshwar and Kalpeshwar — where, by tradition, the dismembered bull-form of Shiva reappeared in parts: the hump, the arms, the face, the navel and the matted hair. The Panch Badri are five shrines of Vishnu — Badrinath, Adi Badri, Yogdhyan Badri at Pandukeshwar, Bhavishya Badri and Vriddha Badri — honouring Badrinarayan as the original, the meditative, the future and the aged forms, with Badrinath, the Badri Vishal, at their head. Together they bind Shaiva and Vaishnava devotion across the same high valleys: some reached by easy road, others only by long and steep treks through forest and alpine meadow, and most closing for the winter snows, when their deities move to seats in the valley below. The full round is a pilgrimage of the mountains, made across a short season when the high passes are open.",
+  "stops": [
+    "kedarnath",
+    "tungnath",
+    "rudranath",
+    "madhyamaheshwar",
+    "kalpeshwar",
+    "badrinarayan-badrinath",
+    "adi-badri",
+    "yogdhyan-badri",
+    "bhavishya-badri",
+    "vriddha-badri"
+  ]
+}

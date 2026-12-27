@@ -34,10 +34,28 @@ no content/catalog change:
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 676 temples × 9 locales, 49 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 683 temples × 9 locales, 50 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v119** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v123** (→ bump on audio/media).
+
+## Latest: Panch Kedar & Panch Badri circuit (50th, 2026-12-27, SW v123)
+
+The flagship Garhwal Himalayan twin-pentad — **five Shiva shrines (Panch Kedar) + five Vishnu
+shrines (Panch Badri)** — now a single 10-stop circuit `panch-kedar-panch-badri`
+(overview + route map at `/yatra/panch-kedar-panch-badri/`). Added **7 new temples in all 9
+locales**: the remaining three Panch Kedar — **Rudranath** (face of Shiva; hardest trek, winter
+seat Gopeshwar), **Madhyamaheshwar** (navel; winter seat Ukhimath), **Kalpeshwar** (matted hair;
+the only Panch Kedar open year-round) — and four Panch Badri — **Adi Badri** (ASI-protected
+Katyuri/late-Gupta group near Karnaprayag), **Yogdhyan Badri** (Pandukeshwar, the winter seat of
+Badrinath's Uddhav/Kubera festival images), **Bhavishya Badri** (the "future Badri", framed purely
+as devotional tradition), **Vriddha Badri** (the "old Badri" at Animath). The three anchors
+(**kedarnath, tungnath, badrinarayan-badrinath**) were cross-linked (circuits[] in all 9 locales).
+Coordinates: ASI-precise for Adi Badri and Pandukeshwar; Bhavishya/Vriddha Badri use honest
+town/trail-level coords (no precise published value — adequate at circuit scale). Validate
+683×9/50, QA 0/0 (100% script ratio), 576 tests green, build 7548 pages. **Narration audio +
+media still to run** for the 7 new temples (audio.yml → R2, then media.yml) — until then their
+Listen players show the audio-coming-soon fallback and pages use the placeholder gopuram SVG.
 - **Sacred Temples of Maharashtra circuit added & live (49th circuit, 2026-12-24).** Maharashtra was
   heavily under-represented (its 13 temples were almost all the Ashtavinayaka Ganesha set + 3 Jyotirlingas).
   This adds 8 new temples in all 9 locales + the `sacred-temples-of-maharashtra` circuit (overview + route
