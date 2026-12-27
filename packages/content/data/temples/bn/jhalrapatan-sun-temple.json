@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/bn/jhalrapatan-sun-temple.mp3",
     "durationSec": 142
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/jhalrapatan-sun-temple.jpg",
+    "color": "#5C3A2E",
+    "alt": "সূর্য মন্দির, ঝালরাপাতান",
+    "credit": "Ravikrishnan A K / Wikimedia Commons (CC BY-SA 4.0) · Ritukejai / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/bn/jhalrapatan-sun-temple.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/jhalrapatan-sun-temple.jpg",
+    "durationSec": 139,
+    "credit": "Ravikrishnan A K / Wikimedia Commons (CC BY-SA 4.0) · Ritukejai / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
