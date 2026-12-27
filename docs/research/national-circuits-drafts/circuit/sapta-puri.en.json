@@ -1,0 +1,18 @@
+{
+  "id": "sapta-puri",
+  "locale": "en",
+  "name": "Sapta Puri — the Seven Sacred Cities",
+  "nativeName": "सप्त पुरी",
+  "theme": "The seven holy cities traditionally held to grant liberation — Ayodhya, Mathura, Haridwar, Kashi, Kanchi, Ujjain and Dwarka",
+  "region": "Pan-India (Uttar Pradesh, Uttarakhand, Tamil Nadu, Madhya Pradesh, Gujarat)",
+  "description": "The Sapta Puri are the seven cities named in tradition as giving moksha, liberation, to those who live or die within them: Ayodhya, the city of Rama; Mathura, the birthplace of Krishna; Haridwar, where the Ganga enters the plains; Kashi (Varanasi), the city of Shiva Vishwanath; Kanchi (Kanchipuram), the southern city of the Goddess and of Shiva; Avantika (Ujjain), seat of Mahakala; and Dwarka, the sea-girt city of Krishna. The old verse binds them into one garland of pilgrimage spanning the length of the subcontinent, uniting the devotion of Vishnu, Shiva and the Goddess. This circuit threads a representative great temple of each city — from the Ram Mandir of Ayodhya and the Krishna Janmabhoomi of Mathura to the Kashi Vishwanath, Kamakshi of Kanchi, Mahakaleshwar of Ujjain and Dwarakadhish by the western sea — so that the seven moksha-puris may be followed as a single sacred round.",
+  "stops": [
+    "ram-mandir-ayodhya",
+    "krishna-janmabhoomi-mathura",
+    "chandi-devi-haridwar",
+    "kashi-vishwanath-varanasi",
+    "kanchi-kamakshi",
+    "mahakaleshwar-ujjain",
+    "dwarakadhish-dwarka"
+  ]
+}

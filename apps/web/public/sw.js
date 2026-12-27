@@ -378,7 +378,12 @@
 // (Odia text-only.) No qualifying Creative-Commons photo exists for these remote Himalayan trek
 // shrines, so all 7 keep the placeholder gopuram SVG + audio-only player (the external media
 // ceiling). Purge caches so returning visitors get the audio-enabled pages.
-const VERSION = 'v124';
+// v125: two canonical pilgrimage circuits added (51st, 52nd) from existing temples — Chota Char
+// Dham (Yamunotri, Gangotri, Kedarnath, Badrinath — the Himalayan four abodes) and Sapta Puri
+// (the seven moksha-giving cities: Ayodhya, Mathura, Haridwar, Kashi, Kanchi, Ujjain, Dwarka).
+// Curation circuits (no new temples); 11 stops cross-linked. Catalog now 683 temples × 9 locales,
+// 52 circuits. Purge caches for the new circuit pages + the stops' updated circuit chips.
+const VERSION = 'v125';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

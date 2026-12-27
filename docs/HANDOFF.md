@@ -3,7 +3,21 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (i).
+conversation. Last updated: 2026-12-27 (j).
+
+## Latest: Chota Char Dham + Sapta Puri circuits (51st & 52nd, 2026-12-27, SW v125)
+
+Two canonical pan-India pilgrimage groupings, added as **curation circuits** (no new temples —
+every stop already existed, like the grand `char-dham`): **`chota-char-dham`** (the Himalayan
+four abodes — Yamunotri, Gangotri, Kedarnath, Badrinath, in the west-to-east yatra order) and
+**`sapta-puri`** (the seven moksha-giving cities — Ayodhya/Ram Mandir, Mathura/Krishna
+Janmabhoomi, Haridwar/Chandi Devi, Kashi Vishwanath, Kanchi Kamakshi, Ujjain/Mahakaleshwar,
+Dwarka/Dwarakadhish). Circuit JSON in all 9 locales (en authored, 8 translated by subagent);
+11 stops cross-linked (circuits[] in all 9 locales, 99 edits). No audio/media pipeline needed
+(stops already have it). Validate 683×9/**52**, QA 0/0, 594 tests green, build 7566 pages.
+Note: the `chota-char-dham` is the Himalayan one; the pre-existing `char-dham` is the grand
+four-corners-of-India one — kept distinct.
+
 
 ## Latest: detail-page reorder + map improvements (2026-12-27, owner request, SW v122)
 
@@ -34,10 +48,10 @@ no content/catalog change:
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 683 temples × 9 locales, 50 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 683 temples × 9 locales, 52 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v123** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v125** (→ bump on audio/media).
 
 ## Latest: Panch Kedar & Panch Badri circuit (50th, 2026-12-27, SW v123)
 
