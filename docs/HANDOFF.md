@@ -3,7 +3,24 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (j).
+conversation. Last updated: 2026-12-27 (k).
+
+## Latest: Celebrated Hanuman Temples of India (53rd circuit, 2026-12-27, SW v127)
+
+Hanuman was almost entirely absent from the catalog (only Sankat Mochan). This adds **8 new
+temples across 7 states** + the existing Sankat Mochan, in all 9 locales, and the
+`celebrated-hanuman-temples` circuit (9 stops): **hanuman-garhi-ayodhya** (UP),
+**salasar-balaji** (Rajasthan), **jakhu-hanuman-shimla** (HP), **sarangpur-kashtabhanjan**
+(Gujarat), **namakkal-anjaneyar** (TN), **yantrodharaka-anjaneya-hampi** (Karnataka),
+**kondagattu-anjaneya** (Telangana), **panchamukhi-anjaneya-mantralayam** (Karnataka, near
+Mantralayam). Pipeline: 2 research subagents → authored 8 en + circuit en → translate.yml (8 ids →
+9 locales; **note: `src` must be a separate drafts dir, not the catalogue en tree, or cp fails
+"same file"**) → circuit translated to 8 locales by subagent → sankat-mochan cross-linked (9
+locales) → full gate → audio.yml (8 narrated locales; Odia text-only) → R2 backup → media.yml
+(only **jakhu** had qualifying CC photos → real hero+video; other 7 = placeholder, the external
+media ceiling) → R2 backup → SW v127. Dates hedged where sources disagree (Hanuman Garhi,
+Salasar, Namakkal founding dates). Validate **691×9/53**, QA 0/0, 594 tests, build 7647 pages.
+
 
 ## Latest: Chota Char Dham + Sapta Puri circuits (51st & 52nd, 2026-12-27, SW v125)
 
@@ -48,10 +65,10 @@ no content/catalog change:
 - The app is **live on Cloudflare** (`temples.dsquaregee.com`, served by Workers Static
   Assets; media/audio on R2). See `CLAUDE.md` for the full project memory — it is the
   source of truth.
-- **Catalog: 683 temples × 9 locales, 52 circuits** (`node packages/content/scripts/validate.mjs`).
+- **Catalog: 691 temples × 9 locales, 53 circuits** (`node packages/content/scripts/validate.mjs`).
   The 9 locales are **ta, te, kn, ml, hi, bn, mr, or, en**. Narration audio covers **8** of
   them (all but Odia, which is text-only); Ken Burns video where ≥3 CC photos qualify
-  (~212/locale — the external photo ceiling). Service worker is at **v125** (→ bump on audio/media).
+  (~212/locale — the external photo ceiling). Service worker is at **v127** (→ bump on audio/media).
 
 ## Latest: Panch Kedar & Panch Badri circuit (50th, 2026-12-27, SW v123)
 
