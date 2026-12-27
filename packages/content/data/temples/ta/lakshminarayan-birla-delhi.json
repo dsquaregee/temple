@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ta/lakshminarayan-birla-delhi.mp3",
     "durationSec": 159
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/ta/lakshminarayan-birla-delhi.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/lakshminarayan-birla-delhi.jpg",
+    "durationSec": 153,
+    "credit": "Goutam1962 / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
