@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-ganesha-temples",
+  "locale": "en",
+  "name": "Celebrated Ganesha Temples of India",
+  "nativeName": "भारत के प्रसिद्ध गणेश मंदिर",
+  "theme": "Great shrines of Ganesha across India — beyond the Ashtavinayaka — from Dagdusheth of Pune to the rock-cut Vinayagar of Pillayarpatti",
+  "region": "Pan-India (Maharashtra, Rajasthan, Madhya Pradesh, Andhra Pradesh, Tamil Nadu, Puducherry)",
+  "description": "Ganesha — the remover of obstacles, the lord of beginnings, first to be invoked at every rite — is among the most universally worshipped of deities, and his great shrines are scattered the length of India. Beyond the Ashtavinayaka of Maharashtra, this circuit gathers nine of the most celebrated: the gold-adorned Dagdusheth Ganpati of Pune and the ever-thronged Siddhivinayak of Mumbai; the vermilion, right-trunked Ganesha of Moti Dungri in Jaipur; the three-eyed Trinetra of Ranthambore Fort, to whom devotees post the first wedding invitation; the wish-granting Khajrana of Indore; the self-manifested Varasiddhi Vinayaka of Kanipakam, seated in water and said to be ever-growing; the summit shrine of Ucchi Pillayar above the Trichy Rockfort; and the ancient rock-cut Karpaga Vinayagar of Pillayarpatti, with the seaside Manakula Vinayagar of Puducherry by the Bay of Bengal. Together they trace the devotion to Ganesha across its many forms — self-manifest and carved in rock, three-eyed and right-trunked, gold-clad and swayambhu — in a single garland of pilgrimage.",
+  "stops": [
+    "dagdusheth-ganpati-pune",
+    "siddhivinayak-mumbai",
+    "moti-dungri-ganesh-jaipur",
+    "trinetra-ganesh-ranthambore",
+    "khajrana-ganesh-indore",
+    "kanipakam-vinayaka",
+    "ucchi-pillayar-rockfort-trichy",
+    "pillayarpatti-karpaga-vinayagar",
+    "manakula-vinayagar-puducherry"
+  ]
+}

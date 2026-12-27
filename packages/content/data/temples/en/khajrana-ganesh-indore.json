@@ -1,0 +1,36 @@
+{
+  "id": "khajrana-ganesh-indore",
+  "locale": "en",
+  "name": "Khajrana Ganesh Temple, Indore",
+  "nativeName": "खजराना गणेश मंदिर, इंदौर",
+  "deity": "Ganesha, an ancient idol recovered and enshrined, revered as wish-granting",
+  "tradition": "Hindu (Ganesha devotion)",
+  "period": "Traditionally established under Ahilyabai Holkar in the eighteenth century",
+  "century": 18,
+  "dynasty": "Traditionally installed under Ahilyabai Holkar",
+  "style": "Silver-clad sanctum within a later Nagara-style complex",
+  "summary": "Khajrana Ganesh is one of Indore’s most visited and most beloved temples, its ancient Ganesha revered as a granter of wishes. By tradition the idol, long hidden in a well, was recovered and enshrined under the Maratha queen Ahilyabai Holkar. Devotees circle the shrine and tie a thread in vow, returning to untie it when their wish is fulfilled.",
+  "location": {
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "lat": 22.73,
+    "lng": 75.91
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-ganesha-temples"
+  ],
+  "sections": {
+    "history": "The temple is traditionally attributed to the Maratha queen Ahilyabai Holkar of Indore in the eighteenth century. By tradition the ancient Ganesha idol had been hidden in a well in an earlier age and was retrieved and installed at her instance, the shrine growing over time from a small structure to a great one; a local priest, Pandit Mangal Bhatt, is said to have dreamed of the idol, and his family line still serves the temple. A commonly cited year of 1735 sits awkwardly against Ahilyabai’s own later reign, so the attribution is best held to the eighteenth century rather than a firm year; a renovation of 1875 is recorded.",
+    "architecture": "The temple is commonly described as built in the Nagara style of North India, much expanded from its humble origins. Its sanctum gate and walls are clad in silver, worked with devotional scenes, and the idol’s eyes are set with diamonds, the gift of an Indore devotee. The complex today includes subsidiary shrines and large facilities for the streams of visitors.",
+    "legends": "The central story is the recovery of the idol — concealed in a well in a troubled age and later brought out and enshrined under Ahilyabai Holkar, linked to Pandit Mangal Bhatt’s dream. A hallmark practice is to circumambulate the temple and tie a thread while making a vow, returning to untie it once the wish is granted — the root of the shrine’s reputation as wish-fulfilling.",
+    "festivals": "Ganesh Chaturthi is the principal festival, drawing very large crowds. Wednesdays and the monthly Sankashti and Angarki Chaturthi are important observances, and major festivals such as Diwali bring heavy footfall to one of Indore’s most visited shrines.",
+    "experience": "One of Indore’s busiest and most beloved temples, with continuous streams of devotees, especially on Wednesdays and Chaturthi days. It stands in the Khajrana locality, well connected by city road; Indore’s airport and junction serve the city. Modest dress and the posted queue guidance apply."
+  },
+  "visit": {
+    "timings": "Open daily; confirm current darshan hours locally",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Follow posted photography and queue rules",
+    "gettingThere": "In the Khajrana locality of Indore, well connected by city road and auto; served by Indore airport and junction"
+  }
+}
