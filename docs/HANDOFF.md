@@ -3,7 +3,35 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (t).
+conversation. Last updated: 2026-12-27 (u).
+
+## Latest: Celebrated Venkateswara (Balaji) Temples of India (63rd circuit, 2026-12-27, SW v145→v146)
+
+Venkateswara of Tirumala — Balaji, Srinivasa, the Lord of the Seven Hills — is the most-visited
+deity in India, yet had no dedicated circuit (nava-tirupati is a separate Divya Desam set). This adds
+**7 new Venkateswara/Balaji temples** + the existing **venkateswara-tirumala** cross-linked as the first
+stop, all 9 locales, in the `celebrated-venkateswara-temples` circuit (**8 stops**): the Tirupati-tradition
+kshetras — **srinivasa-mangapuram** (AP — Kalyana Venkateswara, where the newly wed Lord stayed; got a real
+Ken Burns video), **appalayagunta-prasanna-venkateswara** (AP — abhaya-hastam darshan, firmly dated 1232),
+**narayanavanam-kalyana-venkateswara** (AP — site of the celestial Kalyanam, est. 1541), **dwaraka-tirumala**
+(AP — Chinna Tirupati, twin half-body + full idol sanctum, c18 fabric; NOT TTD-managed, flagged) — and the
+great Balaji temples beyond: **chilkur-balaji** (TG — the no-hundi Visa Balaji, 11/108 pradakshina vow),
+**ketkawale-balaji-pune** (MH — Tirumala-replica by the Venkateshwara Hatcheries trust, 1996–2003),
+**venkataramana-karkala** (KA — GSB Padutirupati, idol traditionally installed 1537). Pipeline mirrored
+Lakshmi/Naga: 2 research subagents → authored 7 en + circuit en (Tirumala `circuits` patched across 9
+locales) → translate.yml (`src=docs/research/venkateswara-drafts/en`) → circuit to 8 locales **inline** →
+full gate → audio.yml → media.yml. **Research caveats applied:** the 8th candidate **nanganallur-balaji
+was dropped** — no verifiable standalone Balaji temple there (only a subsidiary shrine; locality-level
+coords), so 7 new + Tirumala rather than ship an unverified entry. Dwaraka Tirumala flagged as not
+TTD-managed and geographically distant from Tirupati despite the "Chinna Tirupati" nickname; Narayanavanam's
+"older inscriptional history" could not be verified (kept est. 1541); Srinivasa Mangapuram's 13th-c. date
+is tradition not firm record; Chilkur's founding date/patron genuinely conflict (kept "traditionally
+ancient"); precise coords for 5 of 7, town-level flagged for Dwaraka Tirumala and Narayanavanam. Validate
+**770×9/63**, QA 0 errors (3 pre-existing warnings), 693 tests, build 8586 pages within budget
+(558.5/600 KB largest HTML, 268.2/320 KB total JS). **Media:** narration audio complete all 8 narrated
+locales (Odia text-only); **srinivasa-mangapuram got a real Ken Burns video** from qualifying CC photos,
+the other 6 use the placeholder gopuram SVG + audio-only player (external photo ceiling). Strictly
+devotional throughout.
 
 ## Latest: Celebrated Lakshmi Temples of India (62nd circuit, 2026-12-27, SW v143→v144)
 

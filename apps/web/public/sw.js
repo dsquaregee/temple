@@ -463,7 +463,10 @@
 // temples (Dwaraka Tirumala, Srinivasa Mangapuram, Appalayagunta, Narayanavanam, Chilkur Balaji,
 // Ketkawale Balaji near Pune, Karkala Venkataramana) + Tirumala cross-linked, all 9 locales. Strictly
 // devotional; modern foundations honestly dated. Purge for the new circuit + temple pages + Tirumala.
-const VERSION = 'v145';
+// v146: Venkateswara circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a
+// real Ken Burns video for srinivasa-mangapuram (qualifying CC photos). The other 6 new temples keep the
+// placeholder gopuram SVG + audio-only player (external media ceiling). Restores photo-audit.
+const VERSION = 'v146';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
