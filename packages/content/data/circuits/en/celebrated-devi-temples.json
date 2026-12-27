@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-devi-temples",
+  "locale": "en",
+  "name": "Celebrated Devi Temples of India",
+  "nativeName": "भारत के प्रसिद्ध देवी मंदिर",
+  "theme": "Great shrines of the Mother Goddess across India — beyond the Shakti Peethas — from Attukal of Kerala to Mumba Devi of Mumbai",
+  "region": "Pan-India (Kerala, Karnataka, Telangana, Uttar Pradesh, Rajasthan, Maharashtra)",
+  "description": "The Devi — the Mother Goddess, worshipped as Durga, Kali, Saraswati, Lakshmi and countless local forms — is among the most beloved of India's deities, and her great shrines stand the length of the land. Beyond the Shakti Peethas, this circuit gathers nine of the most celebrated: the women's festival of Attukal Bhagavathy in Thiruvananthapuram, whose Pongala draws millions; the learning-seat of Mookambika at Kollur, uniting Saraswati, Lakshmi and Durga; Mangaladevi, who gives Mangaluru its name; Chamundeshwari atop the Mysuru hill, slayer of Mahishasura; the rare Saraswati shrine of Gnana Saraswati at Basar, where children are initiated into their letters; Vindhyavasini on the Ganga, the Yogamaya of the Vindhyas; Annapurna of Kashi, the goddess who feeds all beings; Kaila Devi of Karauli, kuldevi of its royal house; and Mumba Devi of Mumbai, patron of the Koli fisherfolk. Together they trace the worship of the Goddess across her many forms — fierce and nurturing, learned and victorious, ancient of cult and grand of festival — in a single garland of pilgrimage.",
+  "stops": [
+    "attukal-bhagavathy-thiruvananthapuram",
+    "mookambika-kollur",
+    "mangaladevi-mangalore",
+    "chamundeshwari-mysuru",
+    "gnana-saraswati-basar",
+    "vindhyavasini-mirzapur",
+    "annapurna-devi-varanasi",
+    "kaila-devi-karauli",
+    "mumba-devi-mumbai"
+  ]
+}

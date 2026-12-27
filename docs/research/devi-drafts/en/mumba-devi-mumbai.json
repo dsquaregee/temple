@@ -1,0 +1,36 @@
+{
+  "id": "mumba-devi-mumbai",
+  "locale": "en",
+  "name": "Mumba Devi Temple, Mumbai",
+  "nativeName": "श्री मुंबादेवी मंदिर, मुंबई",
+  "deity": "The Mother Goddess Mumbadevi, patron of the Koli people, who gives Mumbai its name",
+  "tradition": "Hindu (Shaktism; Devi worship)",
+  "period": "An older cult; the present Bhuleshwar temple dates from the 18th-century relocation (c. 1737)",
+  "century": 18,
+  "dynasty": "Built and maintained by the Koli community",
+  "style": "Plain urban market-temple",
+  "summary": "In the crowded market lanes of Bhuleshwar stands the temple of Mumba Devi, the mother goddess from whom the city of Mumbai takes its name. Long the patron of the Koli fisherfolk, the city’s original inhabitants, the goddess was moved here when her older temple near Bori Bunder was taken down in the colonial rebuilding. Her black-stone image, with silver crown and gold necklace, draws a steady daily stream of devotees.",
+  "location": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "lat": 18.95,
+    "lng": 72.83
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-devi-temples"
+  ],
+  "sections": {
+    "history": "By tradition an earlier Mumbadevi temple stood near Bori Bunder, in the area of today’s Chhatrapati Shivaji Maharaj Terminus; it was taken down in the colonial rebuilding of that quarter — variously dated to around 1737 and to the years between 1739 and 1770 — and the goddess re-established at Bhuleshwar, where the present temple stands. The sources genuinely conflict on the building’s age, some calling it six centuries old, so it is best held as an older cult with an eighteenth-century relocation. The Koli fishermen are credited with building and maintaining it.",
+    "architecture": "The shrine is relatively plain — an urban market-temple rather than a monumental complex. Within a canopied inner shrine sits the black-stone image of Mumba, robed and adorned with a silver crown, a nose-stud and a gold necklace; her tiger stands before her, and a stone image of Annapurna on a peacock sits to the left. Its fame is devotional and civic rather than architectural.",
+    "legends": "By the tradition of the Koli community, Parvati took the form of a fisherwoman to cultivate single-minded focus, first called Matsya and later Mumba; Shiva appeared as a fisherman, recognised her and married her, and the Koli people asked her to remain as their guardian goddess, Mumba Aai. The finer details are cherished as community tradition rather than documented history.",
+    "festivals": "Navratri is the principal festival, when the goddess is dressed and honoured through the nine nights and the temple draws large crowds. Tuesdays are held especially auspicious for Mumbadevi and bring heavier footfall.",
+    "experience": "A busy daily shrine set amid the dense Bhuleshwar and Zaveri Bazaar markets, with lanes of stalls selling flowers, copper bangles, rudraksha malas and incense — a compact, crowded, intensely local atmosphere. It stands in central South Mumbai, walkable from the Charni Road, Marine Lines and CST suburban stations. Modest dress is expected and sanctum photography is typically restricted."
+  },
+  "visit": {
+    "timings": "Open daily; Tuesdays are especially busy",
+    "dressCode": "Modest devotional dress is expected",
+    "photography": "Sanctum photography is typically restricted — check at the shrine",
+    "gettingThere": "In Bhuleshwar, South Mumbai, off Zaveri Bazaar; walkable from Charni Road, Marine Lines and CST"
+  }
+}
