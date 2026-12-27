@@ -53,9 +53,11 @@ as devotional tradition), **Vriddha Badri** (the "old Badri" at Animath). The th
 (**kedarnath, tungnath, badrinarayan-badrinath**) were cross-linked (circuits[] in all 9 locales).
 Coordinates: ASI-precise for Adi Badri and Pandukeshwar; Bhavishya/Vriddha Badri use honest
 town/trail-level coords (no precise published value — adequate at circuit scale). Validate
-683×9/50, QA 0/0 (100% script ratio), 576 tests green, build 7548 pages. **Narration audio +
-media still to run** for the 7 new temples (audio.yml → R2, then media.yml) — until then their
-Listen players show the audio-coming-soon fallback and pages use the placeholder gopuram SVG.
+683×9/50, QA 0/0 (100% script ratio), 576 tests green, build 7548 pages. **Narration audio done**
+for all 7 in the 8 narrated locales (audio.yml → R2; Odia text-only), **SW v124**. Media: **no
+qualifying Creative-Commons photo exists** for these remote Himalayan trek shrines, so all 7 keep
+the placeholder gopuram SVG + audio-only player (the external media ceiling) — they gain a
+photo/video automatically if a qualifying CC image appears.
 - **Sacred Temples of Maharashtra circuit added & live (49th circuit, 2026-12-24).** Maharashtra was
   heavily under-represented (its 13 temples were almost all the Ashtavinayaka Ganesha set + 3 Jyotirlingas).
   This adds 8 new temples in all 9 locales + the `sacred-temples-of-maharashtra` circuit (overview + route

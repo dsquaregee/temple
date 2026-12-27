@@ -373,7 +373,12 @@
 // Bhavishya Badri, Vriddha Badri) + the panch-kedar-panch-badri circuit (overview + route map),
 // cross-linking the existing Kedarnath, Tungnath and Badrinath. Catalog now 683 temples × 9
 // locales, 50 circuits. Purge caches for the new pages.
-const VERSION = 'v123';
+// v124: narration audio generated for the 7 Panch Kedar & Panch Badri temples in all 8 narrated
+// locales (en, ta, te, kn, ml, hi, bn, mr) and synced to R2 — their Listen players now play.
+// (Odia text-only.) No qualifying Creative-Commons photo exists for these remote Himalayan trek
+// shrines, so all 7 keep the placeholder gopuram SVG + audio-only player (the external media
+// ceiling). Purge caches so returning visitors get the audio-enabled pages.
+const VERSION = 'v124';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
