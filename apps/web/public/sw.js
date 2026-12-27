@@ -407,7 +407,10 @@
 // Unao Datia, Jhalrapatan, Surya Pahar Goalpara, Deo Aurangabad, Dakshinark Gaya, Arasavalli,
 // Gollala Mamidada) across 8 states + the existing Konark, Modhera, Martand and Suryanar Koil,
 // all 9 locales. Catalog now 715 temples × 9 locales, 56 circuits. Purge for the new pages.
-const VERSION = 'v131';
+// v132: Sun circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a real
+// hero photo + Ken Burns video for Jhalrapatan where qualifying CC photos exist; the other 7 Sun
+// temples keep the placeholder gopuram SVG + audio-only player (external media ceiling).
+const VERSION = 'v132';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
