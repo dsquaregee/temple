@@ -3,7 +3,29 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (l).
+conversation. Last updated: 2026-12-27 (m).
+
+## Latest: Celebrated Devi Temples of India (55th circuit, 2026-12-27, SW v130)
+
+The great Goddess shrines beyond the Shakti Peethas were a real gap. This adds **8 new temples
+across 6 states** + the existing **chamundeshwari-mysuru**, in all 9 locales, and the
+`celebrated-devi-temples` circuit (9 stops): **attukal-bhagavathy-thiruvananthapuram** (Kerala),
+**mookambika-kollur** (Karnataka), **mangaladevi-mangalore** (Karnataka),
+**gnana-saraswati-basar** (Telangana), **vindhyavasini-mirzapur** (UP), **annapurna-devi-varanasi**
+(UP), **kaila-devi-karauli** (Rajasthan), **mumba-devi-mumbai** (Maharashtra). Pipeline mirrored
+Ganesha/Hanuman: 2 research subagents → authored 8 en + circuit en
+(`src=docs/research/devi-drafts/en`) → translate.yml (8 ids → 9 locales) → circuit translated to 8
+locales by subagent → chamundeshwari-mysuru cross-linked (9 locales) → full gate → audio.yml (8
+narrated locales; Odia text-only) → R2 backup → media.yml (only= the 8) → **Mookambika (Kollur)
+had qualifying CC photos → real hero+video; the other 7 = placeholder (external media ceiling)** →
+2nd R2 backup → SW v130. Research caveats applied: **Mangaladevi = a Malabar princess, NOT a
+reigning queen** (built by Alupa king Kundavarman); **no silver idol** for Annapurna (gold+brass);
+Mumba Devi / Kaila Devi / Vindhyavasini present structures undated or date-conflicted → hedged;
+Attukal founding undated (Pongala "1000+ years" tradition). **NOTE: chamundeshwari-mysuru already
+existed (in the Shakti Peethas circuits) — cross-linked, not duplicated; the `navagraha-temples`
+circuit also already exists (checked before choosing).** Validate **707×9/55**, QA 0/0, 621 tests,
+build 7809 pages within budget.
+
 
 ## Latest: Celebrated Ganesha Temples of India (54th circuit, 2026-12-27, SW v128)
 
