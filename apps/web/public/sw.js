@@ -387,7 +387,10 @@
 // Salasar Balaji, Jakhu, Sarangpur Kashtabhanjan, Namakkal Anjaneyar, Yantrodharaka Hampi,
 // Kondagattu, Panchamukhi Mantralayam) across 7 states + the existing Sankat Mochan, all 9
 // locales. Catalog now 691 temples × 9 locales, 53 circuits. Purge for the new pages.
-const VERSION = 'v126';
+// v127: narration audio for the 8 new Hanuman temples (8 narrated locales; Odia text-only) +
+// a real hero photo and Ken Burns video for Jakhu (Shimla) where qualifying CC photos exist;
+// the other 7 keep the placeholder gopuram SVG + audio-only player (external media ceiling).
+const VERSION = 'v127';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
