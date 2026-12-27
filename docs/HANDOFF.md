@@ -3,7 +3,28 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (m).
+conversation. Last updated: 2026-12-27 (n).
+
+## Latest: Celebrated Sun Temples of India (56th circuit, 2026-12-27, SW v132)
+
+Surya temples were scattered in the catalog (Konark, Modhera, Martand, Suryanar Koil) with no
+unifying circuit. This adds **8 new temples across 8 states** + those 4 existing shrines
+cross-linked, in all 9 locales, and the `celebrated-sun-temples` circuit (12 stops):
+**katarmal-sun-temple** (Uttarakhand, c9 — Burhadita/Katyuri), **unao-surya-brahmanya-dev** (MP,
+Datia — riverside Balaji, healing kept as devotional belief, origin undated), **jhalrapatan-sun-temple**
+(Rajasthan, c10 — **Gurjara-Pratihara, NOT Paramara**; Padmanabha), **surya-pahar-goalpara** (Assam,
+c9 — ancient multi-faith rock-cut hill, Dvadasaditya), **deo-sun-temple** (Bihar, c8 — **west-facing**,
+foremost Chhath destination), **dakshinaarka-gaya** (Bihar, c13 — Pitru-Paksha/pind-daan, no precise
+coords), **arasavalli-suryanarayana** (AP, c7 — living south Sun temple, dawn sun-ray alignment, 1778
+reconstruction), **gollala-mamidada-surya** (AP, **explicitly modern ~1920, c20**). Pipeline mirrored
+Devi/Ganesha: 2 research subagents → authored 8 en + circuit en (`src=docs/research/sun-drafts/en`) →
+translate.yml (8 ids → 9 locales) → circuit translated to 8 locales by subagent → the 4 existing Sun
+temples cross-linked (9 locales each) → full gate → audio.yml (8 narrated locales; Odia text-only) →
+R2 backup → media.yml (only= the 8) → **Jhalrapatan had qualifying CC photos → real hero+video; the
+other 7 = placeholder (external media ceiling)** → 2nd R2 backup → SW v132. Validate **715×9/56**,
+QA 0/0, 630 tests, build 7890 pages within budget. Verified live: circuit 200 (12 stops+map), new
+temple pages 200, audio 200, Jhalrapatan hero+video 200.
+
 
 ## Latest: Celebrated Devi Temples of India (55th circuit, 2026-12-27, SW v130)
 
