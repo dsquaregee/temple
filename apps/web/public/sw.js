@@ -383,7 +383,11 @@
 // (the seven moksha-giving cities: Ayodhya, Mathura, Haridwar, Kashi, Kanchi, Ujjain, Dwarka).
 // Curation circuits (no new temples); 11 stops cross-linked. Catalog now 683 temples × 9 locales,
 // 52 circuits. Purge caches for the new circuit pages + the stops' updated circuit chips.
-const VERSION = 'v125';
+// v126: Celebrated Hanuman Temples of India circuit (53rd) — 8 new temples (Hanuman Garhi,
+// Salasar Balaji, Jakhu, Sarangpur Kashtabhanjan, Namakkal Anjaneyar, Yantrodharaka Hampi,
+// Kondagattu, Panchamukhi Mantralayam) across 7 states + the existing Sankat Mochan, all 9
+// locales. Catalog now 691 temples × 9 locales, 53 circuits. Purge for the new pages.
+const VERSION = 'v126';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
