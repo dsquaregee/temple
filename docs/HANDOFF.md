@@ -3,7 +3,29 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (k).
+conversation. Last updated: 2026-12-27 (l).
+
+## Latest: Celebrated Ganesha Temples of India (54th circuit, 2026-12-27, SW v128)
+
+Ganesha was present only via the Ashtavinayaka circuit; the great famous shrines beyond it were
+missing. This adds **8 new temples across 6 states** + the existing **siddhivinayak-mumbai**, in
+all 9 locales, and the `celebrated-ganesha-temples` circuit (9 stops): **dagdusheth-ganpati-pune**
+(Maharashtra), **moti-dungri-ganesh-jaipur** (Rajasthan), **trinetra-ganesh-ranthambore**
+(Rajasthan), **khajrana-ganesh-indore** (MP), **kanipakam-vinayaka** (AP),
+**ucchi-pillayar-rockfort-trichy** (TN), **pillayarpatti-karpaga-vinayagar** (TN),
+**manakula-vinayagar-puducherry** (Puducherry). Pipeline mirrored Hanuman: 2 research subagents →
+authored 8 en + circuit en (`src=docs/research/ganesha-drafts/en`, the separate drafts dir) →
+translate.yml (8 ids → 9 locales) → circuit translated to 8 locales by subagent →
+siddhivinayak-mumbai cross-linked (9 locales) → full gate → audio.yml (8 narrated locales; Odia
+text-only) → R2 backup → media.yml (only= the 8). **No Ganesha temple had qualifying CC photos**
+(active-temple photography restrictions limit freely-licensed images) → all 8 use the placeholder
+gopuram SVG + audio-only player (the external media ceiling) → photo-audit restored → SW v128.
+Research caveats corrected/hedged: **Khajrana = idol recovered from a well, NOT swayambhu**;
+Khajrana "1735" and Ahilyabai reign hedged to "18th c."; Moti Dungri icon age, Trinetra/Hammir
+~1300, Ucchi Pillayar/Manakula/Pillayarpatti centuries, and Kanipakam/Khajrana/Manakula
+town-level coordinates all hedged. Validate **699×9/54**, QA 0/0, 594 tests, build 7728 pages
+within budget.
+
 
 ## Latest: Celebrated Hanuman Temples of India (53rd circuit, 2026-12-27, SW v127)
 
