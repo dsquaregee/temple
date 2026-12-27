@@ -1,0 +1,36 @@
+{
+  "id": "ramtek-rama",
+  "locale": "en",
+  "name": "Ram Temple (Gad Mandir), Ramtek",
+  "nativeName": "श्री राम मंदिर (गड मंदिर), रामटेक",
+  "deity": "Rama, with shrines to Lakshmana, Sita and Hanuman within the hill citadel",
+  "tradition": "Hindu (Vaishnava; Rama worship)",
+  "period": "Standing fort-temple of the 18th-century Bhonsle age, over a much older core",
+  "century": 18,
+  "dynasty": "Fortified and renovated by Raghuji I Bhonsle of Nagpur; Yadava and Vakataka antecedents",
+  "style": "Fortified hilltop temple in the Hemadpanti manner",
+  "summary": "On a hill above Ramtek, north-east of Nagpur, stands a fortified citadel of temples crowned by the shrine of Rama — the Gad Mandir, the fort temple, on the hill that bears his name. Tradition holds that Rama rested here during his exile, and Kalidasa’s Meghaduta is widely identified with this Ramagiri. Gateways and ramparts climb to the hilltop sanctuaries of Rama and Lakshmana.",
+  "location": {
+    "city": "Ramtek",
+    "state": "Maharashtra",
+    "lat": 21.3955,
+    "lng": 79.327
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-rama-temples"
+  ],
+  "sections": {
+    "history": "Ramtek is an ancient sacred hill: attested as Ramagiri in an early fifth-century grant of the Vakataka queen Prabhavatigupta, with the Rama and Lakshmana temples largely of the Yadava age (a late-thirteenth-century inscription stands in the Lakshmana temple), and the hilltop fortified and the temples renovated in the eighteenth century by Raghuji I Bhonsle of Nagpur. The standing fort-temple is of that Bhonsle age, over this much older core. Its coordinates are town or hill level rather than a precise point.",
+    "architecture": "A fortified hilltop citadel entered through successive gateways — Varaha, Singhpur, Bhairava and the Gokula Darwaza — the Rama and Lakshmana temples built broadly in the Hemadpanti style, the sanctum entrance carrying copper arches of the Maratha period. The Karpuravapi tank complex lies at the foot of the hill.",
+    "legends": "Local tradition holds that Rama rested here during his exile, giving the hill its name, Ramtek, the hill of Rama; in Kalidasa’s Meghaduta, Ramagiri is described as marked with Rama’s footprints, and scholars have widely, though not conclusively, identified that Ramagiri with Ramtek. A Kalidasa memorial on the hilltop keeps the literary association alive.",
+    "festivals": "Rama Navami and Kartika Purnima are the two great festivals, each drawing tens of thousands of pilgrims; on Kartika Purnima a silk cloth is burnt at the Ram Mandir, recalling the destruction of Tripurasura.",
+    "experience": "A hilltop pilgrimage of a climb through gateways to the fort-temples, about forty-five kilometres north-east of Nagpur, which is the nearest rail and airport. The Khindsi lake nearby is a popular draw. Modest dress is expected."
+  },
+  "visit": {
+    "timings": "Open daily during daylight hours; confirm current timings locally",
+    "dressCode": "Modest, respectful temple dress is expected",
+    "photography": "Follow posted rules at the temple",
+    "gettingThere": "At Ramtek ~45 km NE of Nagpur; by road, then a hilltop climb; nearest rail and air Nagpur"
+  }
+}

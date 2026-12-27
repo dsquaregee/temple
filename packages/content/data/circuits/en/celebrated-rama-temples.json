@@ -1,0 +1,24 @@
+{
+  "id": "celebrated-rama-temples",
+  "locale": "en",
+  "name": "Celebrated Rama Temples of India",
+  "nativeName": "भारत के प्रसिद्ध राम मंदिर",
+  "theme": "The great temples of Rama across India — from the Ram Mandir of Ayodhya and the exile hills of Chitrakoot and Panchavati to the king-crowned Ram Raja of Orchha and the Vibhishana shore of Dhanushkodi",
+  "region": "Pan-India (Uttar Pradesh, Madhya Pradesh, Maharashtra, Andhra Pradesh, Tamil Nadu, Bihar, Telangana, Jammu & Kashmir, Karnataka)",
+  "description": "Rama — the seventh avatar of Vishnu, the maryada purushottama, the ideal king whose story the Ramayana carries into every corner of India — is worshipped from the Himalaya to the southern sea. This circuit gathers the most celebrated of his temples and the places his story hallowed: the Ram Mandir of Ayodhya, his birthplace; the forested exile hills of Chitrakoot and the Panchavati of Nashik; the hilltop of Ramtek; the king-crowned Ram Raja of Orchha, where Rama reigns as sovereign; the grand Kodandarama of Vontimitta and the coronation shrine of Kumbakonam; the island temple of Bhadrachalam on the Godavari; the forest shrine of Triprayar in Kerala; the Vibhishana shore of Dhanushkodi; the Raghunath of Jammu; the Kodandarama of Hampi; and the birthplace of Sita at Sitamarhi. Together they trace the worship of Rama and Sita across the land \u2014 in birthplace and exile, coronation and kingship, bow and refuge \u2014 in a single garland of pilgrimage.",
+  "stops": [
+    "raghunath-jammu",
+    "ram-mandir-ayodhya",
+    "sitamarhi-janaki",
+    "chitrakoot-kamadgiri",
+    "orchha-ram-raja",
+    "kalaram-nashik",
+    "ramtek-rama",
+    "bhadrachalam-rama",
+    "vontimitta-kodandarama",
+    "kodandarama-hampi",
+    "triprayar-rama",
+    "ramaswamy-kumbakonam",
+    "kothandaramar-rameswaram"
+  ]
+}
