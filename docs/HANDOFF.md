@@ -3,7 +3,38 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (q).
+conversation. Last updated: 2026-12-27 (r).
+
+## Latest: Celebrated Krishna Temples of India (60th circuit, 2026-12-27, SW v139)
+
+Krishna is a flagship deity but, unlike Rama, had no dedicated circuit, though ~24 Krishna temples
+were already scattered through the catalog. This adds **8 new Krishna/Radha kshetras across Gujarat,
+Rajasthan, Maharashtra, Karnataka, Tamil Nadu, Andhra Pradesh and the Braj region** + the existing
+**dwarakadhish-dwarka**, **srinathji-nathdwara**, **udupi-krishna**, **guruvayur-krishna**,
+**krishna-janmabhoomi-mathura** and **banke-bihari-vrindavan** cross-linked, all 9 locales, in the
+`celebrated-krishna-temples` circuit (**14 stops**): **pandharpur-vitthal** (MH — Vitthal/Vithoba,
+the Varkari supreme shrine, a form of Vishnu identified with Krishna), **bet-dwarka-krishna** (GJ —
+Krishna's island residence; Sudama legend; now the Sudarshan Setu bridge + traditional boat),
+**dwarkadhish-kankroli** (RJ — Pushtimarg Dwarkesh seat on Rajsamand Lake), **rajagopalaswamy-mannargudi**
+(TN — the vast "Dakshina Dwaraka"), **venugopalaswamy-gopalaswamy-betta** (KA — misty Hoysala hilltop
+Venugopala inside Bandipur), **jaganmohini-kesava-ryali** (AP — the unique two-faced Kesava/Mohini
+idol), **radha-raman-vrindavan** (UP — swayambhu saligram Lord of Gopala Bhatta Goswami, 1542),
+**barsana-radha-rani** (UP — Radha's hilltop Shriji temple, home of Lathmar Holi). Pipeline mirrored
+Dattatreya: 2 research subagents → authored 8 en + circuit en (`src=docs/research/krishna-drafts/en`;
+**the 6 existing temples' `circuits` arrays patched across all 9 locales**, 54 files, for bidirectional
+consistency) → translate.yml (8 ids → 9 locales) → circuit translated to 8 locales **inline** (the
+proven controlled-generator path, avoiding subagent stalls; integrity + zero-Latin-leak verified) →
+full gate → audio.yml (8 narrated locales; Odia text-only). **Research caveats applied:** centuries
+honestly reflect what's datable (Pandharpur c12 inscriptional horizon / Mannargudi c12 Chola + Nayak
+expansion / Kankroli c17 image installation / Bet Dwarka c18 fabric / Gopalaswamy Betta c14 Hoysala
+tradition / Ryali c11 traditional Chola, inscription-poor / Radha Raman 1542 / Barsana c17 structure
+over ancient tradition); coordinates town/island/hill-level except Mannargudi and Radha Raman (precise);
+**Ryali corrected to the Gautami + Vashista branches** (not Vruddha Gautami); Pushtimarg peeth number
+left unfixed; Barsana birthplace framed as tradition; Vitthal framed as a form of Vishnu identified
+with Krishna. **Mathura referenced only as Krishna's birthplace — no dispute/communal framing.**
+Validate **747×9/60**, QA 0 errors (3 pre-existing warnings on unrelated temples), 666 tests, build
+8223 pages within budget. Strictly devotional throughout.
+
 
 ## Latest: Celebrated Dattatreya Temples of India (59th circuit, 2026-12-27, SW v137)
 
