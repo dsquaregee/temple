@@ -162,3 +162,35 @@ test('large circuits switch to compact numbered dots', () => {
   assert.equal(m.mode, 'compact');
   assert.equal(m.pins[0]!.n, 41);
 });
+
+test('cityMarks: a wide multi-state circuit gets in-frame city labels, clear of pins', () => {
+  // Spread across the subcontinent so several reference cities fall in-frame.
+  const pts = [
+    { id: 'a', name: 'A', city: 'Kedarnath', lat: 30.73, lng: 79.07 },
+    { id: 'b', name: 'B', city: 'Varanasi', lat: 25.31, lng: 83.01 },
+    { id: 'c', name: 'C', city: 'Ujjain', lat: 23.18, lng: 75.77 },
+    { id: 'd', name: 'D', city: 'Dwarka', lat: 22.24, lng: 68.97 },
+    { id: 'e', name: 'E', city: 'Rameswaram', lat: 9.29, lng: 79.31 },
+  ];
+  const m = layoutCircuitMap(pts, land, {});
+  assert.ok(m.cityMarks.length > 0, 'wide circuit shows some reference cities');
+  assert.ok(m.cityMarks.length <= 12, 'capped to avoid clutter');
+  const names = new Set(m.cityMarks.map((c) => c.name));
+  assert.equal(names.size, m.cityMarks.length, 'no duplicate city names');
+  for (const c of m.cityMarks) {
+    assert.ok(c.x >= 0 && c.x <= m.width && c.y >= 0 && c.y <= m.height, 'city inside the frame');
+    for (const p of m.pins) {
+      assert.ok(Math.hypot(p.x - c.x, p.y - c.y) >= 20, 'city not sitting on a temple pin');
+    }
+  }
+});
+
+test('cityMarks: a tight single-town locator stays uncluttered', () => {
+  // One temple, zoomed out via minSpan — a few nearby cities at most, never a flood.
+  const m = layoutCircuitMap(
+    [{ id: 'x', name: 'Test', city: 'Pune', lat: 18.52, lng: 73.85 }],
+    land,
+    { minSpan: 2.5 }
+  );
+  assert.ok(m.cityMarks.length <= 12);
+});

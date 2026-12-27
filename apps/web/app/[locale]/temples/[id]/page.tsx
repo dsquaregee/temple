@@ -254,6 +254,25 @@ export default function TempleDetail({
         />
       </div>
 
+      {/* Why it matters + Planning your darshan lead the page: the first substantive
+          information a visitor sees, right under the title (owner request 2026-12). */}
+      <section className="section" aria-labelledby="why-h">
+        <h2 id="why-h">{ui.labels.whyItMatters}</h2>
+        <p className="lead">{temple.summary}</p>
+      </section>
+
+      <section className="section" aria-labelledby="visit-h">
+        <h2 id="visit-h">{ui.visit.heading}</h2>
+        <div className="tiles">
+          {visitTiles.map((tile) => (
+            <div className="tile" key={tile.k}>
+              <div className="k">{tile.k}</div>
+              <div className="v">{tile.v}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
       <div className="orient">
         <div>
           <div className="k">{ui.labels.deity}</div>
@@ -362,23 +381,6 @@ export default function TempleDetail({
       <VideoStory temple={temple} ui={ui} />
 
       <MusicCta locale={locale} href={templeMusicPlaylist(temple.id)} />
-
-      <section className="section" aria-labelledby="why-h">
-        <h2 id="why-h">{ui.labels.whyItMatters}</h2>
-        <p className="lead">{temple.summary}</p>
-      </section>
-
-      <section className="section" aria-labelledby="visit-h">
-        <h2 id="visit-h">{ui.visit.heading}</h2>
-        <div className="tiles">
-          {visitTiles.map((tile) => (
-            <div className="tile" key={tile.k}>
-              <div className="k">{tile.k}</div>
-              <div className="v">{tile.v}</div>
-            </div>
-          ))}
-        </div>
-      </section>
 
       {stays.length > 0 && (
         <section className="section" aria-labelledby="stay-h">

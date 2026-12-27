@@ -156,6 +156,18 @@ export function CircuitMap({
           </text>
         ))}
 
+        {/* Major cities for orientation — a small dot + name so a viewer can
+            place the temples against familiar reference points. Drawn under the
+            route and temple markers. */}
+        {layout.cityMarks.map((c) => (
+          <g key={`city-${c.name}`} className="cmap-town" aria-hidden="true">
+            <circle className="cmap-town-dot" cx={c.x} cy={c.y} r="2.4" />
+            <text className="cmap-town-name" x={c.x + 5} y={c.y + 3.5}>
+              {c.name}
+            </text>
+          </g>
+        ))}
+
         {/* Route: glow under, solid line, and flowing centre dashes. The dash is
             animated continuously, so it's limited to label-mode maps (few, short
             routes); the long compact routes skip it to spare the repaint. */}

@@ -3,7 +3,31 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-24 (h).
+conversation. Last updated: 2026-12-27 (i).
+
+## Latest: detail-page reorder + map improvements (2026-12-27, owner request, SW v122)
+
+Two UI changes to the temple detail page (`apps/web/app/[locale]/temples/[id]/page.tsx`),
+no content/catalog change:
+
+1. **Lead sections moved under the title.** "Why this temple matters" (the summary) and
+   "Planning your darshan" (the visit tiles) now render immediately below the title band —
+   the first substantive information a visitor sees — instead of mid-page after the media.
+   New order: title → actions → **Why** → **Darshan** → orient → circuits → parihara/jyotish
+   → map → audio → video → music → stays → history/architecture/legends/festivals/experience
+   → related.
+2. **Maps show state lines, state names, and major cities.** The shared map engine
+   (`packages/core/src/circuit-map.ts`) now projects a curated, importance-ordered national
+   reference set `MAP_CITIES` (~60 cities), de-overlapped against stops / each other / state
+   names and capped at 12 per map, returned as `layout.cityMarks`; `CircuitMap.tsx` renders
+   each as a quiet dot + label (`.cmap-town-*` in `globals.css`), and the state boundary
+   lines/names were made slightly clearer. Applies to every circuit route map AND the
+   per-temple locator. Regional maps + locators show all three (lines + names + cities);
+   pan-national maps (grand Char Dham, Jyotirlingas) show lines + ~11 cities (state names are
+   squeezed out by the wide label margins, but the cities carry orientation). Guarded by two
+   new `circuit-map.test.ts` cases. **Native app (`apps/mobile/components/CircuitMap.tsx`)
+   not yet updated** — the shared layout already returns `cityMarks`, so native parity is just
+   a render addition (follow-up).
 
 ## TL;DR — where things stand
 

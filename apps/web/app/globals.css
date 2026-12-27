@@ -1414,9 +1414,9 @@ a.parihara__chip:focus-visible {
 .cmap-state {
   fill: none;
   stroke: var(--map-state);
-  stroke-width: 1;
-  stroke-dasharray: 2 3;
-  opacity: 0.7;
+  stroke-width: 1.1;
+  stroke-dasharray: 3 3;
+  opacity: 0.85;
 }
 .cmap-state-label {
   fill: var(--map-state-label);
@@ -1425,7 +1425,26 @@ a.parihara__chip:focus-visible {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  opacity: 0.6;
+  opacity: 0.72;
+}
+/* Major cities for orientation — a small dot + name, quieter than the temple
+   markers so they read as reference points, not stops. */
+.cmap-town-dot {
+  fill: var(--map-tower-edge);
+  stroke: var(--map-land-hi);
+  stroke-width: 0.8;
+  opacity: 0.85;
+}
+.cmap-town-name {
+  fill: var(--map-state-label);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 1;
+  paint-order: stroke;
+  stroke: var(--map-land-hi);
+  stroke-width: 2.6px;
+  stroke-linejoin: round;
 }
 .cmap {
   margin: 4px 0 20px;

@@ -43,6 +43,9 @@ export interface CircuitMapLayout {
   statePath: string;
   /** State name labels whose centroid falls within the view, for orientation. */
   stateLabels: { x: number; y: number; name: string }[];
+  /** Major cities inside the view (dot + name), for orientation. Importance-ordered,
+      de-overlapped against stops, each other and state names, and capped. */
+  cityMarks: { x: number; y: number; name: string }[];
   /** SVG path data for the route through the stops in order. */
   routePath: string;
   pins: { n: number; id: string; x: number; y: number }[];
@@ -61,6 +64,80 @@ export interface CircuitMapLayout {
   route: { legsKm: number[]; legsMin: number[]; totalKm: number; totalMin: number };
   scale: { x: number; y: number; length: number; label: string };
 }
+
+// Major Indian cities for map orientation — a dot + name so a viewer can place
+// the temples against familiar reference points. Importance-ordered (metros, then
+// big cities / state capitals, then notable others) so a first-wins de-overlap and
+// the per-map cap keep the most recognizable ones. Not travel hubs (that's
+// ORIGIN_CITIES) — this is a well-distributed national reference set. Coordinates
+// are city centres; orientation only needs them roughly right.
+export interface MapCity {
+  name: string;
+  lat: number;
+  lng: number;
+}
+export const MAP_CITIES: MapCity[] = [
+  { name: 'Delhi', lat: 28.6139, lng: 77.209 },
+  { name: 'Mumbai', lat: 19.076, lng: 72.8777 },
+  { name: 'Kolkata', lat: 22.5726, lng: 88.3639 },
+  { name: 'Chennai', lat: 13.0827, lng: 80.2707 },
+  { name: 'Bengaluru', lat: 12.9716, lng: 77.5946 },
+  { name: 'Hyderabad', lat: 17.385, lng: 78.4867 },
+  { name: 'Ahmedabad', lat: 23.0225, lng: 72.5714 },
+  { name: 'Pune', lat: 18.5204, lng: 73.8567 },
+  { name: 'Jaipur', lat: 26.9124, lng: 75.7873 },
+  { name: 'Lucknow', lat: 26.8467, lng: 80.9462 },
+  { name: 'Kanpur', lat: 26.4499, lng: 80.3319 },
+  { name: 'Nagpur', lat: 21.1458, lng: 79.0882 },
+  { name: 'Indore', lat: 22.7196, lng: 75.8577 },
+  { name: 'Bhopal', lat: 23.2599, lng: 77.4126 },
+  { name: 'Patna', lat: 25.5941, lng: 85.1376 },
+  { name: 'Surat', lat: 21.1702, lng: 72.8311 },
+  { name: 'Visakhapatnam', lat: 17.6868, lng: 83.2185 },
+  { name: 'Vijayawada', lat: 16.5062, lng: 80.648 },
+  { name: 'Coimbatore', lat: 11.0168, lng: 76.9558 },
+  { name: 'Madurai', lat: 9.9252, lng: 78.1198 },
+  { name: 'Kochi', lat: 9.9312, lng: 76.2673 },
+  { name: 'Thiruvananthapuram', lat: 8.5241, lng: 76.9366 },
+  { name: 'Mysuru', lat: 12.2958, lng: 76.6394 },
+  { name: 'Bhubaneswar', lat: 20.2961, lng: 85.8245 },
+  { name: 'Guwahati', lat: 26.1445, lng: 91.7362 },
+  { name: 'Ranchi', lat: 23.3441, lng: 85.3096 },
+  { name: 'Raipur', lat: 21.2514, lng: 81.6296 },
+  { name: 'Varanasi', lat: 25.3176, lng: 82.9739 },
+  { name: 'Prayagraj', lat: 25.4358, lng: 81.8463 },
+  { name: 'Agra', lat: 27.1767, lng: 78.0081 },
+  { name: 'Amritsar', lat: 31.634, lng: 74.8723 },
+  { name: 'Chandigarh', lat: 30.7333, lng: 76.7794 },
+  { name: 'Dehradun', lat: 30.3165, lng: 78.0322 },
+  { name: 'Srinagar', lat: 34.0837, lng: 74.7973 },
+  { name: 'Jammu', lat: 32.7266, lng: 74.857 },
+  { name: 'Jodhpur', lat: 26.2389, lng: 73.0243 },
+  { name: 'Udaipur', lat: 24.5854, lng: 73.7125 },
+  { name: 'Gwalior', lat: 26.2183, lng: 78.1828 },
+  { name: 'Nashik', lat: 19.9975, lng: 73.7898 },
+  { name: 'Aurangabad', lat: 19.8762, lng: 75.3433 },
+  { name: 'Rajkot', lat: 22.3039, lng: 70.8022 },
+  { name: 'Panaji', lat: 15.4909, lng: 73.8278 },
+  { name: 'Shillong', lat: 25.5788, lng: 91.8933 },
+  { name: 'Tirupati', lat: 13.6288, lng: 79.4192 },
+  { name: 'Warangal', lat: 17.9689, lng: 79.5941 },
+  { name: 'Hubballi', lat: 15.3647, lng: 75.124 },
+  { name: 'Kozhikode', lat: 11.2588, lng: 75.7804 },
+  { name: 'Mangaluru', lat: 12.9141, lng: 74.856 },
+  { name: 'Thanjavur', lat: 10.787, lng: 79.1378 },
+  { name: 'Tiruchirappalli', lat: 10.7905, lng: 78.7047 },
+  { name: 'Puducherry', lat: 11.9416, lng: 79.8083 },
+  { name: 'Shimla', lat: 31.1048, lng: 77.1734 },
+  { name: 'Imphal', lat: 24.817, lng: 93.9368 },
+  { name: 'Agartala', lat: 23.8315, lng: 91.2868 },
+  { name: 'Gangtok', lat: 27.3314, lng: 88.6138 },
+  { name: 'Jamshedpur', lat: 22.8046, lng: 86.2029 },
+  { name: 'Kolhapur', lat: 16.705, lng: 74.2433 },
+  { name: 'Solapur', lat: 17.6599, lng: 75.9064 },
+  { name: 'Haridwar', lat: 29.9457, lng: 78.1642 },
+  { name: 'Siliguri', lat: 26.7271, lng: 88.3953 },
+];
 
 // Planning estimates for the route breakdown. Real roads wander, so great-circle
 // distance is scaled up; time is distance over a modest mixed-road average.
@@ -402,7 +479,7 @@ export function layoutCircuitMap(
   const offset = opts.offset ?? 0;
   const valid = stops.filter((s) => Number.isFinite(s.lat) && Number.isFinite(s.lng));
   if (!valid.length) {
-    return { width: MAP_WIDTH, height: 0, landPath: '', statePath: '', stateLabels: [], routePath: '', pins: [], labels: [], order: [], route: { legsKm: [], legsMin: [], totalKm: 0, totalMin: 0 }, mode: 'labels', scale: { x: 0, y: 0, length: 0, label: '' } };
+    return { width: MAP_WIDTH, height: 0, landPath: '', statePath: '', stateLabels: [], cityMarks: [], routePath: '', pins: [], labels: [], order: [], route: { legsKm: [], legsMin: [], totalKm: 0, totalMin: 0 }, mode: 'labels', scale: { x: 0, y: 0, length: 0, label: '' } };
   }
   const lats = valid.map((s) => s.lat);
   const midLat = (Math.min(...lats) + Math.max(...lats)) / 2;
@@ -578,6 +655,27 @@ export function layoutCircuitMap(
     stateLabels.push({ x: r1(lx), y: r1(ly), name: st.name });
   }
 
+  // Major cities for orientation: project the curated set, keep those inside the
+  // frame, and drop any that would sit on a temple marker, a temple label box, a
+  // state name, or another city already placed. Importance-ordered, first-wins,
+  // capped — so the map gains familiar reference points without clutter.
+  const cityMarks: { x: number; y: number; name: string }[] = [];
+  const CITY_GAP = 60; // min spacing between two city dots (px)
+  const CITY_PIN_CLEAR = 28; // keep clear of a temple marker
+  const CITY_STATE_CLEAR = 40; // keep clear of a state name
+  const CITY_MAX = 12; // cap to avoid clutter on wide maps
+  for (const c of MAP_CITIES) {
+    if (cityMarks.length >= CITY_MAX) break;
+    const x = f.toX(c.lng);
+    const y = f.toY(c.lat);
+    if (x < 14 || x > W - 14 || y < 12 || y > H - 24) continue; // inside the frame
+    if (pins.some((p) => Math.hypot(p.x - x, p.y - y) < CITY_PIN_CLEAR)) continue;
+    if (cityMarks.some((m) => Math.hypot(m.x - x, m.y - y) < CITY_GAP)) continue;
+    if (stateLabels.some((s) => Math.hypot(s.x - x, s.y - y) < CITY_STATE_CLEAR)) continue;
+    if (labels.some((l) => x > l.x - 6 && x < l.x + l.w + 6 && y > l.y - 6 && y < l.y + l.h + 6)) continue;
+    cityMarks.push({ x: r1(x), y: r1(y), name: c.name });
+  }
+
   // Scale bar ≈ a fifth of the frame width, rounded to a friendly distance.
   const kmPerUnit = KM_PER_DEG / f.s;
   const km = niceKm((W / 5) * kmPerUnit);
@@ -589,5 +687,5 @@ export function layoutCircuitMap(
   const routePath = smoothPath(order.map((i) => pins[i]!));
   const route = routeStats(order.map((i) => valid[i]!));
 
-  return { width: W, height: H, landPath, statePath, stateLabels, routePath, pins, labels, order: order.map((i) => i + 1 + offset), route, mode, scale };
+  return { width: W, height: H, landPath, statePath, stateLabels, cityMarks, routePath, pins, labels, order: order.map((i) => i + 1 + offset), route, mode, scale };
 }

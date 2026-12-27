@@ -363,7 +363,12 @@
 // (pandharpur-vithoba, aundha-nagnath) and synced to R2 — their pages now show a photo and video. The
 // other 6 keep the honest placeholder gopuram SVG (no qualifying CC photo — the external media ceiling).
 // Purge caches for the new media.
-const VERSION = 'v121';
+// v122: temple detail page reordered — "Why this temple matters" + "Planning your darshan"
+// now lead the page directly under the title (first substantive info a visitor sees, owner
+// request). Maps improved: clearer state boundary lines + state names, and a new major-cities
+// layer (dots + labels) on every circuit route map and per-temple locator for orientation.
+// Cached HTML + CSS changed, so purge so returning visitors get the new layout and maps.
+const VERSION = 'v122';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
