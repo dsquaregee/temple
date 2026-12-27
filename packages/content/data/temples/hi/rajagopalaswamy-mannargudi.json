@@ -36,5 +36,11 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/hi/rajagopalaswamy-mannargudi.mp3",
     "durationSec": 143
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/hi/rajagopalaswamy-mannargudi.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/rajagopalaswamy-mannargudi.jpg",
+    "durationSec": 128,
+    "credit": "Gopala Nivasam / Wikimedia Commons (CC BY 4.0)"
   }
 }
