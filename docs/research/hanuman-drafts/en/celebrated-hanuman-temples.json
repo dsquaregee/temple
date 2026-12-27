@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-hanuman-temples",
+  "locale": "en",
+  "name": "Celebrated Hanuman Temples of India",
+  "nativeName": "भारत के प्रसिद्ध हनुमान मंदिर",
+  "theme": "Great shrines of Hanuman across India — from Hanuman Garhi at Ayodhya to the open-air monolith of Namakkal",
+  "region": "Pan-India (Uttar Pradesh, Rajasthan, Himachal Pradesh, Gujarat, Karnataka, Telangana, Tamil Nadu)",
+  "description": "Hanuman — the tireless servant of Rama, the dispeller of distress — is among the most beloved and most worshipped deities of India, and his great shrines span the length of the land. This circuit gathers nine of the most celebrated: Hanuman Garhi, the fort-temple that guards Ayodhya, and the wooded Sankat Mochan of Varanasi; the bearded Balaji of Salasar in the Shekhawati desert; the forest-crowned Jakhu above Shimla, where tradition says Hanuman rested bearing the Sanjeevani mountain; Kashtabhanjan Dev at Sarangpur, the breaker of sufferings; the yantra-bound Hanuman that Vyasaraja set above the Tungabhadra at Hampi; the five-faced Panchamukha cave near Mantralayam, hallowed by Raghavendra Swamy; the self-manifested Anjaneya of forested Kondagattu; and the eighteen-foot open-air monolith of Namakkal, forever facing his lord. Together they trace the devotion to Hanuman across its many regional forms — bearded and five-faced, child and warrior, carved in rock and bound in yantra — in a single garland of pilgrimage.",
+  "stops": [
+    "hanuman-garhi-ayodhya",
+    "sankat-mochan-varanasi",
+    "salasar-balaji",
+    "jakhu-hanuman-shimla",
+    "sarangpur-kashtabhanjan",
+    "yantrodharaka-anjaneya-hampi",
+    "panchamukhi-anjaneya-mantralayam",
+    "kondagattu-anjaneya",
+    "namakkal-anjaneyar"
+  ]
+}
