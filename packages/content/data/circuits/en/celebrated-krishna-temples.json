@@ -1,0 +1,25 @@
+{
+  "id": "celebrated-krishna-temples",
+  "locale": "en",
+  "name": "Celebrated Krishna Temples of India",
+  "nativeName": "भारत के प्रसिद्ध कृष्ण मंदिर",
+  "theme": "The great temples of Krishna and Radha across India — Dwarkadhish and Gopala, Vitthal and Venugopala, and the Radha shrines of Braj",
+  "region": "Pan-India (Gujarat, Rajasthan, Maharashtra, Karnataka, Kerala, Tamil Nadu, Andhra Pradesh, Uttar Pradesh)",
+  "description": "Krishna is adored across India in a hundred forms — the king of Dwarka and the flute-playing cowherd of Braj, the Vitthal of the Deccan and the Venugopala of the southern hills, served as a living child in the havelis of the Pushtimarg and as a self-manifested Lord in old Vrindavan. This circuit gathers the most celebrated of his temples and those of his beloved Radha: Dwarka and its island of Bet Dwarka; the Pushtimarg seats of Kankroli and Nathdwara; Pandharpur's Vitthal; Udupi and the misty hill of Gopalaswamy Betta; Guruvayur and the Dakshina Dwaraka of Mannargudi; the two-faced Kesava of Ryali; and the Braj shrines of Mathura, Banke Bihari, Radha Raman and Radha Rani's Barsana. River banks, sacred hills and swayambhu deities mark a devotion sung by sants and goswamis alike.",
+  "stops": [
+    "dwarakadhish-dwarka",
+    "bet-dwarka-krishna",
+    "dwarkadhish-kankroli",
+    "srinathji-nathdwara",
+    "pandharpur-vitthal",
+    "udupi-krishna",
+    "venugopalaswamy-gopalaswamy-betta",
+    "guruvayur-krishna",
+    "rajagopalaswamy-mannargudi",
+    "jaganmohini-kesava-ryali",
+    "krishna-janmabhoomi-mathura",
+    "banke-bihari-vrindavan",
+    "radha-raman-vrindavan",
+    "barsana-radha-rani"
+  ]
+}

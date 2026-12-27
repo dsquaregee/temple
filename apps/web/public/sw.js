@@ -434,7 +434,13 @@
 // v138: Dattatreya circuit narration audio (8 narrated locales; Odia text-only) synced to R2. No
 // qualifying CC photos for any of the 8 new temples → all keep the placeholder gopuram SVG +
 // audio-only player (external media ceiling); no new hero/video. Restores the photo-audit index.
-const VERSION = 'v138';
+// v139: Celebrated Krishna Temples of India circuit (60th) — 8 new Krishna/Radha kshetras (Pandharpur
+// Vitthal, Bet Dwarka, Dwarkadhish Kankroli, Rajagopalaswamy Mannargudi, Venugopalaswamy Gopalaswamy
+// Betta, Jaganmohini Kesava Ryali, Radha Raman Vrindavan, Barsana Radha Rani) + the existing Dwarka,
+// Nathdwara Srinathji, Udupi, Guruvayur, Mathura Janmabhoomi and Banke Bihari cross-linked, all 9
+// locales. Strictly devotional. Catalog now 747 temples × 9 locales, 60 circuits. Purge for the new
+// pages + the 6 cross-linked temple pages (new circuit chip).
+const VERSION = 'v139';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

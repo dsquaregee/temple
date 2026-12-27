@@ -1,0 +1,36 @@
+{
+  "id": "bet-dwarka-krishna",
+  "locale": "en",
+  "name": "Bet Dwarka Temple",
+  "nativeName": "શ્રી દ્વારકાધીશ મંદિર, બેટ દ્વારકા",
+  "deity": "Krishna as Dwarkadhish, at his island residence",
+  "tradition": "Hindu (Vaishnava; Krishna worship)",
+  "period": "Island temples of the dated fabric around the late 18th century; the tradition of Dvapara antiquity",
+  "century": 18,
+  "dynasty": "A legendary residence of Krishna; standing shrines rebuilt in the Gaekwad era",
+  "style": "Island shrine reached over the sea",
+  "summary": "On the island of Bet Dwarka off the Okha coast, tradition holds that Krishna made his home with his family, and here he is worshipped as Dwarkadhish. The cherished legend of Krishna’s poor friend Sudama, who brought only a humble handful of beaten rice, belongs to this island, where rice remains the loved offering. Long reached only by boat across the water, it is now also linked by the Sudarshan Setu bridge.",
+  "location": {
+    "city": "Bet Dwarka",
+    "state": "Gujarat",
+    "lat": 22.4494,
+    "lng": 69.1172
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-krishna-temples"
+  ],
+  "sections": {
+    "history": "The island is revered in tradition as Krishna’s own residence, of Dvapara antiquity; the standing temples are of the dated fabric of about the late eighteenth century, built and rebuilt in the Gaekwad period. Non-primary sources give widely conflicting founding dates, so the late-eighteenth-century fabric is the anchor. The coordinates are island-level.",
+    "architecture": "The defining feature is the island setting, about two kilometres off Okha in Devbhoomi Dwarka district, with the Dwarkadhish and Keshavraiji shrines at its heart. Pilgrims long crossed by ferry boat; the island is now also road-connected by the Okha–Bet Dwarka Sudarshan Setu bridge, opened in 2024.",
+    "legends": "Here unfolds the beloved tale of Sudama, Krishna’s childhood friend, who came in poverty bearing only a small gift of poha, beaten rice, too shy to offer it — and whom Krishna embraced and enriched beyond measure. The very name Bet is taken in devotion as “gift,” and rice is still the key offering made here.",
+    "festivals": "Janmashtami, the birth of Krishna, is the great festival on the island, with Dwarka’s wider Vaishnava calendar observed through the year.",
+    "experience": "An evocative island pilgrimage off the Okha coast, reached by the traditional ferry boat or across the new bridge, often combined with Dwarka on the mainland. Okha is the nearest railhead; Jamnagar the nearest airport. Sea breezes, boats and the rice offering give the visit its character; modest dress is expected."
+  },
+  "visit": {
+    "timings": "Open daily with a midday break; confirm timings and boat/bridge access locally",
+    "dressCode": "Modest, respectful temple dress is expected",
+    "photography": "Follow posted rules at the shrines",
+    "gettingThere": "An island ~2 km off Okha, Devbhoomi Dwarka district; by boat or the Sudarshan Setu bridge"
+  }
+}
