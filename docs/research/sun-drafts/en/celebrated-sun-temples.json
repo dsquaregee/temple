@@ -1,0 +1,23 @@
+{
+  "id": "celebrated-sun-temples",
+  "locale": "en",
+  "name": "Celebrated Sun Temples of India",
+  "nativeName": "भारत के प्रसिद्ध सूर्य मंदिर",
+  "theme": "The great temples of Surya across India — from Konark and Modhera to the living Sun shrines of Arasavalli and the Chhath heart of Deo",
+  "region": "Pan-India (Odisha, Gujarat, Jammu & Kashmir, Tamil Nadu, Uttarakhand, Madhya Pradesh, Rajasthan, Assam, Bihar, Andhra Pradesh)",
+  "description": "Surya, the Sun God — the visible deity whose light sustains all life, invoked at dawn and honoured at the solstices — was once worshipped across India in temples aligned to catch his rising rays. This circuit gathers the greatest of them, living and monumental: the colossal stone chariot of Konark; the stepped splendour of Modhera; the ruined grandeur of Martand in Kashmir; the Navagraha seat of Suryanar Koil; the Himalayan hilltop of Katarmal; the healing riverside shrine of Unao; the medieval Sun temple of Jhalrapatan; the ancient carved hill of Surya Pahar in Assam; the west-facing Chhath temple of Deo; the ancestral Dakshinark of Gaya; and the two living Suryanarayana temples of coastal Andhra, Arasavalli and Gollala Mamidada, where the dawn rays still fall upon the deity. Together they trace the worship of the Sun across the land — in stone chariots and rock-cut hills, in equinoctial alignments and the great Chhath offering — in a single garland of pilgrimage.",
+  "stops": [
+    "martand-sun-temple",
+    "katarmal-sun-temple",
+    "jhalrapatan-sun-temple",
+    "unao-surya-brahmanya-dev",
+    "modhera-sun-temple",
+    "deo-sun-temple",
+    "dakshinaarka-gaya",
+    "konark-sun-temple",
+    "surya-pahar-goalpara",
+    "arasavalli-suryanarayana",
+    "gollala-mamidada-surya",
+    "suryanar-koil"
+  ]
+}

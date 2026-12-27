@@ -1,0 +1,36 @@
+{
+  "id": "dakshinaarka-gaya",
+  "locale": "en",
+  "name": "Dakshinark Sun Temple, Gaya",
+  "nativeName": "दक्षिणार्क सूर्य मंदिर, गया",
+  "deity": "Surya, the Sun God, as Dakshinaditya, the southern sun",
+  "tradition": "Hindu (Saura; Surya worship)",
+  "period": "Traditionally medieval, renovated by about the 13th century",
+  "century": 13,
+  "dynasty": "Tradition links a medieval renovation to a southern king",
+  "style": "Stone shrine with a sacred tank",
+  "summary": "Among the sacred sites of Gaya, the Dakshinark temple is the shrine of the southern sun, bound up with the great ancestral rites of the Pitru Paksha. Pilgrims performing the pind-daan for their forebears visit its Surya Kund and the Dakshina Manas tank, and venerate a striking booted image of the Sun God. It is paired by tradition with the northern sun temple of the city.",
+  "location": {
+    "city": "Gaya",
+    "state": "Bihar",
+    "lat": 24.747,
+    "lng": 85.013
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-sun-temples"
+  ],
+  "sections": {
+    "history": "The temple is held to be of medieval age, with a renovation placed by tradition around the thirteenth century and linked to a southern king; these attributions rest on tradition rather than firm epigraphy. Its enduring importance lies in its place within the Gaya shraddha pilgrimage, and its precise coordinates are approximate, near the Vishnupad precinct.",
+    "architecture": "The stone shrine holds an image of Surya in the northern style, booted and robed in the manner that marks the Sun God’s iconography. Before it lie the Surya Kunda and the Dakshina Manas tank, the sacred waters at which the ancestral offerings are made. The temple is the southern counterpart to the Uttaraka, the northern sun shrine of Gaya.",
+    "legends": "The Sun God here is Dakshinaditya, the southern sun, one of a pair with the northern sun temple that frames the sacred city. The shrine’s deep association is with the Pitru Paksha shraddha, when offerings to the ancestors are made at its waters, a tradition reaching back through the Gaya pilgrimage.",
+    "festivals": "The temple is thronged during Pitru Paksha, the fortnight of ancestral offerings, when pilgrims performing the Gaya shraddha come to its tanks; the Gaya Pind-daan season is its great occasion. Ratha Saptami and Chhath are also observed.",
+    "experience": "Visited above all as part of the Gaya shraddha pilgrimage, the shrine draws those offering pind-daan for their ancestors, busiest in the Pitru Paksha fortnight. It lies in Gaya near the Vishnupad temple, within the city’s pilgrimage circuit, reached easily by road. Modest dress is expected and the rites follow priestly guidance."
+  },
+  "visit": {
+    "timings": "Open daily; thronged during Pitru Paksha",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Follow posted rules at the shrine",
+    "gettingThere": "In Gaya near the Vishnupad temple; within the city, reached by road and on foot"
+  }
+}

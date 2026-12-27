@@ -1,0 +1,36 @@
+{
+  "id": "deo-sun-temple",
+  "locale": "en",
+  "name": "Deo Surya Mandir, Aurangabad",
+  "nativeName": "देव सूर्य मंदिर, औरंगाबाद",
+  "deity": "Surya, the Sun God, worshipped in a rare west-facing shrine",
+  "tradition": "Hindu (Saura; Surya worship)",
+  "period": "Traditionally very ancient; dated by the ASI to around the 8th century",
+  "century": 8,
+  "dynasty": "Patronage recorded from a 1437 CE inscription of Bhairavendra",
+  "style": "Dark-stone Nagara temple, west-facing",
+  "summary": "At Deo, in the Aurangabad district of Bihar, stands one of India’s foremost Chhath Puja temples, a dark-stone shrine of Surya famed for facing west, toward the setting sun. Dated by tradition to great antiquity, it draws lakhs of pilgrims who offer the Chhath arghya at its Surya Kund. Its legend tells of a king cured of leprosy and an idol that rose from the earth.",
+  "location": {
+    "city": "Aurangabad",
+    "state": "Bihar",
+    "lat": 24.6588,
+    "lng": 84.437
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-sun-temples"
+  ],
+  "sections": {
+    "history": "By tradition the temple is very ancient; the Archaeological Survey dates its core to around the eighth century, though estimates range more widely, and the structure has been renewed over the medieval centuries. Its firmest historical attestation is an inscription of 1437 CE recording the patron Bhairavendra. The founding stories of King Ail and a self-manifested idol are cherished as legend rather than record.",
+    "architecture": "Built of dark stone in a Nagara form, the temple is celebrated for its unusual west-facing orientation, toward the setting rather than the rising sun. Before it lies the Surya Kund, the sacred tank where the great Chhath offerings are made. The present structure carries medieval and later renewals over an ancient core.",
+    "legends": "The principal legend tells of King Ail, a leper cured of his affliction by the grace of Surya after he bathed and worshipped here, and of an idol of the Sun God that rose self-manifested from the earth — some say fashioned by Vishwakarma in a single night, which is why the temple faces west. These accounts are held as devotional tradition.",
+    "festivals": "Chhath Puja, kept twice a year in Kartik (October–November) and Chaitra, is the great festival, when lakhs of pilgrims gather to offer the arghya to the rising and setting sun at the Surya Kund — among the largest Chhath gatherings in the country. Ratha Saptami and Makar Sankranti are also observed.",
+    "experience": "A major Chhath pilgrimage, overwhelming in scale during the festival when the Surya Kund and the town fill with pilgrims offering to the sun. It lies in Aurangabad district, reached by road from Aurangabad and Gaya. Modest dress is expected; expect immense crowds and queue management at Chhath."
+  },
+  "visit": {
+    "timings": "Open daily; vastly busier during the twice-yearly Chhath",
+    "dressCode": "Modest, respectful dress is expected",
+    "photography": "Follow posted rules, especially during Chhath",
+    "gettingThere": "At Deo in Aurangabad district, Bihar; by road from Aurangabad and Gaya"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "katarmal-sun-temple",
+  "locale": "en",
+  "name": "Katarmal Sun Temple, Almora",
+  "nativeName": "कटारमल सूर्य मंदिर, अल्मोड़ा",
+  "deity": "Surya, the Sun God, worshipped here as Burhadita (Vraddhaditya), the aged sun",
+  "tradition": "Hindu (Saura; Surya worship)",
+  "period": "Traditionally dated to about the 9th century, attributed to the Katyuri king Katarmalla",
+  "century": 9,
+  "dynasty": "Katyuri dynasty of Kumaon",
+  "style": "Stone Nagara hilltop temple",
+  "summary": "High on a ridge above the Kosi valley near Almora, the Katarmal Sun Temple is the great Surya shrine of the Kumaon hills, often called a second Konark. Built by tradition in about the ninth century by the Katyuri king Katarmalla, its stone tower and ring of smaller shrines face the rising sun. Its celebrated carved doors were moved to the National Museum in Delhi for safekeeping after a theft.",
+  "location": {
+    "city": "Almora",
+    "state": "Uttarakhand",
+    "lat": 29.6325,
+    "lng": 79.6147
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-sun-temples"
+  ],
+  "sections": {
+    "history": "By tradition the temple was built in about the ninth century by Katarmalla, a king of the Katyuri dynasty that ruled Kumaon, and it is named after him. It is the principal surviving Sun temple of the central Himalaya, and is protected today by the Archaeological Survey of India. Its exact age and some later additions are held as tradition rather than firmly dated.",
+    "architecture": "Built of stone in the Nagara idiom of North India, the main east-facing shrine is ringed by dozens of smaller subsidiary shrines on a hilltop terrace, so that it catches the first light of the rising sun. The temple was once famed for its intricately carved wooden doors and panels; after a theft of its images, the finest doors were removed to the National Museum in Delhi, and what stands on site includes replacements.",
+    "legends": "The deity is worshipped as Burhadita, or Vraddhaditya, the aged sun, a name linking the shrine to an ancient tradition of Surya worship in these hills. Its popular repute as a second Konark reflects both its antiquity and its orientation to the sunrise.",
+    "festivals": "Makar Sankranti and the equinoxes, when the sun’s movement is honoured, are special occasions, and Ratha Saptami, the Sun God’s day, draws devotees. The temple shares in the wider festival calendar of the Kumaon hills.",
+    "experience": "A hilltop pilgrimage reached by a climb from the roadhead, rewarded with sweeping views over the Kosi valley and the Himalaya. It lies some seventeen kilometres from Almora, the district town, by road and a final walk. The site is quiet and archaeological in feel; modest dress is appropriate and the ASI posts visiting rules."
+  },
+  "visit": {
+    "timings": "Open daily during daylight hours; confirm locally",
+    "dressCode": "Modest, respectful dress is appropriate",
+    "photography": "Follow posted ASI rules at the site",
+    "gettingThere": "At Katarmal village ~17 km from Almora, by road and a hilltop climb; nearest rail Kathgodam"
+  }
+}
