@@ -3,7 +3,37 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (p).
+conversation. Last updated: 2026-12-27 (q).
+
+## Latest: Celebrated Dattatreya Temples of India (59th circuit, 2026-12-27, SW v137)
+
+The Datta peethas — the great seats of Dattatreya and his avatars — are a canonical, much-walked
+pilgrimage tradition that had no circuit. This adds **8 new Datta kshetras across Gujarat,
+Maharashtra, Karnataka and Andhra Pradesh**, all 9 locales, and the `celebrated-dattatreya-temples`
+circuit (8 stops): **girnar-dattatreya** (Gujarat — the Dattatreya paduka/footprint shrine atop
+Mount Girnar's summit stairway), **mahur-dattatreya** (MH, Nanded — Datta Shikhar and the nidra-sthan
+"sleeping place"; kept distinct from Mahur's separate Renuka Devi Shakti Peetha), **akkalkot-swami-samarth**
+(MH, Solapur — the samadhi + sacred banyan of Swami Samarth, revered as a Datta avatar),
+**audumbar-dattatreya** (MH, Sangli — Narasimha Saraswati's chaturmas under the sacred audumbar tree),
+**narasobawadi-dattatreya** (MH, Kolhapur — the Manohar Padukas at the Krishna–Panchaganga sangam),
+**ganagapur-dattatreya** (KA, Kalaburagi — the foremost Datta seat; Nirguna Padukas, madhukari, Guru
+Charitra), **kuravpur-dattatreya** (KA, Raichur — Sripada Srivallabha's Krishna river island),
+**pithapuram-dattatreya** (AP, Kakinada — Sripada Srivallabha's birthplace, the Maha Samsthanam within
+the Kukkuteswara temple). Pipeline mirrored Sun/Narasimha/Rama: 2 research subagents (4 temples each)
+→ authored 8 en + circuit en (`src=docs/research/dattatreya-drafts/en`) → translate.yml (8 ids → 9
+locales; **first dispatch failed because the drafts weren't yet pushed — content committed, then
+re-dispatched**) → circuit translated to 8 locales (the circuit subagent stalled before writing any
+files, so the 8 locale files were authored inline with a controlled generator; integrity + zero-Latin-leak
+verified) → full gate → audio.yml (8 narrated locales; Odia text-only). **Research caveats applied:**
+all saint-association centuries flagged as traditional (Narasimha Saraswati c15, Sripada Srivallabha
+c14 from the Guru Charitra, not documented record; Girnar c12 and Mahur c13 nominal markers for
+legendary/Puranic traditions; Swami Samarth's avatar status framed as devotional belief; Akkalkot c19);
+coordinates honest town/village/hill-level except Pithapuram (precise); Girnar noted only neutrally as
+sacred to more than one tradition (**the summit dispute deliberately excluded** per the
+no-communal/territorial rule); Narsobawadi placed in Kolhapur with the Sangli-infobox variant noted.
+Validate **739×9/59**, QA 0 errors (3 pre-existing warnings on unrelated temples), 657 tests, build
+8142 pages within budget. Strictly devotional throughout.
+
 
 ## Latest: Celebrated Rama Temples of India (58th circuit, 2026-12-27, SW v136)
 
