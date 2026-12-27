@@ -440,7 +440,10 @@
 // Nathdwara Srinathji, Udupi, Guruvayur, Mathura Janmabhoomi and Banke Bihari cross-linked, all 9
 // locales. Strictly devotional. Catalog now 747 temples × 9 locales, 60 circuits. Purge for the new
 // pages + the 6 cross-linked temple pages (new circuit chip).
-const VERSION = 'v139';
+// v140: Krishna circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a
+// real Ken Burns video for rajagopalaswamy-mannargudi (qualifying CC photos). The other 7 new temples
+// keep the placeholder gopuram SVG + audio-only player (external media ceiling). Restores photo-audit.
+const VERSION = 'v140';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
