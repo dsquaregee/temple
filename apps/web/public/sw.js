@@ -400,7 +400,10 @@
 // Saraswati Basar, Vindhyavasini Vindhyachal, Annapurna Varanasi, Kaila Devi Karauli, Mumba Devi
 // Mumbai) across 6 states + the existing Chamundeshwari, all 9 locales. Catalog now 707 temples
 // × 9 locales, 55 circuits. Purge for the new pages.
-const VERSION = 'v129';
+// v130: Devi circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a
+// real hero photo + Ken Burns video for Mookambika (Kollur) where qualifying CC photos exist;
+// the other 7 Devi temples keep the placeholder gopuram SVG + audio-only player (external ceiling).
+const VERSION = 'v130';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
