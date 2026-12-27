@@ -1,0 +1,36 @@
+{
+  "id": "naga-vasuki-prayagraj",
+  "locale": "en",
+  "name": "Nagavasuki Temple, Prayagraj",
+  "nativeName": "नागवासुकी मंदिर, प्रयागराज",
+  "deity": "Vasuki, the king of the nagas, who served as the rope in the churning of the ocean",
+  "tradition": "Hindu (Naga / Vasuki worship)",
+  "period": "The present structure is traditionally of the eighteenth century; origins are held to be older",
+  "century": 18,
+  "dynasty": "Traditionally rebuilt by the Maratha Bhonsle house",
+  "style": "Riverside shikhara temple on the bank of the Ganga at Daraganj",
+  "summary": "On the bank of the Ganga at Daraganj in Prayagraj, near the Sangam, stands the temple of Nagavasuki — Vasuki, king of the serpents, who in the churning of the ocean served as the great rope wound round the mountain. Wounded and weary from that labour, Vasuki is said to rest and be healed here, and pilgrims of the Kumbh and of Nag Panchami come to worship him and to seek relief from serpent afflictions.",
+  "location": {
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "lat": 25.45713,
+    "lng": 81.88435
+  },
+  "unesco": false,
+  "circuits": [
+    "sacred-naga-temples"
+  ],
+  "sections": {
+    "history": "Tradition holds the temple to be ancient, with a founding spoken of around the tenth century, while the present structure is said to have been rebuilt in the eighteenth century by the Maratha ruler Shridhar Bhonsle; both dates rest on tradition rather than firm record, and the given century reflects the standing fabric. The coordinates are precise.",
+    "architecture": "A shikhara temple set on the Ganga ghat at Daraganj, to the northwest of the Triveni Sangam, with carved stone relief panels; pilgrims bathe in the river before darshan of the serpent king. The riverside setting, on the sacred Kumbh ground, is central to its character.",
+    "legends": "In the churning of the ocean of milk, Vasuki was wound about Mount Mandara as the churning-rope and was grievously hurt; at Vishnu's asking he came to rest and heal at Prayag, agreeing to abide there on the condition that he be worshipped, especially on Nag Panchami — and so he dwells on the Ganga's bank still.",
+    "festivals": "Nag Panchami brings the great serpent-worship gathering, with rites for kaal sarp dosh; during the Kumbh and Maha Kumbh, Nagavasuki stands on the pilgrim circuit of the Sangam, and the temple was renewed for the Maha Kumbh.",
+    "experience": "A Ganga-side shrine to the serpent king, woven into the vast pilgrimage of the Sangam and the Kumbh — a river bath and darshan rather than monumental spectacle. It lies at Daraganj in Prayagraj, well connected by rail and road. Modest dress, and care amid Kumbh and Nag Panchami crowds, are expected."
+  },
+  "visit": {
+    "timings": "Open morning and evening; Nag Panchami and Kumbh days draw large crowds — confirm timings locally",
+    "dressCode": "Traditional, modest temple dress is expected",
+    "photography": "Follow posted rules at the ghat and shrine",
+    "gettingThere": "At Daraganj on the Ganga in Prayagraj; rail and road from Prayagraj Junction, near the Sangam"
+  }
+}

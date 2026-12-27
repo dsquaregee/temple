@@ -1,0 +1,20 @@
+{
+  "id": "sacred-naga-temples",
+  "locale": "en",
+  "name": "Sacred Naga Temples of India",
+  "nativeName": "भारत के प्रसिद्ध नाग मंदिर",
+  "theme": "The great serpent temples of India — where Nagaraja, Vasuki and the serpent gods are worshipped for blessing and protection",
+  "region": "Pan-India (Kerala, Tamil Nadu, Karnataka, Telangana, Madhya Pradesh, Rajasthan, Uttar Pradesh)",
+  "description": "Across India the serpent is revered as a guardian and giver of blessing, and its temples are among the most distinctive in the land. This circuit gathers the great shrines of Naga worship: Mannarasala's forest grove of a hundred thousand serpents, tended by its women priests; the sand-floored sanctum of Nagercoil that gave its town a serpent's name; the lake temple of Ananthapura and the serpent groves of Tulu Nadu at Kudupu and Kukke Subramanya; the Gond clan's Nagoba at Keslapur; the once-a-year serpent shrine atop Ujjain's Mahakaleshwar; the folk serpent-saint Gogaji of Gogamedi; and Vasuki, king of the nagas, on the Ganga at Prayagraj. From Puranic antiquity to living tribal and folk tradition, these are the places where India keeps faith with the serpent.",
+  "stops": [
+    "mannarasala-nagaraja",
+    "nagaraja-nagercoil",
+    "ananthapura-lake-kasaragod",
+    "kudupu-ananthapadmanabha",
+    "kukke-subramanya",
+    "nagoba-keslapur",
+    "nagchandreshwar-ujjain",
+    "gogaji-gogamedi",
+    "naga-vasuki-prayagraj"
+  ]
+}

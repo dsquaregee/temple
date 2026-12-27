@@ -443,7 +443,12 @@
 // v140: Krishna circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a
 // real Ken Burns video for rajagopalaswamy-mannargudi (qualifying CC photos). The other 7 new temples
 // keep the placeholder gopuram SVG + audio-only player (external media ceiling). Restores photo-audit.
-const VERSION = 'v140';
+// v141: Sacred Naga Temples of India (61st circuit) — 8 new serpent temples (Mannarasala, Nagaraja
+// Nagercoil, Ananthapura Lake, Kudupu Ananthapadmanabha, Nagoba Keslapur, Nagchandreshwar Ujjain,
+// Gogaji Gogamedi, Nagavasuki Prayagraj) + Kukke Subramanya cross-linked, all 9 locales. Strictly
+// devotional; Gond/Adivasi (Nagoba) and folk (Gogaji) traditions handled respectfully. Purge for the
+// new circuit + temple pages + the Kukke page (new circuit chip).
+const VERSION = 'v141';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
