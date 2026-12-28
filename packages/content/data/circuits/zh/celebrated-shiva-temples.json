@@ -1,0 +1,24 @@
+{
+  "id": "celebrated-shiva-temples",
+  "locale": "zh",
+  "name": "印度著名的湿婆神庙",
+  "nativeName": "भारत के प्रसिद्ध शिव मंदिर",
+  "theme": "除了十二座乔蒂林伽之外，印度各地还有许多宏伟的湿婆神庙——著名的林伽、活着的传奇和石雕杰作。",
+  "region": "泛印度（查谟和克什米尔、喜马偕尔邦、拉贾斯坦邦、古吉拉特邦、奥里萨邦、马哈拉施特拉邦、果阿邦、卡纳塔克邦、安得拉邦、泰米尔纳德邦）",
+  "description": "除了十二座乔蒂林伽（Jyotirlinga）之外，湿婆神还在众多著名的神庙中受到崇拜，每座神庙都有其独特的林伽、传说和建筑风格。这条朝圣路线汇集了印度各地十三座这样的神庙：喜马拉雅山脉高处的阿玛纳特洞穴中的冰林伽；喜马偕尔邦和梅瓦尔山区的拜杰纳特和埃克林吉石庙；库奇最西端海岸的科特什瓦尔；布巴内斯瓦尔的林伽拉贾卡林伽尖顶；马哈拉施特拉邦的安巴尔纳特和科佩什瓦尔的希拉哈拉杰作；果阿邦现存最古老的坦比苏拉神庙；戈卡尔纳和穆鲁德什瓦尔的沿海阿特玛林伽神庙；科蒂林格什瓦拉的现代林伽群；安得拉邦莱帕克希的维查耶那加尔大厅；以及泰米尔纳德邦朱罗王朝的巍峨布里哈迪斯瓦拉神庙。他们共同追溯了同一种虔诚信仰如何在石头上呈现出百种形式，从洞穴和海边到寺庙城市。",
+  "stops": [
+    "amarnath-cave",
+    "baijnath-himachal",
+    "eklingji-udaipur",
+    "koteshwar-mahadev-kutch",
+    "lingaraj-bhubaneswar",
+    "ambarnath-shiva",
+    "kopeshwar-khidrapur",
+    "tambdi-surla-mahadeva",
+    "gokarna-mahabaleshwar",
+    "murudeshwar",
+    "lepakshi-veerabhadra",
+    "kotilingeshwara-kolar",
+    "brihadeeswarar"
+  ]
+}
