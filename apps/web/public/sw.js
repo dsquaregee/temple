@@ -484,7 +484,9 @@
 // kotilingeshwara-kolar, kopeshwar-khidrapur, ambarnath-shiva, tambdi-surla-mahadeva,
 // koteshwar-mahadev-kutch) in all 10 locales + 5 cross-linked anchors; 13-stop circuit. Modern layers
 // kept distinct from ancient shrines; honest coordinates. Purge for the new circuit + temple pages.
-const VERSION = 'v150';
+// v151: narration audio for the 8 Shiva temples × 8 voiced locales (en,ta,te,kn,ml,hi,bn,mr) — the
+// Listen player now plays them instead of the "coming soon" fallback. New mp3 asset URLs → purge.
+const VERSION = 'v151';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
