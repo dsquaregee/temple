@@ -491,7 +491,9 @@
 // kataragama, ratnagiri) in all 10 locales + the kukke-subramanya anchor; 9-stop circuit spanning
 // Tamil Nadu, Karnataka and Sri Lanka. Modern/medieval layers kept honest; Kataragama coord
 // town-level and kept strictly devotional. Purge for the new circuit + temple pages.
-const VERSION = 'v152';
+// v153: narration audio for the 8 Murugan temples × 8 voiced locales — the Listen player now plays
+// them instead of the "coming soon" fallback. New mp3 asset URLs → purge.
+const VERSION = 'v153';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
