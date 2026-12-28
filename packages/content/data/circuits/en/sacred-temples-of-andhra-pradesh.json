@@ -1,0 +1,23 @@
+{
+  "id": "sacred-temples-of-andhra-pradesh",
+  "locale": "en",
+  "name": "Sacred Temples of Andhra Pradesh",
+  "nativeName": "ఆంధ్రప్రదేశ్‌లోని పుణ్యక్షేత్రాలు",
+  "theme": "The sacred breadth of Andhra — Venkateswara of the seven hills, the Jyotirlinga of Srisailam, the saint of Mantralayam, and the hill-shrines and springs of Rayalaseema",
+  "region": "Andhra Pradesh",
+  "description": "From the Bay of Bengal coast to the Nallamala hills, Andhra Pradesh holds some of the greatest pilgrimage shrines of the south. This circuit gathers twelve: Simhachalam’s Narasimha above Visakhapatnam; the sun at Arasavalli; Satyanarayana of Annavaram; the Pancharama lingam of Draksharama; Kanaka Durga over the Krishna at Vijayawada; the Jyotirlinga and Shakti Peetha of Srisailam; the perennial springs of Mahanandi, chief of the Nava Nandis; the single-stone Uma Maheswara of Yaganti; the Brindavana of the saint Raghavendra at Mantralayam; the Vijayanagara masterpiece of Lepakshi; Srikalahasti, the air-element shrine of the Pancha Bhoota; and, crowning all, Venkateswara on the seven hills of Tirumala. Vaishnava and Shaiva, coastal and Rayalaseema, they trace the sacred map of the Telugu land of Andhra.",
+  "stops": [
+    "simhachalam-narasimha",
+    "arasavalli-suryanarayana",
+    "annavaram-satyanarayana",
+    "draksharama-bhimeswara",
+    "kanaka-durga-vijayawada",
+    "srisailam-mallikarjuna",
+    "mahanandi-mahanandiswara",
+    "yaganti-uma-maheswara",
+    "mantralayam-raghavendra",
+    "lepakshi-veerabhadra",
+    "srikalahasti",
+    "venkateswara-tirumala"
+  ]
+}
