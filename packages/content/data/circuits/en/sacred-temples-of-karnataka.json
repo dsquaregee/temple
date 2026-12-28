@@ -1,0 +1,25 @@
+{
+  "id": "sacred-temples-of-karnataka",
+  "locale": "en",
+  "name": "Sacred Temples of Karnataka",
+  "nativeName": "ಕರ್ನಾಟಕದ ಪುಣ್ಯಕ್ಷೇತ್ರಗಳು",
+  "theme": "A journey through the great living pilgrimage temples of Karnataka — coast, Malnad and Mysore country",
+  "region": "Karnataka",
+  "description": "Beyond its famed dynastic monuments at Hampi, Badami and the Hoysala towns, Karnataka is a land of great living temples, and this circuit gathers the most revered of them. Down the Konkan coast lie Udupi's Krishna, the goddess Mookambika at Kollur, Subrahmanya at Kukke, Manjunatha at Dharmasthala, and the Atmalinga shrines of Murudeshwara and Gokarna, with the ancient standing Ganesha of Idagunji. In the Malnad hills rise Sharada at Sringeri and Annapoorneshwari at Horanadu, and the Kadamba-age Madhukeshwara at Banavasi, the old first capital of Karnataka. In the Mysore country stand Chamundeshwari on her hill, Srikanteshwara at Nanjangud and Cheluvanarayana at Melukote, and in the north the vast goddess pilgrimage of Yellamma at Saundatti. Together they trace the faith of Karnataka across its regions and its gods.",
+  "stops": [
+    "gokarna-mahabaleshwara",
+    "idagunji-mahaganapati",
+    "murudeshwar-shiva",
+    "kollur-mookambika",
+    "udupi-krishna",
+    "kukke-subramanya",
+    "dharmasthala-manjunatha",
+    "sringeri-sharada",
+    "horanadu-annapoorneshwari",
+    "banavasi-madhukeshwara",
+    "saundatti-yellamma",
+    "chamundeshwari-mysuru",
+    "nanjangud-srikanteshwara",
+    "melukote-cheluvanarayana"
+  ]
+}
