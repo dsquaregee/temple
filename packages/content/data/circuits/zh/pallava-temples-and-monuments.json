@@ -1,0 +1,19 @@
+{
+  "id": "pallava-temples-and-monuments",
+  "locale": "zh",
+  "name": "帕拉瓦神庙和纪念碑",
+  "nativeName": "பல்லவர் கோயில்களும் நினைவுச்சின்னங்களும்",
+  "theme": "帕拉瓦王朝的岩凿洞穴、整体式战车和第一批石质寺庙——德拉维达建筑的摇篮",
+  "region": "泰米尔纳德邦",
+  "description": "公元7至9世纪，坎奇的帕拉瓦王朝君主在短短几代人的时间里，创造了定义泰米尔寺庙建筑风格的建筑体系。这条路线分八个阶段追溯了这一建筑风格的演变：首先是曼达加帕图的洞穴，马亨德拉瓦尔曼一世在此宣布建造一座“不使用砖、木、金属或砂浆”的神庙；其次是马马拉普拉姆的整体式五战车神庙和被海水冲刷的海岸神庙，以及被联合国教科文组织列为世界遗产的纳拉辛哈瓦尔曼·马马拉和拉贾辛哈的港口；第三是帕拉瓦王朝在蒂鲁卡达尔马拉伊的遗址和山顶神庙蒂鲁卡祖昆德拉姆；最后是首都坎奇普拉姆，拉贾辛哈建造的宏伟的凯拉萨纳塔神庙和南迪瓦尔曼建造的维昆塔·佩鲁马尔神庙，以及拉贾辛哈时期帕纳马拉伊的塔拉吉里什瓦拉神庙及其罕见的早期壁画。从岩石凿刻到整体式石砌，再到石砌建筑——这就是德拉维达建筑风格的开端。",
+  "stops": [
+    "mandagapattu-trimurti",
+    "pancha-rathas-mahabalipuram",
+    "shore-temple-mahabalipuram",
+    "sthalasayana-thirukkadalmallai",
+    "vedagiriswarar-thirukazhukundram",
+    "kailasanathar-kanchipuram",
+    "vaikunta-perumal-kanchipuram",
+    "panamalai-talagirisvara"
+  ]
+}
