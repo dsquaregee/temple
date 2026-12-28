@@ -3,9 +3,31 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v155).
+conversation. Last updated: 2026-12-28 (v156).
 
-## Latest: 67th circuit — Celebrated Saraswati Temples + dedupe (2026-12-28, SW v154→v155)
+## Latest: 68th circuit — Sacred Temples of Telangana (2026-12-28, SW v155→v156)
+
+A **state sampler** filling the Telangana gap in the established "Sacred Temples of <state>"
+series. **3 new temples** in all 10 locales (incl. zh): **vemulawada-rajarajeswara** (the
+Dakshina Kashi; Vemulawada Chalukya tradition), **komuravelli-mallanna** (folk Mallanna of the
+hill, Oggu Katha ballad tradition), **keesaragutta-ramalingeswara** (Swayambhu lingam near
+Hyderabad). Circuit `sacred-temples-of-telangana` = **12 stops** (N→S), cross-linking **9 iconic
+existing** temples across all 10 locales (gnana-saraswati-basar, kondagattu-anjaneya,
+kaleshwara-mukteswara-kaleshwaram, ramappa-palampet [UNESCO], thousand-pillar-warangal,
+chilkur-balaji, yadadri-lakshmi-narasimha, bhadrachalam-rama, jogulamba-alampur). Catalog now
+**798 temples × 10 locales, 68 circuits**. nativeName uses Telugu script (state-circuit convention:
+state's own language). Research guardrails: oral/folk and dynastic datings hedged as tradition
+(Vemulawada Chalukya, Komuravelli ~500 yr, Keesaragutta Vishnukundin); town-level coords; Komuravelli
+folk worship kept respectful/editorial. **QA note:** the 3 zh temples needed a manual pass — the
+machine zh left `name`/`deity` heavily romanized and one `location.city` fully untranslated (the
+qa-translations ERROR trips on any checked field ≥15 chars with zero target-script chars, and the
+zh aggregate ratio was borderline at ~80%); fixed by setting clean Chinese name/deity/city and
+stripping redundant `（Latin）` glosses → QA 0 errors. **Narration audio** done for the 3 new × 8
+voiced locales; **media** at the honest placeholder ceiling (no qualifying CC photo for the 3).
+Remaining clean "Sacred Temples of <state>" gap: **Andhra Pradesh** (38 temples already in catalog,
+no state circuit yet) — a natural next pick.
+
+## 67th circuit — Celebrated Saraswati Temples + dedupe (2026-12-28, SW v154→v155)
 
 Great shrines of **Saraswati, the goddess of learning** — completing the **Tridevi** alongside the
 existing Lakshmi and Durga circuits. **3 new temples** in all 10 locales (incl. zh):
