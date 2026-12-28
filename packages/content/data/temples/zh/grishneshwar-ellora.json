@@ -1,0 +1,47 @@
+{
+  "id": "grishneshwar-ellora",
+  "locale": "zh",
+  "name": "韦鲁尔的格里什内什瓦尔神庙",
+  "nativeName": "श्री घृष्णेश्वर ज्योतिर्लिंग मंदिर",
+  "deity": "湿婆化身为格里什内什瓦尔（古什梅什瓦尔），是信徒古什玛之主——十二座乔蒂林伽中的最后一座。",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "维鲁尔（埃洛拉）",
+    "state": "马哈拉施特拉邦",
+    "lat": 20.025,
+    "lng": 75.1699
+  },
+  "period": "埃洛拉石窟旁的一座古老乔蒂林伽；由博萨莱斯家族修复，并于18世纪由阿希利亚拜·霍尔卡重建为如今的模样。",
+  "century": 18,
+  "dynasty": "马拉塔（博萨莱修复；霍尔卡重建）",
+  "style": "纳加拉，具有马拉塔特征",
+  "unesco": false,
+  "circuits": [
+    "jyotirlingas"
+  ],
+  "summary": "从埃洛拉石窟步行不远，在韦鲁尔村，有一座红砂岩的格里什内什瓦尔神庙，供奉着因母亲坚定不移的信仰而留守的湿婆神——它是十二座乔蒂林伽神庙中的最后一座。",
+  "sections": {
+    "history": "格里什内什瓦尔神庙位于韦鲁尔村，距离埃洛拉石窟约1.5公里，距离恰特拉帕蒂·桑巴吉纳加尔约30公里。十二座乔蒂林伽赞歌（Dvadasha Jyotirlinga Stotram）以“湿婆耶的古什梅沙”（Ghushmesha in Shivalaya）结尾，所指的正是这座神庙。该神庙在恰特拉帕蒂·希瓦吉的祖父马洛吉·博斯勒（Maloji Bhosale）时期进行了修复，庙内的一块铭文也提到了博斯勒家族的成员。神庙如今的样貌归功于印多尔女王阿希利亚拜·霍尔卡（Ahilyabai Holkar），她在18世纪修复了印度许多重要的神庙。该神庙由印度考古调查局保护，至今仍供奉着信众。",
+    "architecture": "这座寺庙坐落于一个矩形平台上，墙壁由红色玄武岩砌成，直至檐壁，其上的尖顶则由砖石和灰泥构成。它属于纳加拉家族，并融合了马拉塔建造者的建筑风格：石头上密布着神像、场景和装饰纹样，一条柱廊通往圣殿，圣殿内供奉着乔蒂林伽。寺庙附近是湿婆神池，传说中它与这座神庙的传说息息相关。",
+    "legends": "传说中的古什玛（又名库苏玛）是一位虔诚的女子，她每天用泥土捏制一百零一个林伽，供奉后浸入水池中。她的儿子被一位嫉妒的亲戚杀害，尸体也被扔进了同一个水池。古什玛没有放弃她的祭祀；当她准备将林伽浸入水中时，男孩竟然从水池中复活了。湿婆神显灵，应古什玛的请求，宽恕了伤害她的人，并化身为古什玛之主——古什梅什瓦尔，留在这里。",
+    "festivals": "湿婆节（Maha Shivaratri）是最重要的节日，人们通宵祭拜，来自德干高原各地的朝圣者排起长队。印度历沙拉瓦纳月（Shravan）的每个星期一都会举行圣水沐浴仪式（Abhisheka）和特别的装饰，而卡尔蒂克月（Kartik）则会点亮油灯并进行更多的祭拜。具体日期请咨询当地。",
+    "experience": "与宏伟的埃洛拉石窟相比，格里什内什瓦尔神庙显得更为私密，许多朝圣者会在同一天参拜这两个地方。按照当地习俗，男士在进入圣殿前要脱掉衬衫或背心，信徒们通常可以在靠近乔蒂林伽（Jyotirlinga）的地方进行祭拜。之后，步行前往湿婆神池（Shivalaya tank）的路上，人们会想起古什玛（Ghushma）每日的供奉。"
+  },
+  "visit": {
+    "timings": "每日从清晨开放至深夜，全天都有祭祀仪式；湿婆节和沙拉瓦纳节星期一人流密集。建议出行前在当地确认最新开放时间。",
+    "dressCode": "请穿着朴素的传统服饰，遮盖肩膀和膝盖；进入前需脱鞋。按照习俗，男士进入圣殿前需脱掉衬衫或背心；请遵守张贴的规则并听从神职人员的指示。",
+    "photography": "圣殿内禁止拍照；请遵守张贴的规则和工作人员的指示。",
+    "gettingThere": "韦鲁尔位于恰特拉帕蒂·桑巴吉纳加尔（原名奥兰加巴德）西北约30公里处，在通往埃洛拉石窟的路上，距离寺庙约1.5公里。恰特拉帕蒂·桑巴吉纳加尔拥有最近的火车站和机场。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/grishneshwar-ellora.jpg",
+    "color": "#5C3A2E",
+    "alt": "Grishneshwar Temple, Verul",
+    "credit": "Udaykumar PR / Wikimedia Commons (CC BY 3.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/grishneshwar-ellora.avif",
+      "webp": "https://media.dsquaregee.com/heroes/grishneshwar-ellora.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/grishneshwar-ellora.jpg"
+  }
+}

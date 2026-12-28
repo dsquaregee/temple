@@ -1,0 +1,23 @@
+{
+  "id": "jyotirlingas",
+  "locale": "zh",
+  "name": "十二座乔蒂林伽——湿婆光柱神殿",
+  "nativeName": "द्वादश ज्योतिर्लिंग",
+  "theme": "在《十二座乔蒂林伽赞歌》（Dvadasha Jyotirlinga Stotram）中，湿婆神被尊奉为十二座乔蒂林伽（Jyotirlinga，光明林伽），这里供奉着他。",
+  "region": "泛印度（古吉拉特邦、安得拉邦、中央邦、贾坎德邦、马哈拉施特拉邦、泰米尔纳德邦、北方邦、北阿坎德邦）",
+  "description": "十二座乔蒂林伽（Jyotirlinga）神庙供奉着湿婆神，湿婆神被视为光明的林伽（Jyotirlinga）。《湿婆往世书》（Shiva Purana）记载，梵天和毗湿奴曾争论谁才是至高无上的神，湿婆神化作一道无尽的火焰柱出现在他们之间，这道火焰柱的顶端和底部，他们都无法找到；这十二座乔蒂林伽神庙被认为是这道光明的所在之处，因此受到人们的尊崇。一首简短的梵文赞歌《十二座乔蒂林伽颂歌》（Dvadasha Jyotirlinga Stotram）按固定顺序列举了十二座乔蒂林伽，朝圣之旅也遵循这一顺序：索拉什特拉的索姆纳特、斯里赛拉姆的马利卡尔朱那、乌贾因的摩诃迦勒什瓦尔、纳尔默达河畔的奥姆卡雷什瓦尔、瓦伊迪亚纳特、比玛尚卡尔、兰卡桥旁的拉梅斯瓦拉姆、达鲁卡森林的纳格什瓦尔、瓦拉纳西的维什瓦纳特、戈达瓦里河源头的特里姆巴克什瓦尔、喜马拉雅山的凯达尔纳特以及埃洛拉附近的格里什内什瓦尔。其中一些乔蒂林伽在其他寺庙也被视为同一座，寺庙的铭文中也记载了这些传统。斯里赛拉姆和拉梅斯瓦拉姆位于南部，朝圣者需要穿越整个次大陆才能到达全部十二座乔蒂林伽。",
+  "stops": [
+    "somnath-prabhas-patan",
+    "srisailam-mallikarjuna",
+    "mahakaleshwar-ujjain",
+    "omkareshwar-mandhata",
+    "vaidyanath-deoghar",
+    "bhimashankar-pune",
+    "ramanathaswamy-rameswaram",
+    "nageshwar-dwarka",
+    "kashi-vishwanath-varanasi",
+    "trimbakeshwar-nashik",
+    "kedarnath",
+    "grishneshwar-ellora"
+  ]
+}

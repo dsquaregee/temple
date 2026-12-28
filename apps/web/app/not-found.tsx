@@ -4,7 +4,7 @@ import { LOCALE_LABELS, type Locale } from '@/lib/locales';
 // a 404 status for any unmatched path). It renders above the [locale] segment,
 // so the visitor's language is unknown — we lead them (back) to the language
 // picker's choices so they always land somewhere useful, in their own script.
-const ORDER: Locale[] = ['ta', 'te', 'kn', 'ml', 'hi', 'en'];
+const ORDER: Locale[] = ['ta', 'te', 'kn', 'ml', 'hi', 'zh', 'en'];
 
 export default function NotFound() {
   return (

@@ -1,0 +1,22 @@
+{
+  "id": "temples-of-madhya-pradesh",
+  "locale": "zh",
+  "name": "中央邦的寺庙",
+  "nativeName": "मध्य प्रदेश के मंदिर",
+  "theme": "一次探索印度中部邦寺庙遗产的旅程",
+  "region": "中央邦",
+  "description": "印度中心地带的中央邦，拥有如同其地貌般丰富多彩的寺庙遗产。东北部耸立着克久拉霍的雕刻塔楼，这些被联合国教科文组织列为世界遗产的昌德拉王朝杰作；瓜廖尔山顶堡垒内，矗立着高耸入云、屋顶奇特的泰利卡曼迪尔寺。博帕尔附近，未完工的博杰普尔巨塔内供奉着印度最大的林伽之一；希普拉河畔的圣城乌贾因，供奉着摩诃迦梨湿婆神、守护神卡尔·拜拉瓦和女神哈尔西迪。纳尔默达河中的一座岛屿上坐落着奥姆卡雷什瓦尔神庙，而遥远的东方，女神沙尔达则在迈哈尔山顶加冕。这条路线将这些寺庙串联起来，构成了一次穿越中央邦的朝圣之旅——从皇家雕塑到鲜活的朝圣之旅。",
+  "stops": [
+    "kandariya-mahadeva-khajuraho",
+    "lakshmana-khajuraho",
+    "vishvanatha-khajuraho",
+    "chaturbhuj-khajuraho",
+    "teli-ka-mandir-gwalior",
+    "bhojeshwar-bhojpur",
+    "mahakaleshwar-ujjain",
+    "kal-bhairav-ujjain",
+    "harsiddhi-ujjain",
+    "omkareshwar-mandhata",
+    "maihar-sharda"
+  ]
+}

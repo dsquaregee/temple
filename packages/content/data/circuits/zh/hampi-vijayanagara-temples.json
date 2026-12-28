@@ -1,0 +1,19 @@
+{
+  "id": "hampi-vijayanagara-temples",
+  "locale": "zh",
+  "name": "汉皮——维查耶那加尔都城的寺庙群",
+  "nativeName": "ಹಂಪಿ — ವಿಜಯನಗರದ ದೇವಾಲಯಗಳು",
+  "theme": "位于通加巴德拉河巨石山丘间的维查耶那加尔宏伟寺庙群，是联合国教科文组织世界遗产。",
+  "region": "卡纳塔克邦（Vijayanagara 区，Tungabhadra 上）",
+  "description": "汉皮曾是南印度最后一个伟大的印度教王国——毗奢耶那伽罗王朝的都城，其寺庙群矗立于通加巴德拉河畔的花岗岩巨石山丘之间。维鲁帕克沙寺（Virupaksha Temple）至今仍在使用，赫玛库塔山（Hemakuta Hill）上更古老的神殿群则构成了潘帕克谢特拉（Pampa Kshetra）的圣地中心；15至16世纪的帝国建造者们增建了克里希纳寺（Krishna Temple）、阿丘塔拉亚寺（Achyutaraya Temple）和维塔拉寺（Vittala Temple），以及宏伟的战车大道和集市；皇家围墙内的哈扎拉·拉玛寺（Hazara Rama Temple）也增添了精美的《罗摩衍那》浮雕；此外还有科丹达拉玛寺（Kodandarama Temple）等河畔神殿。据传，罗摩在寻找悉多之前，曾在雨季期间停留于马利亚万塔山（Malyavanta Hill）。汉皮古迹群自1986年起被联合国教科文组织列入世界遗产名录。",
+  "stops": [
+    "virupaksha-hampi",
+    "hemakuta-hampi",
+    "krishna-hampi",
+    "achyutaraya-hampi",
+    "kodandarama-hampi",
+    "vittala-hampi",
+    "hazara-rama-hampi",
+    "malyavanta-raghunatha-hampi"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "attukal-bhagavathy",
+  "locale": "zh",
+  "name": "阿图卡尔巴格瓦蒂神庙",
+  "nativeName": "ആറ്റുകാൽ ഭഗവതി ക്ഷേത്രം",
+  "deity": "女神阿图卡尔·巴加瓦蒂 (Attukal Bhagavathy)，按照卡纳基传统受到崇拜",
+  "tradition": "沙克蒂教（女神崇拜）",
+  "location": {
+    "city": "特里凡得琅",
+    "state": "喀拉拉邦",
+    "lat": 8.4785,
+    "lng": 76.9553
+  },
+  "period": "喀拉拉邦的一座女神庙以阿图卡尔蓬加拉节而闻名，这是世界上最大的女性聚会。",
+  "century": 17,
+  "dynasty": "喀拉拉邦当地传统",
+  "style": "喀拉拉邦",
+  "unesco": false,
+  "circuits": [
+    "sacred-temples-of-kerala"
+  ],
+  "summary": "在特里凡得琅市，女神被尊称为阿图卡尔·巴加瓦蒂——一位与坎纳基的故事紧密相连的女神，她的蓬加拉节吸引了地球上规模最大的女性聚会。",
+  "sections": {
+    "history": "阿图卡尔·巴格瓦蒂神庙位于喀拉拉邦首府特里凡得琅。这里供奉的女神是巴格瓦蒂，其信仰传承自泰米尔史诗《西拉帕迪卡拉姆》中受冤屈的女英雄坎纳吉，坎纳吉后来被奉为女神。这座神庙常被称为“女性的萨巴里马拉”，因为其最重要的节日完全属于女性。",
+    "architecture": "这座寺庙按照喀拉拉邦的建筑风格建造，拥有倾斜的屋顶圣殿和精美的木雕，围绕着女神的神龛。然而，它的名气并不在于其建筑本身，而在于蓬加拉地区寺庙周围街道上熙熙攘攘的人群。",
+    "legends": "这位女神被认为是坎纳吉（Kannaki），据说她因国王的不公正判决而失去丈夫，途中来到阿图卡尔（Attukal），并在此化身为巴格瓦蒂（Bhagavathy）。她伸张正义、被神化的故事，正是这座寺庙虔诚信仰的核心所在。",
+    "festivals": "阿图卡尔蓬加拉节是盛大的节日，届时数百万妇女涌入这座城市及其周边数英里的街道，在露天砖砌炉灶上烹制蓬加拉——一种用米饭和粗糖制成的祭品。这场盛会被认为是世界上规模最大的女性聚会，也是这座寺庙最重要的节日。",
+    "experience": "在蓬加拉节期间，特里凡得琅的街道仿佛变成了一片火炉、烟雾和祭品的海洋，由数百万妇女照料，这是印度最引人注目的虔诚景象之一。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚均有礼拜仪式；蓬加拉节（泰米尔历-马拉雅拉姆历库姆巴姆月）期间最为热闹，周边城市都会封闭。请在前往之前确认最新的开放时间和节日日期。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "阿图卡尔位于喀拉拉邦特里凡得琅市内，距离市中心和帕德马纳巴斯瓦米神庙不远，可通过公路到达，附近还有该市的火车站和机场。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/attukal-bhagavathy.jpg",
+    "color": "#5C3A2E",
+    "alt": "Attukal Bhagavathy Temple",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0) · பா.ஜம்புலிங்கம் / Wikimedia Commons (CC0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/attukal-bhagavathy.avif",
+      "webp": "https://media.dsquaregee.com/heroes/attukal-bhagavathy.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/attukal-bhagavathy.jpg"
+  }
+}

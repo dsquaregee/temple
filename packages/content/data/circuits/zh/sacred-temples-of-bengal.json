@@ -1,0 +1,20 @@
+{
+  "id": "sacred-temples-of-bengal",
+  "locale": "zh",
+  "name": "孟加拉的圣庙",
+  "nativeName": "বাংলার পবিত্র মন্দির",
+  "theme": "西孟加拉邦的伟大寺庙——沙克蒂圣地、湿婆神庙和马拉王朝的陶土艺术",
+  "region": "西孟加拉邦",
+  "description": "孟加拉的虔诚信仰独具特色——其核心是对卡莉女神和杜尔迦女神的崇拜，是国王们建造的赤陶神庙，以及圣地与火葬场、神圣与日常紧密相连的独特景观。这条朝圣路线汇集了西孟加拉邦的几座著名寺庙：胡格利河畔达克希内斯瓦尔的九塔卡莉神庙，罗摩克里希那曾在此修行；加尔各答得名的卡利加特古老沙克蒂圣地；信徒们赤脚前往塔拉克斯瓦尔的湿婆教朝圣地，他们手捧恒河水；平原上的潘杜阿沙克蒂圣地；以及比什努普尔马拉王朝寺庙群中马丹·莫汉的赤陶瑰宝。还有比尔布姆的沙克蒂密教中心地带——塔拉皮斯，与圣人巴马赫帕密不可分；以及巴克雷什瓦尔的圣地，那里有温泉和河畔的坎卡利塔拉。更北边的杜阿尔斯，贾尔佩什的沉没林伽是科奇地区湿婆教的基石。它们共同描绘了从恒河三角洲到喜马拉雅山麓的孟加拉信仰图景。",
+  "stops": [
+    "dakshineswar-kali-kolkata",
+    "kalighat-kolkata",
+    "tarakeswar-hooghly",
+    "shrinkhala-devi-pandua",
+    "madan-mohan-bishnupur",
+    "tarapith-birbhum",
+    "bakreshwar-birbhum",
+    "kankalitala-birbhum",
+    "jalpesh-jalpaiguri"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "kaveri-delta-temple-towns",
+  "locale": "zh",
+  "name": "卡韦里三角洲的寺庙城镇",
+  "nativeName": "காவிரி டெல்டாவின் கோயில் நகரங்கள்",
+  "theme": "卡韦里河沿岸的朱罗王朝核心地带，遍布着活着的寺庙城镇——从坦贾武尔的大寺庙到斯里兰甘岛，其间点缀着湿婆、毗湿奴和穆卢干神庙。",
+  "region": "卡韦里三角洲（坦贾武尔、蒂鲁瓦鲁尔和蒂鲁吉拉伯利），泰米尔纳德邦",
+  "description": "卡韦里河是泰米尔南部的一条大河，它蜿蜒流淌，汇入一片绿意盎然的三角洲，这里曾是朱罗王朝的中心地带——印度没有哪个地方比这里更密集地分布着活着的寺庙。这条环线沿着河流穿过各个寺庙城镇。它始于朱罗王朝的石刻丰碑：坦贾武尔的布里哈迪斯瓦拉神庙，这座千年古庙，以及与之遥相呼应的甘加孔达朱罗普拉姆神庙，还有附近达拉苏拉姆的璀璨夺目的艾拉瓦特斯瓦拉神庙——它们共同被联合国教科文组织列为“朱罗王朝现存伟大寺庙”——以及特里布瓦南的朱罗王朝晚期神庙坎帕哈雷斯瓦拉神庙。在贡伯戈讷姆附近，萨朗加帕尼神乘坐石制战车从维昆塔降临，这里聚集着阿迪·昆贝斯瓦拉神庙；斯瓦米马拉伊神庙，穆鲁干神曾在此成为他父亲的老师；还有蒂鲁纳格斯瓦拉姆神庙，旁边是奥皮利亚潘神庙。蒂鲁维代马鲁杜尔神庙和蒂鲁瓦亚鲁神庙则在河岸边延续着对湿婆神的崇拜；蒂鲁瓦鲁尔是卡纳提克音乐的摇篮；坦贾武尔的坦贾伊·马马尼·科伊尔供奉着毗湿奴；在三角洲的顶端，斯里兰甘和蒂鲁瓦奈卡瓦尔共享一个岛屿——毗湿奴斜倚在地球上最大的活庙宇中，而湿婆则代表着水元素。",
+  "stops": [
+    "brihadeeswarar",
+    "gangaikonda-cholapuram",
+    "airavatesvara",
+    "sarangapani-kumbakonam",
+    "thyagaraja-thiruvarur",
+    "ranganathaswamy-srirangam",
+    "jambukeswarar",
+    "thiruvidaimarudur-mahalingaswamy",
+    "swamimalai-murugan",
+    "thirunageswaram-naganathaswamy",
+    "oppiliappan-thiruvinnagar",
+    "neelamega-thanjavur",
+    "adi-kumbeswarar-kumbakonam",
+    "aiyarappar-thiruvaiyaru",
+    "kampahareswarar-thirubuvanam"
+  ]
+}

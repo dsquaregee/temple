@@ -8,7 +8,7 @@ import { radius, useTheme, fonts } from '@/lib/theme';
 // All nine shipped locales, in the same order as the web picker
 // (apps/web/app/page.tsx). Bengali/Marathi are narrated; Odia is text-only
 // (the Listen card shows its "coming soon" fallback), matching the web catalog.
-const ORDER: Locale[] = ['ta', 'te', 'kn', 'ml', 'hi', 'bn', 'mr', 'or', 'en'];
+const ORDER: Locale[] = ['ta', 'te', 'kn', 'ml', 'hi', 'bn', 'mr', 'or', 'zh', 'en'];
 
 export default function LanguagePicker() {
   const { colors } = useTheme();

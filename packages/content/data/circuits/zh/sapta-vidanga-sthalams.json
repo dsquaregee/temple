@@ -1,0 +1,18 @@
+{
+  "id": "sapta-vidanga-sthalams",
+  "locale": "zh",
+  "name": "Sapta Vidanga Sthalams — 卡维里三角洲的七个跳舞的 Thyagarajas",
+  "nativeName": "சப்த விடங்க தலங்கள்",
+  "theme": "卡韦里三角洲有七座供奉湿婆神（Thyagaraja）的索玛斯坎达（Somaskanda）形象的寺庙，每座寺庙都供奉着未经雕刻的维丹加（Vidanga）神像，并有各自的游行舞蹈。",
+  "region": "泰米尔纳德邦（卡维里三角洲）和卡拉卡尔",
+  "description": "萨普塔·维丹加·斯塔拉姆（Sapta Vidanga Sthalams）是卡韦里河三角洲的七座寺庙，供奉着湿婆神，其化身为索玛斯坎达（Somaskanda）形态的提亚加拉贾（Thyagaraja）——湿婆神与女神乌玛（Uma）和幼子斯坎达（Skanda）一同出现。在每座寺庙中，游行队伍中的提亚加拉贾神像都是未经雕刻的，被称为维丹加（Vidanga，意为“未凿刻的”），传说中是湿婆神赐予古代君王的。据说，每尊维丹加神像在游行队伍中都会跳起各自独特的舞蹈。这七座寺庙分别是：蒂鲁瓦鲁尔（Thiruvarur），其维迪·维丹加（Vidhi Vidangar）跳着阿贾帕·纳塔南（Ajapa Natanam）；纳加帕蒂南（Nagapattinam），其维丹加为纳加拉·维丹加（Nagara Vidangar）；蒂鲁卡拉瓦萨尔（Thirukaravasal），其维丹加为阿迪·维丹加（Adhi Vidangar）；蒂鲁库瓦莱（Thirukkuvalai），其维丹加为阿瓦尼·维丹加（Avani Vidangar）；蒂鲁瓦伊穆尔（Thiruvaimur），其维丹加为纳拉·维丹加（Nalla Vidangar）；蒂鲁纳拉尔（Thirunallar），其维丹加为桑达拉·维丹加（Sundara Vidangar）；以及位于海边的韦达拉尼亚姆（Vedaranyam），其维丹加为布瓦尼·维丹加（Bhuvani Vidangar）。从内陆的蒂鲁瓦鲁尔到河口的韦达拉尼亚姆，这七个寺庙城镇将三角洲的各个寺庙城镇联系在一起，构成了一次追随舞动的蒂亚加拉贾的朝圣之旅。",
+  "stops": [
+    "thyagaraja-thiruvarur",
+    "kayarohanaswamy-nagapattinam",
+    "kannayiramudayar-thirukaravasal",
+    "brahmapureeswarar-thirukkuvalai",
+    "vaimurnathar-thiruvaimur",
+    "thirunallar-dharbaranyeswarar",
+    "vedaranyeswarar-vedaranyam"
+  ]
+}

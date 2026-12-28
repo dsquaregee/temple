@@ -23,6 +23,7 @@ const SCRIPTS = {
   bn: { name: 'Bengali', re: /[ঀ-৿]/g },
   mr: { name: 'Marathi (Devanagari)', re: /[ऀ-ॿ]/g },
   or: { name: 'Odia', re: /[଀-୿]/g },
+  zh: { name: 'Chinese (Simplified)', re: /[\u3400-\u4dbf\u4e00-\u9fff]/g },
 };
 const LOCALES = Object.keys(SCRIPTS);
 

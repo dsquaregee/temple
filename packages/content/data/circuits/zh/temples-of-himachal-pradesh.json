@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-himachal-pradesh",
+  "locale": "zh",
+  "name": "喜马偕尔邦的寺庙",
+  "nativeName": "हिमाचल प्रदेश के मंदिर",
+  "theme": "西喜马拉雅山的山丘沙克蒂神庙和木结构寺庙",
+  "region": "喜马偕尔邦",
+  "description": "喜马偕尔邦是女神的故乡，也是非凡山地寺庙的聚集地。这条朝圣路线汇集了著名的山地沙克蒂神庙——奈娜·德维、钦特普尔尼、贾瓦拉穆基、布里杰什瓦里和查蒙达·德维，它们长期以来被统称为“九女神朝圣之旅”——以及宏伟的拜杰纳特石庙、库鲁上方的闪电神庙比吉利·马哈德夫，还有萨拉汉的比玛卡利和马纳利的希丁巴·德维高耸的木塔和宝塔。从康格拉的沙克蒂圣地到高山山谷的卡特库尼和雪松木寺庙，这是一条穿越西喜马拉雅山脉虔诚之心的朝圣之路。",
+  "stops": [
+    "naina-devi-himachal",
+    "chintpurni",
+    "jwalamukhi-kangra",
+    "brijeshwari-kangra",
+    "chamunda-devi-himachal",
+    "baijnath-himachal",
+    "bijli-mahadev-kullu",
+    "hidimba-devi-manali",
+    "bhimakali-sarahan"
+  ]
+}

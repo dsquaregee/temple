@@ -1,0 +1,23 @@
+{
+  "id": "sacred-temples-of-kerala",
+  "locale": "zh",
+  "name": "喀拉拉邦的圣庙",
+  "nativeName": "കേരളത്തിലെ പുണ്യക്ഷേത്രങ്ങൾ",
+  "theme": "喀拉拉邦的伟大活神庙——湿婆、女神、毗湿奴和阿亚帕——坐落在马拉巴尔海岸独特的寺庙建筑中",
+  "region": "喀拉拉邦",
+  "description": "喀拉拉邦的寺庙拥有其独特的语言：圆形和方形的圣殿，陡峭的铜质屋顶，木质剧场，灯火通明的庭院，以及用矿物颜料绘制的壁画。这条路线汇集了该邦最受尊崇的神庙，从山丘到海边，绵延不绝。湿婆神在瓦伊科姆（Vaikom）、以古典壁画闻名的埃图马努尔（Ettumanoor）、与瓦伊卡塔什塔米（Vaikathashtami）三部曲齐名的卡杜图鲁蒂（Kaduthuruthy）以及特里苏尔山顶的圆形红土木结构寺庙瓦达昆纳坦（Vadakkunnathan）受到尊崇。女神则在乔塔尼卡拉（Chottanikkara）、阿图卡尔（Attukal）（其蓬加拉节吸引着大量信众）以及古老的科杜加卢尔（Kodungallur）受到供奉。在古鲁瓦尤尔和安巴拉普扎，毗湿奴被尊奉为幼年克里希纳；在潘巴河畔的阿拉穆拉，他被尊奉为阿朱那的御者；在特里凡得琅的帕德马纳巴斯瓦米神庙，他则被尊奉为卧于巨蛇阿南塔之上的神祇。而在西高止山脉茂密的森林之中，矗立着阿亚帕的圣山萨巴里马拉，每年吸引着世界上规模最大的朝圣者之一。这些圣地共同构成了喀拉拉邦虔诚的宗教信仰和艺术世界。",
+  "stops": [
+    "chottanikkara-bhagavathy",
+    "vaikom-mahadeva",
+    "ettumanoor-mahadeva",
+    "ambalappuzha-krishna",
+    "sabarimala-ayyappa",
+    "guruvayur-krishna",
+    "padmanabhaswamy-thiruvananthapuram",
+    "vadakkunnathan-thrissur",
+    "attukal-bhagavathy",
+    "parthasarathy-aranmula",
+    "kodungallur-bhagavathy",
+    "kaduthuruthy-thaliyil-mahadeva"
+  ]
+}

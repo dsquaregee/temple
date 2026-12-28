@@ -1,0 +1,48 @@
+{
+  "id": "vedaranyeswarar-vedaranyam",
+  "locale": "zh",
+  "name": "维达兰耶斯瓦拉寺 (Vedaranyeswarar Temple)",
+  "nativeName": "வேதாரண்யேஸ்வரர் கோயில், வேதாரண்யம்",
+  "deity": "湿婆作为吠陀森林之主韦达兰耶斯瓦拉 (Vedaranyeswarar)，与提亚加拉贾 (Thyagaraja) 游行神布瓦尼·维丹加尔 (Bhuvani Vidangar) 和女神韦达纳亚基 (Vedanayaki) 在一起",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "韦达拉尼亚姆",
+    "state": "泰米尔纳德邦",
+    "lat": 10.376,
+    "lng": 79.85
+  },
+  "period": "在 Tevaram 中演唱 Paadal Petra Sthalam；朱罗时代的石庙",
+  "century": 9,
+  "dynasty": "乔拉",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "sapta-vidanga-sthalams",
+    "paadal-petra-sthalams"
+  ],
+  "summary": "在卡维里河南口附近的韦达拉尼亚姆，湿婆神以韦达拉尼亚斯瓦拉尔的形象出现，他是吠陀森林之主；神庙的蒂亚加拉贾——布瓦尼·维丹加尔——是三角洲七位跳舞的蒂亚加拉贾中的最后一位，据说他们的游行队伍以汉萨帕达·纳塔南舞行。",
+  "sections": {
+    "history": "吠陀森林（Vedaranyam）位于卡韦里河三角洲南缘，靠近海岸，海岸线在此转向卡利梅尔角（Point Calimere）。这里供奉着湿婆神（Vedaranyeswarar）和女神韦达纳亚基（Vedanayaki）的寺庙，是一座历史悠久的帕达尔·佩特拉·斯塔拉姆（Paadal Petra Sthalam），由纳亚纳尔圣人（Nayanmar saints）吟唱，其石砌神龛可追溯至朱罗王朝时期。它是萨普塔·维丹加·斯塔拉姆（Sapta Vidanga Sthalams）之一，其蒂亚加拉贾（Thyagaraja）被尊为布瓦尼·维丹加（Bhuvani Vidangar），被认为是该舞蹈传统七位维丹加（Vidanga）中的最后一位。",
+    "architecture": "这座寺庙以德拉威风格建造，围绕着韦达拉涅斯瓦拉尔（Vedaranyeswarar）的圣殿而建，女神韦达纳亚基（Vedanayaki）供奉于她自己的神龛中，而索玛斯坎达·蒂亚加拉贾（Somaskanda Thyagaraja，湿婆神与乌玛女神和幼年斯坎达的化身）则以未雕刻的维丹加（Vidanga）形象被供奉，并作为游行主神被抬着。高耸的塔门和柱廊大厅在圣殿前敞开，其风格与朱罗王朝及后世三角洲地区的大型寺庙如出一辙。",
+    "legends": "韦达拉尼亚姆（Vedaranyam）之名源于一个传说：四部吠陀经曾在此地化作森林，虔诚地膜拜湿婆神；寺庙的大门由吠陀经的恩典开启和关闭；圣童桑班达尔（Sambandar）因吟唱开启寺庙的赞歌而闻名。作为七大维丹加圣地（Sapta Vidanga Sthalams）之一，其主神是布瓦尼·维丹加（Bhuvani Vidangar），据说他的游行队伍会跳起天鹅舞（Hamsapada Natanam）。",
+    "festivals": "该寺庙全年都会举行湿婆节和提亚加拉贾节，其中维丹加尔游行和纳亚纳尔圣人节是庆祝活动的核心，沿海的阿迪节和马西节吸引了周边地区的人们前来参加。",
+    "experience": "抵达三角洲海岸的朝圣者将获得一座宏伟的湿婆神庙，以及七座舞动的提亚加拉贾神庙中的最后一座，它位于广阔的盐滩和卡利梅尔角鸟类保护区附近。这里也是从内陆的蒂鲁瓦鲁尔开始的七座维丹加神庙朝圣之旅的终点。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚各有一场朝拜，中午休息；节假日和游行期间最为繁忙。请在参观前确认最新的开放时间。",
+    "dressCode": "请穿着朴素的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。与许多南方神社一样，男士通常被要求在进入圣殿前脱去上衣；请遵守张贴的告示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "韦达拉尼亚姆位于卡韦里河三角洲南缘的海岸附近，距离纳加帕蒂南约 55 公里，公路交通便利；它是通往卡利梅尔角的门户。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/vedaranyeswarar-vedaranyam.jpg",
+    "color": "#5C3A2E",
+    "alt": "Vedaranyeswarar Temple, Vedaranyam",
+    "credit": "Ssriram mt / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/vedaranyeswarar-vedaranyam.avif",
+      "webp": "https://media.dsquaregee.com/heroes/vedaranyeswarar-vedaranyam.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/vedaranyeswarar-vedaranyam.jpg"
+  }
+}

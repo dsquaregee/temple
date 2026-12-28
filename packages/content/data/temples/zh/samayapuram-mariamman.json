@@ -1,0 +1,45 @@
+{
+  "id": "samayapuram-mariamman",
+  "locale": "zh",
+  "name": "阿鲁米古萨玛亚普拉姆马里安曼兴都庙",
+  "nativeName": "அருள்மிகு சமயபுரம் மாரியம்மன் கோயில்",
+  "deity": "女神化身为玛丽安曼，赐予健康和雨水",
+  "tradition": "性力教（玛丽亚曼崇拜）",
+  "location": {
+    "city": "萨马亚普拉姆",
+    "state": "泰米尔纳德邦",
+    "lat": 10.928,
+    "lng": 78.741
+  },
+  "period": "在蒂鲁吉拉伯利附近的卡韦里河畔，有一座宏伟的玛丽亚曼神庙，人们前来祈求治愈和许愿。",
+  "century": 17,
+  "dynasty": "毗奢耶那伽罗和纳亚克时代基金会",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [],
+  "summary": "在蒂鲁吉拉伯利附近的卡韦里河畔，人们将女神尊称为萨马亚普拉姆·玛丽亚曼——祈求健康和实现愿望的母亲，这是泰米尔地区最受欢迎的阿曼神庙之一。",
+  "sections": {
+    "history": "萨马亚普拉姆位于蒂鲁吉拉伯利以北，靠近卡韦里河。这里供奉的女神是玛丽亚曼，她是民间传说中掌管健康、雨水和疾病治愈的母亲。萨马亚普拉姆始建于维查耶那加尔王朝和纳亚克王朝时期，是泰米尔纳德邦最富有、游客最多的寺庙之一，吸引着众多信徒前来祈求神灵庇佑和治愈疾病。",
+    "architecture": "这座寺庙以德拉威风格建造，围绕着女神的神龛而建。人们崇拜女神，强调的是她强大的力量而非温柔的优雅。寺庙周围挤满了前来履行誓言的信徒，其节日游行也是该地区规模最大的游行之一。",
+    "legends": "玛丽亚曼是村庄和田野的母亲，人们尤其祈求她保佑免受天花和发烧的侵袭。萨马亚普拉姆的女神被认为能迅速回应信徒的祈祷。信徒们会以各种方式进行祭祀——绕着神龛滚动、抬着火盆、剃光头——以履行他们在困境中许下的誓言。",
+    "festivals": "奇特拉伊节（Chithirai Thiruvizha）是盛大的节日，届时女神像将被抬上游行队伍，来自泰米尔各地的大量信众都会前来参加。星期五和泰米尔历的阿迪月（Aadi）尤其人潮涌动。",
+    "experience": "萨马亚普拉姆是一座关于誓言及其实现的寺庙——一个充满强烈、直接奉献精神的地方，人们在这里祈求母亲保佑，在困境中祈求母亲的庇佑，在解脱时感谢母亲，这里聚集着卡韦里地区最庞大的人群。"
+  },
+  "visit": {
+    "timings": "每日从清晨开放至深夜；周五、阿迪月和奇特拉节期间最为繁忙。请在前往之前确认最新的开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "萨马亚普拉姆位于泰米尔纳德邦蒂鲁吉拉伯利以北的蒂鲁吉拉伯利-钦奈公路沿线，交通便利，蒂鲁吉拉伯利是最近的主要铁路和航空枢纽。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/samayapuram-mariamman.jpg",
+    "color": "#5C3A2E",
+    "alt": "Arulmigu Samayapuram Mariamman Temple",
+    "credit": "Thamizhpparithi Maari / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/samayapuram-mariamman.avif",
+      "webp": "https://media.dsquaregee.com/heroes/samayapuram-mariamman.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/samayapuram-mariamman.jpg"
+  }
+}

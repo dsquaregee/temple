@@ -1,0 +1,16 @@
+{
+  "id": "ayyappa-sastha-temples",
+  "locale": "zh",
+  "name": "Ayyappa Sastha 寺庙 — Pancha Sastha",
+  "nativeName": "പഞ്ച ശാസ്താ ക്ഷേത്രങ്ങൾ",
+  "theme": "在喀拉拉邦的森林神庙中，人们按照阿亚潘神（Dharma Sastha）一生的不同阶段对其进行崇拜——从库拉图普扎的孩童时期到萨巴里马拉的永恒苦行者时期。",
+  "region": "喀拉拉邦（Kollam、Kottayam 和 Pathanamthitta）",
+  "description": "在喀拉拉邦的虔诚信仰传统中，阿亚潘神（Ayyappan）——达摩·萨斯塔（Dharma Sastha），又称哈里哈拉普特拉（Hariharaputra），是湿婆神和摩希尼女神之子——在一系列森林神庙中受到崇拜，这些神庙共同讲述了他的一生。五座萨斯塔神庙（Pancha Sastha）展现了他人生的不同阶段：在库拉图普扎（Kulathupuzha），他是幼年巴拉·萨斯塔（Bala Sastha）；在阿扬卡武（Aryankavu），他是青年；在阿昌科维尔（Achankovil），他是居家生活，与他的两位妻子普尔纳（Poorna）和普什卡拉（Pushkala）在一起；最后，在萨巴里马拉（Sabarimala），他以永恒的独身者——纳伊什提卡·布拉马查里（Naishtika Brahmachari）——的身份出现，静坐于瑜伽的寂静之中。这条朝圣路线将这些主要的神庙与埃鲁梅利（Erumely）连接起来。埃鲁梅利是萨巴里马拉朝圣的传统起点，以佩塔·图拉尔（Petta Thullal）和寺庙旁的瓦瓦尔（Vavar）神龛而闻名，瓦瓦尔是和谐的永恒象征。五大圣地之一的坎塔马拉（Kanthamala）位于森林深处，位置偏僻。所有圣地在曼荼罗节和摩羯座灯节期间（大约从11月中旬到1月中旬）都会吸引大量信众，届时斯瓦米耶·萨拉南·阿亚帕（Swamiye Saranam Ayyappa）的颂歌将响彻山间。",
+  "stops": [
+    "kulathupuzha-sastha",
+    "aryankavu-sastha",
+    "achankovil-sastha",
+    "erumely-sastha",
+    "sabarimala-ayyappa"
+  ]
+}

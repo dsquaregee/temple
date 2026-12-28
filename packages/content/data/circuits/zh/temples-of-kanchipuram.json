@@ -1,0 +1,29 @@
+{
+  "id": "temples-of-kanchipuram",
+  "locale": "zh",
+  "name": "坎奇普拉姆寺庙",
+  "nativeName": "காஞ்சிபுரத் திருக்கோயில்கள்",
+  "theme": "康契普拉姆的伟大湿婆和毗湿奴神庙——大地林伽、帕拉瓦砂岩杰作、主神庙和该市的迪维亚·德萨姆斯",
+  "region": "坎奇普拉姆，泰米尔纳德邦",
+  "description": "康契普拉姆是古老的帕拉瓦王朝都城，也是印度教七大圣城之一，素有“千庙之城”的美誉，至今信徒们仍将其信仰分为两大阵营。在康契普拉姆，坐落着城中最大的湿婆神庙——埃坎巴雷斯瓦拉神庙，湿婆神在此被尊奉为大地之灵（Prithvi Lingam），其上方耸立着一座高耸入云的维查耶那加尔王朝风格的大门；凯拉萨纳塔神庙由帕拉瓦王朝国王拉贾辛哈于八世纪初用柔软的砂岩雕刻而成，是南印度寺庙建筑的雏形；卡查贝斯瓦拉神庙是湿婆神的神龛，在《提瓦拉姆》赞歌中被吟唱；卡玛克希神庙则是康契普拉姆的主神，也是南印度最重要的沙克蒂女神庙之一。在毗湿奴坎奇，城中各大神庙（Divya Desams）围绕着瓦拉达拉贾（Varadaraja）位于哈斯塔吉里（Hastagiri）小山上的神庙而建，高耸入云的乌拉加兰塔（Ulagalantha）及其庭院内众多的神龛也坐落于此，还有三层的帕拉瓦·瓦昆塔·佩鲁马尔（Pallava Vaikunta Perumal）神庙，以及隐藏在小巷间的由阿尔瓦尔（Alvars）吟唱的小型圣殿。漫步其中，这两个区域宛如一条完整的朝圣之路。",
+  "stops": [
+    "ekambareswarar",
+    "kailasanathar-kanchipuram",
+    "kanchi-kamakshi",
+    "kachabeswarar-kanchipuram",
+    "varadaraja-perumal-kanchipuram",
+    "ashtabhujakara-kanchipuram",
+    "deepaprakasa-thiruthanka",
+    "mukunda-nayaka-thiruvelukkai",
+    "jagadeeshwara-thiruneeragam",
+    "pandavadoothar-thiruppadagam",
+    "nilathingal-thundathan-kanchipuram",
+    "ulagalantha-thiruooragam",
+    "yathothkari-thiruvekka",
+    "karunakara-thirukkaragam",
+    "kalvar-thirukkarvanam",
+    "adi-varaha-thirukkalvanur",
+    "pavalavannar-kanchipuram",
+    "vaikunta-perumal-kanchipuram"
+  ]
+}

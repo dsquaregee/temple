@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 // or network (the visitor is offline and hasn't visited that page before).
 // Pages already visited stay available offline via the runtime cache; this
 // screen points the visitor back to them, in their own script.
-const ORDER: Locale[] = ['ta', 'te', 'kn', 'ml', 'hi', 'en'];
+const ORDER: Locale[] = ['ta', 'te', 'kn', 'ml', 'hi', 'zh', 'en'];
 
 export default function OfflinePage() {
   return (

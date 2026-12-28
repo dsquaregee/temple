@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
 const dataDir = join(root, '..', 'data');
-const LOCALES = ['en', 'ta', 'te', 'kn', 'ml', 'hi', 'bn', 'mr', 'or'];
+const LOCALES = ['en', 'ta', 'te', 'kn', 'ml', 'hi', 'bn', 'mr', 'or', 'zh'];
 
 // Canonical parihara keys (keep in sync with packages/core/src/parihara.ts).
 const PARIHARA_KEYS = new Set([

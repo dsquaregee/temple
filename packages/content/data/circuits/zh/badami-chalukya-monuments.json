@@ -1,0 +1,20 @@
+{
+  "id": "badami-chalukya-monuments",
+  "locale": "zh",
+  "name": "巴达米·查卢基亚古迹",
+  "nativeName": "ಬಾದಾಮಿ ಚಾಲುಕ್ಯ ಸ್ಮಾರಕಗಳು",
+  "theme": "马拉帕帕山谷 (Malaprabha Valley) 是南部寺庙建筑的摇篮 — 艾霍勒 (Aihole)、巴达米 (Badami) 和玛哈库塔 (Mahakuta)，以及被联合国教科文组织列为世界遗产的帕塔达卡尔 (Pattadakal)",
+  "region": "卡纳塔克邦马拉普拉巴山谷",
+  "description": "在卡纳塔克邦北部的马拉普拉巴河沿岸，巴达米早期的遮娄其王朝建造了一系列建筑，南印度寺庙建筑风格正是在公元六至八世纪间在此诞生、试验并臻于完善。在建筑的摇篮艾霍尔，建造者们不断尝试各种不同的设计方案，杜尔迦寺和拉德汗寺便是明证。在他们的都城巴达米，他们在红色砂岩峭壁上开凿了湿婆教、毗湿奴教和耆那教的洞穴，并在阿格斯蒂亚湖畔建造了布塔纳塔神庙群，附近还有水池边的摩诃库塔神庙群和位于乔拉查古达的巴纳尚卡里活庙。在被联合国教科文组织列入世界遗产名录的帕塔达卡尔，他们将南北两种建筑风格融合在一起：桑格梅什瓦拉神庙群是其中最古老的；宏伟的维鲁帕克沙神庙；以及位于村庄附近的帕帕纳塔神庙，这座北方风格的实验性建筑。这些城镇构成了一个整体，共同描绘了这一传统的诞生历程，它们位于同一山谷中，彼此之间仅需短暂车程。",
+  "stops": [
+    "aihole-durga-temple",
+    "badami-cave-temples",
+    "pattadakal-virupaksha",
+    "lad-khan-aihole",
+    "bhutanatha-badami",
+    "mahakuta-temples",
+    "sangameshwara-pattadakal",
+    "papanatha-pattadakal",
+    "banashankari-badami"
+  ]
+}

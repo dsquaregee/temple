@@ -1,0 +1,47 @@
+{
+  "id": "banashankari-badami",
+  "locale": "zh",
+  "name": "乔拉查古达巴纳山卡里寺",
+  "nativeName": "ಬನಶಂಕರಿ ದೇವಾಲಯ, ಚೋಳಚಗುಡ್ಡ",
+  "deity": "Banashankari，也被崇拜为 Shakambari，帕尔瓦蒂的一种形式",
+  "tradition": "沙克蒂主义",
+  "location": {
+    "city": "乔拉查古达",
+    "state": "卡纳塔克邦",
+    "lat": 15.8872,
+    "lng": 75.705
+  },
+  "period": "据传统记载，该寺庙起源于遮娄其王朝时期；现存寺庙建于18世纪。",
+  "century": 7,
+  "dynasty": "巴达米·查卢基亚王朝起源（据传统记载）；现存建筑为马拉塔时期建筑",
+  "style": "德拉维达风格，拥有石砌寺庙水池和柱廊式回廊。",
+  "unesco": false,
+  "circuits": [
+    "badami-chalukya-monuments"
+  ],
+  "summary": "在巴达米附近的古老蒂拉卡拉尼亚森林中，巴纳尚卡里神庙供奉着骑着狮子的沙坎巴里女神，这是一座活生生的查卢基亚王朝沙克蒂教神庙，拥有一个巨大的石池和一年一度的盛大集市。",
+  "sections": {
+    "history": "巴纳尚卡里神庙位于乔拉查古达，距离巴达米约5公里，坐落在古老的蒂拉卡拉尼亚森林中。她的名字由“vana”（森林）和“Shankari”（湿婆神的配偶）组成。民间传说认为，这座神庙最初由七世纪的巴达米遮娄其王朝建造，一些历史学家则认为其历史更为久远，甚至有人认为在罗湿陀罗拘陀王朝时期就有一座更早的寺庙。如今我们看到的这座建筑建于十八世纪，据历史学家希尔坎特·帕塔尔记载，它是由马拉塔酋长帕拉舒拉姆·阿加莱于1750年建造的。在卡纳塔克邦，许多家庭都将这位女神奉为家神，几个世纪以来，这座寺庙一直吸引着众多朝圣者。",
+    "architecture": "圣殿内矗立着一尊八臂威猛的黑色石雕女神像，她端坐于狮身之上，脚下踩着恶魔。寺庙旁是巨大的水池，名为哈里德拉·提尔塔（Haridra Tirtha）或哈里什昌德拉·提尔塔（Harishchandra Tirtha），呈方形，边长约360英尺，四周环绕着石墙，三面设有柱廊。水池周围建有柱廊式回廊，使水池与寺庙融为一体，形成一个封闭的世界。寺庙、回廊和水池的这种组合是遮娄其王朝圣地景观的典型特征，在那里，圣地与水体总是近在咫尺。",
+    "legends": "《斯堪达往世书》和《莲花往世书》讲述了恶魔杜尔伽玛苏拉的故事，他肆虐这片土地，直到众神恳求帮助。女神化身为沙坎巴里降临人间，经过一场激战，最终斩杀了杜尔伽玛苏拉。她的名字还蕴含着另一个故事：据说，当饥荒席卷世界时，她将自己体内的绿色蔬菜和水果赐予饥饿的人们，因此沙坎巴里意为“赐予绿色之人”。人们在蒂拉卡拉尼亚森林中祭祀她，因此她也被称为巴纳尚卡里，意为森林女神。",
+    "festivals": "巴纳尚卡里节（Banashankari Jatre）是盛大的节日，从卡纳达历普什亚月（Pushya）的满月开始，通常在公历一月或二月，持续十到十二天，以寺庙战车游行（Rathotsava）为中心。在九夜节（Navaratri）期间，女神会佩戴不同的饰品，身着不同的纱丽，持续九天。此时人潮最为汹涌；请向当地确认具体日期。",
+    "experience": "清晨抵达，庭院里熙熙攘攘，到处都是前来供奉椰子和鲜花的家庭。朝拜结束后，沿着水池旁的回廊漫步，欣赏阳光洒落在石阶上的光影。节日期间，乔拉查古达的街道上挤满了信徒和商贩，而平日里，寺庙则显得格外宁静。它与巴达米、马哈库塔和帕塔达卡尔的古老石砌建筑群相得益彰，构成了一幅生动的画面。"
+  },
+  "visit": {
+    "timings": "这是一座每天都有礼拜活动的寺庙，在Jatre节和Navaratri节期间开放时间会延长。请当地确认具体时间。",
+    "dressCode": "着装需端庄传统，遮盖肩膀和膝盖；鞋子需留在寺庙外。",
+    "photography": "圣殿内通常禁止拍照；拍摄神像或信徒之前，请先向寺庙询问。",
+    "gettingThere": "乔拉查古达位于巴加尔科特县，距离巴达米约5公里，可从巴达米乘坐汽车或出租车前往。巴达米设有最近的火车站，最近的机场是胡布利机场。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/banashankari-badami.jpg",
+    "color": "#5C3A2E",
+    "alt": "Banashankari Temple, Cholachagudda",
+    "credit": "Vishwas Koundinya / Wikimedia Commons (CC BY-SA 4.0) · Jaisuvyas / Wikimedia Commons (CC BY-SA 4.0) · Naane.naanu / Wikimedia Commons (CC BY-SA 3.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/banashankari-badami.avif",
+      "webp": "https://media.dsquaregee.com/heroes/banashankari-badami.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/banashankari-badami.jpg"
+  }
+}

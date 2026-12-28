@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-coastal-karnataka",
+  "locale": "zh",
+  "name": "卡纳塔克邦沿海地区和马拉纳德的寺庙",
+  "nativeName": "ಕರಾವಳಿ ಮತ್ತು ಮಲೆನಾಡಿನ ದೇವಾಲಯಗಳು",
+  "theme": "从卡蒂尔和乌杜皮到戈卡尔纳、斯林格里和霍拉纳杜，卡纳塔克邦海岸和西高止山脉拥有众多伟大的朝圣寺庙。",
+  "region": "卡纳塔克邦（Dakshina Kannada、Udupi、Uttara Kannada、Chikkamagaluru）",
+  "description": "在阿拉伯海和西高止山脉森林覆盖的山脊之间，坐落着一连串著名的寺庙。沿海的卡蒂尔（Kateel）供奉着女神杜尔迦帕拉梅什瓦里（Durgaparameshwari），她位于南迪尼河（Nandini River）的一个小岛上；乌杜皮（Udupi）的克里希纳寺（Krishna Matha）至今仍保留着马德瓦查里亚（Madhvacharya）的传统；科鲁尔（Kollur）位于科达查德里山（Kodachadri Hills）脚下，是女神穆坎比卡（Mookambika）的居所；穆鲁德什瓦尔（Murudeshwar）位于海边的一处岬角；戈卡尔纳（Gokarna）则是阿特玛林伽（Atmalinga）的所在地。内陆的西高止山脉则有库克苏布拉马尼亚（Kukke Subramanya），著名的巨蛇神庙；以慈善闻名的达摩斯塔拉（Dharmasthala）；位于通加河（Tunga）畔的斯林格里（Sringeri），阿迪·商羯罗（Adi Shankara）的第一个寺院；以及霍拉纳杜（Horanadu），安娜普尔纳什瓦里（Annapoorneshwari）会款待每一位来访者。沿海公路和山口将它们连接起来，构成了一段令人难忘的旅程。",
+  "stops": [
+    "kateel-durgaparameshwari",
+    "udupi-krishna",
+    "kollur-mookambika",
+    "murudeshwar-shiva",
+    "gokarna-mahabaleshwara",
+    "kukke-subramanya",
+    "dharmasthala-manjunatha",
+    "sringeri-sharada",
+    "horanadu-annapoorneshwari"
+  ]
+}

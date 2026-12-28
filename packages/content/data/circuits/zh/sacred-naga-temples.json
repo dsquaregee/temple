@@ -1,0 +1,20 @@
+{
+  "id": "sacred-naga-temples",
+  "locale": "zh",
+  "name": "印度神圣的那伽神庙",
+  "nativeName": "भारत के प्रसिद्ध नाग मंदिर",
+  "theme": "印度宏伟的蛇庙——人们在那里祭拜那伽罗阇、婆苏吉和其他蛇神，祈求庇佑和庇佑。",
+  "region": "泛印度（喀拉拉邦、泰米尔纳德邦、卡纳塔克邦、泰伦加纳邦、中央邦、拉贾斯坦邦、北方邦）",
+  "description": "在印度各地，蛇被尊为守护神和赐福者，其寺庙也堪称全国最具特色的建筑之一。这条朝圣路线汇集了众多著名的那伽崇拜圣地：曼纳拉萨拉（Mannarasala）拥有十万条蛇的森林，由女祭司照料；纳格尔科伊尔（Nagercoil）的沙地圣殿，这座城镇也因此得名；阿南塔普拉（Ananthapura）的湖畔寺庙，以及位于库杜普（Kudupu）和库克苏布拉马尼亚（Kukke Subramanya）的图卢纳杜（Tulu Nadu）蛇林；贡德族（Gond）在凯斯拉普尔（Keslapur）的纳戈巴（Nagoba）；乌贾因（Ujjain）摩诃迦勒什瓦尔（Mahakaleshwar）山顶一年一度的蛇神庙；戈加梅迪（Gogamedi）的民间蛇圣戈加吉（Gogaji）；以及位于普拉亚格拉杰（Prayagraj）恒河畔的那伽之王瓦苏基（Vasuki）。从古老的往世书到鲜活的部落和民间传统，这些地方都体现了印度对蛇的虔诚信仰。",
+  "stops": [
+    "mannarasala-nagaraja",
+    "nagaraja-nagercoil",
+    "ananthapura-lake-kasaragod",
+    "kudupu-ananthapadmanabha",
+    "kukke-subramanya",
+    "nagoba-keslapur",
+    "nagchandreshwar-ujjain",
+    "gogaji-gogamedi",
+    "naga-vasuki-prayagraj"
+  ]
+}

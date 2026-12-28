@@ -1,0 +1,21 @@
+{
+  "id": "panch-kedar-panch-badri",
+  "locale": "zh",
+  "name": "五凯达尔与五巴德里（Panch Kedar & Panch Badri）",
+  "nativeName": "पंच केदार और पंच बद्री",
+  "theme": "加尔瓦尔的十座圣地——五座湿婆神庙（Panch Kedar）和五座毗湿奴神庙（Panch Badri）——蜿蜒穿过北阿坎德邦的高耸喜马拉雅山脉。",
+  "region": "加尔瓦尔喜马拉雅山脉，北阿坎德邦",
+  "description": "加尔瓦尔山脉拥有两条著名的喜马拉雅五重朝圣路线。五重凯达尔（Panch Kedar）是湿婆神的五座神庙——凯达尔纳特（Kedarnath）、通格纳特（Tungnath）、鲁德拉纳特（Rudranath）、马迪亚玛赫什瓦尔（Madhyamaheshwar）和卡尔佩什瓦尔（Kalpeshwar）——根据传说，湿婆神被肢解的公牛形象会以不同的部分重新出现：驼峰、手臂、脸、肚脐和蓬乱的头发。五重巴德里（Panch Badri）是毗湿奴神的五座神庙——巴德里纳特（Badrinath）、阿迪巴德里（Adi Badri）、潘杜克什瓦尔的瑜伽德扬巴德里（Yogdhyan Badri at Pandukeshwar）、未来巴德里（Bhavishya Badri）和老巴德里（Vriddha Badri）——分别尊奉巴德里纳拉扬（Badrinarayan）的原始形态、冥想形态、未来形态和老年形态，其中巴德里纳特（Badrinath），即巴德里·维沙尔（Badri Vishal），位居五重朝圣路线之首。在同一片高山峡谷中，湿婆教和毗湿奴教的信徒们共同修行：有些峡谷可通过便捷的公路抵达，有些则需要穿越森林和高山草甸，跋涉漫长而陡峭；大多数峡谷在冬季大雪封山时关闭，届时神像将移至山谷下方的圣地。完整的环山之旅是一次山地朝圣，仅在山口开放的短暂季节进行。",
+  "stops": [
+    "kedarnath",
+    "tungnath",
+    "rudranath",
+    "madhyamaheshwar",
+    "kalpeshwar",
+    "badrinarayan-badrinath",
+    "adi-badri",
+    "yogdhyan-badri",
+    "bhavishya-badri",
+    "vriddha-badri"
+  ]
+}

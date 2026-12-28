@@ -1,0 +1,20 @@
+{
+  "id": "nava-tirupati",
+  "locale": "zh",
+  "name": "纳瓦蒂鲁帕蒂——毗湿奴的九大行星居所，位于塔米拉帕拉尼河畔",
+  "nativeName": "நவ திருப்பதி",
+  "theme": "塔米拉帕拉尼河沿岸有九座毗湿奴神庙（Vishnu Divya Desams），每一座都作为九曜（Navagraha）的行星神殿而存在，所有这些神庙都由纳姆马尔瓦尔（Nammalvar）吟唱。",
+  "region": "泰米尔纳德邦（Tirunelveli 和 Thoothukudi，塔米拉帕拉尼河沿岸）",
+  "description": "纳瓦蒂鲁帕蒂（Nava Tirupati）是位于印度最南端，靠近蒂鲁内尔维利（Tirunelveli）和图图库迪（Thoothukudi）的九座毗湿奴神庙，沿塔米拉帕拉尼河（Tamiraparani）而建。它们都是由阿勒瓦尔（Alvars）之首纳姆马尔瓦尔（Nammalvar）所歌颂的神圣之地（Divya Desams），而纳姆马尔瓦尔的出生地阿尔瓦尔蒂鲁纳加里（Alvarthirunagari）就在其中。这九座神庙共同构成了毗湿奴派的九大行星神殿：正如卡韦里河（Kaveri）的湿婆教传统拥有九座独立的九曜神庙（Navagraha temples）一样，在这里，九大行星在同一条河流上的九座毗湿奴居所中得到尊崇。斯里瓦昆塔姆（Srivaikuntam）是太阳；蒂鲁瓦拉古纳曼盖（Thiruvaragunamangai）是月亮；蒂鲁科卢尔（Thirukkolur）是火星；蒂鲁普林古迪（Thirupulingudi）是水星；阿尔瓦尔蒂鲁纳加里是木星，也是纳姆马尔瓦尔的出生地；滕蒂鲁佩莱（Thenthiruperai）是金星；蒂鲁库兰代（Thirukkulandhai）是土星；在托莱维利曼加拉姆，双子神庙伊拉泰·蒂鲁帕蒂供奉着罗睺和计都星，这两颗阴影行星分别位于成对的神龛中。九个村庄沿着塔米拉帕拉尼河紧密相连，朝圣者们会进行一次名为“迦楼罗·塞瓦伊”的集体朝拜，将九颗行星汇聚到卧佛的居所中。",
+  "stops": [
+    "srivaikuntanathan-srivaikuntam",
+    "vijayasana-thiruvaragunamangai",
+    "vaithamanidhi-thirukkolur",
+    "kaisinavendan-thirupulingudi",
+    "adinathar-alvarthirunagari",
+    "makaranedunkuzhaikkathar-thenthiruperai",
+    "srinivasan-thirukkulandhai",
+    "aravindalochanar-tholaivillimangalam",
+    "devapiran-tholaivillimangalam"
+  ]
+}

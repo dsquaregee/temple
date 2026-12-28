@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-northeast-india",
+  "locale": "zh",
+  "name": "印度东北部的寺庙",
+  "nativeName": "पूर्वोत्तर भारत के मंदिर",
+  "theme": "东北地区的圣地——阿萨姆邦、特里普拉邦、曼尼普尔邦和阿鲁纳恰尔邦",
+  "region": "印度东北部",
+  "description": "印度东北部的群山和河流孕育着一个独特的宗教世界。这条朝圣之路横跨四个邦：在阿萨姆邦，有尼拉查尔山上雄伟的卡玛克亚女神庙、布拉马普特拉河岛上的乌玛南达神庙、九曜神庙、哈约的哈亚格里瓦·玛达瓦神庙（印度教徒和佛教徒共同敬仰），以及特兹普尔的古老摩诃拜拉瓦神庙；在特里普拉邦，有马塔巴里的特里普拉·桑达里女神庙和乌纳科蒂的巨型岩刻；在曼尼普尔邦，有因帕尔的金色圆顶戈文达吉神庙，这里是拉斯·利拉舞的发源地；在阿鲁纳恰尔邦，有锡昂山脚下雕刻精美的马利尼坦花岗岩遗址。这是一条穿越印度东北部宗教中心的朝圣之路。",
+  "stops": [
+    "kamakhya-guwahati",
+    "umananda-guwahati",
+    "navagraha-guwahati",
+    "hayagriva-madhava-hajo",
+    "mahabhairav-tezpur",
+    "tripura-sundari-udaipur",
+    "unakoti-tripura",
+    "govindajee-imphal",
+    "malinithan-arunachal"
+  ]
+}

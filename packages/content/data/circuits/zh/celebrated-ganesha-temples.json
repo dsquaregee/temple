@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-ganesha-temples",
+  "locale": "zh",
+  "name": "印度著名的象头神庙",
+  "nativeName": "भारत के प्रसिद्ध गणेश मंदिर",
+  "theme": "印度各地伟大的甘尼萨圣地——阿什塔维纳亚卡（Ashtavinayaka）之外——从浦那的达格杜什（Dagdusheth）到皮拉亚帕蒂（Pillayarpatti）的岩石切割维纳亚加",
+  "region": "泛印度（马哈拉施特拉邦、拉贾斯坦邦、中央邦、安得拉邦、泰米尔纳德邦、本地治里）",
+  "description": "象头神伽内什——障碍的消除者，万物之始的主宰，在所有仪式中首先被祈求的神祇——是印度最受普遍崇拜的神灵之一，他的宏伟神庙遍布印度各地。除了马哈拉施特拉邦的阿什塔维纳亚卡神庙之外，这条朝圣路线还汇集了九座最著名的神庙：浦那金光闪闪的达格杜舍特·伽内什神像和孟买人潮涌动的西迪维纳亚克神庙；斋浦尔莫蒂敦格里神庙中朱红色右鼻伽内什神像；伦滕博尔堡三眼特里内特拉神像，信徒们会将第一张结婚请柬寄给它；印多尔许愿神卡杰拉纳神像；卡尼帕卡姆自显神像瓦拉西迪·维纳亚卡，它端坐于水中，据说永不停息地生长；以及特里奇岩堡上方的乌奇·皮拉亚尔山顶神庙。还有位于皮莱亚尔帕蒂的古老岩凿神庙卡尔帕加·维纳亚加尔，以及位于孟加拉湾畔本地治里的海滨神庙马纳库拉·维纳亚加尔。它们共同构成了一条朝圣之路，追溯了人们对象头神伽内什的虔诚信仰，涵盖了伽内什的多种形态——自显神像、岩刻神像、三眼右鼻神像、金身神像和自生神像。",
+  "stops": [
+    "dagdusheth-ganpati-pune",
+    "siddhivinayak-mumbai",
+    "moti-dungri-ganesh-jaipur",
+    "trinetra-ganesh-ranthambore",
+    "khajrana-ganesh-indore",
+    "kanipakam-vinayaka",
+    "ucchi-pillayar-rockfort-trichy",
+    "pillayarpatti-karpaga-vinayagar",
+    "manakula-vinayagar-puducherry"
+  ]
+}

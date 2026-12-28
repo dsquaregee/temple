@@ -1,0 +1,21 @@
+{
+  "id": "alampur-navabrahma-temples",
+  "locale": "zh",
+  "name": "阿拉姆普尔 — Navabrahma 寺庙和 Jogulamba",
+  "nativeName": "అలంపూర్ నవబ్రహ్మ ఆలయాలు",
+  "theme": "九座早期的查卢基亚王朝湿婆神庙和位于通加巴德拉河畔、靠近克里希纳河交汇处的乔古兰巴沙克蒂圣地",
+  "region": "Telangana（乔古兰巴加德瓦尔区，通加巴德拉）",
+  "description": "在阿兰普尔，位于通加巴德拉河与克里希纳河交汇处上游不远处，坐落着一组由巴达米·查卢基亚王朝于公元7至8世纪建造的九座湿婆神庙：即九梵天神庙，分别名为巴拉神庙、塔拉卡神庙、斯瓦尔加神庙、帕德玛神庙、迦楼罗神庙、库马拉神庙、阿尔卡神庙、维拉神庙和维什瓦·梵天神庙。这些神庙拥有曲线优美的北方风格塔楼，展现了查卢基亚王朝的建筑师们与艾霍尔和帕塔达卡尔的建筑师们一样，秉持着同样的实验精神，其雕塑艺术也是当时最精美的之一。毗邻这些神庙的是乔古兰巴神庙，它是十八座摩诃沙克蒂·皮塔之一。因此，阿兰普尔既是充满活力的朝圣地，也是早期印度寺庙建筑的瑰宝，由印度考古调查局负责维护。",
+  "stops": [
+    "jogulamba-alampur",
+    "bala-brahma-alampur",
+    "taraka-brahma-alampur",
+    "swarga-brahma-alampur",
+    "padma-brahma-alampur",
+    "garuda-brahma-alampur",
+    "kumara-brahma-alampur",
+    "arka-brahma-alampur",
+    "vira-brahma-alampur",
+    "vishwa-brahma-alampur"
+  ]
+}

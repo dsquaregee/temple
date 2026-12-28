@@ -1,0 +1,24 @@
+{
+  "id": "celebrated-durga-temples",
+  "locale": "zh",
+  "name": "印度著名的杜尔迦神庙",
+  "nativeName": "भारत के प्रसिद्ध दुर्गा मंदिर",
+  "theme": "印度各地供奉杜尔迦女神和沙克蒂女神（战士和母亲）的宏伟神庙",
+  "region": "泛印度（查谟和克什米尔、喜马偕尔邦、哈里亚纳邦、古吉拉特邦、马哈拉施特拉邦、西孟加拉邦、安得拉邦、卡纳塔克邦）",
+  "description": "杜尔迦——作为沙克蒂女神、战士和守护者、斩杀恶魔马希沙苏拉的女神——在印度各地以威猛和温柔的形象受到崇拜。在九夜节期间，她的神庙会挤满从喜马拉雅山脉到德干高原的朝圣者。这条朝圣路线汇集了她最著名的神庙：位于特里库塔洞穴的瓦伊什诺·德维神庙；喜马偕尔邦山区的沙克蒂女神庙——戈宾德·萨加尔湖上方的奈娜·德维神庙、消除忧虑的钦特普尔尼神庙、康格拉古老的布拉杰什瓦里神庙以及巴内尔河畔的查蒙达·德维神庙；昌迪加尔附近的曼萨·德维神庙（可实现愿望）；古吉拉特邦帕瓦加德山上的无像安巴吉神庙和摩诃迦梨神庙；卡拉洞穴旁科利渔民的埃克维拉神庙和图尔贾普尔的巴瓦尼神庙；孟加拉塔拉皮斯的威猛的塔拉女神庙；在南方，有位于维杰亚瓦达克里希纳河畔的卡纳卡·杜尔迦女神像，以及位于迈索尔上方山丘上的查蒙德什瓦里女神像。从洞穴和山顶到河岸和火葬场，这些都是印度寻求母亲恩典和庇护的地方。",
+  "stops": [
+    "vaishno-devi-katra",
+    "naina-devi-bilaspur",
+    "chintpurni-una",
+    "brajeshwari-kangra",
+    "chamunda-devi-kangra",
+    "mansa-devi-chandigarh",
+    "ambaji-gujarat",
+    "mahakali-pavagadh",
+    "ekvira-karla",
+    "tuljapur-bhavani",
+    "ma-tara-tarapith",
+    "kanaka-durga-vijayawada",
+    "chamundeshwari-mysuru"
+  ]
+}

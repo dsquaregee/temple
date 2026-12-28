@@ -17,6 +17,7 @@
 | `bn` | Bengali | 100.0% | 0 | 0 |
 | `mr` | Marathi (Devanagari) | 100.0% | 0 | 1 |
 | `or` | Odia | 100.0% | 0 | 1 |
+| `zh` | Chinese (Simplified) | 79.8% | 0 | 6892 |
 
 (Target-script ratio = share of letters in the language's own script vs
 Latin. Below 100% is expected — proper nouns stay in Latin.)
@@ -32,6 +33,6898 @@ _None._ Every prose field contains characters in its target script.
 | `hi` | temples/shivrinarayan | `location.city` | low target-script ratio 0% (check for leftover English; proper nouns may be fine) |
 | `mr` | temples/panchamukhi-anjaneya-mantralayam | `deity` | much shorter than English (33% of source length — possible truncation) |
 | `or` | temples/sarangpur-kashtabhanjan | `tradition` | much shorter than English (14% of source length — possible truncation) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `name` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aabathsahayeswarar-tiruanniyur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aadanainathar-tiruvadanai | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadanainathar-tiruvadanai | `dynasty` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadanainathar-tiruvadanai | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aadanainathar-tiruvadanai | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aadanainathar-tiruvadanai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aadanainathar-tiruvadanai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `summary` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `sections.history` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `sections.architecture` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `sections.festivals` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/aadavalleeswarar-thalayalangadu | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aappudaiyar-tiruappanur | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/aappudaiyar-tiruappanur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `location.city` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `sections.festivals` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `sections.experience` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/abathsahayeswarar-thenkurangaduthurai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/abhaya-varadeeswarar-athirampattinam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `summary` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `location.city` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `sections.history` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/abhimukteswarar-tirupperuvelur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/achaleshwar-batala | `period` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/achaleshwar-batala | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/achaleshwar-batala | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/achaleshwar-batala | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `tradition` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/achankovil-sastha | `period` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/achankovil-sastha | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `sections.experience` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/achyutaraya-hampi | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `period` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `summary` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `sections.history` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adbhuta-narayana-thrikkodithanam | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adhimooleswarar-tiruppatrurai | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/adhinarayana-perumal-enkan | `name` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adhinarayana-perumal-enkan | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adhinarayana-perumal-enkan | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/adhinarayana-perumal-enkan | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/adhinarayana-perumal-enkan | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adhinarayana-perumal-enkan | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adhinarayana-perumal-enkan | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adhinarayana-perumal-enkan | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adi-badri | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `period` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `sections.festivals` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/adi-jagannatha-thiruppullani | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/adi-kumbeswarar-kumbakonam | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `name` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/adi-varaha-thirukkalvanur | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/adikesava-thiruvattar | `deity` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adikesava-thiruvattar | `period` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adikesava-thiruvattar | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adikesava-thiruvattar | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/adikesava-thiruvattar | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adikesava-thiruvattar | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/adikesava-thiruvattar | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/adikesava-thiruvattar | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adinathar-alvarthirunagari | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/adinathar-alvarthirunagari | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `summary` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/adipureeswarar-tiruvottiyur | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `location.city` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/agastheeswarar-agasthiyampalli | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `summary` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `sections.architecture` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-melaithirukkattupalli | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-nalladai | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tiruanniyur | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tiruanniyur | `location.city` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tiruanniyur | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruanniyur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `location.city` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tirukkollikadu | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tiruppugalur | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/agneeswarar-tiruppugalur | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruppugalur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruppugalur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruppugalur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruppugalur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/agneeswarar-tiruppugalur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `tradition` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/aihole-durga-temple | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/airavatesvara | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/airavatesvara | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/airavateswarar-tiruvethirkolpadi | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/airavateswarar-tiruvethirkolpadi | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/airavateswarar-tiruvethirkolpadi | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/airavateswarar-tiruvethirkolpadi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/airavateswarar-tiruvethirkolpadi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/airavateswarar-tiruvethirkolpadi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/airavatheswarar-tirukkottaru | `visit.gettingThere` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aiyarappar-thiruvaiyaru | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aiyarappar-thiruvaiyaru | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/aiyarappar-thiruvaiyaru | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/aiyarappar-thiruvaiyaru | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aiyarappar-thiruvaiyaru | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/aiyarappar-thiruvaiyaru | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/akashapureeswarar-kaduveli | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/akkalkot-swami-samarth | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/akkalkot-swami-samarth | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/akkalkot-swami-samarth | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/akkalkot-swami-samarth | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/akkalkot-swami-samarth | `sections.festivals` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/akkalkot-swami-samarth | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/akkalkot-swami-samarth | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/akkalkot-swami-samarth | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/akshayapureeswarar-vilankulam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/alangudi-apatsahayesvarar | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/alangudi-apatsahayesvarar | `tradition` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/alangudi-apatsahayesvarar | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/alangudi-apatsahayesvarar | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/alangudi-apatsahayesvarar | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/alangudi-apatsahayesvarar | `visit.dressCode` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/alangudi-apatsahayesvarar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/alangudi-apatsahayesvarar | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `location.city` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/alanthurainathar-tiruppullamangai | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `style` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/amararama-amaravati | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amarnath-cave | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/amaruviappan-therazhundur | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amaruviappan-therazhundur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/amaruviappan-therazhundur | `sections.festivals` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amaruviappan-therazhundur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/amaruviappan-therazhundur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/amaruviappan-therazhundur | `visit.gettingThere` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambaji-gujarat | `deity` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambaji-gujarat | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ambaji-gujarat | `style` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambaji-gujarat | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ambaji-gujarat | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ambaji-gujarat | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ambaji-gujarat | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ambaji-gujarat | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `name` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambaji-temple | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambaji-temple | `tradition` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambaji-temple | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ambaji-temple | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `deity` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `dynasty` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ambalappuzha-krishna | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ambalappuzha-krishna | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-kodikkarai | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `tradition` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `location.city` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/amirthagateswarar-tirukkadaiyur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/amirthakadeswarar-tirukkadambur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amirthakaleswarar-sakkottai | `deity` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthakaleswarar-sakkottai | `tradition` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amirthakaleswarar-sakkottai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amirthakaleswarar-sakkottai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/amirthakaleswarar-sakkottai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/amravaneswarar-tirumaandurai | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `sections.festivals` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `visit.timings` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/amritaghateswarar-thirukkadaiyur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `tradition` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `style` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `location.city` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ananta-vasudeva-bhubaneswar | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ananthapura-lake-kasaragod | `tradition` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ananthapura-lake-kasaragod | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ananthapura-lake-kasaragod | `visit.photography` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/andalakkum-aiyan-adhanur | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/andalakkum-aiyan-adhanur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/andalakkum-aiyan-adhanur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/andalakkum-aiyan-adhanur | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/andalakkum-aiyan-adhanur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/andalakkum-aiyan-adhanur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/anekatangapadeswarar-kanchipuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `style` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/anekathangapatheswarar-gaurikund | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `dynasty` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/annan-perumal-thiruvellakkulam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `style` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/annapurna-devi-varanasi | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/annapurna-varanasi | `tradition` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/annapurna-varanasi | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/annapurna-varanasi | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/annapurna-varanasi | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/annapurna-varanasi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/annapurna-varanasi | `visit.photography` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/annapurna-varanasi | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `name` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/annavaram-satyanarayana | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/annavaram-satyanarayana | `dynasty` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/annavaram-satyanarayana | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/antarvedi-narasimha | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/antarvedi-narasimha | `style` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/antarvedi-narasimha | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/antarvedi-narasimha | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/antarvedi-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/apatsahayar-thirupazhanam | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/apatsahayar-thirupazhanam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/appakkudathan-tiruppernagar | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/appakkudathan-tiruppernagar | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/appakkudathan-tiruppernagar | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/appakkudathan-tiruppernagar | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `dynasty` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `style` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/appalayagunta-prasanna-venkateswara | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `name` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `sections.architecture` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/araneriyappar-tiruvarur-araneri | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `summary` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arangulanathar-thiruvarangulam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `name` | low target-script ratio 2% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/aranyasundareswarar-keezhai-tirukkattuppalli | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arasaleeswarar-arasili | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `location.city` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arasaleeswarar-arasili | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/arasaleeswarar-arasili | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arasavalli-suryanarayana | `deity` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arasavalli-suryanarayana | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `sections.history` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/arasavalli-suryanarayana | `visit.gettingThere` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/aravindalochanar-tholaivillimangalam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `deity` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ardhanareeswarar-tiruchengode | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arka-brahma-alampur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/arka-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/arulsomanathar-tiruneedur | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arulsomanathar-tiruneedur | `sections.experience` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/arulsomanathar-tiruneedur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/arulsomanathar-tiruneedur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arulsomanathar-tiruneedur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arulsomanathar-tiruneedur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/arunachaleswarar | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/arunajadeswarar-tiruppanandal | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `name` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aryankavu-sastha | `tradition` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aryankavu-sastha | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/aryankavu-sastha | `visit.gettingThere` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `period` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ashtabhujakara-kanchipuram | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `tradition` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtalakshmi-chennai | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `style` | much shorter than English (21% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-chennai | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-hyderabad | `tradition` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtalakshmi-hyderabad | `dynasty` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtalakshmi-hyderabad | `style` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-hyderabad | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-hyderabad | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ashtalakshmi-hyderabad | `sections.festivals` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ashtalakshmi-hyderabad | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/atcheeswarar-achirupakkam | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `dynasty` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/atcheeswarar-achirupakkam | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/atcheeswarar-achirupakkam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/athitheeswarar-vaniyambadi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/athmanatheswarar-tiruvalampozhil | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `dynasty` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/attukal-bhagavathy-thiruvananthapuram | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `summary` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/atulyanatheswarar-arakandanallur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/audumbar-dattatreya | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/audumbar-dattatreya | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/audumbar-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/audumbar-dattatreya | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/audumbar-dattatreya | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/audumbar-dattatreya | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/audumbar-dattatreya | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/audumbar-dattatreya | `visit.gettingThere` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/aundha-nagnath | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/aundha-nagnath | `visit.gettingThere` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/avinashiappar-avinashi | `deity` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/avinashiappar-avinashi | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/avinashiappar-avinashi | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `location.city` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `sections.history` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ayavandeeswarar-tirusaathamangai | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `period` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `sections.festivals` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/azhagiya-manavalan-uraiyur | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/azhagiyanathar-tiruvamathur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `deity` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/badami-cave-temples | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `period` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/badrinarayan-badrinath | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/badrinarayan-badrinath | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bahu-mata-jammu | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bahu-mata-jammu | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bahu-mata-jammu | `visit.gettingThere` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bahucharaji | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bahucharaji | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/baijnath-himachal | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/baijnath-himachal | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `deity` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bakreshwar-birbhum | `tradition` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bakreshwar-birbhum | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bakreshwar-birbhum | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `visit.timings` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bakreshwar-birbhum | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/bala-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `style` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `location.city` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ballaleshwar-pali | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ballaleshwar-pali | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/bamleshwari-dongargarh | `name` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bamleshwari-dongargarh | `period` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bamleshwari-dongargarh | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bamleshwari-dongargarh | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bamleshwari-dongargarh | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bamleshwari-dongargarh | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/banashankari-badami | `style` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/banashankari-badami | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `visit.photography` | much shorter than English (18% of source length — possible truncation) |
+| `zh` | temples/banke-bihari-vrindavan | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/barsana-radha-rani | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/barsana-radha-rani | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/barsana-radha-rani | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/barsana-radha-rani | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/barsana-radha-rani | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/barsana-radha-rani | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/basara-saraswati | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/basara-saraswati | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/basara-saraswati | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/basara-saraswati | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/basara-saraswati | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/basara-saraswati | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/basara-saraswati | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/basukinath-jharkhand | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/basukinath-jharkhand | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/basukinath-jharkhand | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/basukinath-jharkhand | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/basukinath-jharkhand | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/basukinath-jharkhand | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/belur-chennakeshava | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/bet-dwarka-krishna | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhadrachalam-rama | `dynasty` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhadrachalam-rama | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhadrachalam-rama | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bhadrakali-kurukshetra | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhadrakali-kurukshetra | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhadrakali-kurukshetra | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhadrakali-kurukshetra | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhadrakali-kurukshetra | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhadrakali-kurukshetra | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhadrakali-kurukshetra | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhaktajaneswarar-tirunavalur | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thirukkannamangai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `period` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bhaktavatsala-thiruninravur | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhargava-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bhavishya-badri | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhavishya-badri | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhavishya-badri | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhavishya-badri | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhavishya-badri | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhimakali-sarahan | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/bhimashankar-pune | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/bhimashankar-pune | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `style` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhojeshwar-bhojpur | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/bhoramdeo-kawardha | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bhoramdeo-kawardha | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhoramdeo-kawardha | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhoramdeo-kawardha | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhoramdeo-kawardha | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/bhoramdeo-kawardha | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/bhutanatha-badami | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhuteshwarnath-gariaband | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/bhuteshwarnath-gariaband | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bhuteshwarnath-gariaband | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/bhuteshwarnath-gariaband | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/bhuteshwarnath-gariaband | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bijli-mahadev-kullu | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/biraja-jajpur | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/biraja-jajpur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `style` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahma-pushkar | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `name` | low target-script ratio 5% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/brahmagnanapureeswarar-keezhakorukkai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-ambar | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-ambar | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-ambar | `sections.history` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-ambar | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-ambar | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-ambar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-ambar | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-ambar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-ambar | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `summary` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-keezhapungudi | `visit.gettingThere` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-sirkazhi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `sections.history` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `sections.festivals` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-thirukkuvalai | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `location.city` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `sections.history` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brahmapureeswarar-tirukkadavur-mayanam | `visit.gettingThere` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `name` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/brahmasirakandeeswarar-thirukandiyur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `deity` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brajeshwari-kangra | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `style` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/brajeshwari-kangra | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `deity` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brihadeeswarar | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/brihadeeswarar | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/brijeshwari-kangra | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brijeshwari-kangra | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/brijeshwari-kangra | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/brijeshwari-kangra | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/brijeshwari-kangra | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/brijeshwari-kangra | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `summary` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chakravageswarar-ayyampettai | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chakravageswarar-ayyampettai | `visit.gettingThere` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chamunda-devi-himachal | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-himachal | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-himachal | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-himachal | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-kangra | `tradition` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chamunda-devi-kangra | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-kangra | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-kangra | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-kangra | `sections.festivals` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chamunda-devi-kangra | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chamundeshwari-mysuru | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/chandi-devi-haridwar | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chandramouleeswarar-thiruvakkarai | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `name` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chatravata-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chaturbhuj-khajuraho | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-hirapur | `deity` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `tradition` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `style` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-hirapur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chayavaneswarar-tiruchaikkadu | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `period` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `style` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `sections.festivals` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chilkur-balaji | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chintamani-theur | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `style` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chintamani-theur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chintpurni | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chintpurni | `deity` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chintpurni | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintpurni | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintpurni | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chintpurni | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chintpurni | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chintpurni-una | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `dynasty` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `sections.festivals` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chintpurni-una | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/chitrakoot-kamadgiri | `visit.gettingThere` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `summary` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chitraratha-vallabha-perumal-kuruvithurai | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chottanikkara-bhagavathy | `deity` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chottanikkara-bhagavathy | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `location.city` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chottanikkara-bhagavathy | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/chottanikkara-bhagavathy | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dagdusheth-ganpati-pune | `name` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dagdusheth-ganpati-pune | `dynasty` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dagdusheth-ganpati-pune | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/dagdusheth-ganpati-pune | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dagdusheth-ganpati-pune | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dagdusheth-ganpati-pune | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dagdusheth-ganpati-pune | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dakor-ranchhodrai | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/daksha-mahadev-kankhal | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/daksha-mahadev-kankhal | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/daksha-mahadev-kankhal | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/daksha-mahadev-kankhal | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/daksha-mahadev-kankhal | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/daksha-mahadev-kankhal | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dakshinaarka-gaya | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dakshinaarka-gaya | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dakshinaarka-gaya | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `tradition` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `location.city` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dakshineswar-kali-kolkata | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dakshineswar-kali-kolkata | `visit.gettingThere` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/damodar-zambaulim | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/damodar-zambaulim | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/damodar-zambaulim | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/damodar-zambaulim | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/danteshwari-dantewada | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/danteshwari-dantewada | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/danteshwari-dantewada | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/danteshwari-dantewada | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/danteshwari-dantewada | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `summary` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dayanidheeswarar-tiruvadakurangaduthurai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deepaprakasa-thiruthanka | `period` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deepaprakasa-thiruthanka | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/deepaprakasa-thiruthanka | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `summary` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/deivanatheswarar-elumiyankottur | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/deivanayaka-thevanarthogai | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanayaka-thevanarthogai | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanayaka-thevanarthogai | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanayaka-thevanarthogai | `summary` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanayaka-thevanarthogai | `sections.history` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/deivanayaka-thevanarthogai | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/deivanayaka-thevanarthogai | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/deivanayaka-thevanarthogai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/deivanayaka-thevanarthogai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/deivanayaka-thevanarthogai | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/deo-sun-temple | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/deori-mandir-ranchi | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `period` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `sections.festivals` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/devanatha-thiruvahindrapuram | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/devapiran-tholaivillimangalam | `name` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devapiran-tholaivillimangalam | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devapiran-tholaivillimangalam | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/devapiran-tholaivillimangalam | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/devapiran-tholaivillimangalam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/devapiran-tholaivillimangalam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/devapiran-tholaivillimangalam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devaraja-naimisaranyam | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devaraja-naimisaranyam | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devaraja-naimisaranyam | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `summary` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/devaraja-naimisaranyam | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/devaraja-naimisaranyam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/devi-talab-jalandhar | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dharmapuri-narasimha | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/dharmapuri-narasimha | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dharmapuri-narasimha | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dharmapuri-narasimha | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dharmapuri-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dharmapuri-narasimha | `visit.gettingThere` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dharmasthala-manjunatha | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dharmasthala-manjunatha | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dharmasthala-manjunatha | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/dharmasthala-manjunatha | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/dhenupureeswarar-patteeswaram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dhevapureeswarar-thevur | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dhevapureeswarar-thevur | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/dhevapureeswarar-thevur | `sections.architecture` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dhevapureeswarar-thevur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dhevapureeswarar-thevur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dhevapureeswarar-thevur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/dhevapureeswarar-thevur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dhevapureeswarar-thevur | `visit.gettingThere` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dilwara-mount-abu | `deity` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dilwara-mount-abu | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `style` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dilwara-mount-abu | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/dilwara-mount-abu | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/draksharama-bhimeswara | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/draksharama-bhimeswara | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/durgiana-amritsar | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `name` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dwaraka-tirumala | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `style` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dwaraka-tirumala | `visit.photography` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dwarakadhish-dwarka | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dwarakadhish-dwarka | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/dwarakadhish-dwarka | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/dwarakadhish-dwarka | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/dwarakadhish-dwarka | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/dwarakadhish-dwarka | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/dwarakadhish-dwarka | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `dynasty` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/dwarkadhish-kankroli | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/dwarkadhish-kankroli | `visit.gettingThere` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/edaganathar-tiruvedagam | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/edaganathar-tiruvedagam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/edaganathar-tiruvedagam | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/edaganathar-tiruvedagam | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/edaganathar-tiruvedagam | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/edaganathar-tiruvedagam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/edaganathar-tiruvedagam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekambareswarar | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekambareswarar-chettikulam | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekambareswarar-chettikulam | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ekambareswarar-chettikulam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekaveera-mahur | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekaveera-mahur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `dynasty` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekaveera-mahur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/ekaveera-mahur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `style` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/eklingji-udaipur | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ekvira-karla | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `style` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `sections.legends` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `sections.festivals` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ekvira-karla | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/erumbeeswarar-tiruverumbur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `deity` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `tradition` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/erumely-sastha | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/erumely-sastha | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `dynasty` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/ettumanoor-mahadeva | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ezhutharinathar-tiruinnambar | `deity` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ezhutharinathar-tiruinnambar | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ezhutharinathar-tiruinnambar | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ezhutharinathar-tiruinnambar | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ezhutharinathar-tiruinnambar | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ezhutharinathar-tiruinnambar | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `period` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/gajendra-varadha-kapisthalam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ganagapur-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ganagapur-dattatreya | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `style` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `sections.architecture` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `sections.festivals` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ganagapur-dattatreya | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ganagapur-dattatreya | `visit.gettingThere` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `tradition` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ganapatheeswarar-tiruchengattankudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gangaikonda-cholapuram | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gangaikonda-cholapuram | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/gangaikonda-cholapuram | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gangotri | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/gangotri | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/gangotri | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gangotri | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gangotri | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/gangotri | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gangotri | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/gangotri | `visit.dressCode` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/gangotri | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/gangotri | `visit.gettingThere` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/garuda-brahma-alampur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `summary` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/garuda-brahma-alampur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/girijatmaj-lenyadri | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `location.city` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/girijatmaj-lenyadri | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/girijatmaj-lenyadri | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/girnar-dattatreya | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `style` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/girnar-dattatreya | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/gnana-saraswati-basar | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/gnanapureeswarar-mayanam | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gnanapureeswarar-mayanam | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gnanapureeswarar-mayanam | `tradition` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gnanapureeswarar-mayanam | `location.city` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gnanapureeswarar-mayanam | `sections.history` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gnanapureeswarar-mayanam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/gnanapureeswarar-mayanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/gnanapureeswarar-mayanam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/gnanapureeswarar-mayanam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `tradition` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `style` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gogaji-gogamedi | `visit.gettingThere` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gokarna-mahabaleshwara | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/gokarna-mahabaleshwara | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gollala-mamidada-surya | `deity` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gollala-mamidada-surya | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `visit.timings` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gollala-mamidada-surya | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/gollala-mamidada-surya | `visit.gettingThere` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `period` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `summary` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `location.city` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `sections.history` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gopalakrishna-kavalampadi | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gopalakrishna-kavalampadi | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gopalakrishna-kavalampadi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/gopalakrishna-kavalampadi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/gopalakrishna-kavalampadi | `visit.gettingThere` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gorakhnath-gorakhpur | `deity` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gorakhnath-gorakhpur | `tradition` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gorakhnath-gorakhpur | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `style` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gorakhnath-gorakhpur | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/govardhanesa-mathura | `name` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govardhanesa-mathura | `deity` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govardhanesa-mathura | `period` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govardhanesa-mathura | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/govardhanesa-mathura | `summary` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govardhanesa-mathura | `location.city` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govardhanesa-mathura | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/govardhanesa-mathura | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/govardhanesa-mathura | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/govardhanesa-mathura | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/govardhanesa-mathura | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/govind-dev-ji-jaipur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `sections.architecture` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/govind-dev-vrindavan | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/govindajee-imphal | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/govindajee-imphal | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/govindajee-imphal | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/govindajee-imphal | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/govindajee-imphal | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/govindajee-imphal | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/govindaraja-chidambaram | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govindaraja-chidambaram | `period` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govindaraja-chidambaram | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/govindaraja-chidambaram | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/govindaraja-chidambaram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/govindaraja-chidambaram | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/govindaraja-chidambaram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/govindaraja-chidambaram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/grishneshwar-ellora | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/guruvayur-krishna | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/halebidu-hoysaleswara | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/halebidu-hoysaleswara | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/halebidu-hoysaleswara | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/halebidu-hoysaleswara | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/halebidu-hoysaleswara | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/halebidu-hoysaleswara | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `tradition` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/hanuman-garhi-ayodhya | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `style` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/hanuman-garhi-ayodhya | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `name` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/harasaba-vimochana-thirukkandiyur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/harsiddhi-ujjain | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/harsiddhi-ujjain | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `name` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/hayagriva-madhava-hajo | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/hayagriva-madhava-hajo | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/hayagriva-madhava-hajo | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hazara-rama-hampi | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `style` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/hemakuta-hampi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/hidimba-devi-manali | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/hidimba-devi-manali | `location.city` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/hidimba-devi-manali | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/hidimba-devi-manali | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hidimba-devi-manali | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/hidimba-devi-manali | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/hidimba-devi-manali | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/horanadu-annapoorneshwari | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/horanadu-annapoorneshwari | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/idaichuranathar-thiruvadisoolam | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idaichuranathar-thiruvadisoolam | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/idaichuranathar-thiruvadisoolam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/idaichuranathar-thiruvadisoolam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/idaichuranathar-thiruvadisoolam | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `summary` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/idaiyattrunathar-tiruvidaiyaru | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `location.city` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `sections.history` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/idumbavaneswarar-idumbavanam | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `name` | low target-script ratio 5% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `period` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `summary` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/imayavarappan-thiruchenkundrur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `name` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `summary` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `sections.festivals` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/jagadeeshwara-thiruneeragam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jagadeeswarar-tiruppereyil | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeswarar-tiruppereyil | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagadeeswarar-tiruppereyil | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/jagadeeswarar-tiruppereyil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/jagadeeswarar-tiruppereyil | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/jagadeeswarar-tiruppereyil | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `name` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jaganmohini-kesava-ryali | `tradition` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jaganmohini-kesava-ryali | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jaganmohini-kesava-ryali | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagannath-puri | `deity` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `visit.photography` | much shorter than English (21% of source length — possible truncation) |
+| `zh` | temples/jagannath-puri | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/jagannath-ranchi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannatha-nathankoil | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jagannatha-nathankoil | `period` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagannatha-nathankoil | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jagannatha-nathankoil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jagannatha-nathankoil | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/jagannatha-nathankoil | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `name` | low target-script ratio 5% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `period` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `summary` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/jagathrakshaka-thirukkoodalur | `visit.gettingThere` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jageshwar-dham | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jageshwar-dham | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jageshwar-dham | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jageshwar-dham | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jageshwar-dham | `visit.timings` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/jageshwar-dham | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `style` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jakhu-hanuman-shimla | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/jakhu-hanuman-shimla | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jalanatheeswarar-thakkolam | `deity` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jalanatheeswarar-thakkolam | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/jalanatheeswarar-thakkolam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/jalanatheeswarar-thakkolam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jalanatheeswarar-thakkolam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `tradition` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jalpesh-jalpaiguri | `style` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jalpesh-jalpaiguri | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jambukeswarar | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jambukeswarar | `summary` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/jambukeswarar | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jhalrapatan-sun-temple | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jhalrapatan-sun-temple | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/jhalrapatan-sun-temple | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jhalrapatan-sun-temple | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jogulamba-alampur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/jogulamba-alampur | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jwala-narasimha-ahobilam | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jwala-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `style` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/jwala-narasimha-ahobilam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `deity` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/jwalamukhi-kangra | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `style` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `summary` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/jwalamukhi-kangra | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `name` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `tradition` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kaaroneswarar-kumbakonam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-kanchipuram | `deity` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kachabeswarar-kanchipuram | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-kanchipuram | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-kanchipuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-kanchipuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-kanchipuram | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-kanchipuram | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kachabeswarar-thirukachur | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kachabeswarar-thirukachur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `summary` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kadaimudinathar-tirukkadaimudi | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kadambavaneswarar-kulithalai | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kadiri-narasimha | `dynasty` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kadiri-narasimha | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `sections.festivals` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kadiri-narasimha | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kadiri-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kaduthuruthy-thaliyil-mahadeva | `visit.gettingThere` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaichineswarar-kachanam | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaichineswarar-kachanam | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaichineswarar-kachanam | `summary` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaichineswarar-kachanam | `location.city` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaichineswarar-kachanam | `sections.architecture` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaichineswarar-kachanam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kaichineswarar-kachanam | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kaichineswarar-kachanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kaichineswarar-kachanam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kaichineswarar-kachanam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kaila-devi-karauli | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaila-devi-karauli | `dynasty` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaila-devi-karauli | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kaila-devi-karauli | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kaila-devi-karauli | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kaila-devi-karauli | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kaila-devi-karauli | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kaila-devi-karauli | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-cheranmahadevi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kanchipuram | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kargudi | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-kodaganallur | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `summary` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-kodaganallur | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-kodaganallur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `name` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-mount-kailash | `deity` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-mount-kailash | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-murappanadu | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-rajapathy | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-senthapoomangalam | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-senthapoomangalam | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-senthapoomangalam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-senthapoomangalam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-senthapoomangalam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-senthapoomangalam | `visit.gettingThere` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-srivaikuntam | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-srivaikuntam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `summary` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-thenthiruperai | `location.city` | low target-script ratio 0% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kailasanathar-thenthiruperai | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kailasanathar-thenthiruperai | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kaisinavendan-thirupulingudi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `deity` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kal-bhairav-ujjain | `tradition` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `style` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kal-bhairav-ujjain | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `period` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `dynasty` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `summary` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kalaiyarnathar-kalaiyarkoil | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `period` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalamegha-thirumogur | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kalamegha-thirumogur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `dynasty` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalaram-nashik | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kalaram-nashik | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `tradition` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kalarmulainathar-tirukkalar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `period` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kaleshwara-mukteswara-kaleshwaram | `visit.gettingThere` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalighat-kolkata | `tradition` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalighat-kolkata | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kalighat-kolkata | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalighat-kolkata | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalighat-kolkata | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalighat-kolkata | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalighat-kolkata | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kallazhagar-alagarkoil | `period` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kallazhagar-alagarkoil | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kallazhagar-alagarkoil | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalpeshwar | `tradition` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalpeshwar | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalpeshwar | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalpeshwar | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kalpeshwar | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kalpeshwar | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalpeshwar | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kalvar-thirukkarvanam | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalvar-thirukkarvanam | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalvar-thirukkarvanam | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalvar-thirukkarvanam | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalvar-thirukkarvanam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalvar-thirukkarvanam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kalvar-thirukkarvanam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kalvar-thirukkarvanam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tirunallur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kalyanasundareswarar-tiruvelvikudi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `period` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kamakhya-guwahati | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kamakhya-guwahati | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `period` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `summary` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kamalanatha-thiruvanvandoor | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kampahareswarar-thirubuvanam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanaka-durga-vijayawada | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kanaka-durga-vijayawada | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `style` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kanaka-mahalakshmi-visakhapatnam | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `deity` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanchi-kamakshi | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kanchi-kamakshi | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `tradition` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `sections.architecture` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kandariya-mahadeva-khajuraho | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanipakam-vinayaka | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanipakam-vinayaka | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `style` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `sections.festivals` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanipakam-vinayaka | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kanipakam-vinayaka | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kanjanur-agneeswarar | `deity` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanjanur-agneeswarar | `tradition` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanjanur-agneeswarar | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kanjanur-agneeswarar | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kanjanur-agneeswarar | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/kanjanur-agneeswarar | `visit.gettingThere` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kankalitala-birbhum | `deity` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kankalitala-birbhum | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `location.city` | low target-script ratio 4% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kankalitala-birbhum | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kankalitala-birbhum | `visit.gettingThere` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `sections.festivals` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kannayiramudayar-thirukaravasal | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `summary` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `location.city` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `sections.history` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `sections.architecture` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kannayiranathar-tirukkannarkoil | `visit.gettingThere` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kanyakumari-bhagavathy | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `sections.architecture` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/kanyakumari-bhagavathy | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kapaleeshwarar-mylapore | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karai-tirunatheswarar-kanchipuram | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karanja-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/karaveeranathar-karaiyur | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karaveeranathar-karaiyur | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karaveeranathar-karaiyur | `sections.history` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karaveeranathar-karaiyur | `sections.architecture` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karaveeranathar-karaiyur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karaveeranathar-karaiyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/karaveeranathar-karaiyur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/karaveeranathar-karaiyur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karkadeswarar-tirunthudevankudi | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `deity` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `period` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/karni-mata-deshnoke | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/karpaganathar-tiruvalanchuzhi | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karpageswarar-kadikkulam | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karpageswarar-kadikkulam | `summary` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karpageswarar-kadikkulam | `location.city` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karpageswarar-kadikkulam | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/karpageswarar-kadikkulam | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/karpageswarar-kadikkulam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/karpageswarar-kadikkulam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/karpageswarar-kadikkulam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/karpageswarar-kadikkulam | `visit.gettingThere` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karumbeswarar-kovilvenni | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karumbeswarar-kovilvenni | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karumbeswarar-kovilvenni | `tradition` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karumbeswarar-kovilvenni | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/karumbeswarar-kovilvenni | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karumbeswarar-kovilvenni | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/karumbeswarar-kovilvenni | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/karumbeswarar-kovilvenni | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/karumbeswarar-kovilvenni | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karunakara-thirukkaragam | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karunakara-thirukkaragam | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/karunakara-thirukkaragam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/karunakara-thirukkaragam | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/karunakara-thirukkaragam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/karunakara-thirukkaragam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/karunakara-thirukkaragam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/karunakara-thirukkaragam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kashi-vishwanath-varanasi | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kashi-vishwanath-varanasi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kashi-vishwanath-varanasi | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kashi-vishwanath-varanasi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kashi-vishwanath-varanasi | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kashi-vishwanath-varanasi | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/katarmal-sun-temple | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kateel-durgaparameshwari | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `deity` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kathra-sundareswarar-kanjanagaram | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kayarohanaswamy-nagapattinam | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `dynasty` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `visit.dressCode` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kedarnath | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kediliyappar-keezhvelur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `dynasty` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kediliyappar-keezhvelur | `style` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kediliyappar-keezhvelur | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kediliyappar-keezhvelur | `visit.gettingThere` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/keezhaperumpallam-naganathaswamy | `visit.gettingThere` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ketheeswarar-mannar | `name` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ketheeswarar-mannar | `period` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ketheeswarar-mannar | `dynasty` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ketheeswarar-mannar | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ketkawale-balaji-pune | `dynasty` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ketkawale-balaji-pune | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ketkawale-balaji-pune | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ketkawale-balaji-pune | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ketkawale-balaji-pune | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ketkawale-balaji-pune | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `style` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/khajrana-ganesh-indore | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `visit.dressCode` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/khandoba-jejuri | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kheer-bhawani | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kheer-bhawani | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `style` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kodandarama-hampi | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `name` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kodungallur-bhagavathy | `deity` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kodungallur-bhagavathy | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `dynasty` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kodungallur-bhagavathy | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `name` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kodunkundreesar-piranmalai | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kodunkundreesar-piranmalai | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `dynasty` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kodunkundreesar-piranmalai | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kodunkundreesar-piranmalai | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `dynasty` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `location.city` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kokileswarar-tirukkozhambam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `deity` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `period` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `summary` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kolavilli-raman-thiruvelliyangudi | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kollur-mookambika | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `tradition` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `visit.dressCode` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/konark-sun-temple | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kondagattu-anjaneya | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kondagattu-anjaneya | `visit.gettingThere` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koneswarar-tirukkudavayil | `sections.festivals` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koneswarar-tirukkudavayil | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/koneswarar-tirukkudavayil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/koneswarar-tirukkudavayil | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/koneswarar-tirukkudavayil | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koneswarar-trincomalee | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koneswarar-trincomalee | `period` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koneswarar-trincomalee | `dynasty` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/koneswarar-trincomalee | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/koodal-azhagar-madurai | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/koodal-azhagar-madurai | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/koodal-azhagar-madurai | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/koodal-azhagar-madurai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/koodal-azhagar-madurai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/koodal-azhagar-madurai | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `dynasty` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `visit.dressCode` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `visit.photography` | much shorter than English (20% of source length — possible truncation) |
+| `zh` | temples/koodalmanikyam-irinjalakuda | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `dynasty` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kota-gullu-ghanpur | `location.city` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kota-gullu-ghanpur | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kota-gullu-ghanpur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koteeswarar-tirukkodikka | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkodikka | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `deity` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/koteeswarar-tirukkottaiyur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kothandaramar-rameswaram | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kothandaramar-rameswaram | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kothandaramar-rameswaram | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kothandaramar-rameswaram | `sections.legends` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kothandaramar-rameswaram | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kothandaramar-rameswaram | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kothandaramar-rameswaram | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kothaparameswarar-kunnathur | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kothaparameswarar-kunnathur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kozhundeesar-tirukkottur | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kozhundeesar-tirukkottur | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kozhundeesar-tirukkottur | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kozhundeesar-tirukkottur | `location.city` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kozhundeesar-tirukkottur | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kozhundeesar-tirukkottur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kozhundeesar-tirukkottur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kozhundeesar-tirukkottur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kozhundeesar-tirukkottur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kozhundeesar-tirukkottur | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kripapureeswarar-tiruvennainallur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `name` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kripasamudra-thirusirupuliyur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/krishna-hampi | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `name` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `dynasty` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/krishna-janmabhoomi-mathura | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/krupakupareswarar-komal | `name` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/krupakupareswarar-komal | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/krupakupareswarar-komal | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/krupakupareswarar-komal | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/krupakupareswarar-komal | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/krupakupareswarar-komal | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ksheerarama-palakollu | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `sections.architecture` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `visit.dressCode` | much shorter than English (20% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ksheerarama-palakollu | `visit.gettingThere` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `name` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `summary` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `sections.history` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kudamadu-koothan-arimeya-vinnagaram | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudupu-ananthapadmanabha | `tradition` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kudupu-ananthapadmanabha | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `style` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kudupu-ananthapadmanabha | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `tradition` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kukke-subramanya | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kukke-subramanya | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `tradition` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kulathupuzha-sastha | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kulathupuzha-sastha | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `deity` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kumara-brahma-alampur | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kumara-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `name` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kumararama-samalkota | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `sections.architecture` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kumararama-samalkota | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kundalakarneswarar-tirukkurakkukka | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kundalakarneswarar-tirukkurakkukka | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/kundalakarneswarar-tirukkurakkukka | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kundalakarneswarar-tirukkurakkukka | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kundalakarneswarar-tirukkurakkukka | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kuravpur-dattatreya | `deity` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kuravpur-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kuravpur-dattatreya | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kuravpur-dattatreya | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kuravpur-dattatreya | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/kuravpur-dattatreya | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kuravpur-dattatreya | `visit.timings` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/kuravpur-dattatreya | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kutralanathar-courtallam | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kutralanathar-courtallam | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/kutralanathar-courtallam | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `location.city` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/kutramporuthanathar-tirukkaruppariyalur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `style` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/lad-khan-aihole | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `tradition` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lakshmana-khajuraho | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `period` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `summary` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `sections.history` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/lakshmana-perumal-thirumoozhikkulam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `location.city` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/lakshmi-narasimha-thiruvali | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/lakshminarayan-birla-delhi | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/laxman-temple-sirpur | `dynasty` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/laxman-temple-sirpur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/laxman-temple-sirpur | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/laxman-temple-sirpur | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/laxman-temple-sirpur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/laxman-temple-sirpur | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/laxman-temple-sirpur | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/lepakshi-veerabhadra | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `dynasty` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `location.city` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/lingaraja-bhubaneswar | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/loganatha-thirukkannangudi | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/loganatha-thirukkannangudi | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/loganatha-thirukkannangudi | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/loganatha-thirukkannangudi | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/loganatha-thirukkannangudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/loganatha-thirukkannangudi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/loganatha-thirukkannangudi | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `tradition` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ma-tara-tarapith | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `style` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ma-tara-tarapith | `visit.gettingThere` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/maagaraleeswarar-tirumagaral | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madan-mohan-bishnupur | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/madan-mohan-bishnupur | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/madhaveswari-prayag | `name` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhaveswari-prayag | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/madhaveswari-prayag | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/madhaveswari-prayag | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/madhaveswari-prayag | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/madhaveswari-prayag | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/madhuvaneswarar-nannilam | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhuvaneswarar-nannilam | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhuvaneswarar-nannilam | `tradition` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhuvaneswarar-nannilam | `period` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhuvaneswarar-nannilam | `dynasty` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhuvaneswarar-nannilam | `style` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhuvaneswarar-nannilam | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/madhuvaneswarar-nannilam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/madhuvaneswarar-nannilam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/madhuvaneswarar-nannilam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/madhuvaneswarar-nannilam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/madhuvaneswarar-nannilam | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/madhyamaheshwar | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhyamaheshwar | `tradition` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/madhyamaheshwar | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/madhyamaheshwar | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/madhyamaheshwar | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/madhyamaheshwar | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/madhyamaheshwar | `visit.dressCode` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/madhyamaheshwar | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/magudeswarar-kodumudi | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/magudeswarar-kodumudi | `dynasty` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/magudeswarar-kodumudi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/magudeswarar-kodumudi | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/magudeswarar-kodumudi | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/magudeswarar-kodumudi | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/magudeswarar-kodumudi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/magudeswarar-kodumudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `period` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahabhairav-tezpur | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `summary` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `sections.history` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `sections.legends` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `sections.festivals` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `sections.experience` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mahabodhi-bodhgaya | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `location.city` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahadeva-tambdi-surla | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahadeva-tambdi-surla | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahaganapati-ranjangaon | `deity` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahaganapati-ranjangaon | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `location.city` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahaganapati-ranjangaon | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahaganapati-ranjangaon | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mahakaleshwar-ujjain | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahakaleshwar-ujjain | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahakaleshwar-ujjain | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/mahakaleshwar-ujjain | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahakaleshwar-ujjain | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahakaleswarar-irumbai | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahakaleswarar-irumbai | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `tradition` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahakali-pavagadh | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahakali-pavagadh | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahakuta-temples | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `dynasty` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-doddagaddavalli | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-kolhapur | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-kolhapur | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-kolhapur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-mumbai | `tradition` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshmi-mumbai | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahalakshmi-mumbai | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mahalakshminathar-tirunindriyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahalasa-mardol | `name` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalasa-mardol | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahalasa-mardol | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahalasa-mardol | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahalasa-mardol | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-thavasimedai | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `tradition` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahalingeswarar-tiruvidaimarudur | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mahamaya-ratanpur | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mahamaya-ratanpur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mahamaya-ratanpur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahamaya-ratanpur | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahur-dattatreya | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahur-dattatreya | `dynasty` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahur-dattatreya | `style` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `sections.festivals` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mahur-dattatreya | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/mahur-dattatreya | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/maihar-sharda | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makalanathar-ambar | `location.city` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makalanathar-ambar | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/makalanathar-ambar | `visit.gettingThere` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `name` | low target-script ratio 5% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `location.city` | low target-script ratio 0% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `sections.history` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/makaranedunkuzhaikkathar-thenthiruperai | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `visit.dressCode` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/malinithan-arunachal | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/malola-narasimha-ahobilam | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `name` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/malyavanta-raghunatha-hampi | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manakula-vinayagar-puducherry | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manakula-vinayagar-puducherry | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `style` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/manakula-vinayagar-puducherry | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/manathunainathar-valivalam | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manathunainathar-valivalam | `sections.architecture` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manathunainathar-valivalam | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/manathunainathar-valivalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/manathunainathar-valivalam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/manathunainathar-valivalam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mandirapureeswarar-kovilur | `sections.history` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mandirapureeswarar-kovilur | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mandirapureeswarar-kovilur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `style` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mangala-gauri-gaya | `visit.gettingThere` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mangaladevi-mangalore | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `dynasty` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalagiri-narasimha | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mangalagiri-narasimha | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mangalanathar-sirukudi | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalanathar-sirukudi | `tradition` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalanathar-sirukudi | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mangalanathar-sirukudi | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mangalanathar-sirukudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mangalanathar-sirukudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mangalanathar-sirukudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mangalanathar-sirukudi | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mangalapureeswarar-tiruchopuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `sections.festivals` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mangalyeswarar-edayathumangalam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mangueshi-goa | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mangueshi-goa | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mangueshi-goa | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mangueshi-goa | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/manikandeswarar-tirumalpur | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manikandeswarar-tirumalpur | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manikandeswarar-tirumalpur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/manikandeswarar-tirumalpur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/manikandeswarar-tirumalpur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/manikandeswarar-tirumalpur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/manikandeswarar-tirumalpur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/manikandeswarar-tirumalpur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/manikkavannar-tirumarugal | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manikkavannar-tirumarugal | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/manikkavannar-tirumarugal | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/manikkavannar-tirumarugal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/manikkavannar-tirumarugal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/manikkavannar-tirumarugal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mannarasala-nagaraja | `deity` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mannarasala-nagaraja | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/mannarasala-nagaraja | `visit.gettingThere` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mansa-devi-chandigarh | `deity` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-chandigarh | `tradition` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mansa-devi-chandigarh | `dynasty` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mansa-devi-chandigarh | `style` | much shorter than English (21% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-chandigarh | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-chandigarh | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-chandigarh | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-chandigarh | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-haridwar | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-haridwar | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-haridwar | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-haridwar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-haridwar | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mansa-devi-panchkula | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `dynasty` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/martand-sun-temple | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/martand-sun-temple | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `period` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/marundeeswarar-thiruvanmiyur | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-tiruvaduthurai | `visit.gettingThere` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `summary` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `location.city` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/masilamaniswarar-vadatirumullaivoyil | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mathimutheeswarar-sedalur | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mathimutheeswarar-sedalur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mathimutheeswarar-sedalur | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mathimutheeswarar-sedalur | `location.city` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mathimutheeswarar-sedalur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mathimutheeswarar-sedalur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mathimutheeswarar-sedalur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mathimutheeswarar-sedalur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mathimutheeswarar-sedalur | `visit.gettingThere` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `summary` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/matruraivaradeeswarar-tiruppachilacchiramam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mattapalli-narasimha | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mattapalli-narasimha | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mattapalli-narasimha | `visit.gettingThere` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayappiran-thiruppuliyur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayappiran-thiruppuliyur | `period` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayappiran-thiruppuliyur | `summary` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayappiran-thiruppuliyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mayappiran-thiruppuliyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mayappiran-thiruppuliyur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mayuranathar-mayiladuthurai | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayureshwar-morgaon | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `style` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `location.city` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mayureshwar-morgaon | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mayureshwar-morgaon | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/meenakshi-madurai | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `tradition` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `dynasty` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `style` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/meghanathaswamy-tirumeeyachur | `visit.gettingThere` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/melukote-cheluvanarayana | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/melukote-cheluvanarayana | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/melukote-cheluvanarayana | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/melukote-cheluvanarayana | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/metraleeswarar-kanchipuram | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/metraleeswarar-kanchipuram | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/metraleeswarar-kanchipuram | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/modhera-sun-temple | `dynasty` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/modhera-sun-temple | `style` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/modhera-sun-temple | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/modhera-sun-temple | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/modhera-sun-temple | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/modhera-sun-temple | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/modhera-sun-temple | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mookambika-kollur | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mookambika-kollur | `visit.gettingThere` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `name` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `dynasty` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `style` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/moti-dungri-ganesh-jaipur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `location.city` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mukkonanatheswarar-mukkudal | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `deity` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `style` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `location.city` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mukteshwar-bhubaneswar | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `period` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/mukunda-nayaka-thiruvelukkai | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `summary` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-then-tirumullaivayil | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `location.city` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mullaivananathar-tirukkarukavur | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `dynasty` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mumba-devi-mumbai | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/mundeeswarar-tirumundeeswaram | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `name` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/mundeshwari-bihar | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/mundeshwari-bihar | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/murudeshwar-shiva | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/naduthariyappar-kandrapur | `name` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/naduthariyappar-kandrapur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/naduthariyappar-kandrapur | `sections.history` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/naduthariyappar-kandrapur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/naduthariyappar-kandrapur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/naduthariyappar-kandrapur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/naduthariyappar-kandrapur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/naduthariyappar-kandrapur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `deity` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/naga-vasuki-prayagraj | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `period` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `style` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nagaraja-nagercoil | `visit.photography` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `name` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nagchandreshwar-ujjain | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `style` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nagchandreshwar-ujjain | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nagchandreshwar-ujjain | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `name` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nagesh-bandora | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/nagesh-bandora | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `name` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nageshwar-dwarka | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/nageshwar-dwarka | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nageswaraswamy-kumbakonam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `style` | much shorter than English (20% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nagoba-keslapur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/naina-devi-bilaspur | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/naina-devi-bilaspur | `period` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/naina-devi-bilaspur | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/naina-devi-bilaspur | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/naina-devi-bilaspur | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/naina-devi-bilaspur | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/naina-devi-bilaspur | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/naina-devi-himachal | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/naina-devi-himachal | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/naina-devi-himachal | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/naina-devi-himachal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/naina-devi-himachal | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/namakkal-anjaneyar | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/namakkal-narasimha | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/namakkal-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nambi-thirukkurungudi | `deity` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nambi-thirukkurungudi | `summary` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nambi-thirukkurungudi | `sections.festivals` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nambi-thirukkurungudi | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nambi-thirukkurungudi | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nambi-thirukkurungudi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nambi-thirukkurungudi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/nambi-thirukkurungudi | `visit.gettingThere` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nanjangud-srikanteshwara | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nanjangud-srikanteshwara | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/nanjangud-srikanteshwara | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nanmathiya-thalaichangadu | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nanmathiya-thalaichangadu | `deity` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nanmathiya-thalaichangadu | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nanmathiya-thalaichangadu | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nanmathiya-thalaichangadu | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/nanmathiya-thalaichangadu | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nanmathiya-thalaichangadu | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/nanmathiya-thalaichangadu | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narasimha-ahobilam | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narasimha-ahobilam | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/narasimha-ahobilam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narasobawadi-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narasobawadi-dattatreya | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/narasobawadi-dattatreya | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/narayana-perumal-manimadam | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narayana-perumal-manimadam | `summary` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narayana-perumal-manimadam | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/narayana-perumal-manimadam | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/narayana-perumal-manimadam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/narayana-perumal-manimadam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/narayana-perumal-manimadam | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `name` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `style` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/narayanavanam-kalyana-venkateswara | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `summary` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/narthanavallabeswarar-koodalaiyathur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nataraja-chidambaram | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nataraja-chidambaram | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nataraja-chidambaram | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nataraja-chidambaram | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/nataraja-chidambaram | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/natrunaiyappar-ponsei | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/natrunaiyappar-ponsei | `deity` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/natrunaiyappar-ponsei | `location.city` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/natrunaiyappar-ponsei | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/natrunaiyappar-ponsei | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/natrunaiyappar-ponsei | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/natrunaiyappar-ponsei | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/natrunaiyappar-ponsei | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/navagraha-guwahati | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/navamohana-krishna-gokul | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/navamohana-krishna-gokul | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/navamohana-krishna-gokul | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/navamohana-krishna-gokul | `summary` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/navamohana-krishna-gokul | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/navamohana-krishna-gokul | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/navamohana-krishna-gokul | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/navamukunda-thirunavaya | `period` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/navamukunda-thirunavaya | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `summary` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/navamukunda-thirunavaya | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/navamukunda-thirunavaya | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `style` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neelachalanathar-indraneelaparuppatham | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-erukkattampuliyur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `name` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `location.city` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tirumannippadikkarai | `visit.gettingThere` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `sections.history` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neelakandeswarar-tiruneelakudi | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelamega-devprayag | `period` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelamega-devprayag | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `summary` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelamega-devprayag | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/neelamega-devprayag | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelamega-thanjavur | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/neelamega-thanjavur | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `location.city` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/neelivaneswarar-tiruppainjeeli | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neelkanth-mahadev | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/neelkanth-mahadev | `location.city` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neelkanth-mahadev | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/neelkanth-mahadev | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/neelkanth-mahadev | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neelkanth-mahadev | `visit.dressCode` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neelkanth-mahadev | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neenerinathar-thandalaicheri | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `location.city` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neenerinathar-thandalaicheri | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `sections.festivals` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neenerinathar-thandalaicheri | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neenerinathar-thandalaicheri | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neervannar-thiruneermalai | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neervannar-thiruneermalai | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neervannar-thiruneermalai | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/neervannar-thiruneermalai | `visit.gettingThere` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nellaiappar-tirunelveli | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nellaiappar-tirunelveli | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/nellaiappar-tirunelveli | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nellivananathar-tirunellikka | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/nellivananathar-tirunellikka | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `deity` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/neyyadiappar-thillaisthanam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `name` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `summary` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `sections.festivals` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/nilathingal-thundathan-kanchipuram | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ninra-narayana-thiruthangal | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ninra-narayana-thiruthangal | `period` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ninra-narayana-thiruthangal | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ninra-narayana-thiruthangal | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ninra-narayana-thiruthangal | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ninra-narayana-thiruthangal | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ninra-narayana-thiruthangal | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `name` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `deity` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `period` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/nithyakalyana-thiruvidanthai | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nithyasundareswarar-tirunedungalam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `sections.festivals` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/nrusinghanath | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/nrusinghanath | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/odhanavaneswarar-thiruchotruthurai | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/omkareshwar-mandhata | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/onakantheeswarar-kanchipuram | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/oondreeswarar-tiruvenpakkam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `period` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `summary` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `sections.history` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/oppiliappan-thiruvinnagar | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `deity` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/orchha-ram-raja | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/osian-sachiya-mata | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `summary` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/paalugandhaeswarar-tiruaappadi | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `location.city` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `sections.history` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/paathaleswarar-haridwaramangalam | `visit.gettingThere` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/padaleeswarar-tiruppathiripuliyur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `sections.legends` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/padanjalinathar-tirukkanattumullur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/padikkasu-alagaputhur | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padikkasu-alagaputhur | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padikkasu-alagaputhur | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padikkasu-alagaputhur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/padikkasu-alagaputhur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/padikkasu-alagaputhur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/padikkasu-alagaputhur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/padikkasu-alagaputhur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/padma-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `name` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `deity` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `visit.photography` | much shorter than English (21% of source length — possible truncation) |
+| `zh` | temples/padmanabhaswamy-thiruvananthapuram | `visit.gettingThere` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/padmavathi-tiruchanur | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padmavathi-tiruchanur | `tradition` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padmavathi-tiruchanur | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/padmavathi-tiruchanur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/padmavathi-tiruchanur | `sections.festivals` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/padmavathi-tiruchanur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/padmavathi-tiruchanur | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/padmavathi-tiruchanur | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/palaivananathar-papanasam | `deity` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/palaivananathar-papanasam | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/palaivananathar-papanasam | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/palaivananathar-papanasam | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/palaivananathar-papanasam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/palaivananathar-papanasam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/palaivananathar-papanasam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/palani-murugan | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `dynasty` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/palani-murugan | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/palani-murugan | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pallavaneswarar-tiruppallavaneecharam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/palvannanathar-tirukazhippalai | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pampureswarar-tirupampuram | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pampureswarar-tirupampuram | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pampureswarar-tirupampuram | `tradition` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pampureswarar-tirupampuram | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pampureswarar-tirupampuram | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pampureswarar-tirupampuram | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pampureswarar-tirupampuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pampureswarar-tirupampuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/pampureswarar-tirupampuram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panankatteeswarar-panankattur | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panankatteeswarar-panankattur | `summary` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panankatteeswarar-panankattur | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-panankattur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `name` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `sections.festivals` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/panankatteeswarar-tiruppanangadu | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `name` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `deity` | much shorter than English (12% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `tradition` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `location.city` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/panchamukhi-anjaneya-mantralayam | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panchavarneswarar-uraiyur | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/panchavarneswarar-uraiyur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `visit.timings` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/panchavarneswarar-uraiyur | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `period` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/pandavadoothar-thiruppadagam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vithoba | `visit.photography` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pandharpur-vitthal | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pandharpur-vitthal | `tradition` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pandharpur-vitthal | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `style` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pandharpur-vitthal | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/papanasanathar-papanasam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `deity` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/papanatha-pattadakal | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/paramapurusha-thiruppiridi | `period` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paramapurusha-thiruppiridi | `dynasty` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paramapurusha-thiruppiridi | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/paramapurusha-thiruppiridi | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/paramapurusha-thiruppiridi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/paramapurusha-thiruppiridi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/paramapurusha-thiruppiridi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/paramapurusha-thiruppiridi | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/paridhiyappar-parithiyappar | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paridhiyappar-parithiyappar | `summary` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paridhiyappar-parithiyappar | `location.city` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paridhiyappar-parithiyappar | `sections.history` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/paridhiyappar-parithiyappar | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/paridhiyappar-parithiyappar | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/paridhiyappar-parithiyappar | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/paridhiyappar-parithiyappar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/paridhiyappar-parithiyappar | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/paridhiyappar-parithiyappar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/parimala-ranganatha-tiruindalur | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/parimala-ranganatha-tiruindalur | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/parimala-ranganatha-tiruindalur | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/parimala-ranganatha-tiruindalur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/parimala-ranganatha-tiruindalur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/parimala-ranganatha-tiruindalur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `period` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/parthasarathy-aranmula | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `sections.architecture` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-aranmula | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-thiruvallikeni | `period` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/parthasarathy-thiruvallikeni | `location.city` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/parthasarathy-thiruvallikeni | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-thiruvallikeni | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-thiruvallikeni | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/parthasarathy-thiruvallikeni | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/parvatheeswarar-karaikal | `name` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/parvatheeswarar-karaikal | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/parvatheeswarar-karaikal | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/parvatheeswarar-karaikal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/parvatheeswarar-karaikal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/parvatheeswarar-karaikal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/parvatheeswarar-karaikal | `visit.gettingThere` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-avur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-avur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-avur | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-avur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-avur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-avur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-avur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-avur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-karur | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-karur | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-karur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-karur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-karur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-karur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `location.city` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `sections.history` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tirukkondeeswaram | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pasupatheeswarar-tiruvetkalam | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `name` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pasupatinathar-tirupanthanainallur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/patan-devi-patna | `period` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/patan-devi-patna | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/patan-devi-patna | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/patan-devi-patna | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/patan-devi-patna | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/patan-devi-patna | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/patan-devi-patna | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pathanjali-vilamal | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pathanjali-vilamal | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pathanjali-vilamal | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pathanjali-vilamal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pathanjali-vilamal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/pathanjali-vilamal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pathanjali-vilamal | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pattadakal-virupaksha | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pattadakal-virupaksha | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/pavalavannar-kanchipuram | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pavalavannar-kanchipuram | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pavalavannar-kanchipuram | `summary` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pavalavannar-kanchipuram | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pavalavannar-kanchipuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pavalavannar-kanchipuram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/pavalavannar-kanchipuram | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/pavana-narasimha-ahobilam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `visit.dressCode` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/payammal-shatrughna | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `name` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `dynasty` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pazhampathinathar-tiruppunavasal | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pazhamudircholai-murugan | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pazhamudircholai-murugan | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/pazhamudircholai-murugan | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pazhamudircholai-murugan | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pazhamudircholai-murugan | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pazhamudircholai-murugan | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pazhamudircholai-murugan | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/perarulalan-semponsei | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/perarulalan-semponsei | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/perarulalan-semponsei | `summary` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/perarulalan-semponsei | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/perarulalan-semponsei | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/perarulalan-semponsei | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/perarulalan-semponsei | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/perarulalan-semponsei | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pillalamarri-erakeswara | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `deity` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pillayarpatti-karpaga-vinayagar | `visit.gettingThere` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/pithapuram-dattatreya | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `deity` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `dynasty` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `sections.architecture` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/pithapuram-dattatreya | `sections.festivals` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pithapuram-dattatreya | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ponvaithanathar-tiruchittremam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/poovananathar-tirupuvanam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/poovananathar-tirupuvanam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pranavanatheswarar-tirumangalakkudi | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/prasanna-venkatesa-perumal-tiruparkadal | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `period` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `summary` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/pundarikaksha-thiruvellarai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/punniyakodiyappar-tiruvidaivasal | `visit.gettingThere` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/puruhutika-pithapuram | `name` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/puruhutika-pithapuram | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/puruhutika-pithapuram | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/puruhutika-pithapuram | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/purushothama-vanpurushothamam | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/purushothama-vanpurushothamam | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/purushothama-vanpurushothamam | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/purushothama-vanpurushothamam | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/purushothama-vanpurushothamam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/purushothama-vanpurushothamam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/purushothama-vanpurushothamam | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/purushottama-uthamarkoil | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/purushottama-uthamarkoil | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/purushottama-uthamarkoil | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/purushottama-uthamarkoil | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/purushottama-uthamarkoil | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/purushottama-uthamarkoil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/purushottama-uthamarkoil | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/purushottama-uthamarkoil | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-poovanur | `deity` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pushpavananathar-poovanur | `sections.architecture` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pushpavananathar-poovanur | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-poovanur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-poovanur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-poovanur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-poovanur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pushpavananathar-thirupoonthuruthi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `visit.timings` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/radha-raman-vrindavan | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `visit.timings` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/raghunath-jammu | `visit.gettingThere` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/raghunayaka-ayodhya | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/raghunayaka-ayodhya | `period` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/raghunayaka-ayodhya | `dynasty` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/raghunayaka-ayodhya | `summary` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/raghunayaka-ayodhya | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/raghunayaka-ayodhya | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/raghunayaka-ayodhya | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/raghunayaka-ayodhya | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/raghunayaka-ayodhya | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `sections.festivals` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/rajagopalaswamy-mannargudi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `tradition` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `dynasty` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `style` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/rajarani-bhubaneswar | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/rajivlochan-rajim | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/rajrappa-chhinnamasta | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/rajrappa-chhinnamasta | `sections.history` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/rajrappa-chhinnamasta | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/rajrappa-chhinnamasta | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajrappa-chhinnamasta | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/rajrappa-chhinnamasta | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `period` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ram-mandir-ayodhya | `dynasty` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ram-mandir-ayodhya | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ram-mandir-ayodhya | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ram-tirath-amritsar | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ram-tirath-amritsar | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ram-tirath-amritsar | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ram-tirath-amritsar | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ram-tirath-amritsar | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ramanathaswamy-rameswaram | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `deity` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `summary` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `location.city` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ramanatheeswarar-ramanadeecharam | `visit.gettingThere` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ramappa-palampet | `name` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ramappa-palampet | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ramappa-palampet | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ramaswamy-kumbakonam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ramnath-goa | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ramnath-goa | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ramnath-goa | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ramnath-goa | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `name` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ramtek-rama | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ramtek-rama | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ranakpur-jain | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ranakpur-jain | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `name` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-shivanasamudra | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangam | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangam | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangam | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangam | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ranganathaswamy-srirangapatna | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ratnagiriswarar-ayyarmalai | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `summary` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `sections.architecture` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `sections.festivals` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tirunattiyathankudi | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tiruvazhkolipputhur | `deity` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ratnapureeswarar-tiruvazhkolipputhur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tiruvazhkolipputhur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tiruvazhkolipputhur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ratnapureeswarar-tiruvazhkolipputhur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/rudranath | `tradition` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/rudranath | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/rudranath | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/rudranath | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/rudranath | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/rudranath | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/rudranath | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/rudranath | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/rudranath | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/saaraparameswarar-tirucherai | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/saaraparameswarar-tirucherai | `sections.architecture` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/saaraparameswarar-tirucherai | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/saaraparameswarar-tirucherai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/saaraparameswarar-tirucherai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/saaraparameswarar-tirucherai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/saaraparameswarar-tirucherai | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `tradition` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sabarimala-ayyappa | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sabarimala-ayyappa | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `summary` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sahasralakshmeeswarar-theeyathur | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `tradition` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sakalabhuvaneswarar-tirumeeyachur | `visit.gettingThere` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakshigopal-puri | `tradition` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `dynasty` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakshigopal-puri | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/sakshigopal-puri | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sakshinatheswarar-tirupurambayam | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `dynasty` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `style` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/salasar-balaji | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/samayapuram-mariamman | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangameshwara-pattadakal | `period` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangameshwara-pattadakal | `dynasty` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangameshwara-pattadakal | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sangameshwara-pattadakal | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangameswarar-bhavani | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sangameswarar-bhavani | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `dynasty` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `location.city` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sangarunaadeswarar-thalachangadu | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sankaranarayanar-sankarankovil | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `name` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sankat-mochan-varanasi | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sankat-mochan-varanasi | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/saptakoteshwar-narve | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/saptakoteshwar-narve | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/saptakoteshwar-narve | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/saptakoteshwar-narve | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/saptakoteshwar-narve | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `sections.architecture` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/saptashrungi-vani | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/saranatha-thirucherai | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/saranatha-thirucherai | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/saranatha-thirucherai | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/saranatha-thirucherai | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/saranatha-thirucherai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/saranatha-thirucherai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/saranatha-thirucherai | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sarangapani-kumbakonam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sarangpur-kashtabhanjan | `name` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarangpur-kashtabhanjan | `deity` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/sarangpur-kashtabhanjan | `tradition` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarangpur-kashtabhanjan | `dynasty` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarangpur-kashtabhanjan | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sarangpur-kashtabhanjan | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sarangpur-kashtabhanjan | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sargunalingeswarar-karukudi | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sargunalingeswarar-karukudi | `deity` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sargunalingeswarar-karukudi | `summary` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sargunalingeswarar-karukudi | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sargunalingeswarar-karukudi | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sargunalingeswarar-karukudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sargunalingeswarar-karukudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sargunalingeswarar-karukudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sargunalingeswarar-karukudi | `visit.gettingThere` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarguneswarar-karuvili | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarguneswarar-karuvili | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarguneswarar-karuvili | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sarguneswarar-karuvili | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sarguneswarar-karuvili | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sarguneswarar-karuvili | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sarguneswarar-karuvili | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `name` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sarpapureeswarar-mannargudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/satchinathar-avalivanallur | `name` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/satchinathar-avalivanallur | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/satchinathar-avalivanallur | `tradition` | low target-script ratio 2% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/satchinathar-avalivanallur | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/satchinathar-avalivanallur | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/satchinathar-avalivanallur | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/satchinathar-avalivanallur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/satchinathar-avalivanallur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/satchinathar-avalivanallur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sathyagireeswarar-tirucheygnalur | `period` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sathyagireeswarar-tirucheygnalur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sathyagireeswarar-tirucheygnalur | `sections.festivals` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sathyagireeswarar-tirucheygnalur | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sathyagireeswarar-tirucheygnalur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sathyagireeswarar-tirucheygnalur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `period` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `style` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/sathyagirinatha-thirumeyyam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sathyavageeswarar-anbil | `name` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sathyavageeswarar-anbil | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sathyavageeswarar-anbil | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sathyavageeswarar-anbil | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sathyavageeswarar-anbil | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sathyavageeswarar-anbil | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sathyavageeswarar-anbil | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sathyavageeswarar-anbil | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `deity` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/semmeninathar-tirukkanur | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `dynasty` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/semmeninathar-tirukkanur | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `name` | low target-script ratio 4% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `dynasty` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `summary` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `sections.festivals` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/senganmal-ranganatha-thetriyambalam | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `tradition` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `period` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `style` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shamlaji | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `sections.history` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/shamlaji | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `visit.dressCode` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shani-shingnapur | `visit.gettingThere` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shankaracharya-srinagar | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shankaracharya-srinagar | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shankari-devi-trincomalee | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shankari-devi-trincomalee | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shantadurga-kavlem | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shantadurga-kavlem | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/shantadurga-kavlem | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shantadurga-kavlem | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shantadurga-kavlem | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shantadurga-kavlem | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `style` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `location.state` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sharada-peeth-kashmir | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shatrunjaya-palitana | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/shatrunjaya-palitana | `visit.gettingThere` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `deity` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sheetla-mata-gurugram | `period` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sheetla-mata-gurugram | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shirdi-sai | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shiv-khori | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/shivrinarayan | `visit.gettingThere` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shore-temple-mahabalipuram | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `visit.photography` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/shore-temple-mahabalipuram | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `name` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shrinkhala-devi-pandua | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/shrinkhala-devi-pandua | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/shrinkhala-devi-pandua | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/siddhanatheswarar-nachiyar | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-mumbai | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-mumbai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-mumbai | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-mumbai | `visit.photography` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `name` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/siddhivinayak-siddhatek | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/siddhivinayak-siddhatek | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `style` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `location.city` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/siddhivinayak-siddhatek | `sections.architecture` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/siddhivinayak-siddhatek | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/simhachalam-narasimha | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/simhachalam-narasimha | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/singeeswarar-mappedu | `dynasty` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/singeeswarar-mappedu | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/singeeswarar-mappedu | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/singeeswarar-mappedu | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/singeeswarar-mappedu | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/singeeswarar-mappedu | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sishtagurunathar-tiruthuraiyur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `name` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sitamarhi-janaki | `deity` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `style` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sitamarhi-janaki | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sitamarhi-janaki | `visit.timings` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sitamarhi-janaki | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeesar-tirthanagiri | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `deity` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `tradition` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `location.city` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sivakozhundeeswarar-sakthimutram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivalokanathar-tirupunkur | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sivalokanathar-tirupunkur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `location.city` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivalokathyagesar-tirunallur-perumanam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `sections.festivals` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tirukkandalam | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `location.city` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `sections.architecture` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sivanandeswarar-tiruppenuperundurai | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sivapuranathar-sivapuram | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivapuranathar-sivapuram | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivapuranathar-sivapuram | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sivapuranathar-sivapuram | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sivapuranathar-sivapuram | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sivapuranathar-sivapuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sivapuranathar-sivapuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sivapuranathar-sivapuram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sivayoganathar-tiruviyalur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `deity` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/somanathapura-keshava | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/somanathapura-keshava | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `style` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `location.city` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/somarama-bhimavaram | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/somarama-bhimavaram | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/someswarar-pazhayarai | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/someswarar-pazhayarai | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/someswarar-pazhayarai | `location.city` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/someswarar-pazhayarai | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/someswarar-pazhayarai | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/someswarar-pazhayarai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/someswarar-pazhayarai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/someswarar-pazhayarai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/someswarar-pazhayarai | `visit.gettingThere` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/somnath-prabhas-patan | `deity` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/somnath-prabhas-patan | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/somnath-prabhas-patan | `style` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/somnath-prabhas-patan | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/somnath-prabhas-patan | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/somnath-prabhas-patan | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/somnath-prabhas-patan | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/somnath-prabhas-patan | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/soundararaja-nagapattinam | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/soundararaja-nagapattinam | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `sections.festivals` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/soundararaja-nagapattinam | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/soundararaja-nagapattinam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `deity` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/soundareswarar-tirunaraiyur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/sowmya-narayana-thirukoshtiyur | `visit.gettingThere` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sowriraja-thirukkannapuram | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sowriraja-thirukkannapuram | `deity` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sowriraja-thirukkannapuram | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sowriraja-thirukkannapuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sowriraja-thirukkannapuram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/sowriraja-thirukkannapuram | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sreevallabha-thiruvalla | `location.city` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sreevallabha-thiruvalla | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sreevallabha-thiruvalla | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srikalahasti | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `sections.architecture` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/srikalahasti | `visit.photography` | much shorter than English (20% of source length — possible truncation) |
+| `zh` | temples/srimoorthy-salagramam | `period` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srimoorthy-salagramam | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srimoorthy-salagramam | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/srimoorthy-salagramam | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/srimoorthy-salagramam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/srimoorthy-salagramam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srinathji-nathdwara | `tradition` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srinathji-nathdwara | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/srinathji-nathdwara | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `tradition` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sringeri-sharada | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `summary` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/sringeri-sharada | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `style` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `sections.festivals` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/srinivasa-mangapuram | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srinivasan-thirukkulandhai | `deity` | low target-script ratio 27% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srinivasan-thirukkulandhai | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srinivasan-thirukkulandhai | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/srinivasan-thirukkulandhai | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/srinivasan-thirukkulandhai | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/srinivasan-thirukkulandhai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/srinivasan-thirukkulandhai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/srinivasan-thirukkulandhai | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sripuram-vellore | `tradition` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sripuram-vellore | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sripuram-vellore | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sripuram-vellore | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sripuram-vellore | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sripuram-vellore | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sripuram-vellore | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/srisailam-mallikarjuna | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srisailam-mallikarjuna | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srisailam-mallikarjuna | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/srisailam-mallikarjuna | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/srisailam-mallikarjuna | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/srisailam-mallikarjuna | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/srivaikuntanathan-srivaikuntam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/srivilliputhur-andal | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `name` | low target-script ratio 5% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `deity` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `location.city` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sthalasayana-thirukkadalmallai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/sthaneshwar-kurukshetra | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sthaneshwar-kurukshetra | `dynasty` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sthaneshwar-kurukshetra | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sthaneshwar-kurukshetra | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sthaneshwar-kurukshetra | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sthaneshwar-kurukshetra | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sthaneshwar-kurukshetra | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/suchindram-thanumalayan | `deity` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/suchindram-thanumalayan | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/suchindram-thanumalayan | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `summary` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sudarkozhundeesar-pennadam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/sundararaja-anbil | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sundararaja-anbil | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sundararaja-anbil | `period` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sundararaja-anbil | `summary` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sundararaja-anbil | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/sundararaja-anbil | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/sundararaja-anbil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/sundararaja-anbil | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/sundararaja-anbil | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/sundareswarar-tirukkalikkamur | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `deity` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/surya-pahar-goalpara | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `tradition` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/suryanar-koil | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `location.city` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/suryanar-koil | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `visit.dressCode` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/suryanar-koil | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/swamimalai-murugan | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/swarga-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-andankoil | `name` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-andankoil | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-andankoil | `sections.history` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-andankoil | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-andankoil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-andankoil | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-andankoil | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `tradition` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `period` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `location.city` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `sections.history` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/swarnapureeswarar-sembanarkoil | `visit.gettingThere` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/taraka-brahma-alampur | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `style` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/taraka-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/tarakeswar-hooghly | `dynasty` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tarakeswar-hooghly | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tarakeswar-hooghly | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tarakeswar-hooghly | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tarakeswar-hooghly | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tarakeswar-hooghly | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tarakeswar-hooghly | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `name` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/taranga-jain | `deity` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/taranga-jain | `style` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/taranga-jain | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/taranga-jain | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `tradition` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tarapith-birbhum | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `style` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `location.city` | low target-script ratio 4% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tarapith-birbhum | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tarapith-birbhum | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `name` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/tarukavaneswarar-tirupparaithurai | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `tradition` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/teli-ka-mandir-gwalior | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thaalapureeswarar-tirukolakka | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `deity` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `tradition` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thaalavaneswarar-tiruppanaiyur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `dynasty` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thamaraiyal-kelvan-parthanpalli | `visit.gettingThere` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `name` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thanthondriyappar-akkur | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `tradition` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thanthondriyappar-akkur | `period` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thanthondriyappar-akkur | `dynasty` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thanthondriyappar-akkur | `style` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thanthondriyappar-akkur | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thanthondriyappar-akkur | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thathreeswarar-siddharkadu | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thathreeswarar-siddharkadu | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thathreeswarar-siddharkadu | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thathreeswarar-siddharkadu | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thathreeswarar-siddharkadu | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thathreeswarar-siddharkadu | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thathreeswarar-siddharkadu | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thayumanavar-tiruchirappalli | `visit.gettingThere` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `name` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/theerthapureeswarar-tiruvathurai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thilakeswarar-devipattinam | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thilakeswarar-devipattinam | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `sections.experience` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thilakeswarar-devipattinam | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `tradition` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thingalur-kailasanathar | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `visit.dressCode` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thingalur-kailasanathar | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thiripuranthakeswarar-koovam | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thiripuranthakeswarar-koovam | `sections.legends` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thiripuranthakeswarar-koovam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thiripuranthakeswarar-koovam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiripuranthakeswarar-koovam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thiripuranthakeswarar-koovam | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruchendur-murugan | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thiruchendur-murugan | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thirumalai-kumaraswamy-panpozhi | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `name` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `visit.timings` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thirumeniazhagar-tirumayendirapalli | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `deity` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/thirunageswaram-naganathaswamy | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `name` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thirunallar-dharbaranyeswarar | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `dynasty` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thirunaraiyur-nambi-nachiyarkoil | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruparankundram-murugan | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruparankundram-murugan | `period` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `sections.festivals` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thiruparankundram-murugan | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruttani-murugan | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruttani-murugan | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `deity` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thiruvalangadu-vadaranyeswarar | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `name` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvalleeswarar-padi | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvalleeswarar-padi | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `visit.timings` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thiruvalleeswarar-padi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `dynasty` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `visit.timings` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/thiruvanchikulam-mahadeva | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `name` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `deity` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `dynasty` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `location.city` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `sections.festivals` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thiruvazhmarban-thiruppathisaram | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thiruvenkadu-swetaranyeswarar | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruvenkadu-swetaranyeswarar | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thiruvenkadu-swetaranyeswarar | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thiruvenkadu-swetaranyeswarar | `visit.dressCode` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/thiruvenkadu-swetaranyeswarar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/thiruvenkadu-swetaranyeswarar | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thiruvidaimarudur-mahalingaswamy | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thoovainathar-tiruvarur | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thoovainathar-tiruvarur | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thoovainathar-tiruvarur | `sections.festivals` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thoovainathar-tiruvarur | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thoovainathar-tiruvarur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/thoovainathar-tiruvarur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/thoovainathar-tiruvarur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thoovainathar-tiruvarur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thothadrinatha-vanamamalai | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thothadrinatha-vanamamalai | `deity` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thothadrinatha-vanamamalai | `period` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thothadrinatha-vanamamalai | `dynasty` | much shorter than English (21% of source length — possible truncation) |
+| `zh` | temples/thothadrinatha-vanamamalai | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thothadrinatha-vanamamalai | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thothadrinatha-vanamamalai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thothadrinatha-vanamamalai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `style` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thousand-pillar-warangal | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thousand-pillar-warangal | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `summary` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/thuyartheerthanathar-omampuliyur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/thyagaraja-thiruvarur | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/thyagaraja-thiruvarur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/tirumeniazhagar-tiruvettakkudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/tirumeninathar-tiruchuli | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/tirumuruganathaswamy-tirumuruganpoondi | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `name` | low target-script ratio 45% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/tiruppayattreeswarar-tiruppayatrur | `visit.gettingThere` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `deity` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/tiruthalinathar-tirupputtur | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/tiruvaneshwar-ranganathapuram | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/tiruvaneshwar-ranganathapuram | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tiruvaneshwar-ranganathapuram | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tiruvaneshwar-ranganathapuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/tiruvaneshwar-ranganathapuram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/tiruvaneshwar-ranganathapuram | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `dynasty` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trimbakeshwar-nashik | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/trimbakeshwar-nashik | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `style` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/trinetra-ganesh-ranthambore | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `visit.dressCode` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `visit.photography` | much shorter than English (22% of source length — possible truncation) |
+| `zh` | temples/triprayar-rama | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tripura-sundari-udaipur | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tripura-sundari-udaipur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tripura-sundari-udaipur | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/tripura-sundari-udaipur | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trivikrama-sirkazhi | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trivikrama-sirkazhi | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trivikrama-sirkazhi | `summary` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trivikrama-sirkazhi | `sections.history` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trivikrama-sirkazhi | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/trivikrama-sirkazhi | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/trivikrama-thirukkovilur | `period` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/trivikrama-thirukkovilur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/trivikrama-thirukkovilur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/trivikrama-thirukkovilur | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/trivikrama-thirukkovilur | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/trivikrama-thirukkovilur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/trivikrama-thirukkovilur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/tuljapur-bhavani | `name` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tuljapur-bhavani | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/tuljapur-bhavani | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tuljapur-bhavani | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tuljapur-bhavani | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/tuljapur-bhavani | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/tuljapur-bhavani | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/tungnath | `tradition` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/tungnath | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tungnath | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/tungnath | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/tungnath | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/tungnath | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/tungnath | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/tungnath | `visit.dressCode` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/tungnath | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ucchi-pillayar-rockfort-trichy | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uchinathar-sivapuri | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uchinathar-sivapuri | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/uchinathar-sivapuri | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/uchinathar-sivapuri | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uchinathar-sivapuri | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/uchinathar-sivapuri | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/uchinathar-sivapuri | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/uchinathar-tirukkarkudi | `dynasty` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uchinathar-tirukkarkudi | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/uchinathar-tirukkarkudi | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/uchinathar-tirukkarkudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uchinathar-tirukkarkudi | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uchinathar-tirukkarkudi | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/uchinathar-tirukkarkudi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `location.city` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `sections.architecture` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/uchiravaneswarar-tiruvilanagar | `visit.gettingThere` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `dynasty` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/udhvaganathar-tirumanancheri | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `dynasty` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/udupi-krishna | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `visit.dressCode` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/udupi-krishna | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/ulagalantha-thiruooragam | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ulagalantha-thiruooragam | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/ulagalantha-thiruooragam | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/ulagalantha-thiruooragam | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ulagalantha-thiruooragam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/ulagalantha-thiruooragam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/ulagalantha-thiruooragam | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `dynasty` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/umamaheswarar-konerirajapuram | `visit.gettingThere` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/umananda-guwahati | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/umananda-guwahati | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/unakoti-tripura | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/unao-surya-brahmanya-dev | `visit.timings` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/uthvedeeswarar-kuthalam | `visit.gettingThere` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uyyavanda-thirumittakode | `name` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uyyavanda-thirumittakode | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uyyavanda-thirumittakode | `period` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uyyavanda-thirumittakode | `dynasty` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uyyavanda-thirumittakode | `summary` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/uyyavanda-thirumittakode | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/uyyavanda-thirumittakode | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/uyyavanda-thirumittakode | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/uyyavanda-thirumittakode | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/uyyavanda-thirumittakode | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/uyyavanda-thirumittakode | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vacheeswarar-tirupachur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vadakkunnathan-thrissur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `visit.photography` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/vadakkunnathan-thrissur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `dynasty` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `summary` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `visit.timings` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vadamoolanathar-tirupazhuvur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vadukeeswarar-tiruvandarkoil | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vadukeeswarar-tiruvandarkoil | `period` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vadukeeswarar-tiruvandarkoil | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vadukeeswarar-tiruvandarkoil | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vadukeeswarar-tiruvandarkoil | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vadukeeswarar-tiruvandarkoil | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vaidyanath-deoghar | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vaikalnathar-vaikal | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikalnathar-vaikal | `tradition` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikalnathar-vaikal | `period` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikalnathar-vaikal | `dynasty` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikalnathar-vaikal | `style` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikalnathar-vaikal | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vaikalnathar-vaikal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vaikalnathar-vaikal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vaikalnathar-vaikal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikom-mahadeva | `deity` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `visit.photography` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | temples/vaikom-mahadeva | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `name` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `period` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `dynasty` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vaikunta-perumal-kanchipuram | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `name` | low target-script ratio 4% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `period` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vaikuntanatha-vaikunta-vinnagaram | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaimoornathar-tiruvaimur | `visit.gettingThere` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `sections.festivals` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vaimurnathar-thiruvaimur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `visit.photography` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vaishno-devi-katra | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `deity` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vaithamanidhi-thirukkolur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vaitheeswaran-koil | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vaitheeswaran-koil | `visit.gettingThere` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vajrathampanathar-tirumazhapadi | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `location.city` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `sections.history` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/valampuranathar-tiruvalampuram | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `name` | low target-script ratio 4% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/valeeswarar-kuranganilmuttam | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `period` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `summary` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/valvil-raman-pullabhoothangudi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `name` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vamana-thrikkakara | `period` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vamana-thrikkakara | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vamana-thrikkakara | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vamanapureeswarar-tirumanikuzhi | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `deity` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vanchinathar-srivanchiyam | `sections.legends` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vanchinathar-srivanchiyam | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vandurainathar-tiruvendurai | `deity` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vandurainathar-tiruvendurai | `location.city` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vandurainathar-tiruvendurai | `sections.history` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vandurainathar-tiruvendurai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vandurainathar-tiruvendurai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vandurainathar-tiruvendurai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vandurainathar-tiruvendurai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vandurainathar-tiruvendurai | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `deity` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-kanchipuram | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `dynasty` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `sections.architecture` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/varadaraja-perumal-pasupathikoil | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `period` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `dynasty` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `summary` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `sections.festivals` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/varadaraja-thirumanikkoodam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/varadvinayak-mahad | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/varadvinayak-mahad | `location.city` | low target-script ratio 4% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/varadvinayak-mahad | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/varadvinayak-mahad | `sections.experience` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/varadvinayak-mahad | `visit.dressCode` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/varadvinayak-mahad | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `style` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/varaha-narasimha-ahobilam | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `tradition` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vardhamaneeswarar-tiruppugalur | `visit.gettingThere` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `name` | low target-script ratio 3% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `summary` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `location.city` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `sections.legends` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vasishteswarar-thenkudithittai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vedadri-narasimha | `name` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedadri-narasimha | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vedadri-narasimha | `dynasty` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedadri-narasimha | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vedadri-narasimha | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vedadri-narasimha | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vedadri-narasimha | `visit.gettingThere` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `name` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `sections.legends` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vedagiriswarar-thirukazhukundram | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-therazhundur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `location.city` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-therazhundur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `sections.festivals` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-therazhundur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `deity` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruvedhikudi | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `deity` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-thiruverkadu | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `location.city` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvedikudi | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvothur | `deity` | low target-script ratio 16% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedapureeswarar-tiruvothur | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvothur | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvothur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvothur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vedapureeswarar-tiruvothur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `name` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `sections.festivals` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vedaranyeswarar-vedaranyam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/veeraraghava-thiruvallur | `deity` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veeraraghava-thiruvallur | `period` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veeraraghava-thiruvallur | `summary` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veeraraghava-thiruvallur | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/veeraraghava-thiruvallur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/veeraraghava-thiruvallur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/veeraraghava-thiruvallur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-korukkai | `name` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-korukkai | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-korukkai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-korukkai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-korukkai | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-korukkai | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `period` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `summary` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `location.city` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `sections.festivals` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thirupariyalur | `visit.gettingThere` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `period` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-thiruvirkudi | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-vazhuvur | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerateeswarar-vazhuvur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veerateeswarar-vazhuvur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `deity` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `period` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thirukkovilur | `visit.gettingThere` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `period` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `visit.photography` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veerattaneswarar-thiruvathigai | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `tradition` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/veezhinathar-tiruveezhimizhalai | `visit.gettingThere` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vellimalainathar-thengur | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vellimalainathar-thengur | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vellimalainathar-thengur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vellimalainathar-thengur | `sections.festivals` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vellimalainathar-thengur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vellimalainathar-thengur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vellimalainathar-thengur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vellimalainathar-thengur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `name` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `deity` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `summary` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/velvidainathar-tirukkurukavur | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `deity` | low target-script ratio 24% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/venkataramana-karkala | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `dynasty` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/venkataramana-karkala | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `sections.experience` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/venkateswara-tirumala | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vennailingeswarar-sikkal | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vennailingeswarar-sikkal | `tradition` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vennailingeswarar-sikkal | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vennailingeswarar-sikkal | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vennailingeswarar-sikkal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vennailingeswarar-sikkal | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vennailingeswarar-sikkal | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vennailingeswarar-sikkal | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vennaiyappar-tirunelvennai | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/venugopalaswamy-gopalaswamy-betta | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `deity` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vighneshwar-ozar | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `location.city` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vighneshwar-ozar | `sections.history` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vighneshwar-ozar | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `deity` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `dynasty` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `summary` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vigirthanatheswarar-venjamakoodal | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vijayanathar-tiruvijayamangai | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `deity` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `sections.experience` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vijayaraghava-thiruputkuzhi | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `name` | low target-script ratio 35% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `period` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `summary` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/vijayasana-thiruvaragunamangai | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `deity` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vilvanatheswarar-thiruvalam | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `deity` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `period` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `visit.timings` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vilvavananathar-tiruvaikavur | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `location.city` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `sections.history` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vilvavaneswarar-kollampudur | `visit.gettingThere` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vindhyavasini-mirzapur | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-mirzapur | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-mirzapur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-mirzapur | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-mirzapur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `tradition` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vindhyavasini-vindhyachal | `period` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `visit.dressCode` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vindhyavasini-vindhyachal | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vira-brahma-alampur | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `sections.architecture` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vira-brahma-alampur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `period` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `sections.festivals` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `sections.experience` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/virupaksha-hampi | `visit.gettingThere` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `period` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `dynasty` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vishalakshi-varanasi | `style` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `summary` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vishalakshi-varanasi | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `visit.dressCode` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vishalakshi-varanasi | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `period` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vishnupad-gaya | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `sections.legends` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `sections.experience` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vishnupad-gaya | `visit.gettingThere` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `tradition` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `style` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `sections.festivals` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `sections.experience` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `visit.photography` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vishvanatha-khajuraho | `visit.gettingThere` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `sections.history` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `visit.dressCode` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vishwa-brahma-alampur | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `period` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `sections.experience` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/vittala-hampi | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vontimitta-kodandarama | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vontimitta-kodandarama | `style` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/vontimitta-kodandarama | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vontimitta-kodandarama | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/vontimitta-kodandarama | `visit.timings` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/vontimitta-kodandarama | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vriddha-badri | `deity` | low target-script ratio 20% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vriddha-badri | `sections.legends` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vriddha-badri | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vriddha-badri | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vriddha-badri | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vriddha-badri | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `name` | low target-script ratio 6% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `deity` | low target-script ratio 11% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `sections.legends` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vriddhagireeswarar-vriddhachalam | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `deity` | low target-script ratio 18% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `period` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `dynasty` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `summary` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `sections.experience` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `visit.dressCode` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/vyakrapureeswarar-tiruperumpuliyur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `dynasty` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `sections.festivals` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `visit.timings` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/yadadri-lakshmi-narasimha | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `dynasty` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yamunotri | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `sections.legends` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `visit.dressCode` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yamunotri | `visit.gettingThere` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `name` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `deity` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `tradition` | low target-script ratio 40% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `period` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `visit.dressCode` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/yantrodharaka-anjaneya-hampi | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/yathothkari-thiruvekka | `name` | low target-script ratio 25% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yathothkari-thiruvekka | `deity` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yathothkari-thiruvekka | `period` | low target-script ratio 14% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yathothkari-thiruvekka | `sections.history` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/yathothkari-thiruvekka | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/yathothkari-thiruvekka | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yathothkari-thiruvekka | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/yathothkari-thiruvekka | `visit.gettingThere` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `deity` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `tradition` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `sections.architecture` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `visit.dressCode` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/yazhmurinathar-dharmapuram | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `name` | low target-script ratio 41% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yoga-narasimha-sholinghur | `period` | low target-script ratio 9% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yoga-narasimha-sholinghur | `dynasty` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `location.city` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/yoga-narasimha-sholinghur | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/yoga-narasimha-sholinghur | `visit.gettingThere` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `deity` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `sections.architecture` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `visit.timings` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/yogananda-narasimha-ahobilam | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `sections.architecture` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `sections.legends` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `visit.timings` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/yogdhyan-badri | `visit.photography` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/ahobilam-nava-narasimha | `name` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/ahobilam-nava-narasimha | `theme` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | circuits/alampur-navabrahma-temples | `name` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/alampur-navabrahma-temples | `theme` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | circuits/alampur-navabrahma-temples | `description` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/arupadai-veedu | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/arupadai-veedu | `theme` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/ashta-veerattanam | `name` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/ashta-veerattanam | `theme` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/ashtadasha-shakti-peethas | `theme` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | circuits/ashtadasha-shakti-peethas | `description` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/ashtavinayaka | `theme` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | circuits/ayyappa-sastha-temples | `name` | low target-script ratio 7% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/ayyappa-sastha-temples | `region` | low target-script ratio 15% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/badami-chalukya-monuments | `description` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/celebrated-dattatreya-temples | `theme` | low target-script ratio 21% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/celebrated-devi-temples | `description` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/celebrated-durga-temples | `theme` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/celebrated-durga-temples | `description` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/celebrated-ganesha-temples | `description` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | circuits/celebrated-hanuman-temples | `theme` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/celebrated-hanuman-temples | `description` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/celebrated-krishna-temples | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/celebrated-lakshmi-temples | `theme` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/celebrated-narasimha-temples | `theme` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/celebrated-narasimha-temples | `description` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | circuits/celebrated-rama-temples | `theme` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/celebrated-rama-temples | `description` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/celebrated-sun-temples | `theme` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/celebrated-sun-temples | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/celebrated-venkateswara-temples | `name` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | circuits/celebrated-venkateswara-temples | `theme` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/char-dham | `theme` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/chota-char-dham | `name` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | circuits/divya-desams | `theme` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/great-living-chola-temples | `theme` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/great-living-chola-temples | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/hampi-vijayanagara-temples | `name` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | circuits/hampi-vijayanagara-temples | `theme` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/hampi-vijayanagara-temples | `region` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/jyotirlingas | `name` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | circuits/kaveri-delta-temple-towns | `theme` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/nalambalam | `name` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/nalambalam | `description` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/nava-kailasam | `theme` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/nava-kailasam | `region` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/nava-tirupati | `region` | low target-script ratio 42% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/navagraha-temples | `theme` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/paadal-petra-sthalams | `name` | low target-script ratio 32% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/paadal-petra-sthalams | `theme` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/panch-kedar-panch-badri | `name` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/pancha-bhoota-sthalams | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/pancha-bhoota-sthalams | `theme` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | circuits/pancha-bhoota-sthalams | `description` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/pancha-pandava-temples | `name` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/pancha-pandava-temples | `region` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/pancha-pandava-temples | `description` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/pancha-sabhai-sthalams | `name` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/pancha-sabhai-sthalams | `theme` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | circuits/pancharama-kshetras | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/pancharama-kshetras | `theme` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | circuits/pancharanga-kshetrams | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/sacred-ensembles-of-the-hoysalas | `theme` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/sacred-ensembles-of-the-hoysalas | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/sacred-naga-temples | `theme` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-bengal | `theme` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-bengal | `description` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-gujarat | `theme` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-gujarat | `description` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-kerala | `theme` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-maharashtra | `theme` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-odisha | `theme` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-odisha | `description` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/sacred-temples-of-rajasthan | `theme` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/sapta-vidanga-sthalams | `name` | low target-script ratio 28% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/saptha-sthanam | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/saptha-sthanam | `theme` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | circuits/temples-of-bihar-jharkhand | `theme` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | circuits/temples-of-bihar-jharkhand | `description` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | circuits/temples-of-chhattisgarh | `theme` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/temples-of-coastal-karnataka | `name` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | circuits/temples-of-coastal-karnataka | `theme` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/temples-of-coastal-karnataka | `region` | low target-script ratio 10% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/temples-of-goa | `theme` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | circuits/temples-of-goa | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/temples-of-haryana-punjab | `theme` | much shorter than English (24% of source length — possible truncation) |
+| `zh` | circuits/temples-of-haryana-punjab | `description` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/temples-of-himachal-pradesh | `theme` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | circuits/temples-of-himachal-pradesh | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/temples-of-jammu-kashmir | `theme` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/temples-of-jammu-kashmir | `description` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/temples-of-kanchipuram | `theme` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | circuits/temples-of-madhya-pradesh | `theme` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | circuits/temples-of-madhya-pradesh | `description` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | circuits/temples-of-northeast-india | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/temples-of-the-deep-south | `theme` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | circuits/temples-of-the-deep-south | `description` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/temples-of-uttar-pradesh | `theme` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | circuits/temples-of-uttar-pradesh | `description` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | circuits/temples-of-uttarakhand | `theme` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | circuits/trilinga-kshetras | `name` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/trilinga-kshetras | `theme` | low target-script ratio 31% (check for leftover English; proper nouns may be fine) |
 
 ## Human reviewer checklist (per language)
 
@@ -58,4 +6951,5 @@ Sign-off:
 | Bengali (`bn`) |  |  | ⬜ pending |
 | Marathi (Devanagari) (`mr`) |  |  | ⬜ pending |
 | Odia (`or`) |  |  | ⬜ pending |
+| Chinese (Simplified) (`zh`) |  |  | ⬜ pending |
 

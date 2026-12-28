@@ -1,0 +1,19 @@
+{
+  "id": "temples-of-goa",
+  "locale": "zh",
+  "name": "果阿的寺庙",
+  "nativeName": "गोवा के मंदिर",
+  "theme": "果阿的寺庙——灯塔、萨拉斯瓦特崇拜和果阿最古老的圣殿",
+  "region": "果阿",
+  "description": "除了海滩和教堂，果阿还保留着一个独特的宗教世界——果阿寺庙，那里有高耸的深柱灯塔、雕花木殿和神圣的水池。这条路线汇集了蓬达寺庙带的众多著名神庙，包括曼格什、玛哈拉萨、纳格什、拉姆纳特和尚塔杜尔加，这些萨拉斯瓦特社群的家族神祇在蓬达的青山绿水间得以重建；还有纳尔韦的萨普塔科特什瓦尔神庙，它曾是卡丹巴王朝的国神，后由希瓦吉重建；位于西高止山脉深处的坦布迪苏拉，是一座古老的玄武岩摩诃提婆神庙，也是果阿现存最古老的寺庙；以及赞巴乌林河畔的达摩达尔神庙，那里会举办色彩节。这是一次穿越果阿宁静古老中心的朝圣之旅。",
+  "stops": [
+    "mangueshi-goa",
+    "mahalasa-mardol",
+    "nagesh-bandora",
+    "ramnath-goa",
+    "shantadurga-kavlem",
+    "saptakoteshwar-narve",
+    "mahadeva-tambdi-surla",
+    "damodar-zambaulim"
+  ]
+}

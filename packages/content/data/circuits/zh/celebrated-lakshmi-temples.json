@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-lakshmi-temples",
+  "locale": "zh",
+  "name": "印度著名的拉克什米神庙",
+  "nativeName": "भारत के प्रसिद्ध लक्ष्मी मंदिर",
+  "theme": "印度各地供奉着拉克什米和玛哈拉克什米的宏伟神庙——财富、繁荣和吉祥女神",
+  "region": "泛印度（泰米尔纳德邦、安得拉邦、卡纳塔克邦、泰伦加纳邦、马哈拉施特拉邦、德里）",
+  "description": "吉祥天女拉克什米（Lakshmi）是财富和幸福的女神，在印度各地以各种形式受到崇拜，从八座阿什塔拉克什米（Ashtalakshmi）神庙到各大城市的大吉祥天女（Mahalakshmi）神庙。这条朝圣路线汇集了她最著名的几座寺庙：金奈海滨层叠的阿什塔拉克什米神庙和海得拉巴现代阿什塔拉克什米神庙；蒂鲁恰努尔的帕德玛瓦蒂神庙（Padmavathi），她是文卡特斯瓦拉（Venkateswara）的新娘，没有她，蒂鲁马拉之旅就不算完整；斯里普拉姆（Sripuram）金碧辉煌的拉克什米·纳拉亚尼神庙（Sri Lakshmi Narayani），位于其斯里查克拉（Sri Chakra）小径上；维沙卡帕特南的露天卡纳卡·玛哈拉克什米神庙（Kanaka Mahalakshmi）；多达加达瓦利（Doddagaddavalli）早期霍伊萨拉王朝时期的拉克什米女神庙（Lakshmi Devi）；孟买从海中打捞上来的玛哈拉克什米神庙及其姐妹女神；科尔哈普尔（Kolhapur）的玛哈拉克什米神庙；以及德里比尔拉神庙（Birla Mandir）的拉克什米-纳拉扬神庙（Lakshmi-Narayan）。从八世纪的霍伊萨拉神庙到近百年的寺庙，这些都是印度寻求斯里恩典的地方。",
+  "stops": [
+    "padmavathi-tiruchanur",
+    "kanaka-mahalakshmi-visakhapatnam",
+    "ashtalakshmi-chennai",
+    "sripuram-vellore",
+    "mahalakshmi-doddagaddavalli",
+    "ashtalakshmi-hyderabad",
+    "mahalakshmi-kolhapur",
+    "mahalakshmi-mumbai",
+    "lakshminarayan-birla-delhi"
+  ]
+}

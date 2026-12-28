@@ -1,0 +1,17 @@
+{
+  "id": "arupadai-veedu",
+  "locale": "zh",
+  "name": "Arupadai Veedu — 穆鲁干的六处居所",
+  "nativeName": "அறுபடை வீடு",
+  "theme": "泰米尔地区有六处穆鲁干神庙，自桑伽姆时代起就备受尊崇。",
+  "region": "泰米尔纳德邦",
+  "description": "阿鲁帕代维杜（Arupadai Veedu）是穆鲁干（Murugan，湿婆之子，战神卡尔蒂凯亚）的六处居所，自桑伽姆时代《蒂鲁穆鲁加特鲁帕代》（Tirumurugatruppadai）以来便备受尊崇，并被串联成一条贯穿泰米尔地区的朝圣之路。这六处居所分别是：马杜赖附近的蒂鲁帕兰昆德拉姆（Thiruparankundram），穆鲁干在此迎娶了黛瓦奈（Deivanai）；孟加拉湾沿岸的蒂鲁琴杜尔（Thiruchendur），他在此战胜了阿修罗苏拉帕德曼（Surapadman）；帕拉尼（Palani），他在此隐居山林；贡伯戈讷姆附近的斯瓦米马拉伊（Swamimalai），他在此成为自己父亲的老师；北部的蒂鲁塔尼（Thiruttani）；以及马杜赖附近群山环绕的帕扎穆迪尔乔莱（Pazhamudircholai）。它们共同描绘了穆鲁干信仰的完整历程——从诞生与婚姻、胜利、隐居到恩典。",
+  "stops": [
+    "thiruparankundram-murugan",
+    "thiruchendur-murugan",
+    "palani-murugan",
+    "swamimalai-murugan",
+    "thiruttani-murugan",
+    "pazhamudircholai-murugan"
+  ]
+}

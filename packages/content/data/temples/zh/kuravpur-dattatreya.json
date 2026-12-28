@@ -1,0 +1,36 @@
+{
+  "id": "kuravpur-dattatreya",
+  "locale": "zh",
+  "name": "库拉夫布尔斯里达塔特雷亚寺",
+  "nativeName": "ಶ್ರೀ ದತ್ತಾತ್ರೇಯ ದೇವಸ್ಥಾನ, ಕುರವಪುರ",
+  "deity": "Dattatreya 饰演 Sripada Srivallabha，在他居住和失踪的岛屿上",
+  "tradition": "印度教（Datta sampradaya；Dattatreya 崇拜）",
+  "period": "根据传统，这里是14世纪斯里帕达·斯里瓦拉巴的住所。",
+  "century": 14,
+  "dynasty": "传说中的河岛圣地；无记载的创始人",
+  "style": "乘船可到达岛上河畔神社",
+  "summary": "在赖丘尔县克里希纳河中的一座小岛上，坐落着库拉夫普尔（Kuravpur）圣地。据说，达塔特雷亚（Dattatreya）的第一位化身斯里帕达·斯里瓦拉巴（Sripada Srivallabha）曾在此居住并施展他的神迹，并最终在此河水中结束了他的尘世之旅。这座简朴的神龛位于易受洪水侵袭的小岛上，只能乘船抵达。人们尊崇这里是永生不灭、至今仍与神同在的上师的居所。",
+  "location": {
+    "city": "库拉夫普尔",
+    "state": "卡纳塔克邦",
+    "lat": 16.3584,
+    "lng": 77.5418
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-dattatreya-temples"
+  ],
+  "sections": {
+    "history": "根据传统，斯里帕达·斯里瓦拉巴（Sripada Srivallabha）于十四世纪离开出生地皮塔普拉姆（Pithapuram）后，曾在此居住。据说他在此地以水葬（jalasamadhi）的方式入水——这是一种虔诚的传说，而非确凿的历史记载。没有关于建筑年代或赞助人的记录；圣洁的象征意义在于圣人的居所。该岛位于卡纳塔克邦和特伦甘纳邦的交界处，对岸也被视为圣地；其坐标系为岛屿层面的坐标。",
+    "architecture": "其最显著的特点并非任何纪念碑，而是其环境：一座简朴的神龛坐落在克里希纳河环绕的小岛上，这座小岛常年易受洪水侵袭。神龛需乘船抵达，从码头步行一小段路即可到达。岛上的设施有限；渡河本身也是朝圣之旅的一部分。",
+    "legends": "据说斯里帕达·斯里瓦拉巴曾在此居住，吸引了众多信徒，并展现了许多神迹，之后他化身为克里希纳，进入水神界（jalasamadhi）。传统尊他为永生者（chiranjeevi），至今仍安住于此。他的神迹记载于《斯里帕达·斯里瓦拉巴传》（Sripada Srivallabha Charitamrutam）和《上师传》（Shri Guru Charitra）中。",
+    "festivals": "主要的庆祝活动是斯里帕达·斯里瓦拉巴·阿拉达纳 (Sripada Srivallabha Aradhana) 和佳扬蒂 (Jayanti)，以及 Margashirsha 满月时的达塔佳扬蒂 (Datta Jayanti)。该岛全年都吸引着稳定的达塔传记朝圣者。",
+    "experience": "这是一条偏远而令人神往的达塔朝圣之路，朝圣者需乘船渡过克里希纳河，前往距离赖丘尔约25公里的一座河中小岛。朝圣者先乘车抵达河岸，然后换乘小船过河，渡河情况取决于水位。沿途设施简陋，要求着装得体，并务必请当地人指导乘船。"
+  },
+  "visit": {
+    "timings": "每日日间开放；船只通行取决于河流水况。",
+    "dressCode": "寺庙着装应端庄得体。",
+    "photography": "请遵守神社张贴的规则。",
+    "gettingThere": "克里希纳河上的一个小岛，距离赖丘尔约25公里；可先乘车到河岸，然后乘船。"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bhutanatha-badami",
+  "locale": "zh",
+  "name": "巴达米布塔纳塔神庙",
+  "nativeName": "ಭೂತನಾಥ ದೇವಾಲಯಗಳು, ಬಾದಾಮಿ",
+  "deity": "湿婆化身为众生之主布塔纳塔",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "巴达米",
+    "state": "卡纳塔克邦",
+    "lat": 15.9208,
+    "lng": 75.6878
+  },
+  "period": "早期遮娄其王朝，公元7至8世纪，后于12世纪有所扩建。",
+  "century": 7,
+  "dynasty": "巴达米·查卢基亚王朝，后经卡利亚尼·查卢基亚王朝扩充",
+  "style": "早期遮娄其王朝，后来发展为达罗毗荼王朝，以及后来的那伽罗王朝。",
+  "unesco": false,
+  "circuits": [
+    "badami-chalukya-monuments"
+  ],
+  "summary": "在巴达米阿加斯蒂亚湖的东岸，布塔纳塔神庙倒映在平静的湖水中，这是一座始建于七世纪的遮娄其王朝湿婆神庙，由后来的王朝完成。",
+  "sections": {
+    "history": "在阿格斯蒂亚湖东岸，巴达米红色砂岩峭壁之下，矗立着布塔纳塔神庙群，这是这座小镇供奉湿婆神（布塔纳塔，众生之主）的湖畔圣地。主庙建于七至八世纪：内殿和大殿是巴达米遮娄其王朝的杰作，而面向湖水的外殿则在十一世纪卡利亚尼遮娄其王朝统治时期建成，因此这座建筑群见证了几个世纪以来的传承。湖对岸的另一组建筑群，即北布塔纳塔神庙群或马利卡尔朱那神庙群，建造时间更晚，为十一至十二世纪，风格为北方风格。这两座神庙共同构成了遮娄其王朝巴达米最迷人的角落之一。",
+    "architecture": "主庙布塔纳塔寺为德拉维达式建筑，其圣殿顶部耸立着一座三层塔楼，塔楼墙壁上雕刻着紧那罗和乾闼婆（天界乐师）的头像。内殿通往主殿，外殿则面向湖泊，整座建筑仿佛层层递进，直至水面。石砌河坛环绕着阿格斯提亚湖岸，层层叠叠的台阶蜿蜒而下。湖对岸，北布塔纳塔寺群以北方风格拔地而起，其弧形塔楼与东岸的德拉维达式塔楼形成鲜明对比。",
+    "legends": "阿格斯提亚湖得名于圣人阿格斯提亚，传说中，他与巴达米（古称瓦塔皮）有着千丝万缕的联系。传说中，恶魔兄弟瓦塔皮和伊尔瓦拉欺骗圣人们，将瓦塔皮伪装成食物吞食。据说，阿格斯提亚消化了恶魔，彻底终结了这场骗局。当地人相信湖水具有治愈的力量，而供奉众生之主布塔纳塔的神庙就坐落在湖边，自古以来，朝圣者便络绎不绝地前来。",
+    "festivals": "与卡纳塔克邦各地的湿婆神庙一样，湿婆节是布塔纳塔最重要的节日，节日期间湖边热闹非凡。当地的集市以及遮娄其王朝时期的音乐舞蹈节也吸引着人们前来。具体日期请咨询当地工作人员。",
+    "experience": "在一天即将结束的宁静时刻，漫步至阿格斯蒂亚湖畔，布塔纳塔神庙在湖面的倒影中熠熠生辉，金色的光芒映照着湖面，背后是巍峨耸立的悬崖。您可以驻足欣赏墙壁上雕刻的紧那罗和乾闼婆的面容，穿过大殿步入圣殿，然后沿着湖边的河坛漫步。湖岸也是小镇居民的洗衣场和聚会场所，因此这里既充满生活气息，又古老而宁静。"
+  },
+  "visit": {
+    "timings": "湖畔寺庙白天对游客开放；寺庙位于户外，各寺庙有各自的礼拜时间。请在当地确认具体开放时间和门票要求。",
+    "dressCode": "着装应朴素得体，鞋子应留在神殿外；靠近水边的台阶和河坛可能很滑。",
+    "photography": "在湖边和寺庙外，一般都欢迎拍照；但在神社内部或拍摄信徒之前，请先征得同意。",
+    "gettingThere": "巴达米位于巴加尔科特县；布塔纳塔神庙群坐落在阿格斯蒂亚湖东岸，距离镇中心步行或乘坐汽车即可到达。巴达米拥有最近的火车站，最近的机场是胡布利机场。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/bhutanatha-badami.jpg",
+    "color": "#5C3A2E",
+    "alt": "Bhutanatha Temples, Badami",
+    "credit": "Venkygrams / Wikimedia Commons (CC BY-SA 4.0) · Ravimgpm / Wikimedia Commons (CC BY-SA 4.0) · Manasi Deshpande / Wikimedia Commons (CC BY-SA 4.0) · Rahulpurushot / Wikimedia Commons (CC BY-SA 3.0) · Shreksha / Wikimedia Commons (CC BY-SA 4.0) · Jaisuvyas / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/bhutanatha-badami.avif",
+      "webp": "https://media.dsquaregee.com/heroes/bhutanatha-badami.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/bhutanatha-badami.jpg"
+  }
+}

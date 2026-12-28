@@ -1,0 +1,47 @@
+{
+  "id": "bhadrachalam-rama",
+  "locale": "zh",
+  "name": "斯里西塔拉马钱德拉斯瓦米寺庙，巴德拉查拉姆",
+  "nativeName": "శ్రీ సీతా రామచంద్రస్వామి ఆలయం, భద్రాచలం",
+  "deity": "罗摩 (Rama) 饰演外昆塔罗摩 (Vaikunta Rama)，与西塔 (Sita) 和拉克什玛纳 (Lakshmana) 在戈达瓦里 (Godavari) 上方的巴德拉 (Bhadra) 山上",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "巴德拉查拉姆",
+    "state": "特伦甘纳邦",
+    "lat": 17.6688,
+    "lng": 80.8889
+  },
+  "period": "戈达瓦里河上的一座罗摩寺庙，由奉献者巴克塔·拉马达苏 (Bhakta Ramadasu) 建造，因斯里·罗摩·纳瓦米 (Sri Rama Navami) 婚礼而闻名",
+  "century": 17,
+  "dynasty": "由 Kancherla Gopanna (Bhakta Ramadasu) 于 17 世纪建造",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "celebrated-rama-temples"
+  ],
+  "summary": "在戈达瓦里河上方的巴德拉山上，信徒拉玛达苏建造了一座寺庙，供奉着罗摩、悉多和罗什曼那。每年的罗摩诞辰日，都会在众多人群面前举行罗摩和悉多的神圣婚礼。",
+  "sections": {
+    "history": "巴德拉查拉姆寺位于特伦甘纳邦的戈达瓦里河畔，坐落在以巴德拉命名的山丘上。巴德拉是一位虔诚的信徒，他渴望诞下罗摩。如今的寺庙建于17世纪，由坎切拉·戈帕纳（又名巴克塔·拉玛达苏）建造。他是一位税务官员，挪用公款修建了这座神庙，因此被捕入狱。他创作的罗摩颂歌至今仍在泰卢固语地区广为传唱。",
+    "architecture": "这座寺庙以德拉威风格耸立于河畔山丘之上，其圣殿内供奉着罗摩的毗湿奴像，悉多依偎在他怀中，罗什曼那则侍立在他身旁。河畔风光与巴德拉山交相辉映，构成了一幅美丽的画卷。",
+    "legends": "传说，虔诚的信徒巴德拉祈求神明让他头顶罗摩；据说，罗摩从森林归来后，以毗湿奴化身维昆塔罗摩在此显灵。拉玛达苏被囚禁又被释放——据说是罗摩和罗什曼那亲自出手相救——是这座寺庙最受珍视的故事。",
+    "festivals": "室利罗摩诞辰节是至高无上的节日，届时将隆重举行罗摩与悉多的婚礼——卡利亚南（Kalyanam），吸引着来自泰卢固语各地的朝圣者。赠送珍珠和婚礼礼物是这一天的传统习俗。",
+    "experience": "巴德拉查拉姆是泰卢固语地区罗摩崇拜的中心；能够亲临用罗摩达苏自己的诗歌吟唱的罗摩诞辰庆典，是该地区信仰中最伟大的体验之一。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚各有一次朝拜机会，中午休息；室利罗摩诞辰节（Sri Rama Navami）期间最为繁忙。请在前往之前确认最新的开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "巴德拉查拉姆 (Bhadrachalam) 位于泰兰加纳 (Telangana) 巴德拉德里·科塔古德姆 (Bhadradri Kothagudem) 区的戈达瓦里 (Godavari)，可从海得拉巴和维杰亚瓦达 (Vijayawada) 通过公路抵达，最近的铁路终点站位于巴德拉查拉姆路 (Kothagudem)。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/bhadrachalam-rama.jpg",
+    "color": "#5C3A2E",
+    "alt": "Sri Sita Ramachandraswamy Temple, Bhadrachalam",
+    "credit": "WithShivaram / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/bhadrachalam-rama.avif",
+      "webp": "https://media.dsquaregee.com/heroes/bhadrachalam-rama.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/bhadrachalam-rama.jpg"
+  }
+}

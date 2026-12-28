@@ -14,6 +14,7 @@ export const LOCALE_LABELS: Record<Locale, { script: string; gloss: string }> = 
   bn: { script: 'বাংলা', gloss: 'Bengali' },
   mr: { script: 'मराठी', gloss: 'Marathi' },
   or: { script: 'ଓଡ଼ିଆ', gloss: 'Odia' },
+  zh: { script: '中文', gloss: 'Chinese' },
   en: { script: 'English', gloss: 'English' },
 };
 

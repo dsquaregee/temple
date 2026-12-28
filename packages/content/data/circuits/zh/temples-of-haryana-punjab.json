@@ -1,0 +1,19 @@
+{
+  "id": "temples-of-haryana-punjab",
+  "locale": "zh",
+  "name": "哈里亚纳邦和旁遮普邦的寺庙",
+  "nativeName": "हरियाणा और पंजाब के मंदिर",
+  "theme": "西北平原的神庙——俱卢之野、伟大的女神和圣水池",
+  "region": "哈里亚纳邦和旁遮普邦",
+  "description": "从《摩诃婆罗多》的战场库鲁克舍特拉到阿姆利则和贾朗达尔的圣池，横跨西北平原，哈里亚纳邦和旁遮普邦遍布着历史悠久的圣地。这条朝圣路线汇集了库鲁克舍特拉的古老神庙——摩诃提婆神庙和巴德拉卡利女神庙；潘奇库拉上方的曼萨女神庙和古尔格拉姆的希特拉女神庙；旁遮普邦的杜尔吉亚纳岛神庙和德维塔拉布水池；以及罗摩衍那遗址拉姆提拉特和阿查莱什瓦尔的卡尔蒂凯亚神庙——这八座神庙分别供奉着湿婆、毗湿奴和女神，横跨五河之地和《薄伽梵歌》的战场。",
+  "stops": [
+    "sthaneshwar-kurukshetra",
+    "bhadrakali-kurukshetra",
+    "mansa-devi-panchkula",
+    "sheetla-mata-gurugram",
+    "durgiana-amritsar",
+    "devi-talab-jalandhar",
+    "ram-tirath-amritsar",
+    "achaleshwar-batala"
+  ]
+}

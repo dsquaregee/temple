@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-the-deep-south",
+  "locale": "zh",
+  "name": "南方深处的寺庙",
+  "nativeName": "தென் தமிழகத் திருக்கோயில்கள்",
+  "theme": "一次穿越泰米尔纳德邦最南端的朝圣之旅——从拉梅斯瓦拉姆岛出发，途经马杜赖和蒂鲁内尔维利地区，最终抵达陆地尽头的坎尼亚库马里。",
+  "region": "泰米尔纳德邦远南地区（拉马纳塔普拉姆至坎尼亚库马里）",
+  "description": "泰米尔纳德邦最南端地势狭窄，三海在此交汇，沿途分布着一些泰米尔纳德邦最具特色的寺庙。这条环线沿着古老的朝圣之路延伸至这片土地的尽头。它始于拉梅斯瓦拉姆，这座岛屿上的拉玛纳塔斯瓦米神庙拥有宏伟的走廊，据说罗摩曾在此朝拜湿婆神。之后，它转向内陆，来到马杜赖，在那里，鱼眼女神米纳克希在其宏伟的寺庙中统治着一切。在蒂鲁内尔维利地区，坐落着内拉亚帕尔神庙，其柱子会发出悦耳的音乐；桑卡兰科维尔，湿婆和毗湿奴共用一座神庙，名为桑卡拉纳拉亚纳尔；以及蒂鲁琴杜尔，穆鲁干神面向海浪。库塔拉姆的库特拉纳塔神庙耸立在西高止山脉脚下，瀑布飞流直下。接下来是苏钦德拉姆，湿婆、毗湿奴和梵天共用一个林伽；蒂鲁瓦塔尔，毗湿奴化身为阿迪凯萨瓦，斜倚在两条河流之间；最后是坎尼亚库马里，处女神守护着孟加拉湾、阿拉伯海和印度洋的交汇处。",
+  "stops": [
+    "ramanathaswamy-rameswaram",
+    "nellaiappar-tirunelveli",
+    "thiruchendur-murugan",
+    "suchindram-thanumalayan",
+    "kanyakumari-bhagavathy",
+    "meenakshi-madurai",
+    "kutralanathar-courtallam",
+    "adikesava-thiruvattar",
+    "sankaranarayanar-sankarankovil"
+  ]
+}

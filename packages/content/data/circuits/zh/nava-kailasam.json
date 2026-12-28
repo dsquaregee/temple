@@ -1,0 +1,20 @@
+{
+  "id": "nava-kailasam",
+  "locale": "zh",
+  "name": "Nava Kailasam — 塔米拉帕拉尼的九座湿婆神殿",
+  "nativeName": "நவ கைலாயம்",
+  "theme": "塔米拉帕拉尼河沿岸有九座湿婆神庙，每座都与九大行星之一相关联，据传是由圣人阿伽斯提亚的弟子所建。",
+  "region": "泰米尔纳德邦（Tirunelveli 和 Thoothukudi，塔米拉帕拉尼河沿岸）",
+  "description": "纳瓦凯拉萨姆（Nava Kailasam）是九座湿婆神庙，沿塔米拉帕拉尼河（Tamiraparani）而建，该河发源于帕帕纳萨姆（Papanasam）山丘，最终流入大海。传说中，阿伽斯提亚（Agastya）的弟子罗摩萨（Romasa）圣人将九朵莲花放入河中，并在每朵莲花漂流到岸边的地方都供奉了一座林伽（linga），因此每个村庄都成为了一座凯拉萨（Kailasa）。每座神庙都与九大行星之一相关联：从帕帕纳萨姆（Papanasam）开始，依次向下游，途经切兰玛哈德维（Cheranmahadevi）、科达加纳鲁尔（Kodaganallur）、库纳图尔（Kunnathur）、穆拉帕纳杜（Murappanadu）、斯里瓦昆塔姆（Srivaikuntam）、滕蒂鲁佩莱（Thenthiruperai）和拉贾帕蒂（Rajapathy），最终到达海岸附近的森塔普曼加拉姆（Senthapoomangalam）。它们是同一条河上九座毗湿奴神庙——纳瓦蒂鲁帕蒂（Nava Tirupati）的湿婆教姊妹庙，许多朝圣者会将这两条路线结合起来朝拜。",
+  "stops": [
+    "papanasanathar-papanasam",
+    "kailasanathar-cheranmahadevi",
+    "kailasanathar-kodaganallur",
+    "kothaparameswarar-kunnathur",
+    "kailasanathar-murappanadu",
+    "kailasanathar-srivaikuntam",
+    "kailasanathar-thenthiruperai",
+    "kailasanathar-rajapathy",
+    "kailasanathar-senthapoomangalam"
+  ]
+}

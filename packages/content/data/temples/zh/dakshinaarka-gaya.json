@@ -1,0 +1,36 @@
+{
+  "id": "dakshinaarka-gaya",
+  "locale": "zh",
+  "name": "达克希纳拉克太阳神庙，伽耶",
+  "nativeName": "दक्षिणार्क सूर्य मंदिर, गया",
+  "deity": "苏利耶，太阳神，化身为达克希纳迪提亚，即南方的太阳",
+  "tradition": "印度教（Saura；太阳崇拜）",
+  "period": "传统上是中世纪风格，大约在13世纪进行了翻修。",
+  "century": 13,
+  "dynasty": "传统认为，中世纪的一次翻修与一位南方国王有关。",
+  "style": "石砌神龛，内设圣水池",
+  "summary": "在伽耶的众多圣地中，达克希纳拉克神庙是南方太阳神的圣地，与盛大的祖先祭祀仪式——祖先节（Pitru Paksha）紧密相连。为祖先举行祭祀仪式的朝圣者会前往神庙的太阳池（Surya Kund）和达克希纳玛纳斯水池（Dakshina Manas tank），并膜拜一尊引人注目的太阳神靴子像。按照传统，它与城北的太阳神庙相辅相成。",
+  "location": {
+    "city": "加雅",
+    "state": "比哈尔邦",
+    "lat": 24.747,
+    "lng": 85.013
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-sun-temples"
+  ],
+  "sections": {
+    "history": "这座寺庙被认为是中世纪建筑，传统上认为它在十三世纪左右进行过翻修，并与一位南方国王有关；这些说法基于传统而非确凿的碑文。它之所以经久不衰，在于其在伽耶（Gaya）朝圣之旅中的地位，其确切坐标仅为大致位置，靠近毗湿奴足（Vishnupad）区域。",
+    "architecture": "这座石砌神龛供奉着北方风格的苏利耶神像，神像身着长袍，脚蹬长靴，符合太阳神形象的典型特征。神龛前是苏利耶水池（Surya Kunda）和达克希纳·玛纳斯水池（Dakshina Manas tank），这两处圣水是祭祀祖先的场所。这座寺庙是位于南半球的乌塔拉卡（Uttaraka），即位于南半球的伽耶太阳神庙。",
+    "legends": "此处的太阳神是达克希纳迪亚（Dakshinaditya），即南方的太阳神，与环绕这座圣城的北方太阳神庙成对出现。这座神庙与祖先祭祀节（Pitru Paksha Shraddha）有着深厚的渊源，届时人们会在神庙的圣水边向祖先献祭，这一传统可以追溯到伽耶朝圣之旅。",
+    "festivals": "在祖先祭祀节（Pitru Paksha）期间，寺庙人潮涌动，朝圣者们会前往寺庙的水池进行伽耶祭祀（Gaya Shraddha）；伽耶祭祀节（Gaya Pind-daan）是寺庙最重要的节日。此外，寺庙还会庆祝战车节（Ratha Saptami）和恰特节（Chhath）。",
+    "experience": "这座神庙是伽耶祭祀之旅（Gaya Shraddha）的重要组成部分，吸引着众多前来祭祀祖先的信徒，尤其是在祖先祭祀节（Pitru Paksha）期间最为繁忙。它位于伽耶，靠近毗湿奴帕德神庙（Vishnupad Temple），地处城市朝圣路线之内，交通便利，可轻松驾车抵达。信徒需着装得体，所有仪式均需遵循祭司的指导。"
+  },
+  "visit": {
+    "timings": "每天营业； Pitru Paksha 期间人头攒动",
+    "dressCode": "着装应得体、尊重他人。",
+    "photography": "请遵守神社张贴的规则。",
+    "gettingThere": "在伽耶，靠近毗湿奴帕德神庙；位于城内，可通过公路和步行到达。"
+  }
+}

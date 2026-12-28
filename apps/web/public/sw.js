@@ -474,7 +474,12 @@
 // v148: Durga circuit narration audio (8 narrated locales; Odia text-only) synced to R2. No new temple
 // cleared the CC-photo hero/video gate this round, so all 8 keep the placeholder gopuram SVG + audio-only
 // player (external media ceiling). Restores photo-audit.
-const VERSION = 'v148';
+// v149: Chinese (Mandarin, Simplified; locale `zh`) added as a 10th locale on owner request (significant
+// China traffic). All 778 temples + 64 circuits machine-translated (Google Cloud Translation) and
+// integrated; UI strings, astrology/parihara labels and the onboarding language picker localized to zh.
+// zh ships text-only for now (no narration audio/video yet — the Listen player shows the "coming soon"
+// fallback, same pattern as Odia). Purge so every client picks up the new zh pages + picker entry.
+const VERSION = 'v149';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

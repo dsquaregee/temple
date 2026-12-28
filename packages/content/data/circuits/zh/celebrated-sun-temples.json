@@ -1,0 +1,23 @@
+{
+  "id": "celebrated-sun-temples",
+  "locale": "zh",
+  "name": "印度著名的太阳神庙",
+  "nativeName": "भारत के प्रसिद्ध सूर्य मंदिर",
+  "theme": "印度各地的伟大太阳神庙——从科纳拉克和莫德拉到阿拉萨瓦利的活太阳神庙和德奥的恰特之心",
+  "region": "泛印度（奥里萨邦、古吉拉特邦、查谟和克什米尔、泰米尔纳德邦、北阿坎德邦、中央邦、拉贾斯坦邦、阿萨姆邦、比哈尔邦、安得拉邦）",
+  "description": "太阳神苏利耶——这位可见的神祇，其光芒滋养万物，黎明时分被人们祈求，冬至和夏至时分被人们敬拜——曾遍布印度各地，寺庙的朝向都经过精心设计，以捕捉他冉冉升起的太阳光芒。这条路线汇集了其中最宏伟的几座寺庙，既有现存的，也有保存完好的：科纳拉克巨大的石制战车；莫德拉阶梯状的壮丽；克什米尔马尔坦德遗址的辉煌；苏利耶神庙的九曜神座；卡塔玛尔喜马拉雅山顶；乌瑙河畔的疗愈神庙；贾拉帕坦中世纪的太阳神庙；阿萨姆邦古老的雕刻山丘苏利耶帕哈尔；德奥朝西的恰特神庙；伽耶的祖传南极神庙；以及安得拉邦沿海的两座苏利耶纳拉亚纳神庙——阿拉萨瓦利和戈拉拉马米达达，至今仍沐浴在晨曦之中。它们共同描绘了这片土地上对太阳的崇拜——从石制战车和岩石雕刻的山丘，到春分和秋分的方位以及盛大的恰特节祭祀——汇成一条朝圣之路。",
+  "stops": [
+    "martand-sun-temple",
+    "katarmal-sun-temple",
+    "jhalrapatan-sun-temple",
+    "unao-surya-brahmanya-dev",
+    "modhera-sun-temple",
+    "deo-sun-temple",
+    "dakshinaarka-gaya",
+    "konark-sun-temple",
+    "surya-pahar-goalpara",
+    "arasavalli-suryanarayana",
+    "gollala-mamidada-surya",
+    "suryanar-koil"
+  ]
+}

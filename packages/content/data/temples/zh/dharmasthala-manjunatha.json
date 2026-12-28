@@ -1,0 +1,47 @@
+{
+  "id": "dharmasthala-manjunatha",
+  "locale": "zh",
+  "name": "达玛斯塔拉斯里曼朱纳特寺 (Sri Manjunatha Temple)",
+  "nativeName": "ಶ್ರೀ ಮಂಜುನಾಥ ಸ್ವಾಮಿ ದೇವಸ್ಥಾನ, ಧರ್ಮಸ್ಥಳ",
+  "deity": "湿婆作为 Manjunatha，与守护者 Dharma Daivas 一起受到崇拜",
+  "tradition": "湿婆教，由一个耆那教守护家族和毗湿奴教（摩陀婆派）祭司共同信奉，独具特色。",
+  "location": {
+    "city": "达摩斯塔拉",
+    "state": "卡纳塔克邦",
+    "lat": 12.949,
+    "lng": 75.3785
+  },
+  "period": "内特拉瓦蒂河畔的活佛法中心，以其跨宗教的包容和广泛的免费供养而闻名。",
+  "century": 13,
+  "dynasty": "由赫格德家族在马德瓦的指导下保存",
+  "style": "卡纳塔克邦沿海地区（图卢纳杜）",
+  "unesco": false,
+  "circuits": [
+    "temples-of-coastal-karnataka"
+  ],
+  "summary": "在达摩斯塔拉，湿婆神被尊称为曼朱那塔，他的神庙与众不同——由耆那教家族维护，毗湿奴派祭司侍奉，达摩天神守护，在那里，达摩和慈善是活生生的信仰。",
+  "sections": {
+    "history": "位于南卡纳达邦内特拉瓦蒂河畔的达摩斯塔拉，八个世纪以来一直是信奉耆那教的赫格德家族的宗教中心。这里供奉的湿婆神是曼朱纳塔，据说他的林伽是在毗湿奴派圣人瓦迪拉贾·提尔塔的指导下被迎请并祝圣的。因此，这座寺庙由摩陀婆婆罗门祭司主持祭祀——三种宗教传统在同一屋檐下和谐共存，实属罕见。",
+    "architecture": "这座寺庙坐落在西高止山脉的葱郁绿荫之中，以典型的卡纳塔克邦沿海风格建造，围绕着曼朱纳塔林伽而建，附近还有守护神的殿堂。它的盛名不在于华丽的装饰，而在于其服务的规模：寺庙的厨房每天免费为成千上万的朝圣者提供膳食。",
+    "legends": "传统说法是，正义的守护神——达摩·戴瓦斯——来到赫加德家族的家中，要求他们将家宅奉献给达摩。他们照做了，据说安纳帕神带来了曼朱纳塔的林伽；从那时起，这个家族就成为了林伽的守护者，而家族的族长则被尊为达摩迪卡里，即达摩的维护者。",
+    "festivals": "最盛大的节日是拉克沙灯节（Laksha Deepotsava），届时将点亮十万盏灯，整个城镇都会挤满朝圣者。寺庙全年都保持着每日的祭祀活动和不间断的施食（annadana）——这是其最重要的誓言。",
+    "experience": "达摩斯塔拉不仅因其慈善和正义的精神而受到人们的追捧，也因其神圣的朝圣地而备受推崇；朝圣者们前来在其大殿用餐，寻求公正的判决，并瞻仰三个信仰共同敬奉一个神的圣地。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚举行礼拜仪式，中午休息；全天供应食物。拉克沙灯节期间最为繁忙。请在参观前确认最新的开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "达摩斯塔拉位于南卡纳达邦，西高止山脉，内特拉瓦蒂河畔；从芒格洛尔或班加罗尔经哈桑可乘公路到达，最近的火车站是芒格洛尔。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/dharmasthala-manjunatha.jpg",
+    "color": "#5C3A2E",
+    "alt": "Sri Manjunatha Temple, Dharmasthala",
+    "credit": "A.Murali / Wikimedia Commons (CC0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/dharmasthala-manjunatha.avif",
+      "webp": "https://media.dsquaregee.com/heroes/dharmasthala-manjunatha.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/dharmasthala-manjunatha.jpg"
+  }
+}

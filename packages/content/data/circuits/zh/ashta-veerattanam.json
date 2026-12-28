@@ -1,0 +1,19 @@
+{
+  "id": "ashta-veerattanam",
+  "locale": "zh",
+  "name": "阿什塔·维拉塔南——湿婆神八大英勇事迹神殿",
+  "nativeName": "அட்ட வீரட்டானம்",
+  "theme": "八座湿婆神庙，每一座都纪念着湿婆战胜傲慢与毁灭力量的一次英勇胜利。",
+  "region": "泰米尔纳德邦（古达洛尔、卡拉库里奇、坦贾武尔、马伊拉杜图赖和蒂鲁瓦鲁尔）",
+  "description": "阿什塔·维拉塔南（Ashta Veerattanam）是泰米尔地区的八座寺庙，供奉着湿婆神，尊称维拉塔内斯瓦拉（Veerattaneswarar），意为英雄之神。每座神庙都纪念着湿婆神的一次胜利。一首传统的泰米尔诗歌按顺序列举了这些胜利：在蒂鲁坎迪尤尔（Thirukandiyur）斩断梵天的第五个头颅；在蒂鲁科维卢尔（Thirukkovilur）杀死安达卡苏拉（Andhakasura）；在蒂鲁瓦蒂盖（Thiruvathigai）焚毁三座飞行城市；在蒂鲁帕里亚卢尔（Thirupariyalur）摧毁达克沙（Daksha）的祭祀；在蒂鲁维尔库迪（Thiruvirkudi）战胜贾兰达拉（Jalandhara）；在瓦祖武尔（Vazhuvur）降服象魔；在科鲁凯（Korukkai）焚烧爱神卡玛（Kama）；以及在蒂鲁卡达尤尔（Thirukkadaiyur）击败阎摩（Yama）救出男孩马尔坎德耶（Markandeya）。其中大部分都是《提瓦拉姆》（Tevaram）中赞颂的诗歌圣地（Paadal Petra Sthalams）。蒂鲁瓦蒂盖（Thiruvathigai）因阿帕尔（Appar）在此回归湿婆教而具有特殊的地位，而蒂鲁卡达尤尔（Thirukkadaiyur）因马尔坎德耶（Markandeya）在此获救而成为信徒们庆祝六十岁和八十岁生日的地方。",
+  "stops": [
+    "brahmasirakandeeswarar-thirukandiyur",
+    "veerattaneswarar-thirukkovilur",
+    "veerattaneswarar-thiruvathigai",
+    "veerateeswarar-thirupariyalur",
+    "veerateeswarar-thiruvirkudi",
+    "veerateeswarar-vazhuvur",
+    "veerateeswarar-korukkai",
+    "amritaghateswarar-thirukkadaiyur"
+  ]
+}

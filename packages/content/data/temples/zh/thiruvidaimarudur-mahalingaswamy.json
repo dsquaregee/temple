@@ -1,0 +1,47 @@
+{
+  "id": "thiruvidaimarudur-mahalingaswamy",
+  "locale": "zh",
+  "name": "Mahalingaswamy 寺庙，蒂鲁维代马鲁杜尔",
+  "nativeName": "மகாலிங்கசுவாமி கோயில், திருவிடைமருதூர்",
+  "deity": "湿婆化身为摩诃林伽斯瓦米（Madhyarjuna），三角洲神庙中心的伟大林伽",
+  "tradition": "湿婆主义（Tevaram 的 Paadal Petra Sthalam）",
+  "location": {
+    "city": "蒂鲁维达伊马鲁杜尔",
+    "state": "泰米尔纳德邦",
+    "lat": 10.998,
+    "lng": 79.451
+  },
+  "period": "在《提瓦拉姆经》中歌颂的卡韦里河三角洲的一座宏伟的朱罗王朝湿婆神庙，是该地区众多神庙的中心。",
+  "century": 10,
+  "dynasty": "朱罗王朝，后经扩充",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "kaveri-delta-temple-towns"
+  ],
+  "summary": "在卡韦里河三角洲，湿婆神被尊奉为摩诃林伽斯瓦米（Mahalingaswamy）——即三角洲湿婆神庙中心的伟大林伽——在提瓦拉姆圣徒歌颂的广阔的朱罗神庙中。",
+  "sections": {
+    "history": "蒂鲁维达伊玛鲁杜尔位于贡伯戈讷姆附近的卡韦里河三角洲，其宏伟的寺庙始建于朱罗王朝时期，并在泰米尔语圣歌《提瓦拉姆》（纳亚纳尔圣人的赞歌）中被吟唱。此地的主神是摩诃林伽斯瓦米，而此地则被称为马迪亚尔朱那，被认为是三角洲湿婆神庙的中心，蒂鲁瓦鲁尔等其他神庙则如同它的四肢。",
+    "architecture": "这座寺庙以德拉维达风格建造，宽阔的围墙和柱廊大厅耸立在高耸的城门之下，是三角洲地区规模较大的神庙之一。寺庙的走廊承载着朱罗王朝及后世的建筑作品，巨大的林伽被供奉在寺庙的中心。",
+    "legends": "“中阿朱那”（Madhyarjuna）被认为是三角洲湿婆神庙群的中心，因此，来此朝圣就如同前往该地区湿婆信仰的核心。这座神庙被《提瓦拉姆》（Tevaram）圣人吟唱，因此被誉为“帕达尔·佩特拉·斯塔拉姆”（Paadal Petra Sthalam），即最早的泰米尔湿婆信徒吟唱赞歌的圣地。",
+    "festivals": "湿婆节和寺庙自身的纳亚纳尔节庆活动全年吸引着朝圣者，其中盛大的战车节更是三角洲地区最壮观的节日之一。在提瓦拉姆圣人的纪念日，人们会吟诵赞歌。",
+    "experience": "在蒂鲁维达伊马鲁杜尔 (Thiruvidaimarudur) 进行礼拜，就如同站在卡韦里三角洲湿婆神庙的传统中心——一座巨大的、吟唱着赞美诗的神殿，位于印度最虔诚的地区之一的中心地带。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚均有礼拜仪式，中午休息；湿婆节和战车节期间最为繁忙。请在参观前确认最新的开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "蒂鲁维达伊马鲁杜尔位于泰米尔纳德邦卡韦里河三角洲的贡伯戈讷姆附近，可从贡伯戈讷姆和坦贾武尔乘车到达，并且拥有自己的火车站，位于途经贡伯戈讷姆的铁路线上。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/thiruvidaimarudur-mahalingaswamy.jpg",
+    "color": "#5C3A2E",
+    "alt": "Mahalingaswamy Temple, Thiruvidaimarudur",
+    "credit": "Ssriram mt / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/thiruvidaimarudur-mahalingaswamy.avif",
+      "webp": "https://media.dsquaregee.com/heroes/thiruvidaimarudur-mahalingaswamy.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/thiruvidaimarudur-mahalingaswamy.jpg"
+  }
+}

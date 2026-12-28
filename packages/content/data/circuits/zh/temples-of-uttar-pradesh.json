@@ -1,0 +1,22 @@
+{
+  "id": "temples-of-uttar-pradesh",
+  "locale": "zh",
+  "name": "北方邦的寺庙",
+  "nativeName": "उत्तर प्रदेश के मंदिर",
+  "theme": "一次穿越印度北部宗教圣地的朝圣之旅",
+  "region": "北方邦",
+  "description": "位于恒河和亚穆纳河沿岸的北方邦，是北印度的宗教圣地——克里希纳的布拉杰、罗摩的阿约提亚和湿婆的卡什的故乡。在马图拉和温达文，人们在克里希纳的诞生地、班克比哈里以及宏伟的红砂岩戈文德·德夫神庙中重温克里希纳的童年。在阿约提亚，新建的罗摩神庙将罗摩奉为神圣的孩童。永恒之城瓦拉纳西拥有众多乔蒂林伽，其中包括卡什·维什瓦纳特神庙、赐予食物的女神安娜普尔纳、桑卡特·莫昌的哈努曼神庙以及女神维沙拉克希。向东，戈勒克布尔是纳特瑜伽士的圣地；在文迪亚山脉，供奉着威严的女神文迪亚瓦西尼；而在普拉亚格拉杰，恒河与亚穆纳河交汇处，坐落着玛达韦什瓦里女神的沙克蒂神庙。这条路线将他们聚集在一起，共同踏上穿越该州神圣地理的旅程。",
+  "stops": [
+    "krishna-janmabhoomi-mathura",
+    "banke-bihari-vrindavan",
+    "govind-dev-vrindavan",
+    "ram-mandir-ayodhya",
+    "gorakhnath-gorakhpur",
+    "kashi-vishwanath-varanasi",
+    "annapurna-varanasi",
+    "sankat-mochan-varanasi",
+    "vishalakshi-varanasi",
+    "vindhyavasini-vindhyachal",
+    "madhaveswari-prayag"
+  ]
+}

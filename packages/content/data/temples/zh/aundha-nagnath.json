@@ -1,0 +1,42 @@
+{
+  "id": "aundha-nagnath",
+  "locale": "zh",
+  "name": "奥恩达纳格纳特神庙",
+  "nativeName": "औंढा नागनाथ मंदिर",
+  "deity": "湿婆（那格那特）",
+  "tradition": "湿婆",
+  "period": "13世纪建筑；后加建尖顶",
+  "century": 13,
+  "dynasty": "德瓦吉里的雅达瓦",
+  "style": "赫马德潘蒂（雕刻石）",
+  "summary": "在马拉特瓦达地区的奥恩达，矗立着纳格纳特神庙，这是一座宏伟的雅达瓦王朝时期雕刻精美的湿婆神庙，在马哈拉施特拉邦被尊为乔蒂林伽。它的圣殿位于地下，南迪神牛则位于神殿后方——这些都是与圣人纳姆德夫相关的罕见传统特征。",
+  "location": {
+    "city": "奥恩达·纳格纳特",
+    "state": "马哈拉施特拉邦",
+    "lat": 19.5371,
+    "lng": 77.0415
+  },
+  "unesco": false,
+  "circuits": [
+    "sacred-temples-of-maharashtra"
+  ],
+  "sections": {
+    "history": "位于欣戈利县奥恩达的纳格纳特神庙是一座规模宏大、雕刻精美的石质神庙，其现存建筑可追溯至十三世纪，由德瓦吉里雅达瓦王朝以赫玛德潘蒂风格建造；其顶部尖顶则是马拉塔时期的后期作品。在马哈拉施特拉邦，它被认为是湿婆十二座主要灵光柱之一的纳格什瓦尔灵光柱——尽管这种说法只是传统，其他一些神庙，尤其是古吉拉特邦的德瓦尔卡，也被尊为纳格什瓦尔。它是国家级保护文物，也是瓦尔卡里圣人的圣地。",
+    "architecture": "这座寺庙采用赫玛德潘蒂（Hemadpanti）风格的干砌石法建造，基座上雕刻着神像、场景和人物。不同寻常的是，圣殿位于地面以下，需经由狭窄的阶梯方可到达，因此林伽被尊奉为“帕塔拉林伽”（patala-linga），即深渊神龛；南迪神庙亭位于圣殿后方而非正对圣殿——这一做法源于圣人纳姆德夫（Namdev）的传统。其规模和雕刻工艺使其跻身德干地区著名的中世纪寺庙之列。",
+    "legends": "据传，此地第一座寺庙由般度族五兄弟在《摩诃婆罗多》时代建造，并被尊为达鲁卡森林的乔蒂林伽。据说，当圣人南德夫在寺庙吟唱赞歌时，被要求移至后方，寺庙竟自行转向面向他——虔诚的信徒将此与神龛后方的南迪神牛联系起来。这些传说被视为神圣的传统而珍视。",
+    "festivals": "湿婆节（2月至3月）是盛大的节日，届时会有夜间战车游行。雨季的沙拉瓦纳月（7月至8月）的每个星期一，人们会带着水前往林伽朝圣；阿什温月（9月至10月）的胜利日则以轿子游行来庆祝。",
+    "experience": "来到奥恩达纳格纳特，意味着要步入一座雕刻精美的中世纪寺庙下方的下沉式圣殿，瞻仰被尊为乔蒂林伽（Jyotirlinga）并深受瓦尔卡里圣人爱戴的林伽。湿婆节（Shivaratri）和沙拉瓦纳月（Shravan）的星期一是这里最热闹的时候。建议着装得体，鞋子需脱在外面，古老寺庙的精美雕刻值得细细品味。"
+  },
+  "visit": {
+    "timings": "每天营业，大致从清晨到傍晚，中午休息（营业时间可能有所不同；请当地确认）。",
+    "dressCode": "着装得体，举止端庄；脱鞋。",
+    "photography": "圣所内人员不得入内；请遵照指示。",
+    "gettingThere": "位于马哈拉施特拉邦 Hingoli 区 Aundha Nagnath。最近的火车站是 Hingoli 和 Parbhani；较大的枢纽是 Nanded，最近的机场位于 Chhatrapati Sambhajinagar（奥兰加巴德）。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/aundha-nagnath.jpg",
+    "color": "#5C3A2E",
+    "alt": "Aundha Nagnath Temple",
+    "credit": "Rohit14400 / Wikimedia Commons (CC BY-SA 4.0) · Rajesh rajewar / Wikimedia Commons (CC BY-SA 4.0) · vijay chennupati from sydney, australia / Wikimedia Commons (CC BY 2.0)"
+  }
+}
