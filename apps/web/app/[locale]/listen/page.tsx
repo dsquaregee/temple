@@ -36,7 +36,12 @@ export default function ListenPage({ params }: { params: { locale: Locale } }) {
   // expands client-side. This keeps the page HTML flat as the catalogue grows —
   // the same lazy-catalogue pattern Discover uses (see /catalog/[file]/route.ts).
   const INITIAL_READY = 60;
+  const INITIAL_UPCOMING = 60;
   const initialReady = ready.slice(0, INITIAL_READY);
+  // Cap the "coming soon" slice too: for text-only locales (or, zh) every temple
+  // is upcoming, so serializing the full list inline would blow the per-page byte
+  // budget. The player fetches the rest from /listen/<locale>.json on mount.
+  const initialUpcoming = upcoming.slice(0, INITIAL_UPCOMING);
 
   return (
     <PageChrome locale={locale} active="listen" pathSuffix="listen/">
@@ -68,7 +73,8 @@ export default function ListenPage({ params }: { params: { locale: Locale } }) {
         locale={locale}
         ui={ui}
         initialReady={initialReady}
-        upcoming={upcoming}
+        initialUpcoming={initialUpcoming}
+        upcomingTotal={upcoming.length}
         total={ready.length}
       />
     </PageChrome>

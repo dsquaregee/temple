@@ -493,7 +493,12 @@
 // town-level and kept strictly devotional. Purge for the new circuit + temple pages.
 // v153: narration audio for the 8 Murugan temples × 8 voiced locales — the Listen player now plays
 // them instead of the "coming soon" fallback. New mp3 asset URLs → purge.
-const VERSION = 'v153';
+// v154: Listen-page byte-budget fix. The "coming soon" (upcoming) list is now lazy-loaded through
+// /listen/<locale>.json (shape changed from a bare array to {ready, upcoming}) instead of serialized
+// in full — the text-only locales (or, zh) had been inlining all ~794 temples, pushing or/listen to
+// ~573 KB (96% of budget); it is now ~90 KB. MUST purge so returning clients drop the old array-shaped
+// cached JSON that the new player cannot read.
+const VERSION = 'v154';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

@@ -17,6 +17,6 @@ export function generateStaticParams() {
 
 export function GET(_req: Request, { params }: { params: { file: string } }) {
   const locale = params.file.replace(/\.json$/, '') as Locale;
-  const { ready } = buildPlaylist(getTemples(locale).map(toListenItem));
-  return Response.json(ready);
+  const { ready, upcoming } = buildPlaylist(getTemples(locale).map(toListenItem));
+  return Response.json({ ready, upcoming });
 }

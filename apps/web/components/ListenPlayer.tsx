@@ -22,7 +22,8 @@ export function ListenPlayer({
   locale,
   ui,
   initialReady,
-  upcoming,
+  initialUpcoming,
+  upcomingTotal,
   total,
 }: {
   locale: Locale;
@@ -30,7 +31,13 @@ export function ListenPlayer({
   // The first slice of narrated temples, server-rendered + serialized for
   // hydration. The full playlist is fetched on mount (see below).
   initialReady: ListenItem[];
-  upcoming: ListenItem[];
+  // The first slice of not-yet-narrated ("coming soon") temples, server-rendered.
+  // The rest come from the same /listen/<locale>.json fetch — crucial for
+  // text-only locales (or, zh) where every temple is "upcoming" and serializing
+  // the whole catalogue inline would blow the per-page byte budget.
+  initialUpcoming: ListenItem[];
+  // How many "coming soon" temples exist in total (to know whether to fetch the rest).
+  upcomingTotal: number;
   // How many narrated temples exist in total (to know whether to fetch the rest).
   total: number;
 }) {
@@ -44,14 +51,24 @@ export function ListenPlayer({
   // `initialReady` is the prefix of the full list in the same order, so a track
   // selected before it loads keeps its index afterwards.
   const [fullReady, setFullReady] = useState<ListenItem[] | null>(null);
+  const [fullUpcoming, setFullUpcoming] = useState<ListenItem[] | null>(null);
   const ready = fullReady ?? initialReady;
+  const upcoming = fullUpcoming ?? initialUpcoming;
   useEffect(() => {
-    if (total <= initialReady.length) return; // the page already has them all
+    // The page already has them all — nothing to fetch.
+    if (total <= initialReady.length && upcomingTotal <= initialUpcoming.length) return;
     let cancelled = false;
     fetch(`/listen/${locale}.json`)
-      .then((r) => (r.ok ? (r.json() as Promise<ListenItem[]>) : null))
+      .then((r) =>
+        r.ok
+          ? (r.json() as Promise<{ ready: ListenItem[]; upcoming: ListenItem[] }>)
+          : null,
+      )
       .then((data) => {
-        if (data && !cancelled) setFullReady(data);
+        if (data && !cancelled) {
+          setFullReady(data.ready);
+          setFullUpcoming(data.upcoming);
+        }
       })
       .catch(() => {
         /* transient — the visible slice still plays */
@@ -59,7 +76,7 @@ export function ListenPlayer({
     return () => {
       cancelled = true;
     };
-  }, [locale, total, initialReady.length]);
+  }, [locale, total, initialReady.length, upcomingTotal, initialUpcoming.length]);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   // Whether the pending source change should auto-play (a user gesture just
   // selected a track), versus a passive load.
