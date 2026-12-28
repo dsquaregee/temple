@@ -6,6 +6,6 @@ Quality gate: JPEG/PNG, ≥ 2 MP, landscape, CC/PD license. A hero needs ≥ 1 q
 
 | Temple | Photos kept | Status |
 |---|---|---|
-| koothanur-saraswati | 0 | ⚠️ skipped (no qualifying photo) |
-| panachikkad-saraswati | 0 | ⚠️ skipped (no qualifying photo) |
-| wargal-saraswati | 0 | ⚠️ skipped (no qualifying photo) |
+| keesaragutta-ramalingeswara | 0 | ⚠️ skipped (no qualifying photo) |
+| komuravelli-mallanna | 0 | ⚠️ skipped (no qualifying photo) |
+| vemulawada-rajarajeswara | 0 | ⚠️ skipped (no qualifying photo) |
