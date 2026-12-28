@@ -1,0 +1,25 @@
+{
+  "id": "sacred-temples-of-karnataka",
+  "locale": "zh",
+  "name": "卡纳塔克邦的圣庙",
+  "nativeName": "ಕರ್ನಾಟಕದ ಪುಣ್ಯಕ್ಷೇತ್ರಗಳು",
+  "theme": "卡纳塔克邦伟大现存朝圣寺庙之旅——沿海地区、马拉纳德地区和迈索尔地区",
+  "region": "卡纳塔克邦",
+  "description": "除了汉皮、巴达米和霍伊萨拉王朝城镇等著名的王朝遗迹外，卡纳塔克邦还拥有众多宏伟的现存寺庙，这条路线汇集了其中最受尊崇的几座。沿着康坎海岸线，您可以参观乌杜皮的克里希纳神庙、科鲁尔的穆坎比卡女神庙、库克的苏布拉马尼亚神庙、达摩斯塔拉的曼朱纳塔神庙，以及穆鲁德什瓦拉和戈卡尔纳的阿特玛林伽神庙，还有伊达贡吉古老的立式象头神像。在马拉纳德山脉，您可以参观斯林格里的沙拉达神庙、霍拉纳杜的安纳普尔内什瓦里神庙，以及位于卡纳塔克邦古都巴纳瓦西的卡丹巴王朝时期的马杜克什瓦拉神庙。在迈索尔地区，Chamundeshwari 位于她的山上，Srikanteshwara 位于 Nanjangud，Cheluvanarayana 位于 Melukote，北部的 Saundatti 则有巨大的耶拉玛女神朝圣。他们一起追溯卡纳塔克邦各个地区和诸神的信仰。",
+  "stops": [
+    "gokarna-mahabaleshwara",
+    "idagunji-mahaganapati",
+    "murudeshwar-shiva",
+    "kollur-mookambika",
+    "udupi-krishna",
+    "kukke-subramanya",
+    "dharmasthala-manjunatha",
+    "sringeri-sharada",
+    "horanadu-annapoorneshwari",
+    "banavasi-madhukeshwara",
+    "saundatti-yellamma",
+    "chamundeshwari-mysuru",
+    "nanjangud-srikanteshwara",
+    "melukote-cheluvanarayana"
+  ]
+}
