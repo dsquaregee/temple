@@ -3,9 +3,28 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v153).
+conversation. Last updated: 2026-12-28 (v155).
 
-## Latest: 66th circuit — Celebrated Murugan Temples (2026-12-28, SW v151→v153)
+## Latest: 67th circuit — Celebrated Saraswati Temples + dedupe (2026-12-28, SW v154→v155)
+
+Great shrines of **Saraswati, the goddess of learning** — completing the **Tridevi** alongside the
+existing Lakshmi and Durga circuits. **3 new temples** in all 10 locales (incl. zh):
+**koothanur-saraswati** (Tiruvarur, TN — the rare standalone Saraswati temple of the Tamil land,
+Chola-era tradition), **panachikkad-saraswati** (Kottayam, Kerala — the Dakshina Mookambika),
+**wargal-saraswati** (Siddipet, Telangana — a modern 1992 hill shrine, Vidya Saraswati + Shani).
+Circuit `celebrated-saraswati-temples` = **8 stops** (N→S), cross-linking **5 existing** Sharada/
+Saraswati anchors (sharada-peeth-kashmir, maihar-sharda, gnana-saraswati-basar, sringeri-sharada,
+kollur-mookambika). **Also deduped two temples** surfaced during research: removed `mookambika-kollur`
+(dup of `kollur-mookambika` — migrated the celebrated-devi-temples stop) and `basara-saraswati`
+(orphan dup of `gnana-saraswati-basar`), across all 10 locales + their stale hero SVGs. Net catalog
+**795 temples × 10 locales, 67 circuits** (794 −2 dedupe +3 new). Research guardrails: Koothanur/
+Panachikkad antiquity hedged as tradition; Wargal kept honest as a modern foundation; town-level coords.
+Circuit translated via the `circuit_ids` path. **Narration audio** done for the 3 new × 8 voiced
+locales; **media** at the honest placeholder ceiling (no qualifying CC photo for the 3). The earlier
+`or/listen` budget risk is **resolved** (v154 lazy-loaded the Listen `upcoming` list; largest HTML page
+now ~537 KB / 600 KB).
+
+## 66th circuit — Celebrated Murugan Temples (2026-12-28, SW v151→v153)
 
 Great Murugan/Subramanya shrines **beyond the six abodes (Arupadai Veedu, already a circuit)**.
 **8 new temples** in all 10 locales (incl. zh): **vadapalani-murugan** (Chennai — modern, late-19th/
