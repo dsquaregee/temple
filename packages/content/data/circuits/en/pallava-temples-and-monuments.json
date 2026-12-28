@@ -1,0 +1,19 @@
+{
+  "id": "pallava-temples-and-monuments",
+  "locale": "en",
+  "name": "Pallava Temples and Monuments",
+  "nativeName": "பல்லவர் கோயில்களும் நினைவுச்சின்னங்களும்",
+  "theme": "The rock-cut caves, monolithic rathas and first stone temples of the Pallava dynasty — the cradle of Dravidian architecture",
+  "region": "Tamil Nadu",
+  "description": "Between the 7th and 9th centuries the Pallava kings of Kanchi invented, in a few generations, the architecture that would define the Tamil temple. This circuit follows that invention in eight stages: the cave at Mandagapattu, where Mahendravarman I declared a shrine made ‘without brick, timber, metal or mortar’; the monolithic Pancha Rathas and the sea-washed Shore Temple at Mamallapuram, the UNESCO-listed port of Narasimhavarman Mamalla and Rajasimha; the Pallava foundations of Thirukkadalmallai and the hill-temple of Thirukazhukundram; and at the capital Kanchipuram, Rajasimha’s great Kailasanathar and Nandivarman’s Vaikunta Perumal, before the Rajasimha-era Talagirisvara of Panamalai with its rare early murals. Rock-cut to monolith to built stone — this is where Dravidian architecture begins.",
+  "stops": [
+    "mandagapattu-trimurti",
+    "pancha-rathas-mahabalipuram",
+    "shore-temple-mahabalipuram",
+    "sthalasayana-thirukkadalmallai",
+    "vedagiriswarar-thirukazhukundram",
+    "kailasanathar-kanchipuram",
+    "vaikunta-perumal-kanchipuram",
+    "panamalai-talagirisvara"
+  ]
+}
