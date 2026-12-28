@@ -498,7 +498,11 @@
 // in full — the text-only locales (or, zh) had been inlining all ~794 temples, pushing or/listen to
 // ~573 KB (96% of budget); it is now ~90 KB. MUST purge so returning clients drop the old array-shaped
 // cached JSON that the new player cannot read.
-const VERSION = 'v154';
+// v155: 67th circuit — Celebrated Saraswati Temples (the goddess of learning; completes the Tridevi
+// with the Lakshmi + Durga circuits). 3 new temples (koothanur, panachikkad, wargal) + 5 cross-linked
+// Sharada/Saraswati anchors; 8-stop circuit. Also removed two duplicate temples (mookambika-kollur,
+// basara-saraswati) and their stale pages. Purge for the new/removed pages.
+const VERSION = 'v155';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

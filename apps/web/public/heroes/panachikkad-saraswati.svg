@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Decorative temple silhouette">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5A3D5C"/>
-      <stop offset="1" stop-color="#7A5230"/>
+      <stop offset="0" stop-color="#4E5A34"/>
+      <stop offset="1" stop-color="#495B7A"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="480" fill="url(#g)"/>

@@ -1,0 +1,19 @@
+{
+  "id": "celebrated-saraswati-temples",
+  "locale": "zh",
+  "name": "著名的萨拉斯瓦蒂神庙",
+  "nativeName": "प्रसिद्ध सरस्वती मंदिर",
+  "theme": "印度各地都有供奉智慧女神萨拉斯瓦蒂的宏伟神庙",
+  "region": "在印度各地",
+  "description": "以萨拉斯瓦蒂女神为主神的寺庙十分罕见，现存的寺庙则被奉为伟大的学术中心。这条朝圣路线汇集了八座寺庙：古老的沙拉达·皮斯（Sharada Peeth），长期以来都是学术中心；位于迈哈尔（Maihar）山顶的沙拉达·德维（Sharda Devi）；特伦甘纳邦（Telangana）的瓦尔加尔（Wargal）和巴萨尔（Basar），孩子们在这里学习识字；斯林格里·沙拉达（Sringeri Sharada），这座南方的寺庙建立于阿迪·商羯罗（Adi Shankara）的传统之下；科鲁尔（Kollur）的穆坎比卡（Mookambika），这座寺庙将萨拉斯瓦蒂女神与拉克什米女神和杜尔迦女神融合在一起；库塔努尔（Koothanur），泰米尔地区罕见的萨拉斯瓦蒂女神神庙；以及喀拉拉邦的南穆坎比卡（Dakshina Mookambika），即帕纳奇卡杜（Panachikkadu）。贯穿这些寺庙的是同一种虔诚——对知识女神的敬仰，人们尤其在儿童启蒙仪式（Vidyarambham）中寻求她的庇佑。这些寺庙与拉克什米女神和杜尔迦女神的朝圣路线共同构成了对三位伟大女神的虔诚信仰。",
+  "stops": [
+    "sharada-peeth-kashmir",
+    "maihar-sharda",
+    "wargal-saraswati",
+    "gnana-saraswati-basar",
+    "sringeri-sharada",
+    "kollur-mookambika",
+    "koothanur-saraswati",
+    "panachikkad-saraswati"
+  ]
+}
