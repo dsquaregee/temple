@@ -18,7 +18,8 @@ cross-linking the existing **kukke-subramanya** anchor. Catalog now **794 temple
 circuits**. Research guardrails: modern/medieval layers kept honest (Vadapalani, Ratnagiri); contested
 dates hedged (Marudamalai origin, Thiruporur rebuild, Kataragama founding); Kataragama coord town-level.
 Circuit translated via the **`circuit_ids`** path (first real use of the Shiva-session tooling).
-**Narration audio** done for all 8 × 8 voiced locales; media TBD (photo-ceiling likely).
+**Narration audio** done for all 8 × 8 voiced locales; **media** all at the honest placeholder ceiling
+(no qualifying CC/PD ≥2MP landscape photo for any of the 8 — self-heals as CC images appear).
 
 > ⚠️ **Budget watch:** the largest HTML page (`or/listen`) is at **573.6 KB / 600 KB (96%)** and climbs
 > with every circuit. A few more circuits will cross the 600 KB budget and fail the gate. Fix before

@@ -6,11 +6,11 @@ Quality gate: JPEG/PNG, ≥ 2 MP, landscape, CC/PD license. A hero needs ≥ 1 q
 
 | Temple | Photos kept | Status |
 |---|---|---|
-| ambarnath-shiva | 0 | ⚠️ skipped (no qualifying photo) |
-| gokarna-mahabaleshwar | 0 | ⚠️ skipped (no qualifying photo) |
-| kopeshwar-khidrapur | 0 | ⚠️ skipped (no qualifying photo) |
-| koteshwar-mahadev-kutch | 0 | ⚠️ skipped (no qualifying photo) |
-| kotilingeshwara-kolar | 0 | ⚠️ skipped (no qualifying photo) |
-| lingaraj-bhubaneswar | 0 | ⚠️ skipped (no qualifying photo) |
-| murudeshwar | 0 | ⚠️ skipped (no qualifying photo) |
-| tambdi-surla-mahadeva | 0 | ⚠️ skipped (no qualifying photo) |
+| kataragama-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| kundrakudi-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| marudamalai-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| ratnagiri-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| sikkal-singaravelar | 0 | ⚠️ skipped (no qualifying photo) |
+| thiruporur-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| vadapalani-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| vayalur-murugan | 0 | ⚠️ skipped (no qualifying photo) |
