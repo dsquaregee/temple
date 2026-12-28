@@ -8,7 +8,7 @@
   "location": {
     "city": "Panamalai, Villupuram",
     "state": "Tamil Nadu",
-    "lat": 12.0,
+    "lat": 12,
     "lng": 79.25
   },
   "period": "Pallava, early 8th century",
@@ -32,5 +32,9 @@
     "dressCode": "Modest traditional dress is expected — shoulders and knees covered; footwear left outside.",
     "photography": "Photography is restricted around the sanctum and the paintings; follow posted rules and ASI guidance.",
     "gettingThere": "At Panamalai in Villupuram district, about 30 km from Villupuram town; Villupuram is the nearest railway junction, with road access from there and from Tindivanam."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/panamalai-talagirisvara.mp3",
+    "durationSec": 218
   }
 }
