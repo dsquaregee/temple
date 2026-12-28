@@ -1,0 +1,23 @@
+{
+  "id": "sacred-temples-of-telangana",
+  "locale": "zh",
+  "name": "特伦甘纳邦的圣庙",
+  "nativeName": "తెలంగాణలోని పుణ్యక్షేత్రాలు",
+  "theme": "特伦甘纳邦的伟大神庙——韦穆拉瓦达的拉贾纳神庙、瓦朗加尔的卡卡提亚王朝神庙、山区的民间马拉纳神庙以及德干高原的山神。",
+  "region": "特伦甘纳邦",
+  "description": "特兰加纳的信仰从北部的戈达瓦里山到南部的克里希纳山，从瓦朗加尔的卡卡蒂亚石到牧民的民俗山丘。这条线路聚集了 12 个最受欢迎的圣地：巴萨尔 (Basar) 的格纳纳·萨拉斯瓦蒂 (Gnana Saraswati)，孩子们在这里开始写信；维穆拉瓦达 (Vemulawada) 的拉贾纳 (Rajanna)，达克希纳喀什 (Dakshina Kashi)； Kondagattu 的哈努曼山；戈达瓦里河上的卡勒什瓦拉姆 (Kaleshwaram)；联合国教科文组织卡卡蒂亚杰作拉马帕和瓦朗加尔的千柱庙；科穆拉维利 (Komuravelli) 的民谣 Mallanna，其故事由奥古 (Oggu) 吟游诗人演唱； Keesaragutta 的 Swayambhu lingam； Chilkur 的 Visa Balaji；拉克什米·纳拉辛哈 (Lakshmi Narasimha) 在雅达德里 (Yadadri) 山上；罗摩 (Rama) 在戈达瓦里河 (Godavari) 的巴德拉查拉姆 (Bhadrachalam)；以及阿兰普尔（Alampur）乔古兰巴（Jogulamba）的沙克蒂·皮塔（Shakti Peetha）。湿婆教和毗湿奴教，古典派和民间派，共同勾勒出特伦甘纳邦的神圣地图。",
+  "stops": [
+    "gnana-saraswati-basar",
+    "vemulawada-rajarajeswara",
+    "kondagattu-anjaneya",
+    "kaleshwara-mukteswara-kaleshwaram",
+    "ramappa-palampet",
+    "thousand-pillar-warangal",
+    "komuravelli-mallanna",
+    "keesaragutta-ramalingeswara",
+    "chilkur-balaji",
+    "yadadri-lakshmi-narasimha",
+    "bhadrachalam-rama",
+    "jogulamba-alampur"
+  ]
+}
