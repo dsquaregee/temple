@@ -508,7 +508,10 @@
 // v157: 69th circuit — Sacred Temples of Andhra Pradesh (completes the two Telugu states' samplers).
 // 3 new temples (mantralayam-raghavendra, yaganti-uma-maheswara, mahanandi-mahanandiswara) + 9
 // cross-linked iconic anchors (Tirumala, Srisailam, Simhachalam, ...); 12-stop circuit. Purge for new pages.
-const VERSION = 'v157';
+// v158: 70th circuit — Pallava Temples and Monuments (dynastic/architectural; the cradle of Dravidian
+// architecture). 3 new entries (mandagapattu-trimurti, pancha-rathas-mahabalipuram, panamalai-
+// talagirisvara) + adopted the orphan UNESCO shore-temple-mahabalipuram; 8-stop circuit. Purge for new pages.
+const VERSION = 'v158';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
