@@ -3,9 +3,29 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v156).
+conversation. Last updated: 2026-12-28 (v157).
 
-## Latest: 68th circuit — Sacred Temples of Telangana (2026-12-28, SW v155→v156)
+## Latest: 69th circuit — Sacred Temples of Andhra Pradesh (2026-12-28, SW v156→v157)
+
+Completes the "Sacred Temples of <state>" series for the two Telugu states (Telangana was v156).
+**3 new temples** in all 10 locales (incl. zh): **mantralayam-raghavendra** (the Madhva saint
+Raghavendra Swamy's Brindavana on the Tungabhadra), **yaganti-uma-maheswara** (a rare single-stone
+Uma Maheswara, Vijayanagara, Agastya/growing-Nandi legends), **mahanandi-mahanandiswara** (chief of
+the Nava Nandis, famed perennial springs). Circuit `sacred-temples-of-andhra-pradesh` = **12 stops**
+(coastal N → Rayalaseema), cross-linking **9 iconic existing** temples across all 10 locales
+(venkateswara-tirumala, srisailam-mallikarjuna, simhachalam-narasimha, kanaka-durga-vijayawada,
+srikalahasti, annavaram-satyanarayana [adopted from orphan — it had empty circuits], lepakshi-veerabhadra,
+arasavalli-suryanarayana, draksharama-bhimeswara). Catalog now **801 temples × 10 locales, 69 circuits**.
+Telugu nativeName (state-circuit convention). Research guardrails: Vijayanagara/Chalukya datings and
+saint-shrine miracle lore hedged as tradition; town-level coords; Mantralayam framed respectfully as a
+living guru's Brindavana. zh romanization pre-checked clean this time (lesson applied from v156).
+**Narration audio** done for the 3 new × 8 voiced locales; **media** at the honest placeholder ceiling.
+**State-series status: the main "Sacred Temples of <state>" gaps are now filled.** Candidate next picks:
+a deity circuit not yet done (e.g. Bhairava is too sparse — only ~2 primary temples; consider Vitthal/
+Panduranga–Varkari, or a thematic one like the Jyotirlinga-adjacent or Char Dham-adjacent sets), or
+architectural/dynastic circuits (e.g. Western Chalukya, Pallava, Vijayanagara-beyond-Hampi).
+
+## 68th circuit — Sacred Temples of Telangana (2026-12-28, SW v155→v156)
 
 A **state sampler** filling the Telangana gap in the established "Sacred Temples of <state>"
 series. **3 new temples** in all 10 locales (incl. zh): **vemulawada-rajarajeswara** (the
