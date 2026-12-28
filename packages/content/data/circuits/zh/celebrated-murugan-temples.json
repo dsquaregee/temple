@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-murugan-temples",
+  "locale": "zh",
+  "name": "著名的穆鲁干神庙",
+  "nativeName": "புகழ்பெற்ற முருகன் கோயில்கள்",
+  "theme": "在斯里兰卡南部和岛屿上，除了六大圣地之外，还有许多穆鲁干神庙。",
+  "region": "泰米尔纳德邦、卡纳塔克邦和斯里兰卡",
+  "description": "除了六大圣地（Arupadai Veedu）之外，穆鲁干神在南部众多著名的山间神庙和城市寺庙中也备受尊崇。这条朝圣路线汇集了其中九座最受爱戴的寺庙：位于卡纳塔克邦河坛的库克·苏布拉马尼亚（Kukke Subramanya），人们在此与蛇一同祭拜神灵；韦洛尔附近的拉特纳吉里（Ratnagiri）；位于钦奈海岸的蒂鲁波鲁尔（Thiruporur），这里被认为是神灵在空中取得胜利的圣地；宏伟的瓦达帕拉尼（Vadapalani）城市寺庙；位于哥印拜陀上方山丘上的马鲁达马拉伊（Marudamalai）；瓦亚卢尔（Vayalur），据说阿鲁纳吉里纳塔（Arunagirinathar）曾在此受赐吟唱《蒂鲁普加兹》（Tiruppugazh）；孔雀形山丘上的昆德拉库迪（Kundrakudi）；锡卡尔（Sikkal），据说神灵在此从母亲那里获得了神矛（Vel）；以及位于斯里兰卡南部的卡塔拉加马（Kataragama），其崇敬之情远播泰米尔大陆之外。这些寺庙共同展现了穆鲁干神信仰的广度——神矛与孔雀，卡瓦迪与山丘。",
+  "stops": [
+    "kukke-subramanya",
+    "ratnagiri-murugan",
+    "thiruporur-murugan",
+    "vadapalani-murugan",
+    "marudamalai-murugan",
+    "vayalur-murugan",
+    "kundrakudi-murugan",
+    "sikkal-singaravelar",
+    "kataragama-murugan"
+  ]
+}
