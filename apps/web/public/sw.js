@@ -471,7 +471,10 @@
 // 5 iconic cross-links (Vaishno Devi, Chamundeshwari, Kanaka Durga, Tuljapur Bhavani, Mahakali Pavagadh),
 // all 9 locales. Strictly devotional; Shakti-Peetha traditions told reverently, non-peethas not mislabelled.
 // Purge for the new circuit + temple pages + the 5 cross-linked anchor pages (new circuit chip).
-const VERSION = 'v147';
+// v148: Durga circuit narration audio (8 narrated locales; Odia text-only) synced to R2. No new temple
+// cleared the CC-photo hero/video gate this round, so all 8 keep the placeholder gopuram SVG + audio-only
+// player (external media ceiling). Restores photo-audit.
+const VERSION = 'v148';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

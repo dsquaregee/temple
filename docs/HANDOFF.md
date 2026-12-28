@@ -3,7 +3,35 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-27 (u).
+conversation. Last updated: 2026-12-28 (v).
+
+## Latest: Celebrated Durga Temples of India (64th circuit, 2026-12-28, SW v147→v148)
+
+Durga/Shakti — the Mother as warrior and protector — had no dedicated circuit, though many of her
+shrines were scattered across regional and Shakti-Peetha circuits. This adds **8 new Durga/Shakti
+temples** + **5 iconic existing shrines cross-linked**, all 9 locales, in the `celebrated-durga-temples`
+circuit (**13 stops, north to south**): new — **ambaji-gujarat** (GJ — Shakti Peetha of the heart,
+aniconic Shree Visa Yantra worship, no murti), **chintpurni-una** (HP — Chhinnamastika, Shakti Peetha),
+**naina-devi-bilaspur** (HP — Shakti Peetha of the eyes, above Gobind Sagar), **brajeshwari-kangra** (HP —
+ancient wealthy Shakti Peetha, rebuilt c1920 after the 1905 Kangra earthquake), **chamunda-devi-kangra**
+(HP — fierce Chamunda by the Baner; **NOT a canonical Shakti Peetha**, labelled accordingly),
+**mansa-devi-chandigarh** (HR — wish-granting Mother, built 1811–1815 by Maharaja Gopal Das Singh; not a
+peetha), **ma-tara-tarapith** (WB — Tara of the maha-smashan, saint Bamakhepa; eye tradition phrased as
+devotional belief), **ekvira-karla** (MH — Koli/Agri kuladevi beside the ancient Karla Buddhist caves;
+not a peetha, and the caves' 2nd-c-BCE date kept strictly distinct from the undated shrine). Cross-linked
+anchors: **vaishno-devi-katra, chamundeshwari-mysuru, kanaka-durga-vijayawada, tuljapur-bhavani,
+mahakali-pavagadh** (each patched across 9 locales). Pipeline mirrored Venkateswara/Lakshmi: 2 research
+subagents → authored 8 en + circuit en (anchors' `circuits` patched 9 locales) → translate.yml
+(`src=docs/research/durga-drafts/en`) → circuit to 8 locales **inline** → full gate → audio.yml →
+media.yml. **Research caveats applied (sensitive content):** Shakti-Peetha body-part traditions told
+reverently without asserting a single version; **non-peethas (Chamunda Kangra, Mansa Devi, Ekvira) not
+mislabelled**; Naina Devi's 2008 stampede and Brajeshwari's disputed medieval-raid story **omitted**; the
+Karla caves kept distinct from the Ekvira shrine; precise coords for Brajeshwari/Chamunda/Mansa/Ekvira,
+town-level flagged for Ambaji/Chintpurni/Naina Devi/Tarapith. Validate **778×9/64**, QA 0 errors
+(3 pre-existing warnings), 702 tests, build 8667 pages within budget (563.6/600 KB largest HTML, 268.2/320
+KB total JS). **Media:** narration audio complete all 8 narrated locales (Odia text-only); **no new temple
+cleared the CC-photo hero/video gate this round** — all 8 use the placeholder gopuram SVG + audio-only
+player (external photo ceiling). Strictly devotional throughout.
 
 ## Latest: Celebrated Venkateswara (Balaji) Temples of India (63rd circuit, 2026-12-27, SW v145→v146)
 
