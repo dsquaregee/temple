@@ -17,7 +17,9 @@
     "lng": 74.685
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "The temple is attributed to the Shilaharas of Kolhapur, native feudatories of the Rashtrakutas, and is commonly credited to king Gandaraditya in the early-to-mid 12th century, with the fabric spanning the 11th and 12th centuries. About a dozen inscriptions survive on and around it, most in Kannada; one records a renovation of 1136 CE under the Yadavas, and a 1213 CE inscription notes the Yadava capture of the Shilahara king Bhoja II, ending the Kolhapur line. Sources divide between an 11th- and a 12th-century origin.",
     "architecture": "Built of richly carved black stone, the temple runs through four connected units — the Swarga Mandapa, the Sabha Mandapa, the antarala vestibule and the garbhagriha. The signature Swarga Mandapa, the Hall of Heaven, is a circular hall open to the sky through a wide oculus, ringed by around forty-eight carved pillars, so that sun and moonlight fall onto the stone platform below. Dense bands of deities, dancers, musicians and elephants cover the exterior, and images of Brahma and Vishnu flank the Sabha Mandapa entrance.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire with shoulders and knees covered; shoes removed at the sanctum",
     "photography": "Exterior carving widely photographed; inner-shrine photography may be restricted — ask on site",
     "gettingThere": "Base at Sangli (rail, ~36 km) or Kolhapur (~60 km, nearest airport); road to Khidrapur via Shirol."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kopeshwar-khidrapur.mp3",
+    "durationSec": 183
   }
 }

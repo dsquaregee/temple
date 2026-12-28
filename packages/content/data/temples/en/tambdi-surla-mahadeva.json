@@ -17,7 +17,9 @@
     "lng": 74.252
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "The temple dates broadly to the 12th–13th century, the era of the Kadambas who ruled Goa from about the 10th to the 14th century; it is the one surviving example of their architecture in stone. No single patron is firmly documented, and popular attributions to Yadava rulers are not established. Set in a forest clearing far from the coast, it is credited with surviving later invasions and the Goa Inquisition that destroyed many Goan temples, and is a protected Monument of National Importance.",
     "architecture": "Built of black basalt said to have been carried over the Ghats and carved on site, the temple resembles the early Chalukyan shrines at Aihole. It runs from garbhagriha to antarala to a pillared mandapa with a headless Nandi at its centre, and faces east so the rising sun reaches the deity. Four pillars carved with elephants and chains support a ceiling bearing a carved lotus; bas-reliefs of Shiva, Vishnu and Brahma with their consorts appear on the side panels, and the Kadamba emblem of an elephant trampling a horse is cut into one pillar base. A three-tiered tower over the sanctum was left incomplete or long ago dismantled.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; shoes removed at the shrine",
     "photography": "Carvings and forest setting widely photographed; be respectful of worship and ask before sanctum photography",
     "gettingThere": "Drive from Panaji (~65 km) or Valpoi in Sattari; often combined with Mollem and Dudhsagar. Nearest airport Goa (Dabolim/Mopa). Carry essentials — limited facilities in the forest."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/tambdi-surla-mahadeva.mp3",
+    "durationSec": 182
   }
 }

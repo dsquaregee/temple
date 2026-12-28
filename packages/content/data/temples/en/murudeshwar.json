@@ -17,7 +17,9 @@
     "lng": 74.48383
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "The shrine and its sunken lingam are ancient by tradition, tied to the Ramayana-era Atmalinga story, though no firm founding date or dynasty is documented. The features that made Murudeshwar famous are recent and well recorded: funded by the businessman-philanthropist R. N. Shetty, the colossal Shiva statue and the towering Raja Gopura rose between the 1970s and 2008. Old lingam and modern monument stand side by side, and the two should not be confused.",
     "architecture": "The original sanctum is modest and old; everything around it is modern. A seated Shiva statue of about 123 feet (37 metres), among the tallest in the world, overlooks the sea, sculpted by Kashinath of Shivamogga and his team. The twenty-storey Raja Gopura, about 249 feet (76 metres) and completed in 2008, carries a lift to a viewing level over the water. Modern tableaux — a Sun Chariot, scenes of the Gitopadesha and the Atmalinga legend — line the hill.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest traditional attire for sanctum entry; avoid shorts and sleeveless clothing",
     "photography": "Welcome around the grounds, statue and gopura; not permitted inside the sanctum",
     "gettingThere": "Murudeshwar station on the Konkan Railway (Mangaluru–Mumbai) adjoins the town, on NH-66. Nearest airports Mangaluru (~150 km) and Hubballi."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/murudeshwar.mp3",
+    "durationSec": 170
   }
 }
