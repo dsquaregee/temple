@@ -5,7 +5,34 @@ A cloud container is ephemeral: it starts with a clean checkout and no prior cha
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
 conversation. Last updated: 2026-12-28 (v).
 
-## Latest: Celebrated Durga Temples of India (64th circuit, 2026-12-28, SW v147→v148)
+## Latest: Chinese (Mandarin, Simplified) added as a 10th locale (2026-12-28, SW v148→v149)
+
+Owner request — significant traffic from China — so **`zh` (Mandarin, Simplified) is now a 10th
+locale**. **LOCALES is now `['en','ta','te','kn','ml','hi','bn','mr','or','zh']`** (`packages/core/src/types.ts`).
+All **778 temples + 64 circuits** machine-translated to zh via **`translate.yml` run with empty `ids`
+(new full-catalogue bootstrap mode)** — Google Cloud Translation, with a `zh→zh-CN` code map in
+`translate-locale.mjs`. 18 proper-noun-only fields Google left romanized (temple names, traditions,
+cities, dynasties, 3 circuit names) were given proper Chinese renderings so QA is 0 errors. **zh ships
+text-only** (no narration audio/video yet — Listen shows the "coming soon" fallback, same as Odia); a
+Mandarin TTS voice (e.g. `cmn-CN-Wavenet-A`) can be added to `gen-audio.mjs` VOICES to narrate later.
+Infra wired: `zh` in validate.mjs; CJK range in qa-translations SCRIPTS; full zh UiStrings (i18n.ts);
+zh astro.ts + parihara.ts label blocks; zh in the picker (web+mobile `LOCALE_LABELS`, native "中文"),
+ORDER lists, not-found/offline, fix-lang. Gate: validate **778×10/64**, QA 0 errors, build **9629 pages**,
+766 tests, budget OK. **Every `Record<Locale, …>` literal must gain a `zh` key or the TS build fails** —
+the ones that exist are i18n.ts, astro.ts, parihara.ts, web+mobile locale label maps.
+
+### ⚠️ Cloudflare 20,000-file deploy cap — IMPORTANT for future locales/circuits
+Adding the 10th locale pushed the static export to **20,546 files, over Cloudflare Workers Static
+Assets' 20,000-file-per-deployment cap**, so the first zh push built but **silently did not deploy**
+(site stayed on the prior SW version; `/zh/` 404'd). Fix: **`apps/web/scripts/trim-rsc.mjs`** (wired into
+the web package's `postbuild`) deletes the per-route `index.txt` RSC payloads that `output:'export'`
+emits next to every `index.html` (~9,500 of them, used only for soft `<Link>` nav — Next falls back to
+full-document nav without them, correct for this MPA; the SW already makes repeat nav instant). This
+**halved the deploy to 11,052 files**, all 9,496 HTML pages intact. **Symptom to watch:** a push builds
+green locally but the live SW version never advances and new pages 404 → you're over the file cap; the
+trim keeps ~9k headroom, but a future 11th locale would add ~950 more files (watch the margin).
+
+## Previous: Celebrated Durga Temples of India (64th circuit, 2026-12-28, SW v147→v148)
 
 Durga/Shakti — the Mother as warrior and protector — had no dedicated circuit, though many of her
 shrines were scattered across regional and Shakti-Peetha circuits. This adds **8 new Durga/Shakti
