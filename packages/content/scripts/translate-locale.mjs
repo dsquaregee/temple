@@ -44,6 +44,10 @@ if (targets.length === 0) {
   process.exit(1);
 }
 
+// Map our short locale code to the Google Translate API language code where they
+// differ. Our dir/locale for Mandarin (Simplified) is `zh`; the API wants `zh-CN`.
+const API_CODE = { zh: 'zh-CN' };
+
 // Translate an array of strings in one request (API accepts repeated q).
 async function translateBatch(texts, target) {
   if (texts.length === 0) return [];
@@ -56,7 +60,7 @@ async function translateBatch(texts, target) {
   const res = await fetch(url, {
     method: 'POST',
     headers,
-    body: JSON.stringify({ q: texts, source: 'en', target, format: 'text' }),
+    body: JSON.stringify({ q: texts, source: 'en', target: API_CODE[target] ?? target, format: 'text' }),
   });
   if (!res.ok) throw new Error(`Translate API ${res.status}: ${await res.text()}`);
   const json = await res.json();

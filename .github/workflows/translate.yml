@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       ids:
-        description: Comma-separated temple ids to translate
+        description: Comma-separated temple ids to translate (empty = whole catalogue + circuits, for bootstrapping a new locale)
         type: string
-        default: ekambareswarar-chettikulam,thilakeswarar-devipattinam
+        default: ""
       locales:
         description: Space-separated target locales (en is the source)
         type: string
@@ -87,7 +87,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add packages/content/data/temples
+          git add packages/content/data/temples packages/content/data/circuits
           if git diff --cached --quiet; then
             echo "No translated files produced — check the translation step." >&2
             exit 1
