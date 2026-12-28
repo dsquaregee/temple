@@ -3,9 +3,28 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v151).
+conversation. Last updated: 2026-12-28 (v153).
 
-## Latest: 65th circuit — Celebrated Shiva Temples of India (2026-12-28, SW v149→v151)
+## Latest: 66th circuit — Celebrated Murugan Temples (2026-12-28, SW v151→v153)
+
+Great Murugan/Subramanya shrines **beyond the six abodes (Arupadai Veedu, already a circuit)**.
+**8 new temples** in all 10 locales (incl. zh): **vadapalani-murugan** (Chennai — modern, late-19th/
+early-20th c.), **marudamalai-murugan** (Coimbatore hill), **kundrakudi-murugan** (Sivaganga, 8th-c.
+Pandya rock-cut caves), **vayalur-murugan** (Trichy, Chola, Arunagirinathar/Tiruppugazh), **thiruporur-murugan**
+(Chengalpattu, the "aerial victory"), **sikkal-singaravelar** (Nagapattinam, the Vel-receiving),
+**kataragama-murugan** (Sri Lanka — coord town-level, kept strictly devotional), **ratnagiri-murugan**
+(near Vellore, ~14th c.). Circuit `celebrated-murugan-temples` = **9 stops** (Karnataka → TN → Sri Lanka),
+cross-linking the existing **kukke-subramanya** anchor. Catalog now **794 temples × 10 locales, 66
+circuits**. Research guardrails: modern/medieval layers kept honest (Vadapalani, Ratnagiri); contested
+dates hedged (Marudamalai origin, Thiruporur rebuild, Kataragama founding); Kataragama coord town-level.
+Circuit translated via the **`circuit_ids`** path (first real use of the Shiva-session tooling).
+**Narration audio** done for all 8 × 8 voiced locales; media TBD (photo-ceiling likely).
+
+> ⚠️ **Budget watch:** the largest HTML page (`or/listen`) is at **573.6 KB / 600 KB (96%)** and climbs
+> with every circuit. A few more circuits will cross the 600 KB budget and fail the gate. Fix before
+> then — e.g. paginate/trim the Listen per-locale payload further, or raise the budget deliberately.
+
+## 65th circuit — Celebrated Shiva Temples of India (2026-12-28, SW v149→v151)
 
 Great Shiva temples **beyond the twelve Jyotirlingas**. **8 new temples** authored and translated
 into all 10 locales (incl. zh): **lingaraj-bhubaneswar** (Odisha, Kalinga), **gokarna-mahabaleshwar**
