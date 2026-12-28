@@ -505,7 +505,10 @@
 // v156: 68th circuit — Sacred Temples of Telangana (state sampler, filling the Telangana gap in the
 // "Sacred Temples of <state>" series). 3 new temples (vemulawada-rajarajeswara, komuravelli-mallanna,
 // keesaragutta-ramalingeswara) + 9 cross-linked iconic anchors; 12-stop circuit. Purge for new pages.
-const VERSION = 'v156';
+// v157: 69th circuit — Sacred Temples of Andhra Pradesh (completes the two Telugu states' samplers).
+// 3 new temples (mantralayam-raghavendra, yaganti-uma-maheswara, mahanandi-mahanandiswara) + 9
+// cross-linked iconic anchors (Tirumala, Srisailam, Simhachalam, ...); 12-stop circuit. Purge for new pages.
+const VERSION = 'v157';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

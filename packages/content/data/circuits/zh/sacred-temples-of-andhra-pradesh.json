@@ -1,0 +1,23 @@
+{
+  "id": "sacred-temples-of-andhra-pradesh",
+  "locale": "zh",
+  "name": "安得拉邦的圣庙",
+  "nativeName": "ఆంధ్రప్రదేశ్‌లోని పుణ్యక్షేత్రాలు",
+  "theme": "安得拉邦的神圣广袤——七丘之主文卡特斯瓦拉神庙、斯里赛拉姆的乔蒂林伽、曼特拉亚拉姆的圣人，以及拉亚拉西马的山间神庙和泉水。",
+  "region": "安得拉邦",
+  "description": "从孟加拉湾海岸到纳拉马拉山，安得拉邦拥有南部一些最伟大的朝圣圣地。这条线路聚集了十二个：维沙卡帕特南上方的 Simhachalam 的 Narasimha；太阳在阿拉萨瓦利；安纳瓦拉姆的萨蒂亚纳拉亚纳 (Satyanarayana)；德拉克萨拉玛的 Pancharama lingam；卡纳卡·杜尔加 (Kanaka Durga) 在维杰亚瓦达 (Vijayawada) 的克里希纳 (Krishna) 上空； Srisailam 的 Jyotirlinga 和 Shakti Peetha；纳瓦南迪人酋长马哈南迪的常年泉水； Yaganti 的单石 Uma Maheswara； Mantralayam 的圣人 Raghavendra 的布林达瓦纳 (Brindavana)； Lepakshi 的毗奢耶那伽罗杰作； Srikalahasti，Pancha Bhoota 的空气元素神殿；最重要的是蒂鲁马拉七座山上的文卡特斯瓦拉 (Venkateswara)。毗湿奴派和湿婆派，沿海地区和拉亚拉西马地区，他们描绘了安得拉邦泰卢固土地的神圣地图。",
+  "stops": [
+    "simhachalam-narasimha",
+    "arasavalli-suryanarayana",
+    "annavaram-satyanarayana",
+    "draksharama-bhimeswara",
+    "kanaka-durga-vijayawada",
+    "srisailam-mallikarjuna",
+    "mahanandi-mahanandiswara",
+    "yaganti-uma-maheswara",
+    "mantralayam-raghavendra",
+    "lepakshi-veerabhadra",
+    "srikalahasti",
+    "venkateswara-tirumala"
+  ]
+}
