@@ -6,11 +6,6 @@ Quality gate: JPEG/PNG, ≥ 2 MP, landscape, CC/PD license. A hero needs ≥ 1 q
 
 | Temple | Photos kept | Status |
 |---|---|---|
-| kataragama-murugan | 0 | ⚠️ skipped (no qualifying photo) |
-| kundrakudi-murugan | 0 | ⚠️ skipped (no qualifying photo) |
-| marudamalai-murugan | 0 | ⚠️ skipped (no qualifying photo) |
-| ratnagiri-murugan | 0 | ⚠️ skipped (no qualifying photo) |
-| sikkal-singaravelar | 0 | ⚠️ skipped (no qualifying photo) |
-| thiruporur-murugan | 0 | ⚠️ skipped (no qualifying photo) |
-| vadapalani-murugan | 0 | ⚠️ skipped (no qualifying photo) |
-| vayalur-murugan | 0 | ⚠️ skipped (no qualifying photo) |
+| koothanur-saraswati | 0 | ⚠️ skipped (no qualifying photo) |
+| panachikkad-saraswati | 0 | ⚠️ skipped (no qualifying photo) |
+| wargal-saraswati | 0 | ⚠️ skipped (no qualifying photo) |
