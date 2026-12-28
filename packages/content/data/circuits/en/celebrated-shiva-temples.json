@@ -1,0 +1,24 @@
+{
+  "id": "celebrated-shiva-temples",
+  "locale": "en",
+  "name": "Celebrated Shiva Temples of India",
+  "nativeName": "भारत के प्रसिद्ध शिव मंदिर",
+  "theme": "Great Shiva temples across India beyond the twelve Jyotirlingas — famed lingams, living legends and masterworks of stone",
+  "region": "Pan-India (Jammu & Kashmir, Himachal Pradesh, Rajasthan, Gujarat, Odisha, Maharashtra, Goa, Karnataka, Andhra Pradesh, Tamil Nadu)",
+  "description": "Beyond the twelve Jyotirlingas, Shiva is worshipped at a vast company of celebrated shrines, each with its own lingam, legend and architecture. This circuit gathers thirteen of them across India: the ice lingam of the Amarnath cave high in the Himalaya; the stone temples of Baijnath and Eklingji in the hills of Himachal and Mewar; Koteshwar on the westernmost shore of Kutch; the Kalinga spire of Lingaraja at Bhubaneswar; the Shilahara masterworks of Ambarnath and Kopeshwar in Maharashtra; Goa's oldest surviving temple at Tambdi Surla; the coastal Atmalinga shrines of Gokarna and Murudeshwar; the modern lingam-fields of Kotilingeshwara; Lepakshi's Vijayanagara hall in Andhra; and the towering Brihadeeswarar of the Cholas in Tamil Nadu. Together they trace how one devotion took a hundred forms in stone, from cave and seashore to temple-city.",
+  "stops": [
+    "amarnath-cave",
+    "baijnath-himachal",
+    "eklingji-udaipur",
+    "koteshwar-mahadev-kutch",
+    "lingaraj-bhubaneswar",
+    "ambarnath-shiva",
+    "kopeshwar-khidrapur",
+    "tambdi-surla-mahadeva",
+    "gokarna-mahabaleshwar",
+    "murudeshwar",
+    "lepakshi-veerabhadra",
+    "kotilingeshwara-kolar",
+    "brihadeeswarar"
+  ]
+}

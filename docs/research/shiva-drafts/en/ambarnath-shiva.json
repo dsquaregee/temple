@@ -1,0 +1,34 @@
+{
+  "id": "ambarnath-shiva",
+  "locale": "en",
+  "name": "Ambarnath Shiva Temple (Ambreshwar)",
+  "nativeName": "अंबरनाथ शिव मंदिर",
+  "deity": "Shiva, worshipped as Ambreshwar (Ambarnath), the Lord of the Sky",
+  "tradition": "Shaiva",
+  "period": "c. 1060 CE (inscription-dated), Shilahara period",
+  "century": 11,
+  "dynasty": "Shilahara (Chhittaraja / Mummuni)",
+  "style": "Bhumija (Nagara)",
+  "summary": "Near Mumbai on the bank of the Waldhuni, the Ambarnath temple is among the oldest firmly dated temples in Maharashtra — an inscription records its building in 1060 CE. Known locally as the Puratana Shivalaya, this ASI-protected Bhumija masterpiece enshrines Shiva in a sanctum sunk below ground and open to the sky.",
+  "location": {
+    "city": "Ambarnath",
+    "state": "Maharashtra",
+    "lat": 19.1986,
+    "lng": 73.1766
+  },
+  "unesco": false,
+  "circuits": ["celebrated-shiva-temples"],
+  "sections": {
+    "history": "The temple belongs to the Shilaharas of North Konkan and is generally credited to Chhittaraja, perhaps completed by his son Mummuni. A foundation inscription on the northern porch reads Saka 982 — taken by the Archaeological Survey of India as 1061 CE, while the popularly cited year is 1060. That firm 11th-century date is what makes the temple historically important, and it is a protected Monument of National Importance, recorded in a dilapidated state in an 1850 photograph before later conservation.",
+    "architecture": "Built of basalt on a cruciform plan, the temple sets a mandapa with three porches before its sanctum. The garbhagriha is sunk below ground level, reached by descending about twenty steps and open to the sky — a distinctive, much-noted feature. The shikhara rises only a little above the mandapa and appears never to have been completed; had it been finished, it is said it would have resembled the towers at Udaipur in Madhya Pradesh and Gondeshwar at Sinnar. The exterior carries densely carved, now weathered, figures and panels. The scholarly label for the style is Bhumija, though popular accounts also call it Hemadpanti.",
+    "legends": "The name Ambarnath means Lord of the Sky, from ambar. Local tradition links the site to the Pandavas of the Mahabharata, a common association for old Deccan stone temples, offered here as devotional legend rather than documented history.",
+    "festivals": "Maha Shivratri, in Phalguna (February–March), is the principal festival, with a multi-day fair and very large crowds. The monsoon month of Shravan (around July–August) is a major Shaiva season, with heavy footfall on Mondays.",
+    "experience": "A short walk from a busy suburban station brings you to a thousand-year-old temple still in daily worship. The descent of twenty steps into the sunken sanctum, open to the sky above, is the temple's quiet drama; the weathered carvings on the outer walls reward a slow circuit. Shivratri and Shravan Mondays draw the densest crowds."
+  },
+  "visit": {
+    "timings": "Generally early morning to evening (commonly around dawn to 8–9 PM); confirm locally, especially on Shivratri and Shravan Mondays",
+    "dressCode": "Modest, respectful attire; shoes removed",
+    "photography": "Exterior carvings widely photographed; inner-sanctum norms may be stricter — ask on site",
+    "gettingThere": "Ambarnath station on the Mumbai Central Railway suburban line, then about 2 km by auto or on foot; around 1.5 hours by local train from Mumbai. Nearest airport Mumbai (CSMIA)."
+  }
+}

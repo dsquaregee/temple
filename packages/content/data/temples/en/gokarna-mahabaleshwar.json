@@ -1,0 +1,34 @@
+{
+  "id": "gokarna-mahabaleshwar",
+  "locale": "en",
+  "name": "Mahabaleshwara Temple, Gokarna",
+  "nativeName": "ಮಹಾಬಲೇಶ್ವರ ದೇವಸ್ಥಾನ",
+  "deity": "Shiva, worshipped as Mahabaleshwara in the Atmalinga (Pranalinga)",
+  "tradition": "Shaiva",
+  "period": "Ancient, by tradition Kadamba-era (c. 4th century); much surviving fabric later",
+  "century": 4,
+  "dynasty": "Kadamba (by tradition), with later Vijayanagara-period work",
+  "style": "Dravidian",
+  "summary": "In the coastal pilgrim town of Gokarna, revered as Dakshina Kashi, Mahabaleshwara enshrines the Atmalinga — the 'soul-lingam' that tradition says Shiva himself gave Ravana. Set in a Saligrama pedestal, it is one of the rare major Shiva shrines that offers devotees direct-touch darshan.",
+  "location": {
+    "city": "Gokarna",
+    "state": "Karnataka",
+    "lat": 14.54333,
+    "lng": 74.31639
+  },
+  "unesco": false,
+  "circuits": ["celebrated-shiva-temples"],
+  "sections": {
+    "history": "Gokarna's fame is ancient: Kalidasa names the Lord of Gokarna in the Raghuvamsha, and later travellers recorded its Shivaratri crowds. The temple is traditionally traced to the Kadamba king Mayuravarma in about the 4th century, raised over a pre-existing lingam, though this date is devotional rather than archaeologically firm and much of the present granite fabric belongs to later centuries. It is counted among the seven Muktikshetras of Karnataka, places of liberation.",
+    "architecture": "Compact and coastal, the temple is built in the Dravidian idiom in granite. Its sanctum holds the small Atmalinga set in a square Saligrama pitha pierced with a central hole, through which devotees take darshan. The draw here is not monumental height but the sanctity of the lingam itself.",
+    "legends": "Ravana won the Atmalinga from Shiva by severe penance, on the condition that it never touch the ground before Lanka, lest it root forever. The alarmed gods sought Ganesha's help; disguised as a Brahmin boy, he set the lingam down at Gokarna while Ravana was at his evening rites. Straining in vain to uproot it, Ravana named it Mahabaleshwara, the all-powerful; the discarded coverings fell nearby at Murudeshwar and other shrines.",
+    "festivals": "Maha Shivaratri, on the dark fortnight of Magha (February–March), is the great festival, when the deity is drawn through the town on a tall wooden chariot along Car Street in the Ratha Yatra. The town fills with pilgrims combining worship with rites on Gokarna's beaches.",
+    "experience": "Gokarna wraps the temple in a small town of narrow lanes, matha courtyards and a broad beach a few steps away. Dress is traditional and strictly observed — men typically worship bare-chested in a dhoti — and the inner sanctum is reserved for Hindu devotees. Many pilgrims bathe in the sea before darshan, treating the visit as equal, by tradition, to a pilgrimage to all twelve Jyotirlingas."
+  },
+  "visit": {
+    "timings": "Morning and evening darshan (commonly around 6:00 AM–12:30 PM and 5:00–8:00 PM; confirm locally, as Mondays and festival days vary)",
+    "dressCode": "Strictly traditional: men typically bare-chested in a dhoti; women in saree or salwar. Jeans, shorts and revealing clothing not permitted",
+    "photography": "Not permitted in the sanctum",
+    "gettingThere": "Nearest railhead Gokarna Road (about 8–10 km); Kumta and Ankola are alternatives. Nearest airports Goa–Dabolim (~150 km) and Mangaluru (~230 km), on the NH-66 coastal highway."
+  }
+}

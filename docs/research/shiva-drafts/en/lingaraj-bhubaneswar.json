@@ -1,0 +1,34 @@
+{
+  "id": "lingaraj-bhubaneswar",
+  "locale": "en",
+  "name": "Lingaraja Temple, Bhubaneswar",
+  "nativeName": "ଲିଙ୍ଗରାଜ ମନ୍ଦିର",
+  "deity": "Shiva, worshipped as Lingaraja (Tribhuvaneshwara), honoured in the Harihara tradition",
+  "tradition": "Shaiva (with Harihara syncretism)",
+  "period": "Late 11th century, enlarged in the 12th",
+  "century": 11,
+  "dynasty": "Somavamshi (Keshari), with Eastern Ganga additions",
+  "style": "Kalinga (Odia deula)",
+  "summary": "The towering heart of Bhubaneswar's old temple-city, Lingaraja enshrines Shiva as Lingaraja, the lord of the three worlds who gives the city its name. Its ~55-metre spire is counted the mature masterpiece of Kalinga architecture, and the self-manifest lingam is uniquely honoured as Harihara — half Shiva, half Vishnu.",
+  "location": {
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "lat": 20.23833,
+    "lng": 85.83361
+  },
+  "unesco": false,
+  "circuits": ["celebrated-shiva-temples"],
+  "sections": {
+    "history": "Standing within Ekamra Kshetra, Bhubaneswar's dense cluster of medieval shrines, Lingaraja in its present form is generally dated to the late 11th century, with the natamandira and bhoga-mandapa added by the Eastern Ganga rulers in the early 12th. The core build is credited to the Somavamshi (Keshari) kings, though the exact founder is genuinely debated — some accounts name Yayati Keshari, and older scholarship once speculated far earlier beginnings. The dynasty and the 11th-century horizon are the secure claims; a single builder is not.",
+    "architecture": "The temple is the culmination of the Kalinga tradition, its four halls aligned on one axis and descending in height — the curvilinear rekha-deula sanctum tower, the stepped jagamohana assembly hall, and the later natamandira and bhoga-mandapa. Raised in local khondalite and laterite and carved with dense sculptural relief, the central tower rises roughly 55 metres. A large laterite wall encloses a veritable temple city of around 150 subsidiary shrines.",
+    "legends": "The Ekamra Purana tells that Shiva dwelt here beneath a single mango tree — ekamra, 'one mango' — preferring this spot even to Kashi. Tradition holds that an underground stream rises from beneath the lingam to fill the nearby Bindusagar tank, whose waters are said to gather every sacred river. The lingam's Harihara identity, Shiva and Vishnu abiding in one form, is enacted daily in the offering of both bilva leaves and tulsi.",
+    "festivals": "Mahashivaratri, in Phalguna (February–March), brings the great night vigil and the lighting of the mahadipa atop the tower. The Rukuna Rath Yatra on Ashokashtami, in Chaitra (March–April), draws the processional deity on a chariot to the Rameshwar temple and back. The 22-day Chandana Yatra of sandalwood-cooling on the Bindusagar tank begins on Akshaya Tritiya in Vaishakha (April–May).",
+    "experience": "The approach through Old Town opens onto a walled compound crowded with spires, the great tower rising over them all. By temple custom the inner compound is open to Hindu worshippers; others may view the complex from a raised platform outside the north wall. Mornings and evenings bring darshan sessions and the murmur of ritual around the Bindusagar tank; hours shift on festival days, so confirm locally."
+  },
+  "visit": {
+    "timings": "Open daily with morning and evening darshan sessions (hours vary and shift on festival days — confirm locally)",
+    "dressCode": "Modest traditional attire; shorts and sleeveless clothing discouraged",
+    "photography": "Not permitted inside the compound",
+    "gettingThere": "About 6 km from Bhubaneswar Railway Station; Biju Patnaik International Airport is 15–20 minutes by cab. Bhubaneswar is well connected by rail and air."
+  }
+}
