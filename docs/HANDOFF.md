@@ -3,9 +3,27 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v157).
+conversation. Last updated: 2026-12-28 (v158).
 
-## Latest: 69th circuit — Sacred Temples of Andhra Pradesh (2026-12-28, SW v156→v157)
+## Latest: 70th circuit — Pallava Temples and Monuments (2026-12-28, SW v157→v158)
+
+A **dynastic/architectural** circuit (alongside the existing Chalukya/Hoysala/Kakatiya/Vijayanagara
+ones) tracing the **birth of Dravidian architecture** under the Pallavas, 7th–8th c. **3 new entries**
+in all 10 locales (incl. zh): **mandagapattu-trimurti** (Mahendravarman I's first rock-cut cave — the
+famed "no brick/timber/metal/mortar" Grantha inscription, the Lakshitayatana Trimurti shrine),
+**pancha-rathas-mahabalipuram** (UNESCO monolithic rathas), **panamalai-talagirisvara** (Rajasimha's
+structural Shiva temple with rare early Pallava murals). Circuit `pallava-temples-and-monuments` =
+**8 stops** in a chronological arc (cave → monolith → structural stone → Kanchi → Panamalai), **adopting
+the orphan UNESCO `shore-temple-mahabalipuram`** (it had empty circuits + already real hero/video media)
+and cross-linking Kanchi Kailasanathar, Vaikunta Perumal, Thirukkadalmallai, Thirukazhukundram across all
+10 locales. Catalog now **804 temples × 10 locales, 70 circuits**. Tamil nativeName. Research guardrails:
+debated Pallava datings/attributions hedged (Narasimhavarman I vs II; Mandagapattu's "first cave" claim);
+**Mamallapuram framed as ASI heritage monuments** (visiting hours, "no ritual dress code") per the Shore
+Temple precedent, not active-worship temples; town-level coords. zh romanization pre-checked clean.
+**Narration audio** done for the 3 new × 8 voiced locales; **media**: the famous UNESCO monuments may
+yield real hero/video (unlike recent circuits — check the media-run result).
+
+## 69th circuit — Sacred Temples of Andhra Pradesh (2026-12-28, SW v156→v157)
 
 Completes the "Sacred Temples of <state>" series for the two Telugu states (Telangana was v156).
 **3 new temples** in all 10 locales (incl. zh): **mantralayam-raghavendra** (the Madhva saint
