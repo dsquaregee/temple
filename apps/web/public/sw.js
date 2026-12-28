@@ -479,7 +479,12 @@
 // integrated; UI strings, astrology/parihara labels and the onboarding language picker localized to zh.
 // zh ships text-only for now (no narration audio/video yet — the Listen player shows the "coming soon"
 // fallback, same pattern as Odia). Purge so every client picks up the new zh pages + picker entry.
-const VERSION = 'v149';
+// v150: 65th circuit — Celebrated Shiva Temples of India (great Shiva temples beyond the twelve
+// Jyotirlingas). 8 new temples (lingaraj-bhubaneswar, gokarna-mahabaleshwar, murudeshwar,
+// kotilingeshwara-kolar, kopeshwar-khidrapur, ambarnath-shiva, tambdi-surla-mahadeva,
+// koteshwar-mahadev-kutch) in all 10 locales + 5 cross-linked anchors; 13-stop circuit. Modern layers
+// kept distinct from ancient shrines; honest coordinates. Purge for the new circuit + temple pages.
+const VERSION = 'v150';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
