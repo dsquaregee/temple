@@ -1,0 +1,23 @@
+{
+  "id": "sacred-temples-of-telangana",
+  "locale": "en",
+  "name": "Sacred Temples of Telangana",
+  "nativeName": "తెలంగాణలోని పుణ్యక్షేత్రాలు",
+  "theme": "The great shrines of the Telangana country — Rajanna of Vemulawada, the Kakatiya temples of Warangal, folk Mallanna of the hills, and the hill gods of the Deccan",
+  "region": "Telangana",
+  "description": "Telangana’s devotion runs from the Godavari in the north to the Krishna in the south, and from the Kakatiya stone of Warangal to the folk hills of the herders. This circuit gathers twelve of its most loved shrines: Gnana Saraswati at Basar, where children begin their letters; Rajanna of Vemulawada, the Dakshina Kashi; the Hanuman hill of Kondagattu; Kaleshwaram on the Godavari; the UNESCO Kakatiya masterpiece of Ramappa and the Thousand-Pillar temple at Warangal; folk Mallanna of Komuravelli, whose story is sung by the Oggu bards; the Swayambhu lingam of Keesaragutta; the Visa Balaji of Chilkur; Lakshmi Narasimha on the hill of Yadadri; Rama at Bhadrachalam on the Godavari; and the Shakti Peetha of Jogulamba at Alampur. Shaiva and Vaishnava, classical and folk, they together trace the sacred map of the Telangana land.",
+  "stops": [
+    "gnana-saraswati-basar",
+    "vemulawada-rajarajeswara",
+    "kondagattu-anjaneya",
+    "kaleshwara-mukteswara-kaleshwaram",
+    "ramappa-palampet",
+    "thousand-pillar-warangal",
+    "komuravelli-mallanna",
+    "keesaragutta-ramalingeswara",
+    "chilkur-balaji",
+    "yadadri-lakshmi-narasimha",
+    "bhadrachalam-rama",
+    "jogulamba-alampur"
+  ]
+}
