@@ -1,0 +1,42 @@
+{
+  "id": "jhalrapatan-sun-temple",
+  "locale": "zh",
+  "name": "贾拉帕坦太阳神庙",
+  "nativeName": "सूर्य मंदिर (पद्मनाभ), झालरापाटन",
+  "deity": "太阳神苏里亚 (Surya)，被崇拜为帕德玛纳巴 (Padmanath)",
+  "tradition": "印度教（绍拉教；后为毗湿奴教）",
+  "period": "传统上认为其年代约为公元10世纪，即古尔贾拉-普拉蒂哈拉王朝时期。",
+  "century": 10,
+  "dynasty": "古尔贾拉-普拉蒂哈拉时代",
+  "style": "纳加拉寺，拥有高耸的塔顶",
+  "summary": "在被誉为“寺庙钟之城”的贾拉帕坦古城，矗立着拉贾斯坦邦为数不多的保存至今的中世纪太阳神庙之一。据传统记载，这座神庙建于公元十世纪左右的古尔贾拉-普拉蒂哈拉王朝时期，其高耸的塔顶（shikhara）近百英尺，雕塑精美绝伦。如今，四臂太阳神苏利耶被尊奉为莲花神（Padmanabha），黎明的曙光会照耀在神像的脚下。",
+  "location": {
+    "city": "贾拉帕坦",
+    "state": "拉贾斯坦邦",
+    "lat": 24.55,
+    "lng": 76.17
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-sun-temples"
+  ],
+  "sections": {
+    "history": "该寺庙被认为建于古尔贾拉-普拉蒂哈拉王朝时期，传统上认为其历史可追溯至公元十世纪左右，但也有一些记载称其始建于公元814年；确切日期尚存争议。几个世纪以来，该寺庙的祭祀活动逐渐被毗湿奴教所掌控，太阳神帕德玛纳巴在此按照普什蒂玛格传统被尊奉。其坐标为城镇级别。",
+    "architecture": "这座寺庙采用那伽罗风格建造，顶部耸立着一座近97英尺高的尖塔，塔身雕刻精美。寺庙圣殿内供奉着一尊白色石雕的四臂苏利耶立像。寺庙的朝向经过精心设计，使初升的太阳光芒能够照射到神像的脚下，这与宏伟的太阳神庙的设计理念一脉相承。",
+    "legends": "这里将太阳神尊奉为帕德玛纳特（Padmanath）或帕德玛纳巴（Padmanabha），意为“莲花肚脐”，这个名字连接了他的太阳神和毗湿奴神的身份——反映了这座寺庙从太阳神庙到如今的毗湿奴神庙的悠久历史。",
+    "festivals": "寺庙会庆祝太阳神节（Ratha Saptami）和摩羯座节（Makar Sankranti），并参与以寺庙钟声闻名的贾拉帕坦镇的节日庆典。附近的贾拉帕坦镇的昌德拉巴加集市（Chandrabhaga fair）也吸引了大量游客。",
+    "experience": "这座精美的中世纪古迹位于一座历史悠久的城墙环绕的小镇内，可轻松与贾拉帕坦的其他寺庙和昌德拉巴加河遗址一同游览。它位于贾拉瓦尔县，可从贾拉瓦尔和科塔驱车前往。着装应得体；这座寺庙既是鲜活的圣地，也是重要的历史遗迹。"
+  },
+  "visit": {
+    "timings": "每日开放；请在当地确认具体开放时间。",
+    "dressCode": "穿着得体、尊重他人是合适的。",
+    "photography": "请遵守寺庙张贴的规则。",
+    "gettingThere": "贾拉瓦区贾拉帕坦镇；从贾拉瓦 (Jhalawar) 和科塔 (Kota) 乘公路"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/jhalrapatan-sun-temple.jpg",
+    "color": "#5C3A2E",
+    "alt": "Sun Temple, Jhalrapatan",
+    "credit": "Ravikrishnan A K / Wikimedia Commons (CC BY-SA 4.0) · Ritukejai / Wikimedia Commons (CC BY-SA 4.0)"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "temples-of-chhattisgarh",
+  "locale": "zh",
+  "name": "恰蒂斯加尔邦的寺庙",
+  "nativeName": "छत्तीसगढ़ के मंदिर",
+  "theme": "达克希纳·科萨拉的古老神殿——砖石与伟大的女神们",
+  "region": "恰蒂斯加尔邦",
+  "description": "这片曾被称为达克希纳·科萨拉（Dakshina Kosala）的土地，坐落着印度中部一些最古老、鲜为人知的寺庙——位于锡尔普尔（Sirpur）的七世纪砖雕拉克什曼神庙（Laxman Temple），位于南部普拉亚格（Prayag）的拉吉姆（Rajim）莲花眼毗湿奴神庙（Vishnu Temple），以及位于博拉姆德奥（Bhoramdeo）山顶的神庙，它被誉为恰蒂斯加尔邦的克久拉霍（Khajuraho）。贯穿其中的还有该地区的伟大女神：位于古都拉坦普尔（Ratanpur）的摩诃摩耶（Mahamaya）女神庙，巴斯塔尔（Bastar）的守护神丹特什瓦里（Danteshwari）女神庙，以及位于栋加尔加尔（Dongargarh）上方山丘上的巴姆莱什瓦里（Bamleshwari）女神庙。这条朝圣路线汇集了遍布该邦的八座神庙——砖石结构、河畔风光、森林景色，分别供奉着湿婆、毗湿奴和女神。",
+  "stops": [
+    "laxman-temple-sirpur",
+    "rajivlochan-rajim",
+    "bhoramdeo-kawardha",
+    "mahamaya-ratanpur",
+    "shivrinarayan",
+    "bamleshwari-dongargarh",
+    "danteshwari-dantewada",
+    "bhuteshwarnath-gariaband"
+  ]
+}

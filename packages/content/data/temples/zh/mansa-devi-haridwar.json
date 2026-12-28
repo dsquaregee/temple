@@ -1,0 +1,42 @@
+{
+  "id": "mansa-devi-haridwar",
+  "locale": "zh",
+  "name": "哈里瓦曼萨德维神庙",
+  "nativeName": "मनसा देवी मंदिर",
+  "deity": "曼萨女神",
+  "tradition": "沙克蒂",
+  "period": "现代寺庙（未注明建造日期）",
+  "century": 20,
+  "dynasty": "—",
+  "style": "山顶神社",
+  "summary": "在哈里瓦上方的比尔瓦山上，供奉着能实现愿望的女神曼萨·德维，她的名字意为“愿望”。朝圣者们攀登或乘坐索道，将线绳系在一棵圣树上，许下自己的愿望。愿望实现后，他们会回到环绕这座圣城的三个悉达·皮塔（Siddha Peethas）之一，解开线绳。",
+  "location": {
+    "city": "哈里瓦尔",
+    "state": "北阿坎德邦",
+    "lat": 29.9581,
+    "lng": 78.1647
+  },
+  "unesco": false,
+  "circuits": [
+    "temples-of-uttarakhand"
+  ],
+  "sections": {
+    "history": "曼萨女神庙（Mansa Devi）耸立于比尔瓦山（Bilwa Hill）之上，俯瞰着印度七大圣城之一的哈里瓦（Haridwar）。哈里瓦是恒河朝圣和昆梅拉节（Kumbh Mela）的重要中心。曼萨女神庙与昌迪女神庙（Chandi Devi）和玛雅女神庙（Maya Devi）并称为哈里瓦三大悉达圣地（Siddha Peethas），这些圣地旨在满足信徒的祈祷。现存寺庙的建造日期已无确切记载，其悠久的历史也只是传说；但可以肯定的是，它长期以来一直是哈里瓦最受信徒欢迎的圣地之一。",
+    "architecture": "这座寺庙位于山顶，规模不大，其白色和彩色的塔楼从山下的城市和河流都能看到。寺庙内供奉着女神的塑像，庭院中矗立着一棵圣树，朝圣者会将线绳系在树上。攀登寺庙的过程、俯瞰哈里瓦和恒河的景色，都是此行体验的核心所在。",
+    "legends": "曼萨女神被尊为沙克蒂女神的化身，她的名字意为愿望或渴望，她会满足向她祈祷者的心愿（manokamna）。在传统中，她与蛇神传说有关，是伟大的那伽婆苏吉的姐妹。这座神庙的独特习俗是在许愿时将一根线系在圣树上，愿望实现后解开线以示感恩。这些信仰被视为虔诚的传统。",
+    "festivals": "春季和秋季的两个九夜节（Navratri）是这座神庙最重要的节日，届时朝圣者会蜂拥而至。哈里瓦的昆梅拉节（Kumbh）和半昆梅拉节（Ardh Kumbh）期间也会迎来大量信徒，寺庙也融入了这座城市持续不断的恒河崇拜之中。",
+    "experience": "朝圣者可沿着阶梯小径步行前往神庙，也可乘坐曼萨·德维·乌丹卡托拉索道，索道会将他们提升到山顶，越过屋顶。系线仪式、排队等候朝拜以及俯瞰圣城和河流的全景，都为朝圣之旅增添了节日和虔诚交织的氛围。九夜节和吉日沐浴日期间，这里最为热闹；但无论何时，山顶的微风和美景都值得攀登。"
+  },
+  "visit": {
+    "timings": "每日开放，大致从清晨到傍晚；索道全天运行（时间因季节而异）。",
+    "dressCode": "礼拜时着装应朴素、恭敬。",
+    "photography": "在教堂区域内一般允许；请遵循圣殿内的指示。",
+    "gettingThere": "从哈里瓦出发，可以攀登阶梯式山路，或者乘坐曼萨德维索道，距离哈尔基保里约3公里。哈里瓦是重要的铁路枢纽；最近的机场是德拉敦机场（乔利格兰特机场）。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mansa-devi-haridwar.jpg",
+    "color": "#5C3A2E",
+    "alt": "Mansa Devi Temple, Haridwar",
+    "credit": "pavankunar / Wikimedia Commons (CC BY-SA 4.0) · Paradise Chronicle / Wikimedia Commons (CC BY-SA 4.0)"
+  }
+}

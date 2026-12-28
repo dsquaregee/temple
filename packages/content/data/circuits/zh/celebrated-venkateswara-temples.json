@@ -1,0 +1,19 @@
+{
+  "id": "celebrated-venkateswara-temples",
+  "locale": "zh",
+  "name": "印度著名的文卡特斯瓦拉（巴拉吉）神庙",
+  "nativeName": "भारत के प्रसिद्ध वेंकटेश्वर मंदिर",
+  "theme": "蒂鲁马拉之外还有文卡特斯瓦拉（七丘之主）、巴拉吉、斯里尼瓦萨等宏伟的寺庙。",
+  "region": "泛印度（安得拉邦、泰伦加纳邦、卡纳塔克邦、马哈拉施特拉邦）",
+  "description": "在印度，没有哪位神祇比蒂鲁马拉的文卡特斯瓦拉（Venkateswara）——巴拉吉（Balaji）、斯里尼瓦萨（Srinivasa）、七丘之主——更受信徒的虔诚敬仰。围绕着这座宏伟的山丘神庙，一系列的圣地（kshetras）讲述着他的故事：斯里尼瓦萨·曼加普拉姆（Srinivasa Mangapuram），新婚的文卡特斯瓦拉曾在此停留；阿帕拉亚贡塔（Appalayagunta），他曾在此慈悲地赐予圣贤恩惠；纳拉亚纳瓦南（Narayanavanam），他曾在此与帕德玛瓦蒂（Padmavathi）举行天国婚礼。他的崇拜已遍及蒂鲁帕蒂地区之外——从戈达瓦里河畔德瓦拉卡·蒂鲁马拉（Dwaraka Tirumala）的双神像钦纳·蒂鲁帕蒂（Chinna Tirupati），到奇尔库尔（Chilkur）著名的“无钱维萨·巴拉吉”（Visa Balaji），再到卡尔卡拉（Karkala）高德·萨拉斯瓦特婆罗门（Goud Saraswat Brahmins）的西蒂鲁帕蒂，以及浦那附近凯特卡瓦莱（Ketkawale）的蒂鲁马拉式巴拉吉神庙，都可见到他的身影。这条朝圣路线汇集了这些著名的文卡特斯瓦拉神庙，其中蒂鲁马拉神庙位列第一，信徒们可以追溯主的生平故事和他恩典的影响范围。",
+  "stops": [
+    "venkateswara-tirumala",
+    "srinivasa-mangapuram",
+    "appalayagunta-prasanna-venkateswara",
+    "narayanavanam-kalyana-venkateswara",
+    "dwaraka-tirumala",
+    "chilkur-balaji",
+    "venkataramana-karkala",
+    "ketkawale-balaji-pune"
+  ]
+}

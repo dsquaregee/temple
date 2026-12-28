@@ -1,0 +1,21 @@
+{
+  "id": "temples-of-uttarakhand",
+  "locale": "zh",
+  "name": "北阿坎德邦的寺庙",
+  "nativeName": "उत्तराखंड के मंदिर",
+  "theme": "神之土地——喜马拉雅山脉的众神之地",
+  "region": "北阿坎德邦",
+  "description": "北阿坎德邦是神之土地（Dev Bhoomi），一个喜马拉雅山脉的国度，拥有皑皑雪峰、神圣河流和古老的寺庙。这里是亚穆纳河和恒河的源头——四大圣地（Char Dham）的发源地，是供奉湿婆神手臂的巍峨五峰（Pancha Kedar），是圣城哈里瓦的守护神，也是拥有百座石庙的贾格什瓦尔森林山谷的所在地。这条朝圣路线将河流源头的圣地、群山环绕的湿婆神庙和哈里瓦的悉达圣地（Siddha Peethas）汇聚一处，构成了一次完整的喜马拉雅朝圣之旅。",
+  "stops": [
+    "yamunotri",
+    "gangotri",
+    "kedarnath",
+    "tungnath",
+    "badrinarayan-badrinath",
+    "neelkanth-mahadev",
+    "mansa-devi-haridwar",
+    "chandi-devi-haridwar",
+    "daksha-mahadev-kankhal",
+    "jageshwar-dham"
+  ]
+}

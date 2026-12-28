@@ -1,0 +1,47 @@
+{
+  "id": "koneswarar-trincomalee",
+  "locale": "zh",
+  "name": "科内斯瓦拉姆寺 (Koneswaram Temple)，亭可马里 (Thirukonamalai)",
+  "nativeName": "திருக்கோணமலை கோணேஸ்வரம் கோயில்",
+  "deity": "湿婆扮演科内斯瓦拉 (Konanathar)，与女神马图迈·阿迈 (Mathumai Ammai)",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "亭可马里",
+    "state": "斯里兰卡东部省",
+    "lat": 8.5825,
+    "lng": 81.2456
+  },
+  "period": "斯瓦米岩石上的 Eezha Nadu 的 Paadal Petra Sthalam，由 Sambandar 在 Tevaram 中演唱（7 世纪）",
+  "century": 7,
+  "dynasty": "古老的神社；现存寺庙重建于20世纪",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "paadal-petra-sthalams"
+  ],
+  "summary": "在亭可马里印度洋上方的斯瓦米岩高处，桑班达尔演唱的《蒂鲁科纳马拉伊》颂扬了湿婆神，称他为科内斯瓦拉尔，即海边圣山之主。",
+  "sections": {
+    "history": "科内斯瓦拉姆神庙坐落于斯里兰卡东海岸亭可马里（Trincomalee）的斯瓦米岩（Swami Rock）之上，是一座陡峭的海岬，也是《提瓦拉姆》（Tevaram）中的蒂鲁科纳马拉伊（Thirukonamalai）。它是276座帕达尔佩特拉圣地（Paadal Petra Sthalams）之一，也是伊扎纳杜（Eezha Nadu，斯里兰卡岛国）的两座圣地之一，另一座是位于曼纳尔（Mannar）附近的凯西斯瓦拉姆神庙（Ketheeswaram）。桑班达尔（Sambandar）曾在此为海边山丘之主吟唱帕提加姆（pathigam）。据传，这座圣地的历史更为久远。这座宏伟的寺庙以其众多的石柱而闻名，但在17世纪20年代被葡萄牙人摧毁，其残垣断壁在海岬上拔地而起一座堡垒。1950年，工人们在挖掘一口井时，意外发现了据信来自旧寺庙的佛像，当地的印度教社群随后重建了这座圣地，并于1963年举行了如今这座寺庙的落成典礼。",
+    "architecture": "如今的这座寺庙是一座简朴的德拉维达式神龛，坐落在弗雷德里克堡的城墙内，位于海岬的尽头，三面环海。从岩石下方的海水中打捞出的旧寺庙的石柱和雕刻残片，已被送回原址。神龛之外，悬崖峭壁俯瞰着大海，附近岩石上的一道深裂缝被朝圣者们指着，说那是某个传说的印记。",
+    "legends": "最广为人知的故事是关于兰卡国王罗波那的，他是湿婆神的虔诚信徒。传说罗波那的母亲生病无法前来祭拜，于是他试图将圣山及其神龛搬到母亲身边。湿婆神用力压下，罗波那的剑掉落，剑刃在悬崖上划出一道裂缝，至今仍被称为罗波那之痕（Ravana Vettu）。国王心生敬畏，开始膜拜他曾试图带走的湿婆神。",
+    "festivals": "在科内斯瓦拉姆，一年中最盛大的夜晚是湿婆节（Maha Shivaratri），信徒们会在海岬上守夜。寺庙的年度庆典、每月一次的普拉多沙姆节（Pradosham）以及泰米尔历中的湿婆教节日也都会虔诚地举行；具体日期请咨询当地。",
+    "experience": "前往科内斯瓦拉姆的步道会经过弗雷德里克堡的古老城门，攀登至斯瓦米岩的顶端，在那里，风、海和寺庙的钟声交汇。朝圣者们向科内斯瓦拉尔和马图迈·阿迈神庙献上祭拜，然后站在悬崖边眺望大海。泰瓦拉姆教派在伊扎纳杜的另一处圣地凯西斯瓦拉姆则位于岛屿的另一侧，靠近曼纳尔。"
+  },
+  "visit": {
+    "timings": "每日早晚时段开放，中午闭馆，节假日延长开放时间。请在前往之前确认当地的最新开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；男士进入神社前可能被要求脱掉上衣，鞋子需脱在外面。请遵守张贴的规则和僧侣的指示。",
+    "photography": "圣殿内禁止拍照；在外部区域和斯瓦米岩上拍照前，尤其是拍摄仪式时，请先征得寺庙工作人员的同意。",
+    "gettingThere": "科内斯瓦拉姆寺位于亭可马里镇弗雷德里克堡内的斯瓦米岩尽头；通往寺院的道路穿过堡垒大门。亭可马里火车站有从科伦坡开往亭可马里的列车，而位于科伦坡附近的班达拉奈克国际机场是主要的国际门户，距离亭可马里约有数小时车程。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/koneswarar-trincomalee.jpg",
+    "color": "#5C3A2E",
+    "alt": "Koneswaram Temple, Trincomalee (Thirukonamalai)",
+    "credit": "J.Hamsalojan / Wikimedia Commons (CC BY-SA 4.0) · Dr.S.Rajivraja / Wikimedia Commons (CC BY-SA 4.0) · Alexey Komarov / Wikimedia Commons (CC BY 3.0) · Dulakshi / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/koneswarar-trincomalee.avif",
+      "webp": "https://media.dsquaregee.com/heroes/koneswarar-trincomalee.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/koneswarar-trincomalee.jpg"
+  }
+}

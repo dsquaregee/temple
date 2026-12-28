@@ -1,0 +1,20 @@
+{
+  "id": "navagraha-temples",
+  "locale": "zh",
+  "name": "Navagraha 神庙——九个行星神殿",
+  "nativeName": "நவகிரக தலங்கள்",
+  "theme": "九座供奉行星神灵的神圣神龛，聚集在贡伯戈讷姆周围的卡韦里河三角洲。",
+  "region": "泰米尔纳德邦（卡维里三角洲）和卡拉卡尔",
+  "description": "Navagraha Sthalams 是卡维里三角洲的九座寺庙，每座寺庙都供奉印度传统九种天体之一：太阳 (Surya)、月亮 (Chandra)、火星 (Angaraka)、水星 (Budha)、木星 (Guru)、金星 (Shukra)、土星 (Shani) 以及影子节点罗睺 (Rahu) 和克图 (Ketu)。八座是古老的湿婆神庙，由泰瓦拉姆圣人歌颂，由乔拉人用石头建造；在苏里亚纳尔科伊尔，只有太阳亲自主持，周围环绕着所有九个行星的神殿。按照传统，朝圣者会从一个行星到另一个行星——Suryanar Koil、Thingalur、Vaitheeswaran Koil、Thiruvenkadu、Alangudi、Kanjanur、Thirunallar、Thirunageswaram 和 Keezhaperumpallam——寻求行星的恩典并摆脱痛苦。沙尼神庙蒂鲁纳拉尔位于卡莱卡尔，就在邦界对面。",
+  "stops": [
+    "suryanar-koil",
+    "thingalur-kailasanathar",
+    "vaitheeswaran-koil",
+    "thiruvenkadu-swetaranyeswarar",
+    "alangudi-apatsahayesvarar",
+    "kanjanur-agneeswarar",
+    "thirunallar-dharbaranyeswarar",
+    "thirunageswaram-naganathaswamy",
+    "keezhaperumpallam-naganathaswamy"
+  ]
+}

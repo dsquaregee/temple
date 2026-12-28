@@ -1,0 +1,21 @@
+{
+  "id": "temples-of-bihar-jharkhand",
+  "locale": "zh",
+  "name": "比哈尔邦和贾坎德邦的寺庙",
+  "nativeName": "बिहार और झारखंड के मंदिर",
+  "theme": "恒河东部平原和乔塔纳格布尔高原的圣地",
+  "region": "比哈尔邦和贾坎德邦",
+  "description": "从恒河和法尔古河畔到乔塔纳格布尔高原的森林，比哈尔邦和贾坎德邦拥有印度东部一些最古老、最受尊崇的神庙。这条朝圣之旅汇集了巴特那的守护女神和伽耶的毗湿奴足迹；菩提伽耶宏伟的砖砌寺庙，佛陀在此悟道；蒙德什瓦里古老的八角形神庙；拜迪亚纳特和巴苏基纳特的湿婆神庙；拉杰拉帕河畔的女神像；以及兰契的贾格纳特神庙——这是一次穿越东方虔诚之心的旅程。",
+  "stops": [
+    "patan-devi-patna",
+    "vishnupad-gaya",
+    "mangala-gauri-gaya",
+    "mahabodhi-bodhgaya",
+    "mundeshwari-bihar",
+    "vaidyanath-deoghar",
+    "basukinath-jharkhand",
+    "rajrappa-chhinnamasta",
+    "jagannath-ranchi",
+    "deori-mandir-ranchi"
+  ]
+}

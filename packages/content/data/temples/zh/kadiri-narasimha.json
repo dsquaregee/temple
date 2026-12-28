@@ -1,0 +1,36 @@
+{
+  "id": "kadiri-narasimha",
+  "locale": "zh",
+  "name": "卡迪里·拉克希米·纳拉辛哈寺",
+  "nativeName": "శ్రీ కాదిరి లక్ష్మీ నరసింహ స్వామి ఆలయం",
+  "deity": "Narasimha 饰演 Sri Kadiri Lakshmi Narasimha Swamy，一种 swayambhu 八臂 (Ashtabahu) 人狮形态",
+  "tradition": "印度教（外士那瓦；Narasimha 崇拜）",
+  "period": "历史悠久，碑文记载有14世纪维查耶那加尔王朝时期（约公元1332年）的铭文。",
+  "century": 14,
+  "dynasty": "毗奢耶那伽罗 (Vijayanagara) 赞助（Bukka I 时代）",
+  "style": "拥有多座门楼的德拉维达式寺庙",
+  "summary": "在卡迪里，人们崇拜着一尊自显的八臂人狮像，据说这尊神像是从卡德里树的根部显现出来的，而卡迪里镇也因此得名。这尊神像以沐浴后会出汗而闻名，信徒们认为这是神灵显现的象征。四座门楼和一个阶梯式水池标志着这座古老的拉亚拉西马神庙。",
+  "location": {
+    "city": "卡迪里",
+    "state": "安得拉邦",
+    "lat": 14.12,
+    "lng": 78.17
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-narasimha-temples"
+  ],
+  "sections": {
+    "history": "这座神庙被认为非常古老，起源于卡德里树的根部，是自然形成的；其最早的年代可考证是公元1332年左右的维查耶那加尔王朝铭文，出自布卡一世统治时期，其塔门也建于维查耶那加尔王朝时期。其坐标为城镇级别。（其八臂单体式结构与阿霍比拉姆的九臂式结构不同，后者构成一个独立的环形路线。）",
+    "architecture": "这座寺庙采用德拉威风格建造，拥有四座塔门（gopuram），供奉着八臂纳拉辛哈（Narasimha）像，其身旁是普拉赫拉达（Prahlada），通常身披银质护身甲（kavacha）。寺庙建筑群内还设有摩希沙苏拉玛尔迪尼（Mahishasuramardini）神龛和圣池普什卡里尼（Pushkarini）。纳拉辛哈像在接受圣水沐浴（abhishekam）后“出汗”的著名景象吸引着众多朝圣者。",
+    "legends": "当地传说记载了希兰亚卡西普和他的忠子普拉赫拉达的故事。据说，为了保护儿子，那罗辛哈神化身降临，摧毁了魔王希兰亚卡西普；而愤怒的神灵最终在附近的一座山上被众神和普拉赫拉达平息。神灵从卡德里树根中显现，赋予了这片圣地（kshetra）名称和神圣性。",
+    "festivals": "梵天节（Brahmotsavam）与战车节（Rathotsavam）一起持续约十五天，是盛大的节日；而纳拉辛哈诞辰节（Narasimha Jayanti）的核心是汗水浸礼（sweating-idol abhishekam）。",
+    "experience": "卡迪里镇的拉亚拉西马朝圣之旅以自生佛像及其“汗水奇观”为中心。从阿南塔普尔和欣杜普尔可乘车前往，卡迪里镇也有火车。请遵守南印度寺庙的礼仪规范，并遵守张贴在圣殿内的规则。"
+  },
+  "visit": {
+    "timings": "每日清晨开始营业；请在当地确认具体营业时间。",
+    "dressCode": "传统、朴素的寺庙着装是要求的。",
+    "photography": "遵守圣所内张贴的规则",
+    "gettingThere": "位于 Sri Sathya Sai 区的 Kadiri；从阿纳恩塔普尔和兴都普尔乘公路，在卡迪里乘火车"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "ashtavinayaka",
+  "locale": "zh",
+  "name": "阿什塔维纳亚卡",
+  "nativeName": "अष्टविनायक",
+  "theme": "马哈拉施特拉邦中心地带的八个象头神圣地",
+  "region": "马哈拉施特拉邦",
+  "description": "在浦那周围的山丘和河谷中，坐落着八座古老的神庙，据说象头神伽内什曾在此显灵——这就是阿什塔维纳亚卡（Ashtavinayaka），意为八座维纳亚卡神庙，是马拉地语地区最受推崇的朝圣地。每座神庙都供奉着一尊自生像（swayambhu），并非雕刻而成，而是自然显现，每一座都与一个独特的传说紧密相连：莫尔冈（Morgaon），伽内什曾在此骑着孔雀对抗恶魔辛杜（Sindhu），朝圣之旅的起点和终点都在此；悉达泰克（Siddhatek），唯一一座象鼻向右弯曲的神庙，据说毗湿奴（Vishnu）在此获得了神力；帕利（Pali），唯一一座以信徒命名的神庙，信徒是虔诚的男孩巴拉尔（Ballal）；马哈德（Mahad），赐予恩惠的神庙，距离海岸最近；图尔（Theur），佩什瓦王朝最钟爱的神庙，一位伟大的大臣曾在此生活、朝拜并逝世；莱尼亚德里（Lenyadri），孤零零地矗立在一座古老佛教洞穴内的山丘上；奥扎尔（Ozar），顶部覆盖着金色的圆顶；还有兰加昂，据说连湿婆神在发动最伟大的战争之前，也曾跪拜过象头神伽内什。这八位朝圣者依次行走，历时数日，穿越德干高原——这片土地尤其受到佩什瓦王朝的尊崇和珍视，伽内什是他们的家族守护神——引领朝圣者逐一拜谒神庙，最终抵达伽内什面前。在任何事业开始之前，人们都会向伽内什致敬。",
+  "stops": [
+    "mayureshwar-morgaon",
+    "siddhivinayak-siddhatek",
+    "ballaleshwar-pali",
+    "varadvinayak-mahad",
+    "chintamani-theur",
+    "girijatmaj-lenyadri",
+    "vighneshwar-ozar",
+    "mahaganapati-ranjangaon"
+  ]
+}

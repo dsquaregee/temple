@@ -1,0 +1,47 @@
+{
+  "id": "nanmathiya-thalaichangadu",
+  "locale": "zh",
+  "name": "Nanmathiya Perumal 寺，塔莱昌加杜",
+  "nativeName": "நாண்மதியப் பெருமாள் கோயில், தலைச்சங்காடு",
+  "deity": "毗湿奴扮演 Nanmathiya Perumal，面朝东方站立，与女神 Thalaichanga Nachiyar 在一起",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "塔莱昌加杜",
+    "state": "泰米尔纳德邦",
+    "lat": 11.1297,
+    "lng": 79.7853
+  },
+  "period": "乔拉国家的 Divya Desam，由 Thirumangai Alvar 在 Nalayira Divya Prabandham 中演唱",
+  "century": 8,
+  "dynasty": "乔拉王国（后来的赞助人）",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "divya-desams"
+  ],
+  "summary": "在卡维里三角洲的塔莱昌加杜，毗湿奴以南马蒂亚·佩鲁马尔 (Nanmathiya Perumal) 的身份站立，这位主神解除了月亮的诅咒——由蒂鲁曼盖·阿尔瓦 (Thirumangai Alvar) 演唱的乔拉国家迪维亚·德萨姆 (Divya Desam)。",
+  "sections": {
+    "history": "位于卡韦里河三角洲马伊拉杜图赖地区阿库尔附近的塔莱昌加杜，坐落着塔莱昌加·南玛提亚姆神庙，它是108座迪维亚·德萨姆神庙之一，这些神庙是毗湿奴的居所，由阿尔瓦尔圣人在《纳莱伊拉·迪维亚·普拉班达姆》中歌颂，也是朱罗王朝的一部分。这座神庙的吉祥仪式由阿尔瓦尔传统的最后一位伟大诗人蒂鲁芒盖·阿尔瓦尔主持。主神是南玛提亚·佩鲁马尔，副神是塔莱昌加·纳奇亚尔，节日神像则被尊奉为文苏达尔·佩鲁马尔。神庙的屹立源于阿尔瓦尔圣人的赞歌和村民们长久的虔诚信仰。在同一村庄，还有一座供奉湿婆的桑加拉涅斯瓦拉神庙，这座独立的寺庙在《提瓦拉姆》中也备受赞颂。",
+    "architecture": "这座寺庙遵循朱罗王朝时期的德拉维达式建筑风格：单层塔门标志着入口，圣殿内供奉着面向东方的南玛提亚·佩鲁马尔神像。传统上，神像头顶有一弯新月，这是他的标志。女神拥有自己的神龛，名为塔莱昌加·纳奇亚尔，寺庙水池——月亮水池（Chandra Pushkarini）——位于寺庙前方。",
+    "legends": "当地传说讲述了月神旃陀罗（Chandra）的故事。他被自己的上师布里哈斯帕蒂（Brihaspati）诅咒，患上一种消耗性疾病。为了寻求解脱，他和众神在此地祭拜毗湿奴（Vishnu），毗湿奴解除了他的诅咒——因此，此地被称为“旃陀罗沙巴哈拉尔”（Chandra Shaba Harar），水池也因此得名。此外，根据传统说法，村庄的名字也与海螺（sangu）有关，并与第一个泰米尔语文学社团（Sangam）有关。",
+    "festivals": "这座寺庙遵循毗湿奴历，尤其重视毗湿奴十一日节（Vaikunta Ekadashi），并纪念吟咏此地的诗人圣人蒂鲁芒盖·阿尔瓦尔（Thirumangai Alvar）。当地祭司可以告知具体庆祝哪些节日以及庆祝时间。",
+    "experience": "稻田间一座静谧的村庄神龛，远离喧嚣。您可以站在面向东方的神像前，漫步至月亮水池（Chandra Pushkarini），还可以顺道游览锡尔卡齐（Sirkazhi）附近的其他几座迪维亚·德萨姆（Divya Desams），例如蒂鲁瓦利-蒂鲁纳加里（Thiruvali-Thirunagari）和蒂鲁南古尔（Thirunangur）神庙群。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚各有一场朝拜活动，中午休息；请在参观前确认当地的最新开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "Thalaichangadu 位于 Mayiladuthurai 区的 Kaveri 三角洲，靠近 Akkur，可从 Sirkazhi 或 Mayiladuthurai 经公路抵达。最近的火车站是钦奈线上的 Sirkazhi 和 Mayiladuthurai；最近的主要机场是蒂鲁吉拉伯利机场，距离酒店约有160公里。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/nanmathiya-thalaichangadu.jpg",
+    "color": "#5C3A2E",
+    "alt": "Nanmathiya Perumal Temple, Thalaichangadu",
+    "credit": "Ssriram mt / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/nanmathiya-thalaichangadu.avif",
+      "webp": "https://media.dsquaregee.com/heroes/nanmathiya-thalaichangadu.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/nanmathiya-thalaichangadu.jpg"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "celebrated-dattatreya-temples",
+  "locale": "zh",
+  "name": "印度著名的达塔特雷亚神庙",
+  "nativeName": "भारत के प्रसिद्ध दत्तात्रेय मंदिर",
+  "theme": "三合一大师 Dattatreya 及其化身 Sripada Srivallabha、Narasimha Saraswati 和 Swami Samarth 的伟大座位",
+  "region": "泛印度（古吉拉特邦、马哈拉施特拉邦、卡纳塔克邦、安得拉邦）",
+  "description": "达塔特雷亚（Dattatreya），这位集梵天、毗湿奴和湿婆于一体的古鲁，在印度各地受到人们的崇敬，其圣地（kshetras）遍布各地，这些圣地因其存在及其化身的生平而神圣。这条朝圣路线汇集了其中最著名的几个：吉尔纳尔山（Mount Girnar）上的足迹神殿；据说这位不朽古鲁最终安息的马胡尔山（Mahur）；圣人化身斯里帕达·斯里瓦拉巴（Sripada Srivallabha）的圣地，分别位于其出生地皮塔普拉姆（Pithapuram）和库拉夫普尔（Kuravpur）河岛；以及纳拉辛哈·萨拉斯瓦蒂（Narasimha Saraswati）的圣地，分别位于奥杜姆巴尔（Audumbar）、纳尔索巴瓦迪（Narsobawadi）和加纳加普尔（Ganagapur）；还有斯瓦米·萨马尔特（Swami Samarth）的圣地阿卡尔科特（Akkalkot）。河流交汇处、圣树和圣足印（padukas）象征着一种鲜活的虔诚传统，即“玛杜卡里”（madhukari）和《古鲁传》（Guru Charitra）。",
+  "stops": [
+    "girnar-dattatreya",
+    "mahur-dattatreya",
+    "akkalkot-swami-samarth",
+    "audumbar-dattatreya",
+    "narasobawadi-dattatreya",
+    "ganagapur-dattatreya",
+    "kuravpur-dattatreya",
+    "pithapuram-dattatreya"
+  ]
+}

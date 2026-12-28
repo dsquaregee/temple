@@ -1,0 +1,50 @@
+{
+  "id": "thiruttani-murugan",
+  "locale": "zh",
+  "name": "蒂鲁塔尼穆鲁干神庙",
+  "nativeName": "திருத்தணி முருகன் கோயில்",
+  "deity": "Murugan，被崇拜为 Subramanya",
+  "tradition": "考玛拉姆（Kaumaram），即湿婆教传统中对穆鲁干（Murugan）的崇拜",
+  "location": {
+    "city": "蒂鲁塔尼",
+    "state": "泰米尔纳德邦",
+    "lat": 13.1766,
+    "lng": 79.6119
+  },
+  "period": "早期中世纪山顶神龛，后经数个世纪扩建",
+  "century": 9,
+  "dynasty": "帕拉瓦王朝、朱罗王朝，以及后来的",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "arupadai-veedu"
+  ],
+  "summary": "穆鲁干的六个居所中的第五个，位于泰米尔纳德邦最北端一座低矮山丘上的蒂鲁塔尼，据传统说法，是这位战神在战斗后平息怒火的地方——这是一座和平圣地，需攀登 365 级台阶才能到达。",
+  "sections": {
+    "history": "蒂鲁塔尼（Thiruttani）位于泰米尔地区北部靠近安得拉邦边界的一座山丘上，自古以来便是穆鲁干神庙，在帕拉瓦王朝和朱罗王朝时期不断发展壮大，并深受泰米尔赞美诗作者的喜爱。圣人诗人阿鲁纳吉里纳塔尔（Arunagirinathar）在其诗集《蒂鲁普加兹》（Thiruppugazh）中歌颂了这座神庙，几个世纪后，作曲家穆图斯瓦米·迪克希塔尔（Muthuswami Dikshitar）也与这座神庙有着密切的联系。因此，蒂鲁塔尼在泰米尔人的宗教信仰和卡纳提克音乐传统中都占有一席之地。",
+    "architecture": "这座寺庙坐落于一座小山顶上，需攀登365级台阶方可到达，一年365天，每天一级，对许多人来说，攀登本身就是一种每日的奉献。山顶圣殿供奉着苏布拉马尼亚神及其妃嫔，殿内则环绕着柱廊和神龛。寺庙环境开阔明亮，北泰米尔平原尽收眼底，建筑群规模适中，更添一份亲切感，而每逢盛大节日，熙熙攘攘的人群更增添了这份温馨。",
+    "legends": "蒂鲁塔尼（Thiruttani）的名字和寓意都源于和平。据说，在与阿修罗的激战之后，神祇来到此地，平息怒火——“塔尼”（thani）意为冷却或平静——因此这里成为了这位平和战士的居所。这里也因与他和猎人之女瓦利（Valli）的结合而备受尊崇，据说他从山中将瓦利从山上迎娶而来；在这里，人们以他温和的形象崇拜这位少年胜利之神，祈求他赐予攀登至他面前的人们平静安宁。",
+    "festivals": "这座寺庙以其盛大的新年庆祝活动而闻名。每逢新年伊始，成千上万的信徒连夜攀登365级台阶，在黎明时分迎接神灵的到来。斯坎达·萨什蒂节、瓦伊卡西·维萨卡姆节和泰普萨姆节期间，都会举行盛大的游行和圣水沐浴仪式。此外，诵读阿鲁纳吉里纳塔的《蒂鲁普加兹》也备受尊崇。在整个节日期间，信徒们会带着牛奶和卡瓦迪（一种印度教仪式用的传统物品）登上台阶，以履行他们的誓愿。",
+    "experience": "攀登365级台阶，开启了蒂鲁塔尼之旅的节奏——这段攀登之旅以天为单位，缓慢而悠闲，每转过一个弯，平原便豁然开朗。到达山顶，空气自由流动，圣殿宁静祥和，与此地所铭记的神灵的安宁相得益彰。许多人在新年伊始前来，在神灵脚下开启新的一年；也有人在静谧的清晨前来，那时只有风声和钟声相伴。下山的途中，整个国家尽收眼底，让游客们心旷神怡，心境平和。"
+  },
+  "visit": {
+    "timings": "一般每天从早上 5:30 到晚上 9:00 开放，全天都有圣水沐浴仪式；新年和节日期间营业时间会大大延长。",
+    "dressCode": "请穿着朴素的传统服饰——男士穿纱丽或长裤，女士穿纱丽或旁遮比套装，遮盖肩膀和膝盖。鞋子需留在山脚下。",
+    "photography": "圣殿周围禁止拍照；请遵守张贴的规则和工作人员的指示，尤其是在节日期间。",
+    "gettingThere": "蒂鲁塔尼位于蒂鲁瓦卢尔区，距离钦奈约 85 公里，靠近安得拉邦边界；它有自己的火车站，位于钦奈-雷尼贡塔线上，钦奈机场是最近的机场。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/thiruttani-murugan.jpg",
+    "color": "#5C3A2E",
+    "alt": "Thiruttani Murugan Temple",
+    "credit": "Shivashanky / Wikimedia Commons (CC BY-SA 4.0) · Sivanantham govindan / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/thiruttani-murugan.avif",
+      "webp": "https://media.dsquaregee.com/heroes/thiruttani-murugan.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/thiruttani-murugan.jpg"
+  },
+  "rasi": [
+    "tula"
+  ]
+}

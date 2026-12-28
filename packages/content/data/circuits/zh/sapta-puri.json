@@ -1,0 +1,18 @@
+{
+  "id": "sapta-puri",
+  "locale": "zh",
+  "name": "萨普塔普里——七座圣城",
+  "nativeName": "सप्त पुरी",
+  "theme": "传统上认为能带来解脱的七座圣城——阿约提亚、马图拉、哈里瓦、瓦拉纳西、康奇、乌贾因和德瓦尔卡——是七座圣城。",
+  "region": "泛印度（北方邦、北阿坎德邦、泰米尔纳德邦、中央邦、古吉拉特邦）",
+  "description": "萨普塔普里（Sapta Puri）是七座圣城，传统上认为它们能为居住或逝于其中的人们带来解脱（moksha）：阿约提亚（Ayodhya），罗摩之城；马图拉（Mathura），克里希纳的诞生地；哈里瓦（Haridwar），恒河进入平原的地方；卡什（Kashi，即瓦拉纳西），湿婆·维什瓦纳特之城；康奇（Kanchipuram），女神和湿婆的南方之城；阿万提卡（Avantika，即乌贾因），摩诃迦罗（Mahakala）的居所；以及德瓦尔卡（Dwarka），克里希纳的海滨之城。古老的诗句将它们串联成一条贯穿次大陆的朝圣之路，将毗湿奴、湿婆和女神的虔诚信仰融为一体。这条路线贯穿每个城市的代表性大寺庙——从阿约提亚的罗摩神庙和马图拉的克里希纳诞生地到卡什维什瓦纳特神庙、坎奇的卡玛克希神庙、乌贾因的摩诃迦勒什瓦尔神庙和西海的德瓦尔卡迪什神庙——以便将这七个解脱之城视为一个神圣的环线。",
+  "stops": [
+    "ram-mandir-ayodhya",
+    "krishna-janmabhoomi-mathura",
+    "chandi-devi-haridwar",
+    "kashi-vishwanath-varanasi",
+    "kanchi-kamakshi",
+    "mahakaleshwar-ujjain",
+    "dwarakadhish-dwarka"
+  ]
+}

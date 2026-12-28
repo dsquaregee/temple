@@ -1,0 +1,15 @@
+{
+  "id": "char-dham",
+  "locale": "zh",
+  "name": "查尔达姆——四大圣地",
+  "nativeName": "चार धाम",
+  "theme": "与阿迪·商羯罗相关的印度四角的四个圣地：巴德里纳特、普里、拉梅斯瓦拉姆和德瓦尔卡",
+  "region": "泛印度（北阿坎德邦、奥里萨邦、泰米尔纳德邦、古吉拉特邦）",
+  "description": "印度的四大朝圣地被称为“查尔达姆”（Char Dham），分别位于印度的四个方位：北部喜马拉雅山脉的巴德里纳特（Badrinath）、东部孟加拉湾畔的普里（Puri）、南部海岸岛屿上的拉梅斯瓦拉姆（Rameswaram）以及西部阿拉伯海沿岸的德瓦尔卡（Dwarka）。传统上，这四大朝圣地与阿迪·商羯罗（Adi Shankara）有关，他的寺院就位于其中三座圣地附近。长期以来，完成一次完整的查尔达姆朝圣之旅被视为一生中最伟大的朝圣之旅，传统上是从北向西顺时针方向进行。这四座圣地中有三座是毗湿奴神庙，分别供奉着巴德里纳拉扬（Badrinarayan）、贾格纳特（Jagannath）和德瓦尔卡迪什（Dwarkadhish），而拉梅斯瓦拉姆则供奉着罗摩崇拜的林伽，因此，这一系列朝圣之旅将整个次大陆的毗湿奴教和湿婆教信仰联系在一起。",
+  "stops": [
+    "badrinarayan-badrinath",
+    "jagannath-puri",
+    "ramanathaswamy-rameswaram",
+    "dwarakadhish-dwarka"
+  ]
+}

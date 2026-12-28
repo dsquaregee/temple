@@ -1,0 +1,20 @@
+{
+  "id": "temples-of-jammu-kashmir",
+  "locale": "zh",
+  "name": "查谟和克什米尔的寺庙",
+  "nativeName": "जम्मू और कश्मीर के मंदिर",
+  "theme": "查谟和克什米尔山谷的喜马拉雅山脉神庙",
+  "region": "查谟和克什米尔",
+  "description": "从寺庙林立的查谟城到克什米尔的高山峡谷，这条路线汇集了西喜马拉雅山脉一些最受尊崇的圣地。它将特里库塔山上的玛塔·瓦伊什诺·德维朝圣地、阿玛纳特冰灵伽朝圣地、多格拉王朝建造的拉古纳特建筑群、巴胡堡的守护女神、希夫·科里洞穴神庙、斯利那加上方古老的商羯罗山顶神庙、克希尔·巴瓦尼圣泉、建于八世纪的马尔坦德太阳神庙以及遥远的沙拉达神庙连接起来。这是一条穿越喜马拉雅山脉虔诚之心的朝圣之路。",
+  "stops": [
+    "raghunath-jammu",
+    "bahu-mata-jammu",
+    "vaishno-devi-katra",
+    "shiv-khori",
+    "amarnath-cave",
+    "martand-sun-temple",
+    "shankaracharya-srinagar",
+    "kheer-bhawani",
+    "sharada-peeth-kashmir"
+  ]
+}

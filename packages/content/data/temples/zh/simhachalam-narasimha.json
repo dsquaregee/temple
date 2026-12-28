@@ -1,0 +1,47 @@
+{
+  "id": "simhachalam-narasimha",
+  "locale": "zh",
+  "name": "辛哈查拉姆神庙",
+  "nativeName": "సింహాచలం వరాహ లక్ష్మీ నరసింహ స్వామి ఆలయం",
+  "deity": "毗湿奴 饰 Varaha Lakshmi Narasimha",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "维沙卡帕特南",
+    "state": "安得拉邦",
+    "lat": 17.7665,
+    "lng": 83.2506
+  },
+  "period": "13世纪（东恒河），建于更古老的基础上",
+  "century": 13,
+  "dynasty": "东恒河，早期朱罗王朝时期的捐赠",
+  "style": "卡林加和德拉维达",
+  "unesco": false,
+  "circuits": [
+    "celebrated-narasimha-temples"
+  ],
+  "summary": "在维沙卡帕特南上方的一座山上，辛哈查拉姆神庙供奉着毗湿奴罕见的瓦拉哈·纳拉辛哈（野猪和人狮的结合体）的化身——这位神像一年四季都裹着檀香膏，只有一天会以真身示人。",
+  "sections": {
+    "history": "辛哈查拉姆的铭文可追溯至十一世纪，而现存的寺庙主体建筑则主要由卡林加东恒河王朝的国王们在十三世纪建造和捐建，尤其是纳拉辛哈·德瓦一世时期，此后许多王朝也曾慷慨捐赠。寺庙坐落于孟加拉湾沿岸一座森林覆盖的山丘之上，使其成为重要的区域朝圣地，几个世纪以来的王室赞助使其拥有了丰富的藏品。该寺庙融合了东海岸卡林加的建筑风格和南德拉维达的建筑元素，这种传统交融恰如其分地契合了其边境地理位置。",
+    "architecture": "进入山顶神庙需穿过一个柱廊式建筑群，最终抵达瓦拉哈·纳拉辛哈（Varaha Narasimha）神殿。这座神庙的独特之处在于，主神像常年涂抹着厚厚的檀香膏，使其呈现出光滑的林伽状，因此，除了每年的某一天，人们都无法看到神像的真实面貌——野猪面狮爪。精雕细琢的十六柱和九十六柱曼荼罗（mandapa）、石制战车以及女神神龛，共同构成了这座建筑群，其卡林加风格的塔楼耸立于林木葱郁的山坡之上。",
+    "legends": "辛哈查拉姆的神祇融合了毗湿奴拯救少年信徒普拉拉达及其后裔的两大化身：一是举起大地的野猪瓦拉哈，二是撕裂暴君希兰亚卡西普的狮身人面像纳拉辛哈。传说纳拉辛哈斩杀恶魔后，在此地得到安抚，变得平静下来；普拉拉达本人也建造了这座神庙；据说，人们会在此供奉一层常年涂抹的清凉檀香膏，以安抚这位依然威猛的神祇。只有在檀香节（Chandanotsavam）上，才会脱去檀香膏，展现神祇的真身。",
+    "festivals": "最盛大的节日是吠舍佉月（Vaisakha）的阿克沙亚·特里提亚节（Akshaya Tritiya）的檀香节（Chandanotsavam）。每年这一天，神像上的檀香涂层会被去除，神像的真容（nijaroopa darshanam）会向成千上万的信众显现，之后再重新涂上檀香。纳拉辛哈·贾扬蒂节（Narasimha Jayanti）和卡利亚诺特萨瓦姆节（Kalyanotsavam）也会隆重举行。一年中的其他时间，人们都以神像涂满檀香的形象来崇拜他，而前往山上朝拜时，空气中弥漫着清新凉爽的檀香气息，令人难以忘怀。",
+    "experience": "攀登辛哈查拉姆（Simhachalam），无论是沿公路还是拾级而上，山间林木葱郁，一路凉爽的空气和檀香的芬芳都愈发浓郁，直至圣殿。殿内，涂满檀香的神像并非具象的立体形象，而是一种光滑闪亮的存在。朝圣者珍视着作为普拉萨达姆（prasadam）的圣檀膏。在一年一度的檀香节（Chandanotsavam）当天，人潮涌动，瞻仰神像的真容令人动容；而在平日里，山顶则保持着一片宁静祥和，绿意盎然，香气四溢，俯瞰着下方熙熙攘攘的港口城市。"
+  },
+  "visit": {
+    "timings": "一般每天从早上 7 点到晚上 8 点开放，并举行多项宗教仪式；在 Chandanotsavam 和其他节日期间，开放时间和开放方式会有很大变化。",
+    "dressCode": "着装需端庄传统，遮盖肩膀和膝盖；进入寺庙需脱鞋。",
+    "photography": "圣殿内一般禁止拍照；请遵守张贴的规则和工作人员的指示。",
+    "gettingThere": "辛哈查拉姆距离维沙卡帕特南市约 16 公里，维沙卡帕特南市拥有重要的铁路枢纽和机场；前往山顶寺庙需驾车，寺庙内设有台阶供希望攀登的人使用。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/simhachalam-narasimha.jpg",
+    "color": "#5C3A2E",
+    "alt": "Simhachalam Temple",
+    "credit": "Divyapentapalli777 / Wikimedia Commons (CC BY-SA 3.0) · Thesukantapal / Wikimedia Commons (CC BY-SA 4.0) · PVRMurty1944 / Wikimedia Commons (CC0) · Adityamadhav83 / Wikimedia Commons (CC BY-SA 3.0) · eclicks_by_bunny / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/simhachalam-narasimha.avif",
+      "webp": "https://media.dsquaregee.com/heroes/simhachalam-narasimha.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/simhachalam-narasimha.jpg"
+  }
+}

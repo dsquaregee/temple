@@ -1,0 +1,47 @@
+{
+  "id": "yogananda-narasimha-ahobilam",
+  "locale": "zh",
+  "name": "阿霍比拉姆的尤迦南达·纳拉辛哈神庙",
+  "nativeName": "యోగానంద నరసింహ ఆలయం, అహోబిలం",
+  "deity": "毗湿奴化身为尤迦南达·纳拉辛哈——盘腿而坐，呈瑜伽姿势",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "阿霍比拉姆",
+    "state": "安得拉邦",
+    "lat": 15.121,
+    "lng": 78.687
+  },
+  "period": "安得拉邦纳拉马拉山阿霍比拉姆的九座纳拉辛哈神庙之一",
+  "century": 15,
+  "dynasty": "维查耶那加尔的赞助",
+  "style": "小型德拉维达神龛",
+  "unesco": false,
+  "circuits": [
+    "ahobilam-nava-narasimha"
+  ],
+  "summary": "在下阿霍比拉姆东南方向，尤迦南达·纳拉辛哈展现了狮王安详的姿态——他以瑜伽坐姿端坐，正如传统所说，在战胜敌人后，他以这种姿态教导年轻的普拉赫拉达。",
+  "sections": {
+    "history": "尤迦南达·纳拉辛哈神庙位于下阿霍比拉姆东南约两公里处，地处平原与纳拉马拉山脉第一道山脊交汇处，是组成阿霍比拉姆朝圣之旅的九座纳拉辛哈神庙之一。它是九座神庙中最容易到达的，有公路可通车。朝圣者通常会同时参拜位于同一路线上的查特拉瓦塔·纳拉辛哈神庙。该神庙隶属于阿霍比拉修道院，供奉着九位纳拉辛哈神像。其建筑风格普遍与维查耶那加尔王朝时期相关，当时阿霍比拉姆的寺庙富丽堂皇。",
+    "architecture": "一座小巧的围墙寺庙，柱廊环绕的曼荼罗门通向圣殿，纳拉辛哈盘腿而坐，呈瑜伽姿势，双手分别握着海螺和圆盘。这尊神像神态安详而非凶猛：狮子般的面容平静祥和，身躯内敛，使整个神殿宛如一处冥想之所。",
+    "legends": "当地传说记载，在希兰亚卡西普被斩杀、主神的怒火平息之后，那罗辛哈在此地教导普拉赫拉达瑜伽，即能够平息心念的修行方法；因此得名尤迦南达，意为瑜伽中的极乐。这位年轻的王子在经历了种种磨难后依然坚定不移，最终成为了主神的弟子。在九座神庙的占星学解读中，尤迦南达·那罗辛哈与土星相关联。",
+    "festivals": "纳拉辛哈·贾扬蒂节和阿霍比拉姆一年一度的梵天节是主要节日；星期六吸引着众多信徒前来朝拜，他们将这座神庙与土星联系起来。具体日期请咨询当地。",
+    "experience": "这是一座宁静祥和的神庙，交通便利：道路直通大门，非常适合老年朝圣者和家庭。朝拜结束后，不妨稍作休息——神像散发着静谧的气息。从下阿霍比拉姆 (Lower Ahobilam) 出发，短途旅行即可同时参拜这座神庙和查特拉瓦塔·纳拉辛哈 (Chatravata Narasimha) 神庙。"
+  },
+  "visit": {
+    "timings": "每日均提供礼拜服务，早晚各一次，中午休息。请根据当地情况确认具体时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "前往下阿霍比拉姆可经由阿拉加达 (Allagadda) 驾车；南迪亚尔 (Nandyal) 是最近的主要铁路枢纽。尤迦南达·纳拉辛哈 (Yogananda Narasimha) 位于下阿霍比拉姆东南方向约两公里处，可驾车前往；当地有三轮车和吉普车可供乘坐。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/yogananda-narasimha-ahobilam.jpg",
+    "color": "#5C3A2E",
+    "alt": "Yogananda Narasimha Temple, Ahobilam",
+    "credit": "Veera Narayana / Wikimedia Commons (CC BY 4.0) · Chaduvari / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/yogananda-narasimha-ahobilam.avif",
+      "webp": "https://media.dsquaregee.com/heroes/yogananda-narasimha-ahobilam.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/yogananda-narasimha-ahobilam.jpg"
+  }
+}

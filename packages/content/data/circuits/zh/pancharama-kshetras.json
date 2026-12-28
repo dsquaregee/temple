@@ -1,0 +1,16 @@
+{
+  "id": "pancharama-kshetras",
+  "locale": "zh",
+  "name": "Pancharama Kshetras — 安得拉邦的五个阿拉玛",
+  "nativeName": "పంచారామ క్షేత్రాలు",
+  "theme": "安得拉邦沿海地区的五座古老湿婆神庙，均源于在与塔拉卡苏拉的战争中破碎的同一神圣林伽。",
+  "region": "安得拉邦沿海地区（克里希纳三角洲和戈达瓦里三角洲）",
+  "description": "潘查拉玛·克舍特拉（Pancharama Kshetras）是五座备受尊崇的湿婆神庙，分布在安得拉邦沿海的克里希纳河和戈达瓦里河三角洲。传统将它们联系在一起，构成一个朝圣之旅：在库马拉·斯瓦米（Kumara Swamy）领导的战争中，使恶魔塔拉卡苏拉（Tarakasura）所向披靡的巨型林伽被击碎，其五块碎片散落于此，分别供奉于此——每一块都由一位天神安放和祭拜。阿马拉瓦蒂（Amaravati）的阿马拉拉玛（Amararama）与因陀罗（Indra）有关；“南方迦尸”（Kasi of the South）的德拉克沙拉玛（Draksharama）将湿婆神与玛尼基亚姆巴（Manikyamba）的沙克蒂·皮塔（Shakti Peetha）相连；帕拉科卢（Palakollu）的克希拉拉玛（Ksheerarama）拥有该地区最高的塔门之一；萨马尔科塔（Samalkota）的库马拉拉玛（Kumararama）由东遮娄其王朝建造，高达两层；比马瓦拉姆（Bhimavaram）的索马拉拉玛（Somarama）守护着一个会随着月相变化而改变颜色的林伽。它们共同描绘了神圣的地理图景和中世纪东查卢基亚寺庙建筑的繁荣景象。",
+  "stops": [
+    "amararama-amaravati",
+    "draksharama-bhimeswara",
+    "ksheerarama-palakollu",
+    "kumararama-samalkota",
+    "somarama-bhimavaram"
+  ]
+}

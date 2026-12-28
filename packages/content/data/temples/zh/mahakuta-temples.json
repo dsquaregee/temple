@@ -1,0 +1,47 @@
+{
+  "id": "mahakuta-temples",
+  "locale": "zh",
+  "name": "巴达米附近的玛哈库塔寺庙 (Mahakuteshwara)",
+  "nativeName": "ಮಹಾಕೂಟ ದೇವಾಲಯಗಳು (ಮಹಾಕೂಟೇಶ್ವರ)",
+  "deity": "湿婆神化身为摩诃库特什瓦拉，拥有摩利卡尔朱那神庙和许多较小的神龛。",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "摩诃库塔",
+    "state": "卡纳塔克邦",
+    "lat": 15.9328,
+    "lng": 75.7217
+  },
+  "period": "早期遮娄其王朝时期，公元6至7世纪，门廊上有后世铭文。",
+  "century": 7,
+  "dynasty": "巴达米的查卢基亚",
+  "style": "早期遮娄其王朝",
+  "unesco": false,
+  "circuits": [
+    "badami-chalukya-monuments"
+  ],
+  "summary": "摩诃库塔寺群位于巴达米路旁一个静谧山谷中，围绕着一个泉水汇聚而成的水池而建，是早期遮娄其王朝湿婆神庙群，其核心是摩诃库特什瓦拉神庙和马利卡尔朱那神庙，是该地区最宁静的景点之一。",
+  "sections": {
+    "history": "马哈库塔（Mahakuta）是一个距离巴达米（Badami）约15公里的村庄，村中聚集着一群早期遮娄其王朝（Chalukya）风格的寺庙，这些寺庙被认为建于公元六至七世纪，围绕着一个圣池而建。其年代的确定依据是建筑风格（与艾霍尔（Aihole）的风格相近）以及在此发现的铭文。马哈库塔发现了一根石柱铭文，年代约为公元595年至602年，以卡纳达文书写的梵文铭文；石柱本身现藏于维杰亚普拉（Vijayapura），其原址已不可考。另一块铭文，即维纳波蒂（Vinapoti）铭文，刻于马哈库特什瓦拉（Mahakuteshwara）神庙的门廊上，年代约为公元七世纪末或八世纪初。马哈库特什瓦拉神庙和马利卡尔朱那神庙是两座最大的神庙，周围环绕着许多较小的神庙，所有这些神庙都供奉着湿婆神。",
+    "architecture": "摩诃库特什瓦拉神庙是主殿，一座德拉维达风格的寺庙；马利卡尔朱那神庙则位于建筑群的另一侧，同样是德拉维达风格。周围环绕着许多风格相同的早期小型神庙。建筑群的中心是毗湿奴普什卡里尼水池，又名卡什提尔塔，由流经建筑群内部的天然泉水注入。水池中央的小神龛内供奉着五面湿婆林伽。寺庙分列水池两侧，因此整个建筑群看起来浑然一体，宛如神龛、泉水和石头的和谐统一。",
+    "legends": "传说这处池塘是圣人阿伽斯提亚所建，他的名字与巴达米地区的许多水域紧密相连。这处水池也被称为卡什提尔塔（Kashi Tirtha），这个名字呼应了卡什（Kashi）的圣洁，并将这份圣洁带到了这片静谧的山谷。池中央耸立的五面林伽象征着湿婆神的五面，即五面化身（Panchamukha）。除了这些传说之外，马哈库塔（Mahakuta）的故事也体现在其铭文以及信徒们长久以来对泉水和神龛的虔诚信仰之中。",
+    "festivals": "在马哈库塔，湿婆节（Maha Shivaratri）是最重要的节日，节日期间，村庄会在神龛周围举办集市；具体日期请咨询当地居民。泉水汇聚的水池是这里所有聚会的中心，该团体也经常参与巴达米地区的遮娄其王朝（Chalukya）文化遗产庆祝活动。",
+    "experience": "清晨抵达，那时山谷静谧，毗湿奴普什卡里尼水池水面如镜。沿着水池边缘漫步，找到中央的小神龛，然后进入摩诃库特什瓦拉神庙，瞻仰刻有维纳波蒂铭文的门廊。潺潺的泉水声和悠闲的乡村生活气息，使这里比附近熙熙攘攘的景点更适合静心冥想。许多游客会将这里与巴达米和巴纳尚卡里安排在同一天游览。"
+  },
+  "visit": {
+    "timings": "寺庙白天开放；仍在使用的神社可能有各自的礼拜时间。请自行确认具体时间及费用。",
+    "dressCode": "着装应朴素得体，鞋子应脱在神社外；水池周围的石头可能湿滑。",
+    "photography": "在水池和寺庙外墙附近拍照一般没问题；但在神社内部或拍摄信徒之前，请先征得同意。",
+    "gettingThere": "马哈库塔位于巴加尔科特县，距离巴达米约15公里，位于巴达米和帕塔达卡尔之间的公路旁。巴达米有最近的火车站，最近的机场是胡布利机场。从巴达米乘坐自动人力车或出租车即可轻松抵达。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mahakuta-temples.jpg",
+    "color": "#5C3A2E",
+    "alt": "Mahakuta Temples (Mahakuteshwara), near Badami",
+    "credit": "VasuVR / Wikimedia Commons (CC BY-SA 4.0) · Sudhir Herle / Wikimedia Commons (CC BY-SA 4.0) · Deepak Patil / Wikimedia Commons (CC BY-SA 3.0) · Eva Naudts / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/mahakuta-temples.avif",
+      "webp": "https://media.dsquaregee.com/heroes/mahakuta-temples.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/mahakuta-temples.jpg"
+  }
+}

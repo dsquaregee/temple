@@ -1,0 +1,16 @@
+{
+  "id": "pancha-sabhai-sthalams",
+  "locale": "zh",
+  "name": "潘查萨拜——湿婆之舞的五大殿堂",
+  "nativeName": "பஞ்ச சபை தலங்கள்",
+  "theme": "五座萨巴——金殿、银殿、铜殿、珠宝殿和绘画殿——在此尊崇湿婆神作为纳塔罗阇（宇宙舞者）的形象。",
+  "region": "泰米尔纳德邦（奇丹巴拉姆、马杜赖、蒂鲁内尔维利、蒂鲁瓦兰加杜、考塔拉姆）",
+  "description": "五大殿堂（Pancha Sabhai）是湿婆神化身舞王纳塔罗阇（Nataraja）跳宇宙之舞的五座殿堂。其中，位于奇丹巴拉姆（Chidambaram）的金殿（Kanaka Sabhai）最为重要，湿婆神在此跳起极乐之舞——阿南达坦达瓦（Ananda Tandava）。银殿（Rajata Sabhai）位于马杜赖（Madurai），在米纳克希（Meenakshi）和桑达雷斯瓦拉尔（Sundareswarar）神庙内。铜殿（Tamira Sabhai）位于蒂鲁内尔维利（Tirunelveli），在内拉亚帕尔神庙（Nellaiappar temple）的歌唱柱之间。珠宝殿（Ratna Sabhai）位于泰米尔北部地区的蒂鲁瓦兰加杜（Thiruvalangadu），湿婆神在此为卡莉女神（Kali）跳起气势磅礴的上舞——乌尔德瓦坦达瓦（Urdhva Tandava）。而图画殿（Chitra Sabhai）则位于西高止山脉的库塔拉姆（Courtallam），在那里，人们用绘画而非金属来纪念湿婆神跳宇宙之舞。从泰米尔地区的最北端到最南端，五个萨巴共同将舞动的湿婆神庙联系在一起，构成了一场宇宙之舞的朝圣之旅。",
+  "stops": [
+    "nataraja-chidambaram",
+    "meenakshi-madurai",
+    "nellaiappar-tirunelveli",
+    "thiruvalangadu-vadaranyeswarar",
+    "kutralanathar-courtallam"
+  ]
+}

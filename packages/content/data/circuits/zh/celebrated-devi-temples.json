@@ -1,0 +1,20 @@
+{
+  "id": "celebrated-devi-temples",
+  "locale": "zh",
+  "name": "印度著名的女神庙",
+  "nativeName": "भारत के प्रसिद्ध देवी मंदिर",
+  "theme": "印度各地伟大的母女神神殿——Shakti Peethas 之外——从喀拉拉邦的 Attukal 到孟买的 Mumba Devi",
+  "region": "泛印度（喀拉拉邦、卡纳塔克邦、泰伦加纳邦、北方邦、拉贾斯坦邦、马哈拉施特拉邦）",
+  "description": "女神——被尊奉为母神，化身为杜尔迦、卡莉、萨拉斯瓦蒂、拉克什米以及无数地方化身——是印度最受爱戴的神祇之一，她的宏伟神庙遍布印度各地。除了沙克蒂女神庙之外，这条朝圣路线还汇集了九座最著名的神庙：位于特里凡得琅的阿图卡尔·巴加瓦蒂妇女节，其蓬加拉节吸引数百万民众；位于科鲁尔的穆坎比卡神庙，是萨拉斯瓦蒂、拉克什米和杜尔迦三位女神的共同学习中心；曼加拉德维神庙，曼加卢鲁市即以她命名；位于迈索尔山顶的查蒙德什瓦里神庙，她是马希沙苏拉的克星；位于巴萨尔的罕见萨拉斯瓦蒂神庙——智慧萨拉斯瓦蒂神庙，孩子们在此接受识字启蒙；位于恒河畔的文迪亚瓦西尼神庙，文迪亚山脉的瑜伽玛雅；位于卡什的安娜普尔纳神庙，她是滋养众生的女神；卡劳利的凯拉女神，是其王室的守护神；还有孟买的蒙巴女神，是科利渔民的守护神。她们共同描绘了女神的多种化身——威猛而慈爱，博学而胜利，古老的祭祀仪式和盛大的节日庆典——在一条朝圣之路上得到了充分的展现。",
+  "stops": [
+    "attukal-bhagavathy-thiruvananthapuram",
+    "mookambika-kollur",
+    "mangaladevi-mangalore",
+    "chamundeshwari-mysuru",
+    "gnana-saraswati-basar",
+    "vindhyavasini-mirzapur",
+    "annapurna-devi-varanasi",
+    "kaila-devi-karauli",
+    "mumba-devi-mumbai"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "malola-narasimha-ahobilam",
+  "locale": "zh",
+  "name": "马洛拉纳拉辛哈寺 (阿比兰)",
+  "nativeName": "మాలోల నరసింహ ఆలయం, అహోబిలం",
+  "deity": "毗湿奴化身为摩罗罗那罗辛哈——膝上坐着拉克什米，他是“拉克什米所爱之主”。",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "阿霍比拉姆",
+    "state": "安得拉邦",
+    "lat": 15.133,
+    "lng": 78.742
+  },
+  "period": "安得拉邦纳拉马拉山阿霍比拉姆的九座纳拉辛哈神庙之一",
+  "century": 15,
+  "dynasty": "维查耶那加尔的赞助",
+  "style": "德拉维达山顶小神龛",
+  "unesco": false,
+  "circuits": [
+    "ahobilam-nava-narasimha"
+  ],
+  "summary": "在阿霍比拉姆上城上方的韦达德里山上，马洛拉·纳拉辛哈是狮王的温和面容——他膝上坐着拉克什米，他是玛的爱人，他的节日形象与阿霍比拉·玛塔的吉亚尔人一起旅行。",
+  "sections": {
+    "history": "玛洛拉·纳拉辛哈是阿霍比拉姆九位纳拉辛哈神之一，位于韦达德里山（又称韦达查拉山）上，距离上阿霍比拉姆寺约两公里；这座神庙也被称为马尔坎达·拉克什米·克谢特拉。它的名声远播山外。阿霍比拉姆修道院的传统认为，其创始人阿迪万·萨塔科帕·吉亚尔生活在十四世纪末至十五世纪，他在这里得到了玛洛拉·纳拉辛哈的节日神像，作为他要随行的神灵。自此以后，玛洛拉的节日神像便陪伴着修道院的历任教宗——阿扎吉亚·辛加尔——游历印度各地——因此，这座小小的山顶神庙是这位游方神灵的居所。",
+    "architecture": "这座寺庙是一座位于山坡上的小型石砌神龛，需沿着崎岖的小路和台阶才能到达。在圣殿中，纳拉辛哈神端坐，左腿盘绕，右腿垂下；拉克什米女神则坐在盘绕的膝盖上，被神紧紧拥在怀中。神像的宁静正是此地的寓意：在这里，威猛的神祇在伴侣的陪伴下变得宁静祥和。",
+    "legends": "神庙的名字便由此而来：Ma意为拉克什米女神，lola意为挚爱，因此Malola是拉克什米女神的挚爱。相传，在与希兰亚卡西普（Hiranyakashipu）的激战之后，拉克什米女神来到此地，在女神的陪伴下平息了神的怒火。阿霍比拉修道院（Ahobila Matha）深情地讲述着节日神像落入阿迪万·萨塔科帕·吉亚尔（Adivan Satakopa Jeeyar）手中的故事。在九座神庙的占星学解读中，Malola与金星相关联。",
+    "festivals": "纳拉辛哈·贾扬蒂节和阿霍比拉姆一年一度的梵天节在所有山上神庙都会举行。玛洛拉的巡回节日神像在阿霍比拉姆修道院教宗居住的地方都会受到崇拜，因此许多庆祝活动都在远离山丘的地方举行。请向当地确认具体日期。",
+    "experience": "从上阿霍比拉姆 (Upper Ahobilam) 出发的攀登路线比前往贾瓦拉 (Jwala) 的路线短，但部分路段仍然陡峭崎岖。神社宁静而私密，回望森林覆盖的山谷，景色令人心旷神怡，不虚此行。建议穿着舒适的鞋子，携带饮用水，并可同时参观上阿霍比拉姆的其他神社。"
+  },
+  "visit": {
+    "timings": "每日均有祭拜活动；圣地需步行前往，最好在白天参观。请当地确认最新开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "从下阿霍比拉姆（可经阿拉加达公路到达；南迪亚尔是最近的主要铁路枢纽）乘坐当地交通工具前往上阿霍比拉姆。马洛拉位于上阿霍比拉姆寺庙以西约两公里处，需步行沿着一条陡峭的小路前往。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/malola-narasimha-ahobilam.jpg",
+    "color": "#5C3A2E",
+    "alt": "Malola Narasimha Temple, Ahobilam",
+    "credit": "Veera Narayana / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/malola-narasimha-ahobilam.avif",
+      "webp": "https://media.dsquaregee.com/heroes/malola-narasimha-ahobilam.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/malola-narasimha-ahobilam.jpg"
+  }
+}

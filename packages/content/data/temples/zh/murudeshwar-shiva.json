@@ -1,0 +1,47 @@
+{
+  "id": "murudeshwar-shiva",
+  "locale": "zh",
+  "name": "穆鲁德什瓦拉神庙",
+  "nativeName": "ಮುರುಡೇಶ್ವರ ದೇವಸ್ಥಾನ",
+  "deity": "湿婆化身为穆鲁德什瓦拉，屹立于阿拉伯海上方的一处岬角之上",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "穆鲁德什瓦尔",
+    "state": "卡纳塔克邦",
+    "lat": 14.0943,
+    "lng": 74.4843
+  },
+  "period": "一座与戈卡纳的阿特玛林伽相连的沿海湿婆神庙，以其高耸的雕像和塔门而闻名。",
+  "century": 16,
+  "dynasty": "古遗址，其宏伟的塔楼和雕像由现代赞助人建造。",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "temples-of-coastal-karnataka"
+  ],
+  "summary": "在伸入阿拉伯海的岩石岬角上，湿婆神被尊奉为穆鲁德什瓦拉，他身下矗立着巨大的坐像和高达二十层的塔门——这是海岸线上最引人注目的景观之一。",
+  "sections": {
+    "history": "穆鲁德什瓦尔神庙坐落在坎杜卡山上，这座山是北卡纳达邦伸入阿拉伯海的一个岬角。这座神庙与附近戈卡纳的阿特玛林伽传说紧密相连，在现代已发展成为沿海地区最宏伟的寺庙群之一。",
+    "architecture": "寺庙顶部耸立着一座约二十层的拉贾戈普拉（Raja Gopura），是印度最高的塔门之一。塔门旁矗立着一尊巨大的湿婆坐像，俯瞰着大海。三面环海，头顶苍穹，这样的环境是这座寺庙的标志性特征。",
+    "legends": "根据传说，恶魔罗波那掳走了湿婆神的阿特玛林伽，后被象头神伽内什哄骗，最终将林伽安放在戈卡尔纳，从此林伽便永远地留在了那里。据说，覆盖林伽的布幔也落于此地，因此这个地方被命名为米里德什瓦拉（Mrideshwara）或穆鲁德什瓦拉（Murudeshwara）。",
+    "festivals": "湿婆节是这里最重要的节日，吸引着众多信徒来到这座被大海环绕的山丘。卡尔蒂卡节和寺庙的战车节也为一年中的其他节日增添了在海边举行的各种祭祀活动。",
+    "experience": "很少有印度寺庙像穆鲁德什瓦拉神庙那样壮观地坐落在海边；朝圣者前来瞻仰穆鲁德什瓦拉神像，站在巨大的雕像下，四周环绕着阿拉伯海。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚各有一次朝拜机会，中午休息；湿婆节期间最为繁忙。请在前往之前确认最新的开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "穆鲁德什瓦尔位于卡纳塔克邦北卡纳达海岸，地处康坎铁路线和芒格洛尔至卡尔瓦尔之间的沿海公路上，拥有自己的火车站。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/murudeshwar-shiva.jpg",
+    "color": "#5C3A2E",
+    "alt": "Murudeshwara Temple",
+    "credit": "Yakshitha / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/murudeshwar-shiva.avif",
+      "webp": "https://media.dsquaregee.com/heroes/murudeshwar-shiva.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/murudeshwar-shiva.jpg"
+  }
+}

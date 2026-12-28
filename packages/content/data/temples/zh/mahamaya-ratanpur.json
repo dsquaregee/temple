@@ -1,0 +1,42 @@
+{
+  "id": "mahamaya-ratanpur",
+  "locale": "zh",
+  "name": "拉坦普尔的玛哈玛雅寺",
+  "nativeName": "महामाया मंदिर",
+  "deity": "摩诃摩耶（阿迪·沙克蒂）",
+  "tradition": "沙克蒂",
+  "period": "卡拉楚里时代（12-13世纪）；第1492章 重建",
+  "century": 12,
+  "dynasty": "卡拉丘里",
+  "style": "长乐",
+  "summary": "在达克希纳·科萨拉的古都拉坦普尔，矗立着玛哈玛雅神庙——玛哈玛雅是阿迪·沙克蒂女神的化身，被尊为科萨莱斯瓦里，是这片土地的守护女神。这座神庙是女神的圣地，按照传统被列入沙克蒂圣地之列，也是该地区九夜节的核心所在。",
+  "location": {
+    "city": "拉坦普尔",
+    "state": "恰蒂斯加尔邦",
+    "lat": 22.2884,
+    "lng": 82.1599
+  },
+  "unesco": false,
+  "circuits": [
+    "temples-of-chhattisgarh"
+  ],
+  "sections": {
+    "history": "玛哈玛雅神庙坐落于拉坦普尔，这里曾是达克希纳·科萨拉王国卡拉楚里（海哈亚）国王的都城，而玛哈玛雅正是该王国的守护女神。据传统记载，这座神庙的历史可以追溯到十一世纪拉坦普尔的建立之时，而如今的神庙则建于十二至十三世纪，当时正值卡拉楚里王朝的庇护时期，并于1492年进行了大规模的重建。女神在此被尊奉为科萨拉女神（Kosaleswari），并被传统视为沙克蒂·皮塔（Shakti Peethas）之一。",
+    "architecture": "这座寺庙是一座纳迦拉风格的神庙，坐北朝南，毗邻一个巨大的水池。几个世纪以来，它几经重建，并在近代得到了精心维护。寺庙内部，圣殿供奉着女神像；女神的守护神卡尔·拜拉瓦的神龛则位于通往圣殿的入口处。附近还有其他古都遗址，例如坎蒂·德瓦尔神庙和卡拉丘里王朝时期的湿婆神庙遗址。",
+    "legends": "摩诃摩耶被尊奉为原始女神阿迪·沙克蒂（Adi Shakti），又称科萨莱斯瓦里（Kosaleswari）。根据沙克蒂圣地（Shakti Peethas）的传统，萨蒂（Sati）的部分遗体落于此地，使此地神圣化；不同版本的故事细节略有差异。她是拉坦普尔（Ratanpur）国王的家族女神（kuldevi）。这些传说被视为神圣的传统而珍视。",
+    "festivals": "九夜节（Navaratri）一年两次，分别在春季和秋季举行，这是一个盛大的节日——届时，阿坎德·乔蒂·卡拉什（Akhand Jyoti Kalash，不灭之灯）将在九个夜晚被点燃，成千上万的虔诚信徒前来向女神祈祷。",
+    "experience": "来到拉坦普尔，就如同踏入一座古老的都城，守护女神依然在水池旁恭候，周围环绕着昔日王国饱经风霜的神龛。九夜节期间，灯火长明不灭，寺庙人潮涌动；而在较为平静的日子里，这里则保持着这份长久以来的神圣宁静。人们被要求穿着得体，而九夜节期间最为热闹。"
+  },
+  "visit": {
+    "timings": "每日从早到晚营业（请当地核实）。",
+    "dressCode": "着装得体，举止得体。",
+    "photography": "遵照圣所的指示。",
+    "gettingThere": "位于恰蒂斯加尔邦比拉斯布尔-安比卡布尔公路沿线，距比拉斯布尔约25公里的拉坦普尔。最近的火车站是比拉斯布尔。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mahamaya-ratanpur.jpg",
+    "color": "#5C3A2E",
+    "alt": "Mahamaya Temple, Ratanpur",
+    "credit": "Ms Sarah Welch / Wikimedia Commons (CC0) · Singhonkarnath / Wikimedia Commons (CC BY-SA 4.0) · Deven2105 / Wikimedia Commons (CC BY-SA 4.0)"
+  }
+}

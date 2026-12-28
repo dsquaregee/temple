@@ -1,0 +1,18 @@
+{
+  "id": "saptha-sthanam",
+  "locale": "zh",
+  "name": "Saptha Sthanam — 蒂鲁瓦亚鲁的七个圣地",
+  "nativeName": "சப்த ஸ்தானம்",
+  "theme": "蒂鲁瓦亚鲁周围的七座泰瓦拉姆神庙，其神像一同乘坐玻璃轿子，庆祝南迪的婚礼。",
+  "region": "泰米尔纳德邦（坦贾武尔，位于卡韦里河畔）",
+  "description": "在卡韦里河三角洲五条河流交汇的蒂鲁瓦亚鲁（Thiruvaiyaru）附近，七座湿婆神庙因泰米尔地区最受喜爱的节日之一而紧密相连。传统认为，为了庆祝湿婆神之牛南迪（Nandi）的婚礼，七个村庄各自为盛宴贡献了不同的物品：蒂鲁帕扎南（Thirupazhanam）提供水果，蒂鲁乔特鲁图赖（Thiruchotruthurai）提供大米，蒂鲁韦迪库迪（Thiruvedhikudi）提供吠陀祭司，蒂鲁坎迪尤尔（Thirukandiyur）提供饰品，蒂鲁蓬图鲁蒂（Thirupoonthuruthi）提供鲜花，蒂莱斯塔南（Thillaisthanam）提供酥油。每年春天，蒂鲁瓦亚鲁的神像乘坐玻璃轿子出发，其他村庄的神像依次加入，最终七座神庙在卡韦里河畔的沙滩上，伴着彻夜狂欢的人群和绚丽的烟火，一同返回蒂鲁瓦亚鲁。这七座神庙都是《提瓦拉姆》（Tevaram）中赞颂的“帕达尔·佩特拉·斯塔拉姆”（Paadal Petra Sthalams）。",
+  "stops": [
+    "aiyarappar-thiruvaiyaru",
+    "apatsahayar-thirupazhanam",
+    "odhanavaneswarar-thiruchotruthurai",
+    "vedapureeswarar-thiruvedhikudi",
+    "brahmasirakandeeswarar-thirukandiyur",
+    "pushpavananathar-thirupoonthuruthi",
+    "neyyadiappar-thillaisthanam"
+  ]
+}

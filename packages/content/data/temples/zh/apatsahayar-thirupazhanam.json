@@ -1,0 +1,48 @@
+{
+  "id": "apatsahayar-thirupazhanam",
+  "locale": "zh",
+  "name": "阿帕萨哈亚尔寺 (蒂鲁帕扎南)",
+  "nativeName": "ஆபத்சகாயேஸ்வரர் கோயில், திருப்பழனம்",
+  "deity": "湿婆神（Shiva）饰演阿帕萨哈亚尔（Apatsahayeswarar），与女神佩里亚纳亚基（Periyanayaki）",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "蒂鲁帕扎纳姆",
+    "state": "泰米尔纳德邦",
+    "lat": 10.893,
+    "lng": 79.139
+  },
+  "period": "蒂鲁瓦亚鲁 (Thiruvaiyaru) 的萨普塔·斯坦南 (Saptha Sthanam) 的第二个神殿；朱罗国王阿迪亚一世 (Aditya I) 的石庙，在 Tevaram 中歌颂（7 世纪）",
+  "century": 7,
+  "dynasty": "朱罗王朝（阿迪提亚一世），后来受到纳亚克王朝和马拉塔王朝的庇护",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "saptha-sthanam",
+    "paadal-petra-sthalams"
+  ],
+  "summary": "在蒂鲁瓦亚鲁以东的蒂鲁帕扎纳姆，湿婆神被尊为阿帕萨哈亚尔（Apathsahayar），意为困境中的帮助者。这是一座早期的朱罗神庙，其神像作为萨普塔·斯塔纳姆（Saptha Sthanam）的第二站而派往那里。",
+  "sections": {
+    "history": "蒂鲁帕扎纳姆位于卡韦里河北岸，在蒂鲁瓦亚鲁以东不远处，其寺庙是七世纪《提瓦拉姆》中赞颂的“帕达尔·佩特拉·斯塔拉姆”（Paadal Petra Sthalams）之一。现存的石砌神殿建于九世纪末朱罗王朝国王阿迪提亚一世统治时期。圣殿南墙上的铭文记载，一位与国王帕拉瓦王后有亲缘关系的女子赠予二十卡兰朱黄金，用于制作一盏永不熄灭的灯。此后，帕兰塔卡一世、拉贾拉贾一世和库洛通加三世的记录相继出现，坦贾武尔纳亚克王朝和马拉塔王朝也分别做出了贡献。",
+    "architecture": "这座寺庙是早期朱罗王朝时期的一座紧凑型建筑，学者们尤其关注其独特的维摩那（主殿）和半圆形殿堂（圣殿前的半圆形大厅）的布局。几个世纪以来，墙壁上的壁龛佛像都被灰泥覆盖，使其原本的线条变得柔和。女神佩里亚纳亚基在外围围墙内拥有自己的神龛，与主殿隔开。后来修建的曼荼罗和围墙将整个寺庙群融为一体，构成了一座静谧的乡村寺庙。",
+    "legends": "阿帕萨哈亚尔（Apathsahayar）意为危难之际前来相助的神明。当地传说讲述了阿帕尔（Appar）和他的信徒阿普蒂·阿迪加尔（Appoothi Adigal）的故事。阿普蒂·阿迪加尔的幼子在圣人前来用餐的当天被蛇咬伤身亡；阿帕尔的祈祷使孩子复活，而蒂鲁帕扎纳姆（Thirupazhanam）的神明阿帕尔则被尊为应允祈祷的救星。当地传说还提到，帕尔瓦蒂女神就存在于湿婆神身旁，隐于圣殿之中。",
+    "festivals": "在泰米尔历Chithirai月（公历四月至五月）举行的Saptha Sthanam节期间，游行队伍离开Thiruvaiyaru后到达的第一座寺庙是Thirupazhanam。相传，这个名字意为“水果”的村庄曾为Nandi的婚礼送来水果，而村里的神像则被放置在玻璃轿子中加入到游行队伍中。此外，这里还会庆祝Maha Shivaratri节和每月一次的Pradosham节。具体日期请咨询当地。",
+    "experience": "蒂鲁帕扎纳姆是一个宁静的小村庄，清晨是游览寺庙的最佳时间，那时可以悠闲地欣赏古老的朱罗王朝城墙。您可以寻找圣殿墙壁上刻有图案的石刻，然后前往女神的独立神龛朝拜。蒂鲁帕扎纳姆寺庙与附近的蒂鲁瓦亚鲁和廷加卢尔相得益彰，在萨普塔·斯塔纳姆节的夜晚，村庄里挤满了等待轿子的朝圣者。"
+  },
+  "visit": {
+    "timings": "通常早上开放，下午晚些时候到晚上再次开放，中午休息；请在当地确认开放时间，尤其是在节日期间。",
+    "dressCode": "请穿着得体的传统服饰：男士穿纱丽或长裤，女士穿纱丽、旁遮比套装或长裙，需遮盖肩膀和膝盖。鞋子请寄存在入口处的鞋架上。",
+    "photography": "根据泰米尔纳德邦寺庙的规定，一般允许在外部走廊和庭院拍照，但严禁在内殿拍照。拍摄仪式或祭司前，请先征得寺庙工作人员的同意。",
+    "gettingThere": "蒂鲁帕扎纳姆位于蒂鲁瓦亚鲁以东约4公里处，在通往贡伯戈讷姆的路上，距离坦贾武尔约15公里。当地巴士和自动人力车从蒂鲁瓦亚鲁出发。坦贾武尔是最近的主要火车站，而距离约65公里的蒂鲁吉拉伯利国际机场是最近的机场。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/apatsahayar-thirupazhanam.jpg",
+    "color": "#5C3A2E",
+    "alt": "Apathsahayar Temple, Thirupazhanam",
+    "credit": "Ssriram mt / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/apatsahayar-thirupazhanam.avif",
+      "webp": "https://media.dsquaregee.com/heroes/apatsahayar-thirupazhanam.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/apatsahayar-thirupazhanam.jpg"
+  }
+}

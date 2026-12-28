@@ -1,0 +1,19 @@
+{
+  "id": "sacred-temples-of-maharashtra",
+  "locale": "zh",
+  "name": "马哈拉施特拉邦的圣庙",
+  "nativeName": "महाराष्ट्रातील मंदिरे",
+  "theme": "德干高原的伟大朝圣圣地——瓦尔卡里教派的维特哈尔神庙、沙克蒂女神庙以及民间和圣人的圣地",
+  "region": "马哈拉施特拉邦",
+  "description": "除了阿什塔维纳亚卡（Ashtavinayaka）的八座象头神（Ganesha）神庙之外，马哈拉施特拉邦还拥有印度一些最受推崇的朝圣地。这条朝圣路线汇集了潘达尔普尔（Pandharpur）的维塔尔（Vitthal），他是瓦尔卡里（Varkari）传统的核心人物；伟大的沙克蒂（Shakti）女神——图尔贾普尔（Tuljapur）的图尔贾·巴瓦尼（Tulja Bhavani）和七峰萨普塔什伦吉（Saptashrungi）；杰朱里（Jejuri）金色山丘上的民间神坎多巴（Khandoba）；辛格纳普尔（Shingnapur）露天沙尼（Shani）神庙；孟买许愿神悉地维纳亚克（Siddhivinayak）；奥恩达·纳格纳特（Aundha Nagnath）的雕刻乔蒂林伽（Jyotirlinga）传统；以及希尔迪（Shirdi）的萨玛迪曼迪尔（Samadhi Mandir）——这八座神庙分别供奉着毗湿奴（Vishnu）、湿婆（Shiva）、女神（Devi）和圣人，遍布德干高原。",
+  "stops": [
+    "pandharpur-vithoba",
+    "tuljapur-bhavani",
+    "saptashrungi-vani",
+    "khandoba-jejuri",
+    "shani-shingnapur",
+    "shirdi-sai",
+    "siddhivinayak-mumbai",
+    "aundha-nagnath"
+  ]
+}

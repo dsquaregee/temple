@@ -1,0 +1,24 @@
+{
+  "id": "celebrated-rama-temples",
+  "locale": "zh",
+  "name": "印度著名的罗摩神庙",
+  "nativeName": "भारत के प्रसिद्ध राम मंदिर",
+  "theme": "印度各地的罗摩神庙宏伟壮丽——从阿约提亚的罗摩神庙、奇特拉库特和潘查瓦蒂的流放山丘，到奥尔恰的罗摩王加冕神庙和达努什科迪的维比沙那海岸。",
+  "region": "泛印度（北方邦、中央邦、马哈拉施特拉邦、安得拉邦、泰米尔纳德邦、比哈尔邦、泰伦加纳邦、查谟和克什米尔邦、卡纳塔克邦）",
+  "description": "罗摩——毗湿奴的第七个化身，完美君王的化身，他的故事被《罗摩衍那》传遍印度各地——从喜马拉雅山脉到南海，人们都对他顶礼膜拜。这条朝圣路线汇集了他最著名的寺庙和故事发生的圣地：阿约提亚的罗摩神庙，他的诞生地；奇特拉库特森林密布的流放山丘和纳西克的潘查瓦蒂；拉姆泰克山顶；奥尔恰的罗摩王宫，罗摩在此加冕为王；沃蒂米塔宏伟的科丹达拉玛神庙和贡伯戈讷姆的加冕神庙；戈达瓦里河上的巴德拉查拉姆岛庙；喀拉拉邦的特里普拉亚尔森林神庙；达努什科迪的维比沙纳海岸；查谟的拉古纳特神庙；汉皮的科丹达拉玛神庙；以及悉多诞生地锡塔玛里。他们共同追溯了罗摩和悉多在全国各地的崇拜历程——从出生地到流放地，从加冕到称王，从弓箭到避难所——汇成一串朝圣的花环。",
+  "stops": [
+    "raghunath-jammu",
+    "ram-mandir-ayodhya",
+    "sitamarhi-janaki",
+    "chitrakoot-kamadgiri",
+    "orchha-ram-raja",
+    "kalaram-nashik",
+    "ramtek-rama",
+    "bhadrachalam-rama",
+    "vontimitta-kodandarama",
+    "kodandarama-hampi",
+    "triprayar-rama",
+    "ramaswamy-kumbakonam",
+    "kothandaramar-rameswaram"
+  ]
+}

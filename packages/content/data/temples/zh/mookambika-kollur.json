@@ -1,0 +1,42 @@
+{
+  "id": "mookambika-kollur",
+  "locale": "zh",
+  "name": "科鲁尔的斯里穆坎比卡神庙",
+  "nativeName": "ಶ್ರೀ ಮೂಕಾಂಬಿಕಾ ದೇವಸ್ಥಾನ, ಕೊಲ್ಲೂರು",
+  "deity": "女神穆卡比卡 (Mookambika) 结合了萨拉斯瓦蒂 (Saraswati)、玛哈拉克什米 (Mahalakshmi) 和杜尔迦 (Durga)",
+  "tradition": "印度教（力力主义；女神崇拜）",
+  "period": "传统上认为其起源于公元8世纪左右；传统上与阿迪·商羯罗有关。",
+  "century": 8,
+  "dynasty": "后来受到维查耶那加尔王朝和霍伊萨拉王朝的赞助",
+  "style": "德拉维达风格的神庙，融合了维查耶那加尔王朝和霍伊萨拉王朝的影响",
+  "summary": "科鲁尔穆坎比卡神庙位于科达查德里山脚下，苏帕尔尼卡河畔，是卡纳塔克邦海岸最受尊崇的女神神庙之一，吸引着来自南部各地，尤其是喀拉拉邦的信徒。女神被尊奉为萨拉斯瓦蒂、拉克什米和杜尔迦三位一体的化身，其神像为自然显现的林伽，上面有一条天然的金线和一个与阿迪·商羯罗相关的五种金属雕像。这里也是著名的学习中心，孩子们在这里开始学习识字。",
+  "location": {
+    "city": "科鲁尔",
+    "state": "卡纳塔克邦",
+    "lat": 13.8638,
+    "lng": 74.8145
+  },
+  "unesco": false,
+  "circuits": [
+    "celebrated-devi-temples"
+  ],
+  "sections": {
+    "history": "根据传统，这座寺庙已有约一千二百年的历史，大致可追溯至公元八世纪。寺庙中供奉的四臂女神像与阿迪·商羯罗（Adi Shankara）有关，据说他曾在此为女神像举行了开光仪式；然而，无论是开光日期还是与商羯罗的关联，都只是宗教传说，而非确凿的文献记载。在后世的赞助下，这座神庙不断发展壮大，其德拉威风格融合了维查耶那加尔王朝和霍伊萨拉王朝的影响。如今，它由卡纳塔克邦宗教事务部管理。",
+    "architecture": "圣殿内有两个中心：一是自然显现的乔蒂林伽（Jyotirlinga），一条天然的金线——苏瓦尔纳雷卡（Suvarna Rekha）——横贯其上，这条金线被解读为连接三位女神和三位男神；旁边是一尊四臂五金（Panchaloha）材质的穆坎比卡（Mookambika）莲花坐像。此外，还有一辆金色战车、一根高耸的旗杆以及一圈供奉象头神（Ganapati）、湿婆（Shiva）、毗湿奴（Vishnu）、苏布拉马尼亚（Subrahmanya）和那伽（Nagas）的附属神龛，共同构成了这座建筑群。最初的圣座——主殿（Moola Sthana）——位于上方的科达查德里（Kodachadri）山顶，需要跋涉一段艰辛的路程才能到达。",
+    "legends": "主要的传说讲述了恶魔穆卡苏拉（Mookasura）的故事，他曾骚扰过圣人科拉·马哈里希（Kola Maharishi），科鲁尔（Kollur）城也因此得名。女神击倒了恶魔，使其哑口无言，并将其杀死，取名为穆坎比卡（Mookambika），意为哑者的母亲。在圣人的祈祷下，湿婆神和沙克蒂女神同意留下，金边林伽也随之显现。一个广为流传的传说称，阿迪·商羯罗（Adi Shankara）曾想把女神带到喀拉拉邦，条件是他不能回头看，但他还是回头看了，于是女神便永久地定居在了科鲁尔。另一个相关的传说则说，女神每天早上都会出现在乔塔尼卡拉（Chottanikkara），中午时分又会回到这里。",
+    "festivals": "在法尔古纳（Phalguna，二月至三月）举行的战车节（Rathotsava）是一年一度的盛事。九夜节（Navaratri）和胜利日（Vijaya Dashami）对于学识女神来说尤为重要，届时会举行盛大的启蒙仪式——Vidyarambham，即儿童的首次识字仪式。",
+    "experience": "这是南印度重要的朝圣地，深受马拉雅拉姆语信徒的喜爱，他们尊奉穆坎比卡女神为学问的守护神；许多人会带着孩子参加维迪亚兰巴姆仪式。从昆达普拉和乌杜皮均可乘车前往，最近的火车站是昆达普拉和宾杜尔。朝圣者需穿着传统的寺庙服饰，圣殿内通常禁止拍照。"
+  },
+  "visit": {
+    "timings": "每日开放；请与寺庙管理处确认当前的朝拜时间。",
+    "dressCode": "传统、朴素的寺庙着装是要求的。",
+    "photography": "圣殿内通常禁止拍照——请遵守张贴的规定",
+    "gettingThere": "从 Kundapura/Udupi 乘公路到达 Udupi 区的 Kollur；最近的铁路 Kundapura/Byndoor"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/mookambika-kollur.jpg",
+    "color": "#5C3A2E",
+    "alt": "Sri Mookambika Temple, Kollur",
+    "credit": "Yogesa / Wikimedia Commons (CC BY-SA 3.0)"
+  }
+}

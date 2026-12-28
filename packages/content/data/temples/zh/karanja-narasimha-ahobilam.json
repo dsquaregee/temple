@@ -1,0 +1,47 @@
+{
+  "id": "karanja-narasimha-ahobilam",
+  "locale": "zh",
+  "name": "卡兰贾纳拉辛哈寺 (阿比兰)",
+  "nativeName": "కారంజ నరసింహ ఆలయం, అహోబిలం",
+  "deity": "毗湿奴化身为卡兰贾·纳拉辛哈（Karanja Narasimha），又称萨兰加·纳拉辛哈（Sarnga Narasimha）——传统认为他在此持弓是为了哈努曼。",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "阿霍比拉姆",
+    "state": "安得拉邦",
+    "lat": 15.1274,
+    "lng": 78.7278
+  },
+  "period": "安得拉邦纳拉马拉山阿霍比拉姆的九座纳拉辛哈神庙之一",
+  "century": 15,
+  "dynasty": "维查耶那加尔的赞助",
+  "style": "小型德拉维达神龛",
+  "unesco": false,
+  "circuits": [
+    "ahobilam-nava-narasimha"
+  ],
+  "summary": "在通往上阿霍比拉姆的路上，一棵卡兰贾树下，卡兰贾·纳拉辛哈讲述着一个感人的故事——这位狮王拿起罗摩的弓，以便全心全意效忠罗摩的哈努曼能够认识他。",
+  "sections": {
+    "history": "卡兰贾·纳拉辛哈神庙得名于卡兰贾树（印度山毛榉），据说纳拉辛哈神曾在此树下显灵。阿霍比拉姆共有九座纳拉辛哈神庙，卡兰贾神庙是其中最容易到达的一座，它位于上阿霍比拉姆神庙前约一公里处，靠近从下阿霍比拉姆通往纳拉马拉山的道路。这座神庙属于阿霍比拉修道院维护的礼拜圈，与其他山地神庙一样，它通常与维查耶那加尔王朝时期有关，当时阿霍比拉姆的寺庙在王室的庇护下蓬勃发展。",
+    "architecture": "这座寺庙小巧简朴，正面只有几根柱子，坐落在卡兰贾树旁，寺庙也因此得名。寺庙里的神像在九尊神像中独树一帜：纳拉辛哈端坐于巨蛇阿迪舍沙的头罩之下，眉间长着第三只眼，传说他手持一把弓——毗湿奴的萨朗伽弓——因此他也被称为萨朗伽纳拉辛哈。",
+    "legends": "当地传说记载，哈努曼曾来此冥想罗摩，他一心侍奉罗摩，不愿接受纳拉辛哈为自己的神。这时，纳拉辛哈现身，手持罗摩的弓，表明二人本为一体。另有传说称，圣人戈比拉曾受杜尔瓦萨诅咒，后在此地朝拜，得以解除诅咒。在九座神庙的占星学解读中，卡兰贾·纳拉辛哈与月亮相关联。",
+    "festivals": "纳拉辛哈·贾扬蒂节和阿霍比拉姆一年一度的梵天节是主要节日，哈努曼的信徒们对这座神庙的故事怀有特殊的感情。具体日期请咨询当地。",
+    "experience": "由于卡兰贾·纳拉辛哈神庙靠近公路，对于那些无法徒步穿越森林小径的朝圣者来说，这里是一个轻松的休憩之所——只需步行一小段路程即可到达神庙。在朝拜神像之前，不妨在树下稍作停留；这本身就是一段故事。您还可以将卡兰贾·纳拉辛哈神庙与不远处的阿霍比拉姆上神庙一起参观。"
+  },
+  "visit": {
+    "timings": "每日均提供礼拜服务，早晚各一次，中午休息。请根据当地情况确认具体时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "可经由阿拉加达（Allagadda）乘车前往下阿霍比拉姆（Lower Ahobilam）（最近的主要火车站是南迪亚尔（Nandyal））。神庙位于上阿霍比拉姆寺（Upper Ahobilam temple）前约一公里处，靠近上下阿霍比拉姆之间的公路；当地的嘟嘟车和吉普车都会在此停靠。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/karanja-narasimha-ahobilam.jpg",
+    "color": "#5C3A2E",
+    "alt": "Karanja Narasimha Temple, Ahobilam",
+    "credit": "Chaduvari / Wikimedia Commons (CC BY-SA 4.0) · Veera Narayana / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/karanja-narasimha-ahobilam.avif",
+      "webp": "https://media.dsquaregee.com/heroes/karanja-narasimha-ahobilam.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/karanja-narasimha-ahobilam.jpg"
+  }
+}

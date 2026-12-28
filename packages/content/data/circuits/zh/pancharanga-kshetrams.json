@@ -1,0 +1,16 @@
+{
+  "id": "pancharanga-kshetrams",
+  "locale": "zh",
+  "name": "Pancharanga Kshetrams — 卡维里人的五个 Ranganatha 神社",
+  "nativeName": "பஞ்சரங்க க்ஷேத்திரங்கள்",
+  "theme": "沿卡韦里河而建的五座毗湿奴化身兰加纳塔神庙，从卡纳塔克邦高地上的第一座兰加神庙到三角洲岛屿斯里兰加姆上的最后一座神庙，依次排列。",
+  "region": "卡纳塔克邦和泰米尔纳德邦（沿卡韦里河）",
+  "description": "潘查兰加·克舍特拉姆（Pancharanga Kshetrams）是五座供奉毗湿奴化身兰加纳塔（Ranganatha）的寺庙，毗湿奴神斜倚在蛇身上，沿着卡韦里河（Kaveri River）从卡纳塔克邦（Karnataka）的高地一直延伸到泰米尔纳德邦（Tamil Nadu）的三角洲。位于迈索尔（Mysuru）附近岛屿上的斯里兰加帕特纳（Srirangapatna）是阿迪·兰加（Adi Ranga），即位于河流源头的第一座兰加。位于大瀑布旁的希瓦纳萨穆德拉（Shivanasamudra）是马迪亚·兰加（Madhya Ranga），即中间的兰加。位于蒂鲁吉拉伯利（Tiruchirappalli）的斯里兰加姆（Srirangam）是一座巨大的岛屿寺庙，是安提亚·兰加（Antya Ranga），即最后也是最伟大的兰加。朝圣者如果在一天之内参拜这三座寺庙，便完成了三兰加·达尔沙纳（Triranga Darshana）。在他们看来，这一传统将下游的两座圣地——位于斯里兰甘下游科维拉迪的阿帕库达坦（Appakkudathaan）和位于三角洲深处蒂鲁因达卢尔的帕里马拉兰加纳塔（Parimala Ranganatha）——连接起来。阿帕库达坦每晚都会向毗湿奴神供奉甜米糕；帕里马拉兰加纳塔则供奉在绿石卧榻上的毗湿奴神。这五座圣地共同构成了卡韦里河沿岸朝圣毗湿奴的旅程。",
+  "stops": [
+    "ranganathaswamy-srirangapatna",
+    "ranganathaswamy-shivanasamudra",
+    "ranganathaswamy-srirangam",
+    "appakkudathan-tiruppernagar",
+    "parimala-ranganatha-tiruindalur"
+  ]
+}

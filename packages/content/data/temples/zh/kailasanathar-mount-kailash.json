@@ -1,0 +1,47 @@
+{
+  "id": "kailasanathar-mount-kailash",
+  "locale": "zh",
+  "name": "冈仁波齐峰（Thirukkayilai）",
+  "nativeName": "कैलाश पर्वत",
+  "deity": "湿婆化身为凯拉萨纳塔，山之主，与帕尔瓦蒂在一起",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "冈仁波齐峰",
+    "state": "中国西藏自治区",
+    "lat": 31.0675,
+    "lng": 81.3119
+  },
+  "period": "这座圣山是瓦达纳杜的帕达尔佩特拉斯塔拉姆之一，曾被阿帕尔（7世纪）和桑达拉尔（8世纪）歌颂过。",
+  "century": 7,
+  "dynasty": "没有建造任何神龛——山本身就是居所。",
+  "style": "天然圣山",
+  "unesco": false,
+  "circuits": [
+    "paadal-petra-sthalams"
+  ],
+  "summary": "凯拉什山，即《提瓦拉姆》中的蒂鲁卡伊莱，不是一座石头建造的寺庙，而是湿婆神的山居——帕达尔佩特拉圣地最北端的山峰。",
+  "sections": {
+    "history": "冈仁波齐峰耸立于西藏西部，海拔约6600米，南面是玛旁雍错湖。在湿婆教信仰中，它是湿婆神和帕尔瓦蒂女神的居所；泰米尔圣人将其颂扬为“圣冈仁波齐峰”（Thirukkayilai）。它位列276座帕达尔·佩特拉·斯塔拉姆（Paadal Petra Sthalams）之一，是位于北部地区瓦达纳杜（Vada Nadu）的五座圣地中最偏远的一座，其他三座分别是斯里赛拉姆（Srisailam）和喜马拉雅山脉的圣地。阿帕尔（Appar）曾歌颂“冈仁波齐峰之主”，桑达拉尔（Sundarar）的最后一首赞歌也称其为“诺迪坦马拉伊”（Nodithanmalai）。山上没有寺庙：这里的圣地就是山峰本身，出于长久以来的敬畏，它的顶峰从未有人攀登过。",
+    "architecture": "冈仁波齐峰没有塔门或圣殿；山峰本身就是一座圣殿。它四面巨大的山壁，轮廓分明，白雪皑皑，宛如一座巨大的天然飞行器，朝圣者从中解读出林伽从高原升起的形态。朝拜的形式是环绕山脚的环山朝圣，全程约52公里，途经海拔约5600米的卓玛拉山口，以玛旁雍错湖为圣池。",
+    "legends": "《佩里亚往世书》记载，阿帕尔年老时徒步前往凯拉什山朝拜，直至精疲力竭；主神化身为圣人来到他面前，让他沐浴于水池之中。他从蒂鲁瓦亚鲁水池中起身，凯拉什山的景象便显现于他的眼前。关于桑达拉尔，书中记载，在他生命的尽头，湿婆神派遣一头白象将他送往山上，他的朋友切拉曼·佩鲁马尔骑象陪伴左右。据说，卡莱卡尔·阿迈亚尔不愿双脚踏上主神的居所，便用双手攀登凯拉什山。",
+    "festivals": "在泰米尔地区，人们用阿迪语纪念冈仁波齐峰：蒂鲁瓦亚鲁颂扬阿帕尔的冈仁波齐峰幻象，而湿婆教寺庙则举行桑达拉尔的古鲁普迦仪式，纪念他骑着白象的旅程。冈仁波齐峰的朝圣季在夏季山口开放时举行；具体日期请在当地确认。",
+    "experience": "冈仁波齐峰的朝圣之旅充满艰辛与奇迹：在高原上度过数日，在玛旁雍错沐浴，以及在稀薄的空气中环绕山峰的漫长旅程。这座山不仅被印度教徒视为圣山，也被佛教徒、耆那教徒和苯教信徒奉为圣地，所有信仰的朝圣者都怀着敬畏之心，沿着同一条路线环绕冈仁波齐峰。"
+  },
+  "visit": {
+    "timings": "寺庙没有固定的开放时间；朝圣之旅仅在夏季（大致为六月至九月）开放，届时朝圣路线才会开放。请务必提前确认当前的朝圣季节、许可证和相关安排。",
+    "dressCode": "在这个海拔高度，保暖的衣物（最好是多层穿搭）、结实的步行鞋以及防晒防风措施至关重要。着装要得体，并听从当地政府和导游在圣地的指示。",
+    "photography": "拍摄山峰和风景通常是允许的，但需遵守当地规定；请尊重正在祈祷的朝圣者，并在拍摄人物或寺院之前征得同意。",
+    "gettingThere": "印度朝圣者可参加由印度政府组织的经由北阿坎德邦里普列克山口或锡金邦乃堆拉山口前往冈仁波齐峰和玛旁雍错的朝圣之旅；私人旅行团则需经由尼泊尔。所有朝圣者均需持有许可证，并需通过体检和适应性训练。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/kailasanathar-mount-kailash.jpg",
+    "color": "#5C3A2E",
+    "alt": "Mount Kailash (Thirukkayilai)",
+    "credit": "Sumitsurai / Wikimedia Commons (CC BY-SA 4.0) · Jean-Marie Hullot / Wikimedia Commons (CC BY-SA 4.0) · Kailash Rai sampangkai / Wikimedia Commons (CC0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/kailasanathar-mount-kailash.avif",
+      "webp": "https://media.dsquaregee.com/heroes/kailasanathar-mount-kailash.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/kailasanathar-mount-kailash.jpg"
+  }
+}

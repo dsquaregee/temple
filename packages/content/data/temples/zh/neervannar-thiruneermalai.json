@@ -1,0 +1,47 @@
+{
+  "id": "neervannar-thiruneermalai",
+  "locale": "zh",
+  "name": "Neervannar Perumal 神庙，Thiruneermalai",
+  "nativeName": "நீர்வண்ணப் பெருமாள் கோயில், திருநீர்மலை",
+  "deity": "毗湿奴扮演 Neervannar Perumal，与女神 Animamalar Mangai Thayar，以及山顶上的 Ranganatha、Shanta Narasimha 和 Ulagalanda Perumal",
+  "tradition": "毗湿奴教",
+  "location": {
+    "city": "钦奈蒂鲁尼尔马拉伊",
+    "state": "泰米尔纳德邦",
+    "lat": 12.9636,
+    "lng": 80.1147
+  },
+  "period": "Thondai Nadu 的 Divya Desam，由 Thirumangai Alvar 和 Bhoothathalvar 在 Nalayira Divya Prabandham 中演唱",
+  "century": 8,
+  "dynasty": "帕拉瓦王朝时期的阿尔瓦尔传统（后世增补）",
+  "style": "德拉维达",
+  "unesco": false,
+  "circuits": [
+    "divya-desams"
+  ],
+  "summary": "在钦奈西南部的岩石山上，毗湿奴以四种姿势——站立、卧姿、坐姿和迈步——在“圣水山”的迪维亚·德萨姆（Divya Desam）接受崇拜。",
+  "sections": {
+    "history": "蒂鲁尼尔马拉伊（Thiruneermalai）位于钦奈西南郊帕拉瓦拉姆附近，是108座迪维亚·德萨姆（Divya Desams）之一，这些迪维亚·德萨姆是毗湿奴的居所，由阿尔瓦尔（Alvars）在《纳莱伊拉·迪维亚·普拉班达姆》（Nalayira Divya Prabandham）中吟唱，属于通代·纳杜（Thondai Nadu）地区。蒂鲁芒盖·阿尔瓦尔（Thirumangai Alvar）和布塔塔尔瓦尔（Bhoothathalvar）曾在此吟唱毗湿奴的颂歌，这表明这座神庙的历史可以追溯到阿尔瓦尔早期赞歌的创作时期。这里实际上是一座圣山上的两座寺庙：山脚下是尼尔瓦纳尔·佩鲁马尔（Neervannar Perumal）和阿尼玛拉尔·芒盖·塔亚尔（Animamalar Mangai Thayar）的圣殿，山顶上则是另一座寺庙。长期以来，朝圣者们攀登于两座寺庙之间，瞻仰毗湿奴的各种姿态。",
+    "architecture": "两座寺庙共享这块岩石。山脚下是尼尔瓦纳尔·佩鲁马尔神庙，以及卡利亚纳·拉玛神庙和安达尔神庙。一条长长的台阶通往山顶寺庙，在那里，兰加纳塔神像斜倚在兰加·维玛纳塔下，兰加纳亚基·塔亚尔女神像也在此恭候；香塔·纳拉辛哈神像端坐于此；乌拉加兰达·佩鲁马尔神像则以特里维克拉玛的形象迈步向前。山顶神庙朝东。四个圣池分别名为克希拉、卡鲁尼亚、斯瓦尔纳和悉达·普什卡里尼。",
+    "legends": "蒂鲁尼尔马拉伊（Thiruneermalai）意为圣水之山。相传，蒂鲁芒盖·阿尔瓦尔（Thirumangai Alvar）曾来此朝拜，但山被洪水环绕，他无法逾越。他苦等数月，直到洪水退去，才得以在山上见到主神。因此，此地铭记着一位虔诚的信徒的耐心，而如同水般深邃的尼尔瓦纳尔（Neervannar）神则在山脚下等候。",
+    "festivals": "这里会庆祝Vaikunta Ekadashi节，寺庙每年还会举行盛大的Brahmotsavam节，届时会有神像从山脚下游行而来。Alvars的纪念日也会按照Vaishnava的传统方式进行祭祀。具体日期请咨询当地教友。",
+    "experience": "很少有迪维亚·德萨姆神庙能在一次参拜中同时展现毗湿奴的四种姿态。从山脚开始，然后攀登漫长的山路到达山顶，山顶神庙的三种毗湿奴神像就在那里恭候着您；建议穿着舒适的鞋子，因为台阶比较陡峭。攀登之后，您将欣赏到周围乡村的壮丽景色。"
+  },
+  "visit": {
+    "timings": "每日开放，早晚各有一场朝拜，中午闭馆；节日和Vaikunta Ekadashi期间最为繁忙。请在前往之前确认最新的开放时间。",
+    "dressCode": "请穿着得体的传统服饰——遮盖肩膀和膝盖；进入前请脱鞋。请遵守张贴的规则和神职人员的指示。",
+    "photography": "圣殿内外禁止拍照；请遵守张贴的规则和神父的指示。",
+    "gettingThere": "位于钦奈西南边缘的 Thiruneermalai，靠近 Chengalpattu 区的 Pallavaram；从帕拉瓦拉姆 (Pallavaram) 和坦巴拉姆 (Tambaram) 通过公路到达。 Meenambakkam 的钦奈国际机场就在附近。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/neervannar-thiruneermalai.jpg",
+    "color": "#5C3A2E",
+    "alt": "Neervannar Perumal Temple, Thiruneermalai",
+    "credit": "Jagadeesh. S / Wikimedia Commons (CC BY-SA 3.0) · Ssriram mt / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/neervannar-thiruneermalai.avif",
+      "webp": "https://media.dsquaregee.com/heroes/neervannar-thiruneermalai.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/neervannar-thiruneermalai.jpg"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "aihole-durga-temple",
+  "locale": "zh",
+  "name": "艾霍尔杜尔迦神庙",
+  "nativeName": "ಐಹೊಳೆ ದುರ್ಗ ದೇವಾಲಯ",
+  "deity": "原为毗湿奴或苏利耶神庙；艾霍尔建筑群中的半圆形后殿式“杜尔迦”（堡垒）神庙。",
+  "tradition": "早期遮娄其王朝（城内遍布湿婆教、毗湿奴教和耆那教神庙）",
+  "location": {
+    "city": "进气口",
+    "state": "卡纳塔克邦",
+    "lat": 16.0197,
+    "lng": 75.8815
+  },
+  "period": "公元7至8世纪",
+  "century": 7,
+  "dynasty": "巴达米的查卢基亚",
+  "style": "早期遮娄其王朝，实验性",
+  "unesco": false,
+  "circuits": [
+    "badami-chalukya-monuments"
+  ],
+  "summary": "在被称为印度寺庙建筑摇篮的艾霍尔，半圆形杜尔迦神庙是这座早期遮娄其王朝实验性建筑中最著名的——这是一座圆形柱廊神殿，当时南方寺庙的形式仍在发展中。",
+  "sections": {
+    "history": "艾霍尔（Aihole），古称阿利亚普拉（Aryapura），是早期遮娄其王朝的城镇。从公元六世纪到八世纪，建筑师们在此尝试了各种石砌建筑方案，使这里赢得了“印度寺庙建筑摇篮”的美誉。如今，这里仍保存着众多寺庙，从最早的殿堂到发展成熟的神龛，应有尽有。梅古蒂耆那教寺庙（Meguti Jain temple）内有一块著名的铭文，由诗人拉维基尔蒂（Ravikirti）于公元634年撰写，赞颂了普拉凯辛二世皇帝。杜尔迦寺（Durga temple）建于七至八世纪，是其中最著名的——它特立独行的建筑风格，恰恰记录了那个时代规则仍在不断完善的景象。",
+    "architecture": "杜尔迦神庙的名字并非源于女神杜尔迦，而是源于它旁边的杜尔迦堡。神庙呈半圆形，后部圆润如象背，这种形制借鉴于早期的佛教佛塔，在印度教神庙中极为罕见。柱廊环绕着整座建筑，柱子和壁龛上雕刻着精美的浮雕——毗湿奴、湿婆、杜尔迦、哈里哈拉——其后耸立着一座弧形塔楼。围绕着这座神庙，艾霍尔建筑群从平顶的拉德汗神庙延伸至北侧的塔楼神殿，宛如一座早期露天建筑实验的博物馆。",
+    "legends": "艾霍尔不仅学术氛围浓厚，还流传着许多轻松诙谐的传说。其中一个传说将小镇的名字与圣人帕拉舒拉玛联系起来。据说，帕拉舒拉玛曾在此地的马拉普拉巴河中清洗斧头，河水瞬间变成红色，村民们惊恐地叫喊起来——这便是“艾霍尔”这个名字的民间词源解释。杜尔迦神庙的神祇本身就是一个谜，如今神殿空空如也，其最初的供奉对象——是毗湿奴还是太阳神——至今仍是学者们争论的焦点。因此，这座建筑与其说是供奉某位神祇，不如说是早期寺庙建造技艺的见证。",
+    "festivals": "如今的艾霍尔首先是一座文化遗产小镇，前来参观和研究寺庙的游客和学者络绎不绝，小镇的日历也随之转动。艾霍尔、巴达米和帕塔达卡尔的遮娄其王朝遗迹在当地的歌舞文化节上共同庆祝，这些节日通常在遗址中举行；而当地的乡村集市则标志着在古老石砌建筑中依然有人供奉的活神龛。",
+    "experience": "漫步艾霍尔，仿佛置身于印度寺庙建筑的工坊。杜尔迦神庙的柱廊值得您细细品味，在斜射的光线下，浮雕层层显现，其后殿的弧形设计在南印度传统中独树一帜。神庙之外，田野间点缀着更多神龛——有的紧闭，有的敞开，有的则已残破不堪——攀登至山顶的梅古蒂神庙，便可俯瞰马拉普拉巴山谷，那里正是这一切的起源之地。对于那些热爱事物起源的人来说，这里宁静、辽阔，令人心旷神怡。"
+  },
+  "visit": {
+    "timings": "杜尔迦神庙建筑群一般每天上午 9:00 至下午 5:30 开放；由印度考古调查局管理，需要门票。",
+    "dressCode": "穿着得体会受到赞赏；舒适的鞋子有助于在分散的寺庙间行走，并登上山顶神社。",
+    "photography": "一般情况下允许拍照；使用三脚架或进行专业拍摄可能需要获得场地管理部门的许可。",
+    "gettingThere": "艾霍尔位于巴加尔科特区，距巴达米约 35 公里，距帕塔达卡尔约 15 公里，可通过公路到达；最近的火车站是巴达米和巴加尔科特，最近的机场是胡布利。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/aihole-durga-temple.jpg",
+    "color": "#5C3A2E",
+    "alt": "Aihole Durga Temple",
+    "credit": "Arian Zwegers from Brussels, Belgium / Wikimedia Commons (CC BY 2.0) · Ms Sarah Welch / Wikimedia Commons (CC0) · AmlanTheTramp / Wikimedia Commons (CC BY-SA 4.0) · Akhil Balakrishnan91 / Wikimedia Commons (CC BY-SA 4.0) · S2001C / Wikimedia Commons (CC BY-SA 4.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/aihole-durga-temple.avif",
+      "webp": "https://media.dsquaregee.com/heroes/aihole-durga-temple.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/aihole-durga-temple.jpg"
+  }
+}

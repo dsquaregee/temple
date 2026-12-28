@@ -1,0 +1,15 @@
+{
+  "id": "chota-char-dham",
+  "locale": "zh",
+  "name": "小查尔达姆——喜马拉雅山的四个居所",
+  "nativeName": "छोटा चार धाम",
+  "theme": "北阿坎德邦的四个喜马拉雅神殿 - 亚穆诺特里 (Yamunotri)、甘戈特里 (Gangotri)、凯达尔纳特 (Kedarnath) 和巴德里纳特 (Badrinath) - 作为一个朝圣地而建",
+  "region": "加尔瓦尔喜马拉雅山脉，北阿坎德邦",
+  "description": "加尔瓦尔喜马拉雅山脉的四大圣地（Chota Char Dham）是备受推崇的朝圣之旅：亚穆诺特里（Yamunotri），亚穆纳河的源头圣地；甘戈特里（Gangotri），恒河的发源地；凯达尔纳特（Kedarnath），雪下湿婆神的主要灵光柱（Jyotirlinga）；以及巴德里纳特（Badrinath），毗湿奴化身巴德里纳拉扬（Badrinarayan）的居所。与横跨印度四方的宏伟的四大圣地（Char Dham）不同，这条喜马拉雅山脉的朝圣之旅通常在道路开放的季节内完成，从西向东依次朝拜——亚穆诺特里、甘戈特里、凯达尔纳特、巴德里纳特——将两条圣河和两位至高神灵的朝圣之旅串联起来，穿越北阿坎德邦的高山山谷。冬季下雪时，神庙会关闭，人们会在山谷下的座位上祭拜神灵；每年春天，神庙会在阿克沙亚·特里提亚节前后重新开放。",
+  "stops": [
+    "yamunotri",
+    "gangotri",
+    "kedarnath",
+    "badrinarayan-badrinath"
+  ]
+}

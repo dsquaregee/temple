@@ -1,0 +1,25 @@
+{
+  "id": "celebrated-krishna-temples",
+  "locale": "zh",
+  "name": "印度著名的克里希纳神庙",
+  "nativeName": "भारत के प्रसिद्ध कृष्ण मंदिर",
+  "theme": "印度各地伟大的克里希纳神庙和拉妲神庙——德瓦卡迪什神庙和戈帕拉神庙、维塔尔神庙和维努戈帕拉神庙，以及布拉吉的拉妲神庙",
+  "region": "泛印度（古吉拉特邦、拉贾斯坦邦、马哈拉施特拉邦、卡纳塔克邦、喀拉拉邦、泰米尔纳德邦、安得拉邦、北方邦）",
+  "description": "在印度各地，克里希那以百种化身受到人们的崇拜——德瓦尔卡的国王、布拉杰的吹笛牧童、德干高原的维塔尔、南部山区的维努戈帕拉，在普什蒂玛格的哈维利中以孩童的形象出现，在古老的弗林达文则以自显神灵的形象示人。这条朝圣路线汇集了克里希那最著名的神庙以及他挚爱拉达的神庙：德瓦尔卡及其贝特德瓦尔卡岛；普什蒂玛格的坎克罗利和纳特瓦拉；潘达尔普尔的维塔尔；乌杜皮和云雾缭绕的戈帕拉斯瓦米贝塔山；古鲁瓦尤尔和曼纳尔古迪的南德瓦尔卡；里亚利的双面凯沙瓦；以及布拉杰的马图拉、班克比哈里、拉达拉曼和拉达拉尼的巴尔萨纳神庙。河岸、圣山和自生神像象征着圣人和圣贤共同歌颂的虔诚。",
+  "stops": [
+    "dwarakadhish-dwarka",
+    "bet-dwarka-krishna",
+    "dwarkadhish-kankroli",
+    "srinathji-nathdwara",
+    "pandharpur-vitthal",
+    "udupi-krishna",
+    "venugopalaswamy-gopalaswamy-betta",
+    "guruvayur-krishna",
+    "rajagopalaswamy-mannargudi",
+    "jaganmohini-kesava-ryali",
+    "krishna-janmabhoomi-mathura",
+    "banke-bihari-vrindavan",
+    "radha-raman-vrindavan",
+    "barsana-radha-rani"
+  ]
+}

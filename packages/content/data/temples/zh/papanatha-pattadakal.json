@@ -1,0 +1,47 @@
+{
+  "id": "papanatha-pattadakal",
+  "locale": "zh",
+  "name": "帕帕纳塔神庙，帕塔达卡尔",
+  "nativeName": "ಪಾಪನಾಥ ದೇವಾಲಯ, ಪಟ್ಟದಕಲ್ಲು",
+  "deity": "湿婆，古称根圣摩诃提婆",
+  "tradition": "湿婆教",
+  "location": {
+    "city": "帕塔达卡尔",
+    "state": "卡纳塔克邦",
+    "lat": 15.9479,
+    "lng": 75.8172
+  },
+  "period": "遮娄其王朝，年代约为公元680年至8世纪",
+  "century": 8,
+  "dynasty": "巴达米的查卢基亚",
+  "style": "那伽罗王朝和德拉维达王朝合并，早期遮娄其王朝",
+  "unesco": true,
+  "circuits": [
+    "badami-chalukya-monuments"
+  ],
+  "summary": "帕帕纳塔神庙与帕塔达卡尔主庙群分开，是一座早期的查卢基亚湿婆神庙，它将北部的弧形塔与南部的建筑连接起来，其墙壁上雕刻着《罗摩衍那》和《摩诃婆罗多》中的场景。",
+  "sections": {
+    "history": "帕帕纳塔神庙是帕塔达卡尔九座湿婆神庙之一，自1987年起被联合国教科文组织列为世界遗产。它坐落于村庄一侧，靠近古老的城墙。关于其建造年代，众说纷纭：有的记载认为它建于公元680年左右，有的则认为是公元8世纪，还有的将其与维贾亚迪亚·萨蒂亚什拉亚的时代联系起来。在附近发现的一块11世纪的铭文称这座神庙为“穆拉斯塔纳·摩诃提婆”（Mulasthana Mahadeva），大致意思是“伟大神灵的最初居所”，而帕帕纳塔则是它如今为人所知的名字。它是印度考古调查局的保护文物，也是帕塔达卡尔南北两大宗教传统交融最为紧密的体现。",
+    "architecture": "帕帕纳塔寺是帕塔达卡尔最精美的寺庙之一，融合了南北两种建筑风格。其主殿顶部耸立着一座北方风格的弧形塔楼，东侧较小的部分则设有小型德拉维达风格的神龛。一条柱廊通往主殿，其中包含一个名为“纳提亚曼达帕”（natya mandapa）的舞蹈厅。外墙上饰有描绘《罗摩衍那》和《摩诃婆罗多》场景的浮雕，这些浮雕使帕帕纳塔寺成为遮娄其王朝时期最精美的叙事性寺庙之一。印度考古调查局将其归入帕塔达卡尔的纳加拉风格寺庙群。",
+    "legends": "帕塔达卡尔的寺庙与其说是建筑，不如说是故事，而帕帕纳塔寺更是如此，它的墙壁本身就是史诗的讲述。罗摩衍那和摩诃婆罗多的故事以石雕的形式呈现，因此，绕寺漫步便如同聆听一场以雕刻形式呈现的史诗。它早期的名字“穆拉斯塔纳·摩诃提婆”（Mulasthana Mahadeva）表明，这里曾是更古老的圣地。它没有单一的建寺传说，伟大的史诗本身就是它的故事。",
+    "festivals": "帕帕纳塔是一处受保护的古迹，而非每日举行祭祀活动的寺庙，因此没有自己的节日庆典安排。大湿婆节（Maha Shivaratri）是该地区与湿婆神庙联系最为紧密的节日；具体日期请咨询当地工作人员。帕塔达卡尔还以一年一度的古迹舞蹈节而闻名，值得在计划前往时了解一下。",
+    "experience": "参观完主围墙后，前往帕帕纳塔神庙，慢慢欣赏。先从塔楼开始，它的弧线与周围其他阶梯塔楼截然不同。然后，一边沿着外墙漫步，一边将浮雕与你熟悉的史诗故事对应起来。在清晨或傍晚柔和的光线下，浮雕清晰可见。神庙位于村庄边缘，远离喧嚣，因此通常十分宁静。"
+  },
+  "visit": {
+    "timings": "帕塔达卡尔遗址每日白天开放，是印度考古调查局管辖的古迹和联合国教科文组织世界遗产；一张门票即可参观所有景点。请在当地确认最新的开放时间和门票价格。",
+    "dressCode": "没有严格的着装要求，但考虑到该遗址的神圣性质，穿着得体是合适的；舒适的鞋子有助于在各个古迹之间行走。",
+    "photography": "一般情况下，露天场地内允许拍照；使用三脚架或专业设备可能需要获得许可。",
+    "gettingThere": "帕塔达卡尔位于卡纳塔克邦巴加尔科特县，距离最近的火车站巴达米约22公里，距离最近的机场胡布利约130公里。游客通常会将帕塔达卡尔与巴达米和艾霍尔一起游览。帕帕纳塔神庙位于主寺庙群附近，步行即可到达，靠近村庄。"
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/papanatha-pattadakal.jpg",
+    "color": "#5C3A2E",
+    "alt": "Papanatha Temple, Pattadakal",
+    "credit": "Arian Zwegers from Brussels, Belgium / Wikimedia Commons (CC BY 2.0) · Ganesh.Subramaniam85 / Wikimedia Commons (CC BY-SA 4.0) · Ms Sarah Welch / Wikimedia Commons (CC BY-SA 4.0) · Dineshkannambadi at English Wikipedia 23:09, 1 August 2008 (UTC / Wikimedia Commons (CC BY-SA 3.0) · Meesanjay / Wikimedia Commons (CC BY-SA 3.0)",
+    "sources": {
+      "avif": "https://media.dsquaregee.com/heroes/papanatha-pattadakal.avif",
+      "webp": "https://media.dsquaregee.com/heroes/papanatha-pattadakal.webp"
+    },
+    "og": "https://media.dsquaregee.com/og/papanatha-pattadakal.jpg"
+  }
+}
