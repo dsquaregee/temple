@@ -17,7 +17,9 @@
     "lng": 78.29581
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "Kotilingeshwara is a documented modern foundation, begun in 1980 by Swami Sambha Shiva Murthy, who installed the first lingam that year. Its devotional backstory — an atheist who became a servant of Shiva, and a local link to Bhakta Manjunatha of the 8th–9th century — is tradition layered onto a 20th-century site, not the history of the temple itself. The built complex is firmly contemporary.",
     "architecture": "This is a modern complex rather than a historic monument. A central Shiva linga rises about 108 feet, among the largest anywhere, faced by a Nandi of some 35 feet on a broad platform. Around them spreads a field of myriad small lingams across roughly fifteen acres, with eleven subsidiary shrines, an abhisheka tank, and halls for gatherings — a landscape designed for the endless gift of lingams.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest traditional attire expected",
     "photography": "Generally permitted around the grounds and the great linga; defer to posted rules near shrines",
     "gettingThere": "In the Kolar Gold Fields region; nearest railheads Bangarpet and KGF. A common day trip from Bengaluru (~90–100 km east); nearest airport Kempegowda International, Bengaluru."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/kotilingeshwara-kolar.mp3",
+    "durationSec": 166
   }
 }

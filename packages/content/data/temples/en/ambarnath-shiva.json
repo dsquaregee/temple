@@ -17,7 +17,9 @@
     "lng": 73.1766
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "The temple belongs to the Shilaharas of North Konkan and is generally credited to Chhittaraja, perhaps completed by his son Mummuni. A foundation inscription on the northern porch reads Saka 982 — taken by the Archaeological Survey of India as 1061 CE, while the popularly cited year is 1060. That firm 11th-century date is what makes the temple historically important, and it is a protected Monument of National Importance, recorded in a dilapidated state in an 1850 photograph before later conservation.",
     "architecture": "Built of basalt on a cruciform plan, the temple sets a mandapa with three porches before its sanctum. The garbhagriha is sunk below ground level, reached by descending about twenty steps and open to the sky — a distinctive, much-noted feature. The shikhara rises only a little above the mandapa and appears never to have been completed; had it been finished, it is said it would have resembled the towers at Udaipur in Madhya Pradesh and Gondeshwar at Sinnar. The exterior carries densely carved, now weathered, figures and panels. The scholarly label for the style is Bhumija, though popular accounts also call it Hemadpanti.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest, respectful attire; shoes removed",
     "photography": "Exterior carvings widely photographed; inner-sanctum norms may be stricter — ask on site",
     "gettingThere": "Ambarnath station on the Mumbai Central Railway suburban line, then about 2 km by auto or on foot; around 1.5 hours by local train from Mumbai. Nearest airport Mumbai (CSMIA)."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/ambarnath-shiva.mp3",
+    "durationSec": 176
   }
 }

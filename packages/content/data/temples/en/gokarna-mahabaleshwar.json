@@ -17,7 +17,9 @@
     "lng": 74.31639
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "Gokarna's fame is ancient: Kalidasa names the Lord of Gokarna in the Raghuvamsha, and later travellers recorded its Shivaratri crowds. The temple is traditionally traced to the Kadamba king Mayuravarma in about the 4th century, raised over a pre-existing lingam, though this date is devotional rather than archaeologically firm and much of the present granite fabric belongs to later centuries. It is counted among the seven Muktikshetras of Karnataka, places of liberation.",
     "architecture": "Compact and coastal, the temple is built in the Dravidian idiom in granite. Its sanctum holds the small Atmalinga set in a square Saligrama pitha pierced with a central hole, through which devotees take darshan. The draw here is not monumental height but the sanctity of the lingam itself.",
@@ -30,5 +32,9 @@
     "dressCode": "Strictly traditional: men typically bare-chested in a dhoti; women in saree or salwar. Jeans, shorts and revealing clothing not permitted",
     "photography": "Not permitted in the sanctum",
     "gettingThere": "Nearest railhead Gokarna Road (about 8–10 km); Kumta and Ankola are alternatives. Nearest airports Goa–Dabolim (~150 km) and Mangaluru (~230 km), on the NH-66 coastal highway."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/gokarna-mahabaleshwar.mp3",
+    "durationSec": 168
   }
 }

@@ -17,7 +17,9 @@
     "lng": 85.83361
   },
   "unesco": false,
-  "circuits": ["celebrated-shiva-temples"],
+  "circuits": [
+    "celebrated-shiva-temples"
+  ],
   "sections": {
     "history": "Standing within Ekamra Kshetra, Bhubaneswar's dense cluster of medieval shrines, Lingaraja in its present form is generally dated to the late 11th century, with the natamandira and bhoga-mandapa added by the Eastern Ganga rulers in the early 12th. The core build is credited to the Somavamshi (Keshari) kings, though the exact founder is genuinely debated — some accounts name Yayati Keshari, and older scholarship once speculated far earlier beginnings. The dynasty and the 11th-century horizon are the secure claims; a single builder is not.",
     "architecture": "The temple is the culmination of the Kalinga tradition, its four halls aligned on one axis and descending in height — the curvilinear rekha-deula sanctum tower, the stepped jagamohana assembly hall, and the later natamandira and bhoga-mandapa. Raised in local khondalite and laterite and carved with dense sculptural relief, the central tower rises roughly 55 metres. A large laterite wall encloses a veritable temple city of around 150 subsidiary shrines.",
@@ -30,5 +32,9 @@
     "dressCode": "Modest traditional attire; shorts and sleeveless clothing discouraged",
     "photography": "Not permitted inside the compound",
     "gettingThere": "About 6 km from Bhubaneswar Railway Station; Biju Patnaik International Airport is 15–20 minutes by cab. Bhubaneswar is well connected by rail and air."
+  },
+  "audio": {
+    "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/lingaraj-bhubaneswar.mp3",
+    "durationSec": 198
   }
 }
