@@ -466,7 +466,12 @@
 // v146: Venkateswara circuit narration audio (8 narrated locales; Odia text-only) synced to R2, plus a
 // real Ken Burns video for srinivasa-mangapuram (qualifying CC photos). The other 6 new temples keep the
 // placeholder gopuram SVG + audio-only player (external media ceiling). Restores photo-audit.
-const VERSION = 'v146';
+// v147: Celebrated Durga Temples of India (64th circuit) — 8 new Durga/Shakti temples (Ambaji, Chintpurni,
+// Naina Devi, Brajeshwari Kangra, Chamunda Devi Kangra, Mansa Devi Chandigarh, Tarapith, Ekvira Karla) +
+// 5 iconic cross-links (Vaishno Devi, Chamundeshwari, Kanaka Durga, Tuljapur Bhavani, Mahakali Pavagadh),
+// all 9 locales. Strictly devotional; Shakti-Peetha traditions told reverently, non-peethas not mislabelled.
+// Purge for the new circuit + temple pages + the 5 cross-linked anchor pages (new circuit chip).
+const VERSION = 'v147';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
