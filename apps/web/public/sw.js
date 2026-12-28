@@ -502,7 +502,10 @@
 // with the Lakshmi + Durga circuits). 3 new temples (koothanur, panachikkad, wargal) + 5 cross-linked
 // Sharada/Saraswati anchors; 8-stop circuit. Also removed two duplicate temples (mookambika-kollur,
 // basara-saraswati) and their stale pages. Purge for the new/removed pages.
-const VERSION = 'v155';
+// v156: 68th circuit — Sacred Temples of Telangana (state sampler, filling the Telangana gap in the
+// "Sacred Temples of <state>" series). 3 new temples (vemulawada-rajarajeswara, komuravelli-mallanna,
+// keesaragutta-ramalingeswara) + 9 cross-linked iconic anchors; 12-stop circuit. Purge for new pages.
+const VERSION = 'v156';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
