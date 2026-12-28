@@ -3,9 +3,31 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v).
+conversation. Last updated: 2026-12-28 (v151).
 
-## Latest: Chinese (Mandarin, Simplified) added as a 10th locale (2026-12-28, SW v148→v149)
+## Latest: 65th circuit — Celebrated Shiva Temples of India (2026-12-28, SW v149→v151)
+
+Great Shiva temples **beyond the twelve Jyotirlingas**. **8 new temples** authored and translated
+into all 10 locales (incl. zh): **lingaraj-bhubaneswar** (Odisha, Kalinga), **gokarna-mahabaleshwar**
+(Karnataka, Atmalinga), **murudeshwar** (Karnataka), **kotilingeshwara-kolar** (Karnataka, modern 1980),
+**kopeshwar-khidrapur** (Maharashtra, Shilahara), **ambarnath-shiva** (Maharashtra, 1060 CE Bhumija),
+**tambdi-surla-mahadeva** (Goa's oldest), **koteshwar-mahadev-kutch** (Gujarat). Circuit
+`celebrated-shiva-temples` = **13 stops** (N→S), cross-linking 5 existing anchors (amarnath-cave,
+baijnath-himachal, eklingji-udaipur, lepakshi-veerabhadra, brihadeeswarar). Catalog now **786 temples ×
+10 locales, 65 circuits**. Research guardrails: modern layers kept distinct from ancient shrines
+(Murudeshwar statue/gopura, Kotilingeshwara 1980, Koteshwar 1820), contested dates hedged (Lingaraja
+founder, Gokarna 4th-c.), honest town-level coord for Koteshwar. **Narration audio** done for all 8 ×
+8 voiced locales (en,ta,te,kn,ml,hi,bn,mr); zh/or stay text-only. **Media**: all 8 render the honest
+placeholder — the photo audit found **no qualifying CC/PD ≥2MP landscape photo** for any of them (the
+external ceiling, not a miss); they gain hero/video automatically as CC images appear.
+
+**New reusable tooling**: `translate.yml` gained a **`circuit_ids` input** (→ `TRANSLATE_CIRCUIT_IDS`
+in `translate-locale.mjs`) so a single circuit bootstraps into all non-English locales without
+retranslating the catalogue. Backward compatible: temple-only runs still skip circuits; empty-both
+still does the full catalogue. Use it for every future circuit (dispatch with `ids=""` +
+`circuit_ids=<id>`).
+
+## Chinese (Mandarin, Simplified) added as a 10th locale (2026-12-28, SW v148→v149)
 
 Owner request — significant traffic from China — so **`zh` (Mandarin, Simplified) is now a 10th
 locale**. **LOCALES is now `['en','ta','te','kn','ml','hi','bn','mr','or','zh']`** (`packages/core/src/types.ts`).
