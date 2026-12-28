@@ -17,7 +17,7 @@ on:
       locales:
         description: Space-separated target locales (en is the source)
         type: string
-        default: ta te kn ml hi bn mr or
+        default: ta te kn ml hi bn mr or zh
       src:
         description: Directory holding the English source JSONs for these ids
         type: string
