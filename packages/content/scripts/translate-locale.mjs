@@ -141,18 +141,28 @@ const ONLY_IDS = (process.env.TRANSLATE_IDS || '')
   .split(',')
   .map((s) => s.trim())
   .filter(Boolean);
+// Independently scope circuits (TRANSLATE_CIRCUIT_IDS) so a single circuit can be
+// bootstrapped into the non-English locales without retranslating the catalogue.
+const ONLY_CIRCUIT_IDS = (process.env.TRANSLATE_CIRCUIT_IDS || '')
+  .split(',')
+  .map((s) => s.trim())
+  .filter(Boolean);
 const SRC_OVERRIDE = process.env.TRANSLATE_SRC;
 
 async function run() {
   for (const target of targets) {
     for (const kind of ['temples', 'circuits']) {
-      if (ONLY_IDS.length && kind !== 'temples') continue;
+      const scopeIds = kind === 'temples' ? ONLY_IDS : ONLY_CIRCUIT_IDS;
+      // When one kind is explicitly scoped and the other isn't, do only the scoped
+      // kind. With neither scoped, translate the whole catalogue (both kinds).
+      if (kind === 'temples' && ONLY_CIRCUIT_IDS.length && !ONLY_IDS.length) continue;
+      if (kind === 'circuits' && ONLY_IDS.length && !ONLY_CIRCUIT_IDS.length) continue;
       const srcDir =
         SRC_OVERRIDE && kind === 'temples' ? SRC_OVERRIDE : join(dataDir, kind, 'en');
       const outDir = join(dataDir, kind, target);
       mkdirSync(outDir, { recursive: true });
       let files = readdirSync(srcDir).filter((f) => f.endsWith('.json')).sort();
-      if (ONLY_IDS.length) files = files.filter((f) => ONLY_IDS.includes(f.replace(/\.json$/, '')));
+      if (scopeIds.length) files = files.filter((f) => scopeIds.includes(f.replace(/\.json$/, '')));
       let n = 0;
       for (const file of files) {
         const en = JSON.parse(readFileSync(join(srcDir, file), 'utf8'));

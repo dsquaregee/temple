@@ -14,6 +14,10 @@ on:
         description: Comma-separated temple ids to translate (empty = whole catalogue + circuits, for bootstrapping a new locale)
         type: string
         default: ""
+      circuit_ids:
+        description: Comma-separated circuit ids to translate (scoped; set with empty ids to translate only these circuits into the target locales)
+        type: string
+        default: ""
       locales:
         description: Space-separated target locales (en is the source)
         type: string
@@ -72,6 +76,7 @@ jobs:
           GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/sa-key.json
           GCP_PROJECT: temples2
           TRANSLATE_IDS: ${{ inputs.ids }}
+          TRANSLATE_CIRCUIT_IDS: ${{ inputs.circuit_ids }}
         run: |
           gcloud auth activate-service-account --key-file="$GOOGLE_APPLICATION_CREDENTIALS" --project="$GCP_PROJECT"
           export GTRANSLATE_TOKEN="$(gcloud auth print-access-token)"
