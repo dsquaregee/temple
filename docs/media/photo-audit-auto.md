@@ -6,6 +6,6 @@ Quality gate: JPEG/PNG, ≥ 2 MP, landscape, CC/PD license. A hero needs ≥ 1 q
 
 | Temple | Photos kept | Status |
 |---|---|---|
-| keesaragutta-ramalingeswara | 0 | ⚠️ skipped (no qualifying photo) |
-| komuravelli-mallanna | 0 | ⚠️ skipped (no qualifying photo) |
-| vemulawada-rajarajeswara | 0 | ⚠️ skipped (no qualifying photo) |
+| mahanandi-mahanandiswara | 0 | ⚠️ skipped (no qualifying photo) |
+| mantralayam-raghavendra | 0 | ⚠️ skipped (no qualifying photo) |
+| yaganti-uma-maheswara | 0 | ⚠️ skipped (no qualifying photo) |
