@@ -1,0 +1,21 @@
+{
+  "id": "dashavatara-temples",
+  "locale": "en",
+  "name": "Dashavatara Temples",
+  "nativeName": "दशावतार मंदिर",
+  "theme": "One temple for each of the ten avatars of Vishnu, from Matsya the fish to Kalki yet to come",
+  "region": "Across India",
+  "description": "The Dashavatara — the ten descents of Vishnu — are the great sweep of the Lord's comings into the world, from the fish who saved the Vedas to the rider on the white horse still awaited at the end of the age. This circuit gathers one temple for each avatar, so that the whole arc can be made as a single pilgrimage: Matsya at Nagalapuram, the fish who recovered the Vedas; Kurma at Srikurmam, the tortoise who upheld the churning-mountain; Varaha at Thiruvidanthai, the boar who raised the earth; Narasimha at Ahobilam, the man-lion; Vamana at Thrikkakara, the dwarf who spanned the worlds; Parashurama at Chiplun, the axe-bearing sage of the Konkan; Rama at Ayodhya; Krishna at Mathura, his birthplace; the Buddha at Bodh Gaya; and Kalki at Jaipur, the avatara yet to come, his white horse waiting in the court. Some of these — Matsya, Kurma, Parashurama and above all Kalki — are enshrined in only a handful of temples in all India, which makes the round a rare and complete one. (Traditions differ: some lists honour Balarama in place of the Buddha among the ten.)",
+  "stops": [
+    "vedanarayana-nagalapuram",
+    "srikurmam-kurmanatha",
+    "nithyakalyana-thiruvidanthai",
+    "narasimha-ahobilam",
+    "vamana-thrikkakara",
+    "parashurama-chiplun",
+    "ram-mandir-ayodhya",
+    "krishna-janmabhoomi-mathura",
+    "mahabodhi-bodhgaya",
+    "kalki-mandir-jaipur"
+  ]
+}
