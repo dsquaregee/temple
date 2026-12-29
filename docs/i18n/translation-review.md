@@ -17,7 +17,7 @@
 | `bn` | Bengali | 100.0% | 0 | 0 |
 | `mr` | Marathi (Devanagari) | 100.0% | 0 | 1 |
 | `or` | Odia | 100.0% | 0 | 1 |
-| `zh` | Chinese (Simplified) | 80.3% | 0 | 7350 |
+| `zh` | Chinese (Simplified) | 80.3% | 0 | 7367 |
 
 (Target-script ratio = share of letters in the language's own script vs
 Latin. Below 100% is expected — proper nouns stay in Latin.)
@@ -824,6 +824,17 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/badrinarayan-badrinath | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
 | `zh` | temples/badrinarayan-badrinath | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
 | `zh` | temples/badrinarayan-badrinath | `visit.photography` | much shorter than English (23% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `period` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `summary` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `sections.legends` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `visit.timings` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/bagalamukhi-nalkheda | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
 | `zh` | temples/bahu-mata-jammu | `name` | low target-script ratio 37% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/bahu-mata-jammu | `deity` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/bahu-mata-jammu | `summary` | much shorter than English (34% of source length — possible truncation) |
@@ -4896,6 +4907,12 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `visit.dressCode` | much shorter than English (29% of source length — possible truncation) |
 | `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
 | `zh` | temples/piravi-marundeeswarar-thiruthuraipoondi | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/pitambara-peeth-datia | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/pitambara-peeth-datia | `sections.legends` | much shorter than English (40% of source length — possible truncation) |
+| `zh` | temples/pitambara-peeth-datia | `visit.timings` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/pitambara-peeth-datia | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/pitambara-peeth-datia | `visit.photography` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/pitambara-peeth-datia | `visit.gettingThere` | much shorter than English (35% of source length — possible truncation) |
 | `zh` | temples/pithapuram-dattatreya | `name` | low target-script ratio 38% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/pithapuram-dattatreya | `deity` | low target-script ratio 34% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/pithapuram-dattatreya | `tradition` | low target-script ratio 17% (check for leftover English; proper nouns may be fine) |

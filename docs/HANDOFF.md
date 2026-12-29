@@ -3,7 +3,33 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-29 (v161, post deploy-fix).
+conversation. Last updated: 2026-12-29 (v165, catalog at **828 temples × 10 locales, 77 circuits**).
+
+## Latest circuits — 74th–77th (2026-12-29, all text-only per the audio pause)
+
+Shipped end-to-end (research → author → 9-locale translate → validate → deploy → verify live),
+each with the clean-gate build, QA 0 errors, zh zero-CJK clean, and an SW bump. **No audio/video**
+(audio paused — see §2 below); each new temple renders the placeholder hero + "coming soon" Listen
+fallback. Candidate-theme gaps were coverage-checked first to avoid duplicating existing circuits.
+
+- **74th · Hemadpanti Temples** (SW v162) — Deccan black-basalt Yadava-era temples. 3 new
+  (gondeshwar-sinnar, daitya-sudan-lonar, markanda-chamorshi) + gathered aundha-nagnath,
+  kopeshwar-khidrapur, ekaveera-mahur.
+- **75th · Maru-Gurjara Temples** (SW v163) — ornate Solanki/Western-Indian style. 3 new
+  (rudra-mahalaya-siddhpur, kiradu-temples-barmer, sachiya-mata-osian) + gathered
+  modhera-sun-temple, somnath-prabhas-patan.
+- **76th · Dashavatara Temples** (SW v164) — one temple per avatar of Vishnu. 4 new for the rare
+  avatars (vedanarayana-nagalapuram/Matsya, srikurmam-kurmanatha/Kurma, parashurama-chiplun,
+  kalki-mandir-jaipur) + gathered Varaha/Narasimha/Vamana/Rama/Krishna/Buddha. Balarama-vs-Buddha
+  tradition noted in the circuit text.
+- **77th · Dasha Mahavidya Temples** (SW v165) — the ten Wisdom Goddesses. 2 new
+  (pitambara-peeth-datia/Bagalamukhi+Dhumavati, bagalamukhi-nalkheda) + gathered Kali-Dakshineswar,
+  Tara-Tarapith, Tripura-Sundari-Udaipur, Chhinnamasta-Rajrappa, and Kamakhya (seat of all ten).
+  Only forms with genuinely documented temples got one; Bhuvaneshwari/Bhairavi/Matangi/Kamala are
+  framed as enshrined within the Goddess-seats, not invented. Datia 1962-war story omitted.
+
+**Next:** 78th circuit per /goal, text-only, after coverage-checking a candidate theme. Many
+dynastic/deity/thematic sets are now covered — check `ls packages/content/data/circuits/en/` first.
 
 ## ⚠️ READ FIRST — deploy fix + cost constraint (2026-12-29)
 
