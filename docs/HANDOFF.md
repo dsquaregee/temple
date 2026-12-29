@@ -3,7 +3,37 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-29 (v161).
+conversation. Last updated: 2026-12-29 (v161, post deploy-fix).
+
+## ⚠️ READ FIRST — deploy fix + cost constraint (2026-12-29)
+
+**1. Cloudflare build was OOM-ing — FIXED.** For ~2h, every Cloudflare Workers Build failed
+(production frozen at `2303aacf`; en pages live, all non-en + new circuits 404). Root cause,
+read from the Cloudflare build log via the account's API: **`next build` hit Node's default
+~2 GB heap** and died — `FATAL ERROR: Ineffective mark-compacts near heap limit ... JavaScript
+heap out of memory` — once the catalog grew past that ceiling. GitHub CI passed throughout
+because its runners give Node a bigger default heap. **Fix (commit `c7cedd8e`):**
+`apps/web/package.json` build script is now `NODE_OPTIONS=--max-old-space-size=4096 next build`.
+First build after the fix went green; circuits 72+73 (all 10 locales, audio, media) deployed.
+**If builds OOM again as the catalog grows, bump 4096 → 6144 (then 8192; the build container is
+~8 GB).** A **Cloudflare API read token** is saved on this environment for `api.cloudflare.com`
+— pull any build log with `curl -s "https://api.cloudflare.com/client/v4/accounts/39bb77fc2b641956240e900667916cfa/builds/builds/<build_uuid>/logs"`
+(the `<build_uuid>` comes from the "Workers Builds: temple" check-run's `details_url`, or the
+build-by-id endpoint). The proxy injects the token — don't add an Authorization header.
+
+**2. 🔇 AUDIO GENERATION IS PAUSED (owner cost directive, 2026-12-29).** The December Google
+Cloud bill hit **$200**, driven by the premium **Chirp 3 HD English TTS** re-narrating across
+many circuits × 8 locales. **Do NOT dispatch `audio.yml` for new circuits.** New temples ship
+**text-only** — omit the `audio`/`video` fields and the Listen player shows its "coming soon"
+fallback (same as Odia/Chinese). The existing 816 temples stay fully narrated on R2 (already
+paid for). Everything else — authoring, translation, hero photos, deploy — continues. (Media
+video needs audio, so new temples get at most a static hero, no narrated video, until audio
+resumes.) Resume audio only on explicit owner say-so.
+
+**3. `/sw.js` edge-cache** previously stuck at v150 is now serving v161 (cleared with this
+deploy). Latent risk remains: root files carry `s-maxage=86400`, so a future SW bump can take
+up to 24h to reach returning visitors — a bypass Cache Rule for `/sw.js` + `/manifest.webmanifest`
+would remove that lag but isn't blocking.
 
 ## Latest: 73rd circuit — Chausath Yogini Temples (2026-12-29, SW v160→v161)
 
