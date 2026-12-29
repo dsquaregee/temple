@@ -6,11 +6,7 @@ Quality gate: JPEG/PNG, ≥ 2 MP, landscape, CC/PD license. A hero needs ≥ 1 q
 
 | Temple | Photos kept | Status |
 |---|---|---|
-| balligavi-kedareshwara | 0 | ⚠️ skipped (no qualifying photo) |
-| dambal-doddabasappa | 6 | ✅ included |
-| gadag-trikuteshwara | 6 | ✅ included |
-| hangal-tarakeshwara | 6 | ✅ included |
-| haveri-siddhesvara | 6 | ✅ included |
-| itagi-mahadeva | 0 | ⚠️ skipped (no qualifying photo) |
-| kuruvatti-mallikarjuna | 0 | ⚠️ skipped (no qualifying photo) |
-| lakkundi-kasivisvesvara | 0 | ⚠️ skipped (no qualifying photo) |
+| chausath-yogini-bhedaghat | 6 | ✅ included |
+| chausath-yogini-khajuraho | 0 | ⚠️ skipped (no qualifying photo) |
+| chausath-yogini-mitaoli | 0 | ⚠️ skipped (no qualifying photo) |
+| chausath-yogini-ranipur-jharial | 0 | ⚠️ skipped (no qualifying photo) |

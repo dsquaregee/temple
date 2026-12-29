@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/kn/chausath-yogini-bhedaghat.mp3",
     "durationSec": 187
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/chausath-yogini-bhedaghat.jpg",
+    "color": "#5C3A2E",
+    "alt": "ಚೌಸತ್ ಯೋಗಿನಿ ದೇವಸ್ಥಾನ, ಭೇದಘಾಟ್",
+    "credit": "Archies2804 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/kn/chausath-yogini-bhedaghat.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/chausath-yogini-bhedaghat.jpg",
+    "durationSec": 191,
+    "credit": "Archies2804 / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }
