@@ -530,7 +530,12 @@
 // Gujarat & Rajasthan. 3 new entries (rudra-mahalaya-siddhpur, kiradu-temples-barmer,
 // sachiya-mata-osian) + 5-stop circuit (gathering modhera-sun-temple, somnath-
 // prabhas-patan). Text-only. Purge for new pages.
-const VERSION = 'v163';
+// v164: Dashavatara Temples circuit (76th) — one temple per avatar of Vishnu. 4 new
+// entries (vedanarayana-nagalapuram/Matsya, srikurmam-kurmanatha/Kurma,
+// parashurama-chiplun/Parashurama, kalki-mandir-jaipur/Kalki) + 10-stop circuit
+// (gathering thiruvidanthai, ahobilam, thrikkakara, ayodhya, mathura, bodhgaya).
+// Text-only. Purge for new pages.
+const VERSION = 'v164';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline

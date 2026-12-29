@@ -1,0 +1,21 @@
+{
+  "id": "dashavatara-temples",
+  "locale": "zh",
+  "name": "十化身神庙",
+  "nativeName": "दशावतार मंदिर",
+  "theme": "为毗湿奴的十个化身，从鱼神摩蹉到迦尔吉，每个化身都建一座寺庙。",
+  "region": "在印度各地",
+  "description": "毗湿奴的十化身（Dashavatara）——即毗湿奴的十个化身——象征着主神降临人间的宏大篇章，从拯救吠陀经的鱼神到末世白马骑士的化身，无所不包。这条朝圣路线汇集了毗湿奴的十个化身，每个化身都对应一座寺庙，因此整个路线可以作为一次完整的朝圣之旅：纳加拉普拉姆（Nagalapuram）的摩蹉（Matsya），即拯救吠陀经的鱼神；斯里库尔曼（Srikurmam）的龟神（Kurma），即托起搅乳海的龟神；蒂鲁维丹泰（Thiruvidanthai）的野猪神（Varaha），即举起大地的野猪神；阿霍比拉姆（Ahobilam）的狮人那罗辛哈（Narasimha），即人狮神；特里卡卡拉（Thrikkakara）的侏儒瓦玛那（Vamana），即跨越世界的侏儒神；奇普伦（Chiplun）的持斧圣人帕拉舒拉玛（Parashurama），即康坎地区的圣人；阿约提亚（Ayodhya）的罗摩（Rama）；马图拉（Mathura），即克里希纳（Krishna）的诞生地；菩提伽耶（Bodh Gaya）的佛陀；还有斋浦尔的迦尔吉，这位尚未降生的化身，他的白马在宫廷中等候。这些神祇中，有些——摩蹉、龟、持斧罗摩，尤其是迦尔吉——在全印度仅供奉于少数几座寺庙中，这使得这十位神祇的轮回显得尤为珍贵和完整。（传统有所不同：有些名单中，十位神祇中以巴拉罗摩代替佛陀。）",
+  "stops": [
+    "vedanarayana-nagalapuram",
+    "srikurmam-kurmanatha",
+    "nithyakalyana-thiruvidanthai",
+    "narasimha-ahobilam",
+    "vamana-thrikkakara",
+    "parashurama-chiplun",
+    "ram-mandir-ayodhya",
+    "krishna-janmabhoomi-mathura",
+    "mahabodhi-bodhgaya",
+    "kalki-mandir-jaipur"
+  ]
+}
