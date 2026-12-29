@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "gen:heroes": "node scripts/gen-heroes.mjs",
-    "build": "next build",
+    "build": "NODE_OPTIONS=--max-old-space-size=4096 next build",
     "postbuild": "node scripts/csp-hashes.mjs && node scripts/fix-lang.mjs && node scripts/trim-rsc.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit"
