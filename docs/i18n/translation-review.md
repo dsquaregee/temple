@@ -17,7 +17,7 @@
 | `bn` | Bengali | 100.0% | 0 | 0 |
 | `mr` | Marathi (Devanagari) | 100.0% | 0 | 1 |
 | `or` | Odia | 100.0% | 0 | 1 |
-| `zh` | Chinese (Simplified) | 80.2% | 0 | 7247 |
+| `zh` | Chinese (Simplified) | 80.2% | 0 | 7277 |
 
 (Target-script ratio = share of letters in the language's own script vs
 Latin. Below 100% is expected — proper nouns stay in Latin.)
@@ -1385,6 +1385,16 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/dagdusheth-ganpati-pune | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
 | `zh` | temples/dagdusheth-ganpati-pune | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
 | `zh` | temples/dagdusheth-ganpati-pune | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `dynasty` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `summary` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `sections.history` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `sections.experience` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `visit.photography` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/daitya-sudan-lonar | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
 | `zh` | temples/dakor-ranchhodrai | `dynasty` | much shorter than English (40% of source length — possible truncation) |
 | `zh` | temples/dakor-ranchhodrai | `style` | much shorter than English (26% of source length — possible truncation) |
 | `zh` | temples/dakor-ranchhodrai | `summary` | much shorter than English (38% of source length — possible truncation) |
@@ -1833,6 +1843,14 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/gollala-mamidada-surya | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
 | `zh` | temples/gollala-mamidada-surya | `visit.photography` | much shorter than English (30% of source length — possible truncation) |
 | `zh` | temples/gollala-mamidada-surya | `visit.gettingThere` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/gondeshwar-sinnar | `style` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `summary` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `sections.history` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `sections.architecture` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/gondeshwar-sinnar | `visit.photography` | much shorter than English (28% of source length — possible truncation) |
 | `zh` | temples/gopalakrishna-kavalampadi | `name` | low target-script ratio 43% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/gopalakrishna-kavalampadi | `deity` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/gopalakrishna-kavalampadi | `period` | low target-script ratio 44% (check for leftover English; proper nouns may be fine) |
@@ -3755,6 +3773,16 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
 | `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.photography` | much shorter than English (31% of source length — possible truncation) |
 | `zh` | temples/maragathachaleswarar-tiruveengoimalai | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `dynasty` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `summary` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `sections.history` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `sections.architecture` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `visit.photography` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/markanda-chamorshi | `visit.gettingThere` | low target-script ratio 33% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/martand-sun-temple | `dynasty` | low target-script ratio 13% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/martand-sun-temple | `summary` | much shorter than English (35% of source length — possible truncation) |
 | `zh` | temples/martand-sun-temple | `sections.history` | much shorter than English (35% of source length — possible truncation) |
@@ -7213,6 +7241,8 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | circuits/hampi-vijayanagara-temples | `name` | much shorter than English (37% of source length — possible truncation) |
 | `zh` | circuits/hampi-vijayanagara-temples | `theme` | much shorter than English (38% of source length — possible truncation) |
 | `zh` | circuits/hampi-vijayanagara-temples | `region` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/hemadpanti-temples | `theme` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | circuits/hemadpanti-temples | `description` | much shorter than English (38% of source length — possible truncation) |
 | `zh` | circuits/jyotirlingas | `name` | much shorter than English (24% of source length — possible truncation) |
 | `zh` | circuits/kaveri-delta-temple-towns | `theme` | much shorter than English (39% of source length — possible truncation) |
 | `zh` | circuits/nalambalam | `name` | much shorter than English (33% of source length — possible truncation) |
