@@ -17,7 +17,7 @@
 | `bn` | Bengali | 100.0% | 0 | 0 |
 | `mr` | Marathi (Devanagari) | 100.0% | 0 | 1 |
 | `or` | Odia | 100.0% | 0 | 1 |
-| `zh` | Chinese (Simplified) | 80.1% | 0 | 7197 |
+| `zh` | Chinese (Simplified) | 80.2% | 0 | 7247 |
 
 (Target-script ratio = share of letters in the language's own script vs
 Latin. Below 100% is expected — proper nouns stay in Latin.)
@@ -1235,6 +1235,16 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/chaturbhuj-khajuraho | `visit.dressCode` | much shorter than English (33% of source length — possible truncation) |
 | `zh` | temples/chaturbhuj-khajuraho | `visit.photography` | much shorter than English (34% of source length — possible truncation) |
 | `zh` | temples/chaturbhuj-khajuraho | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `name` | low target-script ratio 8% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-bhedaghat | `deity` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `summary` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `sections.legends` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `sections.festivals` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `sections.experience` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `visit.timings` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-bhedaghat | `visit.gettingThere` | much shorter than English (33% of source length — possible truncation) |
 | `zh` | temples/chausath-yogini-hirapur | `name` | low target-script ratio 26% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/chausath-yogini-hirapur | `deity` | much shorter than English (26% of source length — possible truncation) |
 | `zh` | temples/chausath-yogini-hirapur | `tradition` | much shorter than English (40% of source length — possible truncation) |
@@ -1249,6 +1259,44 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/chausath-yogini-hirapur | `visit.dressCode` | much shorter than English (34% of source length — possible truncation) |
 | `zh` | temples/chausath-yogini-hirapur | `visit.photography` | much shorter than English (29% of source length — possible truncation) |
 | `zh` | temples/chausath-yogini-hirapur | `visit.gettingThere` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `deity` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `period` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `style` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `summary` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `sections.history` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `sections.architecture` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `sections.festivals` | much shorter than English (29% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `visit.timings` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `visit.photography` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-khajuraho | `visit.gettingThere` | much shorter than English (26% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `name` | low target-script ratio 22% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-mitaoli | `deity` | low target-script ratio 39% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-mitaoli | `tradition` | low target-script ratio 30% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-mitaoli | `dynasty` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-mitaoli | `summary` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `sections.history` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `sections.architecture` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `sections.legends` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `sections.festivals` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `visit.photography` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-mitaoli | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `deity` | much shorter than English (25% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `dynasty` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `style` | much shorter than English (17% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `summary` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `sections.history` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `sections.festivals` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `visit.dressCode` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `visit.photography` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/chausath-yogini-ranipur-jharial | `visit.gettingThere` | much shorter than English (38% of source length — possible truncation) |
 | `zh` | temples/chayavaneswarar-tiruchaikkadu | `name` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/chayavaneswarar-tiruchaikkadu | `deity` | low target-script ratio 12% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/chayavaneswarar-tiruchaikkadu | `period` | much shorter than English (36% of source length — possible truncation) |
@@ -7156,6 +7204,8 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | circuits/celebrated-venkateswara-temples | `name` | much shorter than English (37% of source length — possible truncation) |
 | `zh` | circuits/celebrated-venkateswara-temples | `theme` | much shorter than English (35% of source length — possible truncation) |
 | `zh` | circuits/char-dham | `theme` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | circuits/chausath-yogini-temples | `theme` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | circuits/chausath-yogini-temples | `description` | much shorter than English (35% of source length — possible truncation) |
 | `zh` | circuits/chota-char-dham | `name` | much shorter than English (40% of source length — possible truncation) |
 | `zh` | circuits/divya-desams | `theme` | much shorter than English (34% of source length — possible truncation) |
 | `zh` | circuits/great-living-chola-temples | `theme` | much shorter than English (38% of source length — possible truncation) |
