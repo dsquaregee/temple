@@ -522,7 +522,11 @@
 // Yogini shrines. 4 new entries (chausath-yogini-khajuraho, -ranipur-jharial,
 // -bhedaghat, -mitaoli) + 5-stop circuit (gathering the existing Hirapur).
 // Purge for new pages.
-const VERSION = 'v161';
+// v162: Hemadpanti Temples circuit (74th) — the Deccan black-basalt, star-plan
+// Yadava-era temples. 3 new entries (gondeshwar-sinnar, daitya-sudan-lonar,
+// markanda-chamorshi) + 6-stop circuit (gathering aundha-nagnath, kopeshwar-
+// khidrapur, ekaveera-mahur). Text-only (audio generation paused). Purge for new pages.
+const VERSION = 'v162';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
