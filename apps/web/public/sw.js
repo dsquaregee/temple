@@ -518,7 +518,11 @@
 // Badami→Hoysala). 8 new entries (itagi-mahadeva, lakkundi-kasivisvesvara, gadag-trikuteshwara,
 // dambal-doddabasappa, hangal-tarakeshwara, haveri-siddhesvara, balligavi-kedareshwara,
 // kuruvatti-mallikarjuna) + 8-stop circuit. Purge for new pages.
-const VERSION = 'v160';
+// v161: Chausath Yogini Temples circuit (73rd) — the rare circular hypaethral
+// Yogini shrines. 4 new entries (chausath-yogini-khajuraho, -ranipur-jharial,
+// -bhedaghat, -mitaoli) + 5-stop circuit (gathering the existing Hirapur).
+// Purge for new pages.
+const VERSION = 'v161';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
