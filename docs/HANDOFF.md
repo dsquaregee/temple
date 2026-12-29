@@ -3,9 +3,32 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-28 (v158).
+conversation. Last updated: 2026-12-29 (v159).
 
-## Latest: 70th circuit — Pallava Temples and Monuments (2026-12-28, SW v157→v158)
+## Latest: 71st circuit — Sacred Temples of Karnataka (2026-12-29, SW v158→v159)
+
+A **living-pilgrimage state sampler** (deliberately distinct from the existing Hampi/Badami/
+Hoysala dynastic circuits), spanning Karnataka's coast, Malnad, Mysore country and north. **3 new
+entries** in all 10 locales (incl. zh): **saundatti-yellamma** (the great Renuka/Yellamma hill
+pilgrimage near Belagavi — the historical devadasi custom noted neutrally as a since-reformed social
+practice), **banavasi-madhukeshwara** (the Kadamba-age honey-linga Shiva temple at Karnataka's first
+capital), **idagunji-mahaganapati** (the ancient standing two-armed coastal Ganesha). Circuit
+`sacred-temples-of-karnataka` = **14 stops** gathering Gokarna, Idagunji, Murudeshwara, Kollur, Udupi,
+Kukke, Dharmasthala, Sringeri, Horanadu, Banavasi, Saundatti, Chamundeshwari, plus the adopted orphans
+**Nanjangud Srikanteshwara** and **Melukote Cheluvanarayana**. Kannada nativeName.
+**Data hygiene (same deploy):** deduped **3 duplicate temple pairs** — `gokarna-mahabaleshwar`→
+`gokarna-mahabaleshwara`, `murudeshwar`→`murudeshwar-shiva`, `pandharpur-vitthal`→`pandharpur-vithoba`
+— migrating each removed entry's circuit membership (celebrated-shiva-temples ×2, celebrated-krishna-
+temples) to the kept canonical id and removing the orphan hero SVGs, across all 10 locales. Catalog
+went 804→801 (dedupe) → **804 temples × 10 locales, 71 circuits** (+3 new). zh pre-checked clean.
+Research guardrails: debated Kadamba/Idagunji datings hedged; Saundatti devadasi history handled with
+one neutral reformed-practice sentence; town/hill-level coords. **Narration audio** done for the 3 new
+× 8 voiced locales; **media** reached the external CC-photo ceiling (placeholder + audio player).
+**NOTE on build gate:** an OOM mid-build can leave Next serving a stale `out/` (symptom: `trim-rsc
+removed 0 files`, new pages missing) — if so, `rm -rf apps/web/.next apps/web/out` and rebuild clean
+(healthy run trims ~9800 and emits locale-prefixed `out/<loc>/yatra/...` + `out/<loc>/temples/...`).
+
+## 70th circuit — Pallava Temples and Monuments (2026-12-28, SW v157→v158)
 
 A **dynastic/architectural** circuit (alongside the existing Chalukya/Hoysala/Kakatiya/Vijayanagara
 ones) tracing the **birth of Dravidian architecture** under the Pallavas, 7th–8th c. **3 new entries**
