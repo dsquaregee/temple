@@ -6,6 +6,6 @@ Quality gate: JPEG/PNG, ≥ 2 MP, landscape, CC/PD license. A hero needs ≥ 1 q
 
 | Temple | Photos kept | Status |
 |---|---|---|
-| mandagapattu-trimurti | 0 | ⚠️ skipped (no qualifying photo) |
-| panamalai-talagirisvara | 0 | ⚠️ skipped (no qualifying photo) |
-| pancha-rathas-mahabalipuram | 0 | ⚠️ skipped (no qualifying photo) |
+| banavasi-madhukeshwara | 0 | ⚠️ skipped (no qualifying photo) |
+| idagunji-mahaganapati | 0 | ⚠️ skipped (no qualifying photo) |
+| saundatti-yellamma | 0 | ⚠️ skipped (no qualifying photo) |
