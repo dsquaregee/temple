@@ -535,7 +535,11 @@
 // parashurama-chiplun/Parashurama, kalki-mandir-jaipur/Kalki) + 10-stop circuit
 // (gathering thiruvidanthai, ahobilam, thrikkakara, ayodhya, mathura, bodhgaya).
 // Text-only. Purge for new pages.
-const VERSION = 'v164';
+// v165: Dasha Mahavidya Temples circuit (77th) — the ten Wisdom Goddesses. 2 new
+// entries (pitambara-peeth-datia/Bagalamukhi+Dhumavati, bagalamukhi-nalkheda) +
+// 7-stop circuit (gathering dakshineswar-kali, ma-tara-tarapith, tripura-sundari-
+// udaipur, rajrappa-chhinnamasta, kamakhya-guwahati). Text-only. Purge for new pages.
+const VERSION = 'v165';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
