@@ -3,9 +3,44 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-29 (v160).
+conversation. Last updated: 2026-12-29 (v161).
 
-## Latest: 72nd circuit — Western Chalukya Temples (2026-12-29, SW v159→v160)
+## Latest: 73rd circuit — Chausath Yogini Temples (2026-12-29, SW v160→v161)
+
+A **thematic/architectural** circuit for the rare **Yogini shrines** — the circular (and one
+rectangular) hypaethral temples **open to the sky**, ringed with the sixty-four Yogini goddesses of
+the tantric Shakta tradition. Only a handful survive (9th–12th c.). **4 new entries** in all 10
+locales (incl. zh): **chausath-yogini-khajuraho** (the oldest Khajuraho temple, granite, rectangular,
+late-9th-c. early Chandela), **chausath-yogini-ranipur-jharial** (Odisha, Balangir; the first Yogini
+temple recorded, by J. Campbell 1853), **chausath-yogini-bhedaghat** (Golaki Math near Jabalpur; the
+exceptional **81**-yogini enclosure above the Narmada, central Gauri-Shankar shrine), **chausath-
+yogini-mitaoli** (Ekattarso Mahadeva, Morena; the dramatic hilltop circle of 64 cells). Circuit
+`chausath-yogini-temples` = **5 stops**, Devanagari nativeName, **gathering the existing
+`chausath-yogini-hirapur`** (cross-linked across 10 locales; it stays in `sacred-temples-of-odisha`
+too). Catalog now **816 temples × 10 locales, 73 circuits**. zh pre-checked clean; one bn field
+(Mitaoli `location.city`) hand-fixed after translate. QA 0 errors; 856 tests pass; budget OK.
+**Research guardrails:** the popular "Mitaoli inspired India's Parliament House" claim stated as
+**unverified** (architects' records don't mention it); debated datings hedged; the Yogini cult
+presented reverently/historically (no sensationalizing the tantric/esoteric aspect); town/village
+coords. **Media:** narration audio in all 8 narrated locales (all 200 on R2). Real hero+Ken-Burns
+video for **1 of 4** — **chausath-yogini-bhedaghat** (credit Archies2804 / Wikimedia CC BY-SA 4.0,
+verified 200 on R2 after the post-media R2 sync); the other 3 hit the external photo ceiling →
+placeholder gopuram SVG + audio-only player. SW → **v161**. Commits: en d6445673, translations+SW
+d31f31cf, audio e9d1935d, media 0176fa51.
+
+### ⚠️ Cloudflare build-cancellation pattern (IMPORTANT, observed this session)
+Across circuits 72–73, **non-en pages took 40+ min and sometimes still showed 404** while en was
+live. Root cause is almost certainly that **each push during a circuit's pipeline (en commit →
+translation merge → audio merge → media merge, 4+ pushes) cancels Cloudflare's in-flight build and
+requeues it.** If the pipeline's pushes land faster (~10–15 min apart) than a build completes
+(~20–30 min), the build may **never finish** until there is a quiet window with no pushes. The en
+pages that *are* live come from an earlier, smaller already-completed build. **Mitigation for the
+next session: after the final content push of a circuit (media merge + R2 sync done), STOP pushing
+and let Cloudflare settle ~30 min before verifying non-en.** The serving deployment stays healthy
+throughout (older circuits' non-en keep serving 200), so this is a propagation-latency issue, not
+data loss. This compounds the standing `/sw.js` edge-cache issue below.
+
+## Earlier: 72nd circuit — Western Chalukya Temples (2026-12-29, SW v159→v160)
 
 A **dynastic/architectural** circuit for the **Kalyani (Western) Chalukyas** — the jewel-carved
 soapstone temples (10th–12th c.) that bridge Badami and the Hoysalas — **distinct from the existing
