@@ -3,9 +3,37 @@
 **Read this first if you're picking up a shared conversation or a fresh cloud session.**
 A cloud container is ephemeral: it starts with a clean checkout and no prior chat context,
 so everything needed to continue lives here and in the two Paadal Petra docs, not in the
-conversation. Last updated: 2026-12-29 (v159).
+conversation. Last updated: 2026-12-29 (v160).
 
-## Latest: 71st circuit — Sacred Temples of Karnataka (2026-12-29, SW v158→v159)
+## Latest: 72nd circuit — Western Chalukya Temples (2026-12-29, SW v159→v160)
+
+A **dynastic/architectural** circuit for the **Kalyani (Western) Chalukyas** — the jewel-carved
+soapstone temples (10th–12th c.) that bridge Badami and the Hoysalas — **distinct from the existing
+Early/Badami Chalukya circuit** (`badami-chalukya-monuments`, which is Aihole/Badami/Pattadakal). **8 new
+entries** in all 10 locales (incl. zh), all authored fresh (none existed): **itagi-mahadeva** (the
+"Emperor among Temples"/Devalaya Chakravarti, 1112 CE), **lakkundi-kasivisvesvara** (double shrine),
+**gadag-trikuteshwara** (three lingas + famed Saraswati shrine), **dambal-doddabasappa** (unique
+24-point stellate plan), **hangal-tarakeshwara** ("lotus of Hangal" octagonal ceiling),
+**haveri-siddhesvara**, **balligavi-kedareshwara** (old Malnad seat of learning), **kuruvatti-
+mallikarjuna** (madanika bracket-figures). Circuit `western-chalukya-temples` = **8 stops**, Kannada
+nativeName. Catalog now **812 temples × 10 locales, 72 circuits**. zh pre-checked clean. Research
+guardrails: debated datings hedged (Lakkundi c.1020–30 over the 1087 AI-encyclopedia outlier;
+Tarakeshwara 11th–12th c.); under-sourced Kuruvatti details kept to the safely-known; town/village
+coords. **Narration audio** done for the 8 new × 8 voiced locales; **media** per the external CC-photo
+ceiling (these famous ASI monuments may yield real hero/video — check the media-run result).
+**Build note:** always `rm -rf apps/web/.next apps/web/out` before the gate build — an OOM can otherwise
+leave Next serving a stale `out/` (symptom: `trim-rsc removed 0 files`). Healthy run trims ~9900.
+**⚠️ STANDING DEPLOYMENT ISSUE (unresolved, needs owner's Cloudflare access):** `/sw.js` and
+`/manifest.webmanifest` are served from Cloudflare's edge cache (`cf-cache-status: HIT` despite their
+`no-store` header), pinned at **v150** — so SW `VERSION` bumps (v151→v160) are NOT reaching returning
+visitors, defeating the cache-purge mechanism. Page *content* deploys & propagates fine (new visitors
+unaffected). **Fix:** add a Cloudflare Cache Rule to *bypass cache* for `/sw.js` + `/manifest.webmanifest`,
+or purge those paths once. Also note: production serves locale-prefixed (`/en/…`, `/ta/…`); the bare
+`/yatra/…` and `/temples/…` paths 404 by design — verify at `/<loc>/…`.
+**Other dedupe candidates spotted (not yet done):** `mahadeva-tambdi-surla` vs `tambdi-surla-mahadeva`
+(both Tambdi Surla Kadamba, Goa) look like a duplicate pair — check circuits/media before merging.
+
+## 71st circuit — Sacred Temples of Karnataka (2026-12-29, SW v158→v159)
 
 A **living-pilgrimage state sampler** (deliberately distinct from the existing Hampi/Badami/
 Hoysala dynastic circuits), spanning Karnataka's coast, Malnad, Mysore country and north. **3 new
