@@ -1,0 +1,19 @@
+{
+  "id": "western-chalukya-temples",
+  "locale": "en",
+  "name": "Western Chalukya Temples",
+  "nativeName": "ಪಶ್ಚಿಮ ಚಾಲುಕ್ಯ ದೇವಾಲಯಗಳು",
+  "theme": "The jewel-carved soapstone temples of the Kalyani Chalukyas — the bridge from Badami to the Hoysalas",
+  "region": "Karnataka",
+  "description": "Between the 10th and 12th centuries the Western Chalukyas of Kalyani covered the northern Karnataka plateau with temples of a new refinement — worked in fine chloritic schist, with lathe-turned pillars, pierced stone screens and jewel-like carving, and a lower, richer tower than the earlier Badami shrines. This is the architecture that bridges the early Chalukyas and the Hoysalas, and this circuit gathers its masterpieces: the Mahadeva temple at Itagi, hailed in its own inscription as the 'Emperor among Temples'; the river-side Mallikarjuna of Kuruvatti with its exquisite bracket-figures; the Kasivisvesvara of Lakkundi and the Trikuteshwara of Gadag, with its celebrated Saraswati shrine; the singular 24-pointed star of Doddabasappa at Dambal; the Siddhesvara of Haveri and the great Tarakeshwara of Hangal, with its vast 'lotus' ceiling; and the Kedareshwara of Balligavi, the old Malnad seat of learning. Together they trace one of the high points of Deccan temple art.",
+  "stops": [
+    "itagi-mahadeva",
+    "kuruvatti-mallikarjuna",
+    "lakkundi-kasivisvesvara",
+    "gadag-trikuteshwara",
+    "dambal-doddabasappa",
+    "haveri-siddhesvara",
+    "hangal-tarakeshwara",
+    "balligavi-kedareshwara"
+  ]
+}
