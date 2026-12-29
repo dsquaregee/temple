@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/dambal-doddabasappa.mp3",
     "durationSec": 165
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/dambal-doddabasappa.jpg",
+    "color": "#5C3A2E",
+    "alt": "Doddabasappa Temple, Dambal",
+    "credit": "P. Madhusudan / Wikimedia Commons (CC0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/en/v4/dambal-doddabasappa.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/dambal-doddabasappa.jpg",
+    "durationSec": 124,
+    "credit": "P. Madhusudan / Wikimedia Commons (CC0)"
   }
 }

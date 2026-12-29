@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/en/v4/gadag-trikuteshwara.mp3",
     "durationSec": 181
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/gadag-trikuteshwara.jpg",
+    "color": "#5C3A2E",
+    "alt": "Trikuteshwara Temple, Gadag",
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0) · P. Madhusudan / Wikimedia Commons (CC0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/en/v4/gadag-trikuteshwara.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/gadag-trikuteshwara.jpg",
+    "durationSec": 135,
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0) · P. Madhusudan / Wikimedia Commons (CC0)"
   }
 }

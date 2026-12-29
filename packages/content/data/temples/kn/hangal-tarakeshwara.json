@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/kn/hangal-tarakeshwara.mp3",
     "durationSec": 156
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/hangal-tarakeshwara.jpg",
+    "color": "#5C3A2E",
+    "alt": "ತಾರಕೇಶ್ವರ ದೇವಸ್ಥಾನ, ಹಂಗಳ",
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/kn/hangal-tarakeshwara.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/hangal-tarakeshwara.jpg",
+    "durationSec": 161,
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

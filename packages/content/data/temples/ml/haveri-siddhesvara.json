@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ml/haveri-siddhesvara.mp3",
     "durationSec": 154
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/haveri-siddhesvara.jpg",
+    "color": "#5C3A2E",
+    "alt": "സിദ്ധേശ്വര ക്ഷേത്രം, ഹാവേരി",
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0) · Ms Sarah Welch / Wikimedia Commons (CC0) · Chetanhadimani / Wikimedia Commons (CC BY-SA 4.0) · Bala.gop76 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/ml/haveri-siddhesvara.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/haveri-siddhesvara.jpg",
+    "durationSec": 118,
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0) · Ms Sarah Welch / Wikimedia Commons (CC0) · Chetanhadimani / Wikimedia Commons (CC BY-SA 4.0) · Bala.gop76 / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

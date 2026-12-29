@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ml/hangal-tarakeshwara.mp3",
     "durationSec": 184
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/hangal-tarakeshwara.jpg",
+    "color": "#5C3A2E",
+    "alt": "താരകേശ്വര ക്ഷേത്രം, ഹംഗൽ",
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/ml/hangal-tarakeshwara.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/hangal-tarakeshwara.jpg",
+    "durationSec": 138,
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0)"
   }
 }

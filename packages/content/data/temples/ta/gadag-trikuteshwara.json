@@ -36,5 +36,17 @@
   "audio": {
     "storyUrl": "https://audio.dsquaregee.com/audio/ta/gadag-trikuteshwara.mp3",
     "durationSec": 213
+  },
+  "hero": {
+    "src": "https://media.dsquaregee.com/heroes/gadag-trikuteshwara.jpg",
+    "color": "#5C3A2E",
+    "alt": "திரிகுடேஸ்வரர் கோயில், கடக்",
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0) · P. Madhusudan / Wikimedia Commons (CC0)"
+  },
+  "video": {
+    "url": "https://media.dsquaregee.com/video/ta/gadag-trikuteshwara.mp4",
+    "posterUrl": "https://media.dsquaregee.com/heroes/gadag-trikuteshwara.jpg",
+    "durationSec": 197,
+    "credit": "Dineshkannambadi / Wikimedia Commons (CC BY-SA 4.0) · P. Madhusudan / Wikimedia Commons (CC0)"
   }
 }
