@@ -1,0 +1,19 @@
+{
+  "id": "western-chalukya-temples",
+  "locale": "zh",
+  "name": "西查卢基亚寺庙",
+  "nativeName": "ಪಶ್ಚಿಮ ಚಾಲುಕ್ಯ ದೇವಾಲಯಗಳು",
+  "theme": "卡利亚尼·查卢基亚王朝的宝石雕刻皂石寺庙——连接巴达米和霍伊萨拉王朝的桥梁",
+  "region": "卡纳塔克邦",
+  "description": "公元10至12世纪，卡利亚尼的西遮娄其王朝在卡纳塔克邦北部高原建造了一系列精美绝伦的寺庙——这些寺庙采用优质绿泥片岩建造，拥有车床加工的柱子、镂空石屏和宝石般的雕刻，其塔楼比早期的巴达米神庙更低矮、更富丽堂皇。这种建筑风格连接了早期的遮娄其王朝和霍伊萨拉王朝，而这条路线汇集了其杰作：伊塔吉的摩诃提婆神庙，其铭文中被誉为“寺庙之王”；库鲁瓦蒂河畔的马利卡尔朱那神庙，以其精美的托架雕像而闻名；拉昆迪的卡西维斯韦什瓦拉神庙和加达格的特里库特什瓦拉神庙，后者拥有著名的萨拉斯瓦蒂神龛；丹巴尔的多达巴萨帕神庙，其独特的24角星形装饰。哈韦里（Haveri）的悉达什瓦拉神庙（Siddhesvara）、汉加尔（Hangal）宏伟的塔拉凯什瓦拉神庙（Tarakeshwara）（其穹顶饰以巨大的“莲花”图案）以及巴利加维（Balligavi）的凯达雷什瓦拉神庙（Kedareshwara）（古老的马拉纳德学术中心），共同构成了德干寺庙艺术的巅峰之作。",
+  "stops": [
+    "itagi-mahadeva",
+    "kuruvatti-mallikarjuna",
+    "lakkundi-kasivisvesvara",
+    "gadag-trikuteshwara",
+    "dambal-doddabasappa",
+    "haveri-siddhesvara",
+    "hangal-tarakeshwara",
+    "balligavi-kedareshwara"
+  ]
+}

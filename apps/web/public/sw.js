@@ -514,7 +514,11 @@
 // v159: 71st circuit — Sacred Temples of Karnataka (living-pilgrimage sampler: coast, Malnad, Mysore,
 // north). 3 new entries (saundatti-yellamma, banavasi-madhukeshwara, idagunji-mahaganapati) + 14-stop
 // circuit; also deduped 3 duplicate temple pairs (gokarna/murudeshwar/pandharpur). Purge for new pages.
-const VERSION = 'v159';
+// v160: 72nd circuit — Western Chalukya Temples (Kalyani Chalukya soapstone masterpieces, the bridge
+// Badami→Hoysala). 8 new entries (itagi-mahadeva, lakkundi-kasivisvesvara, gadag-trikuteshwara,
+// dambal-doddabasappa, hangal-tarakeshwara, haveri-siddhesvara, balligavi-kedareshwara,
+// kuruvatti-mallikarjuna) + 8-stop circuit. Purge for new pages.
+const VERSION = 'v160';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
