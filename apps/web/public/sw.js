@@ -511,7 +511,10 @@
 // v158: 70th circuit — Pallava Temples and Monuments (dynastic/architectural; the cradle of Dravidian
 // architecture). 3 new entries (mandagapattu-trimurti, pancha-rathas-mahabalipuram, panamalai-
 // talagirisvara) + adopted the orphan UNESCO shore-temple-mahabalipuram; 8-stop circuit. Purge for new pages.
-const VERSION = 'v158';
+// v159: 71st circuit — Sacred Temples of Karnataka (living-pilgrimage sampler: coast, Malnad, Mysore,
+// north). 3 new entries (saundatti-yellamma, banavasi-madhukeshwara, idagunji-mahaganapati) + 14-stop
+// circuit; also deduped 3 duplicate temple pairs (gokarna/murudeshwar/pandharpur). Purge for new pages.
+const VERSION = 'v159';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
