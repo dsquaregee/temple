@@ -1,0 +1,17 @@
+{
+  "id": "hemadpanti-temples",
+  "locale": "en",
+  "name": "Hemadpanti Temples",
+  "nativeName": "हेमाडपंती मंदिरे",
+  "theme": "The dark basalt, star-plan temples of the medieval Deccan, named for the Yadava minister Hemadri",
+  "region": "Maharashtra",
+  "description": "Across Maharashtra stands a family of medieval temples cut from the hard black basalt of the Deccan — mortarless, star-planned, and covered in deep carving. They belong to the age of the Yadava (Seuna) kings of Devagiri and their neighbours, between about the 11th and 13th centuries, and are known as 'Hemadpanti' after Hemadri (Hemadpant), the Yadava minister remembered as a great builder, whose name became the word for the style. This circuit gathers the finest: the complete five-shrine complex of Gondeshwar at Sinnar, the showpiece of the type; the star-shaped Daitya Sudan temple beside the meteor-crater lake at Lonar; the richly carved riverside group at Markanda, the 'Khajuraho of Vidarbha'; the Jyotirlinga shrine of Aundha Nagnath; the jewel-like Kopeshwar temple at Khidrapur, a kindred masterpiece of the same Deccan tradition; and the hill shrine of the Goddess as Ekaveera at Mahur. Sober, strong and finely wrought, the Hemadpanti temples are the signature of the Deccan's own age of temple-building.",
+  "stops": [
+    "gondeshwar-sinnar",
+    "kopeshwar-khidrapur",
+    "aundha-nagnath",
+    "ekaveera-mahur",
+    "daitya-sudan-lonar",
+    "markanda-chamorshi"
+  ]
+}
