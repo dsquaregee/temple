@@ -526,7 +526,11 @@
 // Yadava-era temples. 3 new entries (gondeshwar-sinnar, daitya-sudan-lonar,
 // markanda-chamorshi) + 6-stop circuit (gathering aundha-nagnath, kopeshwar-
 // khidrapur, ekaveera-mahur). Text-only (audio generation paused). Purge for new pages.
-const VERSION = 'v162';
+// v163: Maru-Gurjara Temples circuit (75th) — the ornate Western Indian style of
+// Gujarat & Rajasthan. 3 new entries (rudra-mahalaya-siddhpur, kiradu-temples-barmer,
+// sachiya-mata-osian) + 5-stop circuit (gathering modhera-sun-temple, somnath-
+// prabhas-patan). Text-only. Purge for new pages.
+const VERSION = 'v163';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
