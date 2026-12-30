@@ -17,7 +17,7 @@
 | `bn` | Bengali | 100.0% | 0 | 0 |
 | `mr` | Marathi (Devanagari) | 100.0% | 0 | 1 |
 | `or` | Odia | 100.0% | 0 | 1 |
-| `zh` | Chinese (Simplified) | 80.3% | 0 | 7367 |
+| `zh` | Chinese (Simplified) | 80.4% | 0 | 7389 |
 
 (Target-script ratio = share of letters in the language's own script vs
 Latin. Below 100% is expected — proper nouns stay in Latin.)
@@ -1684,6 +1684,27 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | temples/ekvira-karla | `sections.legends` | much shorter than English (27% of source length — possible truncation) |
 | `zh` | temples/ekvira-karla | `sections.festivals` | much shorter than English (26% of source length — possible truncation) |
 | `zh` | temples/ekvira-karla | `visit.timings` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `deity` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `dynasty` | low target-script ratio 29% (check for leftover English; proper nouns may be fine) |
+| `zh` | temples/elephanta-trimurti | `summary` | much shorter than English (31% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `sections.history` | much shorter than English (39% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `sections.architecture` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `sections.legends` | much shorter than English (36% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `sections.experience` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `visit.timings` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `visit.dressCode` | much shorter than English (28% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
+| `zh` | temples/elephanta-trimurti | `visit.gettingThere` | much shorter than English (34% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `summary` | much shorter than English (38% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `sections.history` | much shorter than English (33% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `sections.architecture` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `sections.legends` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `sections.festivals` | much shorter than English (30% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `sections.experience` | much shorter than English (35% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `visit.timings` | much shorter than English (27% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `visit.dressCode` | much shorter than English (32% of source length — possible truncation) |
+| `zh` | temples/ellora-kailasa | `visit.photography` | much shorter than English (37% of source length — possible truncation) |
 | `zh` | temples/erumbeeswarar-tiruverumbur | `deity` | low target-script ratio 19% (check for leftover English; proper nouns may be fine) |
 | `zh` | temples/erumbeeswarar-tiruverumbur | `period` | much shorter than English (33% of source length — possible truncation) |
 | `zh` | temples/erumbeeswarar-tiruverumbur | `sections.history` | much shorter than English (39% of source length — possible truncation) |
@@ -7356,6 +7377,7 @@ _None._ Every prose field contains characters in its target script.
 | `zh` | circuits/pancharama-kshetras | `name` | low target-script ratio 36% (check for leftover English; proper nouns may be fine) |
 | `zh` | circuits/pancharama-kshetras | `theme` | much shorter than English (37% of source length — possible truncation) |
 | `zh` | circuits/pancharanga-kshetrams | `name` | low target-script ratio 23% (check for leftover English; proper nouns may be fine) |
+| `zh` | circuits/rock-cut-temples | `theme` | much shorter than English (38% of source length — possible truncation) |
 | `zh` | circuits/sacred-ensembles-of-the-hoysalas | `theme` | much shorter than English (39% of source length — possible truncation) |
 | `zh` | circuits/sacred-ensembles-of-the-hoysalas | `description` | much shorter than English (35% of source length — possible truncation) |
 | `zh` | circuits/sacred-naga-temples | `theme` | much shorter than English (31% of source length — possible truncation) |
