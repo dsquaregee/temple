@@ -1,0 +1,36 @@
+{
+  "id": "elephanta-trimurti",
+  "locale": "en",
+  "name": "Elephanta Caves, Gharapuri",
+  "nativeName": "घारापुरी लेणी (एलिफंटा), मुंबई",
+  "deity": "Shiva, whose three-faced Trimurti dominates the great cave",
+  "tradition": "Shaivam, the worship of Shiva",
+  "location": {
+    "city": "Gharapuri Island, Mumbai Harbour",
+    "state": "Maharashtra",
+    "lat": 18.9633,
+    "lng": 72.9315
+  },
+  "period": "Variously dated to the 6th–8th century",
+  "century": 6,
+  "dynasty": "Attributions debated (Kalachuri; later Rashtrakuta)",
+  "style": "Rock-cut cave",
+  "unesco": true,
+  "circuits": [
+    "rock-cut-temples"
+  ],
+  "summary": "On an island in Mumbai's harbour, the great rock-cut cave of Elephanta holds one of the supreme images of Indian art — the three-faced Trimurti of Shiva, serene and colossal, carved from the living basalt.",
+  "sections": {
+    "history": "The Elephanta Caves stand on Gharapuri island in Mumbai Harbour — a group of rock-cut cave temples dedicated chiefly to Shiva. Their dating and patronage are debated: scholars place the great cave variously between the sixth and eighth centuries and have attributed it to the Kalachuris and, in a later phase, to the Rashtrakutas, whose Kailasa at Ellora shares its manner. The Portuguese, finding a great stone elephant at the landing, gave the island the name Elephanta. Long a place of Shaiva worship and later neglected, the caves are today a UNESCO World Heritage Site, reached by ferry from the Gateway of India.",
+    "architecture": "The main cave is a pillared hall cut into the hillside, its rows of columns dividing the rock into aisles and shrines around a central Shiva linga sanctum. Its glory is sculpture: great panels of Shiva as Nataraja the dancer, as Ardhanarishvara half-woman, as the slayer of Andhaka, as the bridegroom of Parvati, as the bearer of the descending Ganga. Above all rises the Trimurti — the colossal three-headed bust of Shiva as Sadashiva, showing the god's creating, protecting and dissolving faces in one calm image, among the most majestic works of Indian art.",
+    "legends": "The Trimurti shows the one Shiva in his threefold nature — the gentle face of creation, the serene face of preservation, and the fierce profile of dissolution — so that the whole cosmos is read in a single countenance. Around it the panels tell the great Shaiva stories: the taming of the Ganga in the god's matted hair, the union of Shiva and Shakti as Ardhanarishvara, the cosmic dance. The cave is thus a stone scripture of Shiva, carved for those who would meditate on his many forms.",
+    "festivals": "Maha Shivaratri is observed at Elephanta, drawing worshippers to the island; the caves are visited the year round, and a cultural dance festival is held in their setting. The monsoon can limit the ferry crossing, so the cooler, drier months are best.",
+    "experience": "Elephanta rewards the visitor with a short sea voyage and one of the great sculptural experiences of India — the vast, calm Trimurti emerging from the shadowed rock. The ferry from the Gateway of India takes about an hour across the harbour, and a stepped path (or a small toy train and climb) leads up to the caves. It makes a memorable day from Mumbai, best in the morning and outside the monsoon."
+  },
+  "visit": {
+    "timings": "Open daily except Monday, roughly 9 am to 5 pm; ferries run from the Gateway of India in the drier months. Mornings are best.",
+    "dressCode": "Modest, comfortable dress and sturdy footwear for the climb are appropriate.",
+    "photography": "Photography is generally permitted; follow posted ASI rules.",
+    "gettingThere": "Elephanta is reached by ferry from the Gateway of India in Mumbai, about an hour across the harbour, then a stepped climb (or the island's toy train) up to the caves; services are reduced during the monsoon."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rock-cut-temples",
+  "locale": "en",
+  "name": "Rock-Cut Temples",
+  "nativeName": "शैलकृत मंदिर",
+  "theme": "Temples carved from the living rock — caves and monoliths from the early Pallavas to the Rashtrakuta masterwork at Ellora",
+  "region": "Across India",
+  "description": "Before Indian temples were built up from cut stone, they were cut down into it — carved from the living rock of hills and cliffs, so that pillar, shrine and image were not assembled but released from the mountain. This circuit traces that tradition: from Mandagapattu, where a Pallava king boasted of a shrine made 'without timber, brick, metal or mortar'; through the monolithic rathas of Mahabalipuram and the lion-carved cave of Namakkal; the cave-temples of Badami on their red cliff; the Ganesha cave of Lenyadri in the Sahyadris; to the two supreme achievements of the art — the Kailasa at Ellora, a whole temple of Shiva hewn downward from a single basalt hill, and the great cave of Elephanta in Mumbai's harbour, where the three-faced Trimurti of Shiva emerges calm and colossal from the rock. Together they show the chisel doing the work of the mason, and the mountain itself becoming the temple.",
+  "stops": [
+    "mandagapattu-trimurti",
+    "pancha-rathas-mahabalipuram",
+    "namakkal-narasimha",
+    "badami-cave-temples",
+    "ellora-kailasa",
+    "elephanta-trimurti",
+    "girijatmaj-lenyadri"
+  ]
+}
