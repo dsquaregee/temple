@@ -539,7 +539,11 @@
 // entries (pitambara-peeth-datia/Bagalamukhi+Dhumavati, bagalamukhi-nalkheda) +
 // 7-stop circuit (gathering dakshineswar-kali, ma-tara-tarapith, tripura-sundari-
 // udaipur, rajrappa-chhinnamasta, kamakhya-guwahati). Text-only. Purge for new pages.
-const VERSION = 'v165';
+// v166: Rock-Cut Temples circuit (78th) — temples carved from living rock. 2 new UNESCO
+// entries (ellora-kailasa, elephanta-trimurti) + 7-stop circuit (gathering
+// mandagapattu-trimurti, pancha-rathas-mahabalipuram, namakkal-narasimha,
+// badami-cave-temples, girijatmaj-lenyadri). Text-only. Purge for new pages.
+const VERSION = 'v166';
 const SHELL = `temple-shell-${VERSION}`;
 const RUNTIME = `temple-runtime-${VERSION}`;
 // Version-INDEPENDENT: holds content the user explicitly downloaded for offline
