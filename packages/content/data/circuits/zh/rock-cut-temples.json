@@ -1,0 +1,18 @@
+{
+  "id": "rock-cut-temples",
+  "locale": "zh",
+  "name": "岩凿寺庙",
+  "nativeName": "शैलकृत मंदिर",
+  "theme": "从天然岩石中雕刻而成的寺庙——从早期帕拉瓦王朝的洞穴和巨石到埃洛拉宫的拉什特拉库塔王朝杰作。",
+  "region": "在印度各地",
+  "description": "在印度寺庙用切割好的石头建造之前，它们是从山体中凿刻而出——从山丘和悬崖的天然岩石中开凿而成，因此柱子、神龛和神像并非组装而成，而是从山体中自然而然地诞生。这条路线追溯了这一传统：从曼达加帕图（Mandagapattu）开始，一位帕拉瓦王朝的国王曾夸耀那里有一座“未使用木材、砖块、金属或砂浆”建造的神龛；途经马哈巴利普拉姆（Mahabalipuram）的巨石战车（rathas）和纳马卡尔（Namakkal）的狮子雕刻洞穴；巴达米（Badami）红色悬崖上的洞穴寺庙；萨亚德里山脉（Sahyadri）的莱尼亚德里（Lenyadri）的象头神（Ganesha）洞穴；最终到达这项艺术的两大巅峰之作——埃洛拉（Ellora）的凯拉萨山（Kailasa），一座从整座玄武岩山体向下凿刻而成的湿婆神庙，以及孟买港的象岛（Elephanta）大洞穴，在那里，湿婆的三面神像平静而雄伟地从岩石中显现出来。它们共同展现了凿子作为石匠的工作，以及山体本身变成神庙的过程。",
+  "stops": [
+    "mandagapattu-trimurti",
+    "pancha-rathas-mahabalipuram",
+    "namakkal-narasimha",
+    "badami-cave-temples",
+    "ellora-kailasa",
+    "elephanta-trimurti",
+    "girijatmaj-lenyadri"
+  ]
+}
